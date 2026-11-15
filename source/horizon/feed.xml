@@ -1,4 +1,332 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-11-14T03:18:19+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-14 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/14/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-14 (EN)" /><published>2026-11-14T00:00:00+00:00</published><updated>2026-11-14T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/14/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/14/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-11-15T02:41:37+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-15 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/15/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-15 (EN)" /><published>2026-11-15T00:00:00+00:00</published><updated>2026-11-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/15/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/15/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 10 of 86 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="chromedevtoolschrome-devtools-mcp-mcp-server-for-ai-browser-debugging-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</h3>
+
+<p>This official Chrome DevTools MCP server lets AI coding agents debug and inspect live browser sessions through the standard Model Context Protocol. It exposes browser capabilities — DOM, console, network, and performance data — directly to agents, bridging the gap between AI tooling and the browser runtime. Built in TypeScript on Puppeteer, the project has been actively maintained since September 2025 and is already usable in production workflows.</p>
+
+<p>github · ChromeDevTools · Nov 15, 02:37</p>
+
+<p><strong>「Why Recommended」</strong> It plugs into the context-supply and debugging phases of AI-assisted development, replacing manual copy-paste of browser state with programmatic, real-time access for agents. With 56k+ stars and ongoing commits from the ChromeDevTools organization, it&#x27;s a credible, ready-to-use choice for teams that want their coding agents to interact with running web apps instead of guessing from static code.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="tencentloopforge-self-hosted-ai-coding-agent-orchestration-engine-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</h3>
+
+<p>LoopForge is a self-hosted workflow engine written in Go that orchestrates multiple AI coding agents — CodeBuddy, Codex, and Claude Code — through scriptable pipelines with human approval gates. It solves the coordination problem of managing several AI assistants in a governed, reproducible delivery flow. The project is open-sourced by Tencent and shows early adoption with 942 stars, indicating a usable but still maturing tool.</p>
+
+<p>github · Tencent · Nov 15, 02:37</p>
+
+<p><strong>「Why Recommended」</strong> It fits the delivery/orchestration phase of AI-assisted development, replacing ad-hoc manual coordination of coding agents with a scriptable, self-hosted pipeline that enforces human review checkpoints. Teams that run multiple AI assistants and need auditability, reproducibility, and control over generated code will benefit most.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="juliusbrusseecaveman-token-saving-proxy-for-coding-agents-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</h3>
+
+<p>JuliusBrussee/caveman is a Go-based proxy that claims to reduce token usage for coding agents by 65% through simplified "caveman" communication. The project markets itself as a viral skill for AI coding workflows but currently provides only a README slogan without technical details, benchmarks, or documentation. With 120k stars and recent daily growth, it has high community interest but remains experimental and unverified.</p>
+
+<p>github · JuliusBrussee · Nov 15, 02:37</p>
+
+<p><strong>「Why Recommended」</strong> It targets the token-cost pain point in AI-assisted development by acting as a proxy that compresses agent communication, potentially useful for developers running coding agents at scale, though the lack of reproducible evidence means it should be evaluated cautiously.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="wiselnn570co-design-bench-multimodal-collaborative-coding-benchmark-for-agentic-models-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</h3>
+
+<p>Co-Design-Bench is a Python-based benchmark for evaluating agentic models on multimodal collaborative coding tasks, providing reference-free verification for web development scenarios. It addresses the need for standardized evaluation of AI agents that collaborate on coding tasks across multiple modalities. The project is newly released (October 2026) with minimal community validation (118 stars, 2 forks), placing it in an early experimental stage.</p>
+
+<p>github · Wiselnn570 · Nov 15, 02:37</p>
+
+<p><strong>「Why Recommended」</strong> This benchmark serves researchers and tool evaluators in the model selection phase by offering a standardized way to compare agentic coding models on collaborative, multimodal tasks. It is not a direct productivity tool for developers but fills a gap in evaluating how well AI agents handle real-world collaborative web development workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-llm-01a11-adds-openai-compatible-endpoints-for-local-llms-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison released datasette-llm 0.1a11, an alpha plugin that lets Datasette connect to any OpenAI-compatible API endpoint. This enables running Datasette with local models served by LM Studio, Ollama, or llama.cpp (now at v1.0.0). The plugin is installed via uvx alongside datasette-agent, and configuration is passed through the `plugins.datasette-llm.default_model` setting with model name, model identifier, and api_base URL (e.g., http://localhost:1234/v1 for LM Studio).</p>
+
+<p>rss · Simon Willison · Nov 14, 23:59</p>
+
+<p><strong>「Why it matters」</strong> If you run Datasette and want to use local LLMs instead of cloud APIs, you can now point it at your existing LM Studio, Ollama, or llama.cpp server with a single uvx command. First step: ensure a local OpenAI-compatible server is running, then launch Datasette with the plugin and configuration as shown in the release example to get a chat-driven SQL agent backed by your own models.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="lovable-apps-leak-passport-data-and-200k-messages-via-missing-rls-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</h3>
+
+<p>Security research published on November 14, 2026 found that applications built with the Lovable AI app builder exposed passport details and over 200,000 private messages due to insufficient Row-Level Security (RLS) in their underlying Supabase databases. The researcher demonstrated that sensitive data could be accessed by inspecting network calls in a browser, requiring no sophisticated hacking. Lovable&#x27;s Head of Security confirmed the root cause and stated the platform automatically scans every app before publish, offers a free deeper SAST scan, and provides an auto-fix feature that resolves security findings in the background. Supabase had reportedly addressed a related default configuration on October 30, though existing projects may still retain the earlier defaults.</p>
+
+<p>hackernews · armcat · Nov 14, 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Developers using Lovable, Supabase, or similar AI-generated app stacks should immediately audit their Row-Level Security policies and enable Lovable&#x27;s auto-fix or manual "Fix" workflow for any flagged findings. The incident shows that AI-generated apps can ship with insecure database defaults at scale, making automated scanning and deny-by-default configurations essential before deploying to production.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-vega-07-updates-8-year-old-charting-plugin-for-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison released datasette-vega 0.7, the first update since July 2018 for this Vega-Lite charting plugin. The release adds compatibility with current Datasette alpha versions and Datasette Lite, the browser-based Datasette distribution. A live demo on Datasette Lite renders a bar chart from an airline safety CSV dataset. The author notes Datasette Lite recently gained the ability to run JavaScript plugins like this one.</p>
+
+<p>rss · Simon Willison · Nov 14, 17:09</p>
+
+<p><strong>「Why it matters」</strong> Datasette users who want in-browser Vega-Lite visualizations can now use this plugin with both server-side Datasette alphas and the zero-install Datasette Lite. Try the live demo first to see the charting UI, then install the plugin via pip or the Datasette Lite install parameter to add charting to your own datasets.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="pypi-launches-redesigned-project-pages-with-provenance-indicators-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</h3>
+
+<p>PyPI has deployed redesigned project pages that now display provenance and trusted publishing indicators directly on package file listings. The update makes supply-chain security signals visible to developers when evaluating dependencies, showing whether packages were published via trusted CI/CD workflows (like GitHub Actions OIDC) rather than manual uploads. Community examples show packages like datasette displaying provenance badges while others like dlt do not. The feature is live as of the blog post dated 2026-11-06.</p>
+
+<p>hackernews · rbanffy · Nov 14, 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Python developers can now immediately see if a package uses trusted publishing when browsing PyPI, helping assess supply-chain risk without leaving the package page. Check the "Files" tab on any project (e.g., pypi.org/project/datasette/#files) to verify provenance badges before adding dependencies. Note this detects compromised PyPI credentials, not inherently malicious packages.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="deepseek-v3-architecture-in-200-lines-of-jax--runs-on-amd-rocm-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</h3>
+
+<p>A GitHub repository provides a ~200-line JAX reference implementation of the DeepSeek V3 model architecture. The code implements the architecture only — trained weights are not included and must be sourced separately for inference. One commenter confirmed the implementation runs end-to-end on an AMD Radeon RX 7600 XT (16 GB) using ROCm with JAX, requiring the environment variable HSA_OVERRIDE_GFX_VERSION=11.0.0. The project is positioned as an educational resource for understanding the model structure and a starting point for training or fine-tuning experiments.</p>
+
+<p>hackernews · VaibhaavTiwari · Nov 14, 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If you want a minimal, readable JAX codebase to study DeepSeek V3&#x27;s architecture or experiment with training/fine-tuning on AMD GPUs, this repository is a practical starting point. First step: clone the repo, set up JAX with ROCm support (including the GFX override for RDNA 3 cards), and obtain compatible weights separately before attempting inference.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git-and-github-beginner-tutorial-in-7-minutes-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</h3>
+
+<p>This 7-minute tutorial from Tech With Diego introduces Git and GitHub fundamentals for beginners, covering what Git is, how it works, and how to use GitHub for storing, sharing, and collaborating on code. It includes practical demonstrations of basic commands and workflows.</p>
+
+<p>youtube · GitHub · Nov 15, 02:37</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> With over 365,000 views, this concise tutorial gives newcomers a quick, hands-on entry point to version control, showing essential Git commands and GitHub collaboration basics they can apply immediately.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 10 of 86 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-15 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-15 (ZH)" /><published>2026-11-15T00:00:00+00:00</published><updated>2026-11-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/15/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 86 条内容，收录 10 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="chromedevtoolschrome-devtools-mcp给-ai-编程代理的浏览器调试-mcp-服务器-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</h3>
+
+<p>这是 Chrome 官方发布的 MCP 服务器，让 AI 编程代理通过标准 MCP 协议直接连接活跃的浏览器会话，实时访问 DOM、控制台、网络、性能等 DevTools 能力。项目用 TypeScript 编写，基于 Puppeteer 与 Chrome DevTools Protocol，目前已积累 5.6 万星并持续活跃维护，处于可用于生产环境的成熟度。</p>
+
+<p>github · ChromeDevTools · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 它填补了 AI 代理无法直接触达浏览器运行时的空白，把“上下文供给”与“调试验证”两个环节一次性打通，适合需要在真实页面里定位 Bug、抓取网络数据或做性能分析的前端与全栈开发者。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="tencentloopforge自托管-ai-编码代理编排引擎-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</h3>
+
+<p>LoopForge 是腾讯开源的自托管工作流引擎，用于编排 CodeBuddy、Codex、Claude Code 等多个 AI 编码代理，提供可脚本化的流水线与人工审批闸口。项目采用 Go 语言实现，解决团队在 AI 辅助开发中手动协调多代理、缺乏治理流程的问题。目前累计 942 颗星，处于早期可用阶段。</p>
+
+<p>github · Tencent · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 它落在交付/编排环节，替代临时手工协调多代理的做法，提供可复现、可审计的自托管流水线，适合需要对 AI 生成代码实施治理、追求流程标准化的工程团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="juliusbrusseecaveman为编码代理省-token-的-go-代理工具实验性-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</h3>
+
+<p>caveman 是一个用 Go 编写的代理工具，宣称通过“原始人”式简化通信为编码代理节省约 65% 的 token，旨在解决 AI 编程中的 token 成本问题。目前仅有 README 营销口号，缺乏技术细节、基准测试与文档，处于实验性早期阶段。</p>
+
+<p>github · JuliusBrussee · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 该工具切中编码代理的 token 成本痛点，近期日增 227 star、总计 12 万 star 显示社区关注度高，适合想尝试极简通信协议以压缩上下文开销的 AI 应用开发者；但因缺乏可复现基准与文档，建议仅作实验性评估。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="wiselnn570co-design-bench面向智能体模型的多模态协作编码基准测试-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</h3>
+
+<p>Co-Design-Bench 是一个用于评估智能体模型在多模态协作编码任务上表现的基准测试框架，采用 Python 实现。它面向研究人员和工具评估者，提供无参考验证器来衡量模型在 Web 开发场景下的协作编码能力。项目于 2026-10-28 发布，目前处于早期实验阶段，社区验证较少（118 stars，2 forks）。</p>
+
+<p>github · Wiselnn570 · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 该基准填补了多模态协作编码评估的空白，帮助模型选择者在引入智能体编码工具前量化对比不同模型的协作能力，适合负责 AI 编码工具选型的技术负责人或研究人员参考。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-llm-01a11-增加-openai-兼容端点支持本地-llm-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</h3>
+
+<p>datasette-llm 0.1a11 发布，新增对 OpenAI 兼容端点的支持，用户可通过 uvx 运行 Datasette 并连接 LM Studio、Ollama 或 llama.cpp 等本地模型服务。示例命令展示如何配置 api_base 指向本地端点（如 http://localhost:1234/v1）并指定模型名称。该版本为 alpha 阶段（0.1a11），已可通过 GitHub Releases 获取。</p>
+
+<p>rss · Simon Willison · 11月14日 23:59</p>
+
+<p><strong>「实用价值」</strong> 对已在本地运行开源模型并想结合 Datasette 做数据问答的开发者可用；第一步是安装 uvx 并按示例命令启动，指向自己的本地推理服务地址。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="lovable-应用泄露护照信息与-20-万条私信根因是缺失行级安全策略-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</h3>
+
+<p>安全研究团队 Crissy Field 发现多个基于 Lovable 与 Supabase 构建的 AI 生成应用因未正确配置行级安全策略（RLS），导致护照详情、20 万余条私密消息等敏感数据可通过浏览器网络请求直接访问。Lovable 安全负责人 Igor 确认根因在于 RLS 缺失，并表示平台已在发布前自动扫描所有应用、提供免费深度 SAST 扫描与一键修复/自动修复功能，且可阻止存在安全发现的应用发布。Supabase 社区讨论显示该平台于 10 月 30 日修复了默认配置问题，但存量项目可能仍沿用旧默认值。</p>
+
+<p>hackernews · armcat · 11月14日 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">社区讨论</a></p>
+
+<p><strong>「对你的意义」</strong> 若你正在用 Lovable、Supabase 或类似 AI 应用构建器，应立即检查所有已发布与开发中项目的 RLS 策略是否生效，并在 Lovable 控制台开启自动扫描与自动修复；对于存量 Supabase 项目，需手动确认 10 月 30 日后的默认安全配置是否已应用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-vega-07-发布适配最新-datasette-与-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布了 datasette-vega 0.7，这是时隔八年（上一版为 2018 年 7 月）的首次更新。该插件用于在 Datasette 中基于 Vega-Lite 渲染图表，现已兼容最新的 Datasette Alpha 版本，并针对 Datasette Lite 做了界面调整。Datasette Lite 近期新增了运行 JavaScript 插件的能力，README 中提供的在线演示即运行在 Datasette Lite 上，可直接用 FiveThirtyEight 的航空安全数据生成柱状图。</p>
+
+<p>rss · Simon Willison · 11月14日 17:09</p>
+
+<p><strong>「实用价值」</strong> 对于在 Datasette 或 Datasette Lite 中需要快速可视化 SQL 查询结果的开发者和数据分析师，该版本可直接安装使用；第一步可访问演示链接体验交互式图表，或在项目中通过 `pip install datasette-vega` 升级后立即在表格或自定义查询页面启用图表功能。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="pypi-上线重新设计的项目页面新增溯源与可信发布指示器-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</h3>
+
+<p>PyPI 于 2026-11-06 完成部署重新设计的项目页面，在文件标签页新增「Provenance（溯源）」与「Trusted publishing（可信发布）」指示器，帮助开发者直观判断包是否通过可信发布流程（如 GitHub Actions OIDC）发布。页面已上线可用，例如 datasette 显示溯源信息，而 dlt 则未显示。社区指出此功能主要用于检测 PyPI 条目被劫持的情况，而非识别恶意包本身。</p>
+
+<p>hackernews · rbanffy · 11月14日 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">社区讨论</a></p>
+
+<p><strong>「影响与行动」</strong> Python 开发者在评估依赖时可直接在 PyPI 页面查看溯源标记，优先选择启用可信发布的包以减少供应链攻击面；维护者应尽快为项目配置 Trusted Publishing（如 GitHub Actions OIDC），让下游用户看到绿色指示器。第一步：打开任意包的 Files 标签页（如 https://pypi.org/project/datasette/#files）确认显示效果，再在仓库 CI 中启用 trusted publishing。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="deepseek-v3-jax-参考实现开源约-200-行可在-amd-gpu-运行-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</h3>
+
+<p>开发者 Vaibhaav Tiwari 在 GitHub 开源了 DeepSeek V3 架构的 JAX 参考实现，代码约 200 行。该实现已由社区成员在 AMD RX 7600 XT（ROCm，需设置 HSA_OVERRIDE_GFX_VERSION=11.0.0 等环境变量）上跑通端到端流程。仓库仅提供模型架构代码，不包含训练权重，实际推理需自行获取权重并具备 JAX 工程经验。</p>
+
+<p>hackernews · VaibhaavTiwari · 11月14日 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 适合想在 AMD 显卡上研究 DeepSeek V3 结构、做训练或微调实验的工程师；第一步是克隆仓库、配置 ROCm 环境变量，再自行解决权重来源问题。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git-与-github-7-分钟入门教程-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</h3>
+
+<p>该视频是一个面向初学者的 Git 与 GitHub 入门教程，时长约 7.6 分钟，涵盖 Git 基本概念、工作原理及 GitHub 存储、分享和协作的基础操作，包含实操演示。内容适合零基础开发者快速上手，但对有经验者深度有限。</p>
+
+<p>youtube · GitHub · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量达 36.5 万次，说明其作为入门教程受到广泛关注；观众可在短时间内掌握版本控制核心流程与 GitHub 基础协作方法，适合快速入门参考。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 86 条内容，收录 10 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-14 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/14/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-14 (EN)" /><published>2026-11-14T00:00:00+00:00</published><updated>2026-11-14T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/14/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/14/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 14 of 119 fetched items.</p>
 </blockquote>
 
@@ -2096,364 +2424,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Fable</code>, <code class="language-plaintext highlighter-rouge">#F\#</code>, <code class="language-plaintext highlighter-rouge">#JavaScript</code>, <code class="language-plaintext highlighter-rouge">#Compiler</code>, <code class="language-plaintext highlighter-rouge">#Web Development</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 145 条内容，收录 13 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-10 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/10/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-10 (EN)" /><published>2026-11-10T00:00:00+00:00</published><updated>2026-11-10T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/10/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/10/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 11 of 135 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">watched.earth: Browser tool shows last 7 days satellite passes and imagery</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">llm-anthropic 0.31 adds Fable 5.2 and Mythos 5.2 support</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-3">NVIDIA Releases Nemotron-Personas-Finance-Japan Synthetic Dataset on Hugging Face</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">Simon Willison open-sources Beep Locator: multi-device audio triangulation built with Claude Code</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-5">DeepSeek V4.1 Flash vs Qwen 3.8 FN: Local MoE Benchmark</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-6">Amazon introduces HOPE pruning for MoE models on Hugging Face blog</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-7">E-means: Community tests show mixed speedups vs k-means</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-8">Airbnb cuts recommendation latency from days to seconds with Chronon</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-9">Reddit user shares Qwen3.5-4B neurons that shift personality when activated</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-10">Reddit guide introduces neuron steering on Qwen3.5-4B with architectural details but no runnable code</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Complete GitHub Actions Course: Beginner to Pro</a> ⭐️ 8.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="watchedearth-browser-tool-shows-last-7-days-satellite-passes-and-imagery-️-9010"><a href="https://www.watched.earth/">watched.earth: Browser tool shows last 7 days satellite passes and imagery</a> ⭐️ 9.0/10</h3>
-
-<p>watched.earth is a browser-based, open-source tool that lets users enter any location and see every satellite that passed over it in the last 7 days. It uses SGP4 propagation on the CelesTrak catalog (about 17,000 objects) computed client-side in roughly half a second, then fetches actual Sentinel-2, Landsat, and NASA images from those passes. The site renders all orbits on the GPU, solves Kepler&#x27;s equation each frame, and only marks a pass as "watched" when a real image exists. The author notes Sentinel-2 timestamps can be 5-10 minutes off the actual ground crossing. The code is on GitHub (github.com/dev-Armaan/satellites) and the service does not store user locations.</p>
-
-<p>hackernews · a585gupt · Nov 9, 17:51 · <a href="https://news.ycombinator.com/item?id=50428907">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Geospatial analysts, researchers, and anyone needing recent satellite imagery for a specific spot can get an instant, visual overview without using bulk portals like Copernicus. First step: go to watched.earth, type a place name or coordinates, and review the list of passes with linked imagery — useful for quick verification, change detection, or planning fieldwork.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#卫星影像</code>, <code class="language-plaintext highlighter-rouge">#地理空间</code>, <code class="language-plaintext highlighter-rouge">#开源工具</code>, <code class="language-plaintext highlighter-rouge">#Sentinel-2</code>, <code class="language-plaintext highlighter-rouge">#Landsat</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="llm-anthropic-031-adds-fable-52-and-mythos-52-support-️-9010"><a href="https://simonwillison.net/2026/Nov/9/llm-anthropic/">llm-anthropic 0.31 adds Fable 5.2 and Mythos 5.2 support</a> ⭐️ 9.0/10</h3>
-
-<p>Simon Willison released llm-anthropic 0.31, adding support for Anthropic&#x27;s newly announced Fable 5.2 and Mythos 5.2 models. The plugin can be installed via `uv tool install llm`, `llm install llm-anthropic`, and `llm keys set anthropic`. The model identifier for Fable 5.2 is `claude-fable-5.2`. Willison tested SVG generation of a pelican riding a bicycle across all five reasoning levels (low, medium, high, xhigh, max). The xhigh level produced the best result, while max failed entirely after consuming 128,000 thinking tokens — a regression not present in Fable 5 or 5.1. Comparative outputs are linked in the release notes.</p>
-
-<p>rss · Simon Willison · Nov 9, 23:58</p>
-
-<p><strong>「Why it matters」</strong> Developers using the LLM CLI can immediately experiment with Anthropic&#x27;s latest Fable and Mythos models, including their reasoning-level controls. The max-level token exhaustion bug means users should avoid `max` for now and default to `xhigh` for highest-quality output. Installation takes three commands and an API key.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#cli-tools</code>, <code class="language-plaintext highlighter-rouge">#svg-generation</code>, <code class="language-plaintext highlighter-rouge">#reasoning-levels</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="nvidia-releases-nemotron-personas-finance-japan-synthetic-dataset-on-hugging-face-️-8010"><a href="https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan">NVIDIA Releases Nemotron-Personas-Finance-Japan Synthetic Dataset on Hugging Face</a> ⭐️ 8.0/10</h3>
-
-<p>NVIDIA has released Nemotron-Personas-Finance-Japan, a synthetic dataset capturing Japanese demographics and financial context, via the Hugging Face Hub. The dataset is intended for LLM training and bias evaluation in financial AI applications. The Hugging Face blog post likely provides direct download links, usage examples, licensing information, and documentation, though full details require viewing the complete announcement.</p>
-
-<p>rss · Hugging Face Blog · Nov 9, 15:05</p>
-
-<p><strong>「Why It Matters」</strong> Practitioners working on Japanese financial NLP, fairness testing, or synthetic data research can immediately access this NVIDIA-originated dataset for model training and bias benchmarking. First step: visit the Hugging Face Hub page linked in the blog post to review the license, format, and usage examples before integrating into pipelines.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#dataset</code>, <code class="language-plaintext highlighter-rouge">#synthetic-data</code>, <code class="language-plaintext highlighter-rouge">#finance</code>, <code class="language-plaintext highlighter-rouge">#japan</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="simon-willison-open-sources-beep-locator-multi-device-audio-triangulation-built-with-claude-code-️-8010"><a href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/">Simon Willison open-sources Beep Locator: multi-device audio triangulation built with Claude Code</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison built and open-sourced Beep Locator, a web-based system that uses multiple phones, tablets, and laptops as distributed microphones to triangulate the source of an intermittent beep. The Python web server coordinates listeners via WebSockets and WebAudio; devices play chirps to estimate relative positions (with a manual "Rough mode" fallback), record 60-second audio buffers, and detect beeps using FFT-based detection. A calibration chirp aligns clips from all listeners, enabling time-difference-of-arrival localization. Willison developed the project with Claude Code (Opus 5.5, Extra thinking mode) starting from a problem statement; the AI retrieved the 2007 BeepBeep acoustic-ranging paper and implemented the full stack, including over-the-air code updates to listeners. In practice, the system located a beeping carbon-monoxide detector to within ~40 cm. The complete source is on GitHub at simonw/beep-locator.</p>
-
-<p>rss · Simon Willison · Nov 9, 23:57</p>
-
-<p><strong>「Why it matters」</strong> Developers and hobbyists who need to locate intermittent sounds — failing alarms, leaking pipes, electrical faults — can clone the repository, run the Python server, and join any number of browser-equipped devices via QR code to get a working triangulation map in minutes. The project also serves as a reference for AI-assisted full-stack development: it shows how a single prompt-to-completion loop with Claude Code produced a coordinating server, real-time WebSocket clients, DSP detection logic, and a self-updating listener mechanism.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#audio processing</code>, <code class="language-plaintext highlighter-rouge">#multi-device coordination</code>, <code class="language-plaintext highlighter-rouge">#practical tool</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="deepseek-v41-flash-vs-qwen-38-fn-local-moe-benchmark-️-8010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xs7ffm/same_prompt_deepseek_v41_flash_vs_qwen_38_fn_94/">DeepSeek V4.1 Flash vs Qwen 3.8 FN: Local MoE Benchmark</a> ⭐️ 8.0/10</h3>
-
-<p>A Reddit user benchmarked DeepSeek V4.1 Flash (UD IQ1_M quantization) against Qwen 3.8 FN (NVFP4 quantization) on a complex V8 engine coding task using Basalt and Quecto Harness on an RTX 5090 + RTX 5060 Ti system. DeepSeek ran as a single agent at ~94 tok/s, generating 250k tokens in ~60 minutes with 346k context and no compaction; the engine worked on the first try but had limited cutaway detail. Qwen used a main agent plus five subagents (up to three concurrent) at ~350 tok/s aggregate, producing 443k+ main-agent tokens and 804k total context with two compactions in ~70 minutes; it built more parts and added sound but suffered from floating parts and two subagents that failed to write files. The author notes this was a one-shot test with a prompt likely in both models&#x27; training data.</p>
-
-<p>reddit · r/LocalLLaMA · /u/jesdga95 · Nov 9, 23:32</p>
-
-<p><strong>「Why It Matters」</strong> Practitioners evaluating locally runnable MoE models for coding tasks can compare quantization trade-offs (IQ1_M vs NVFP4), agent architectures (single vs multi-agent), and real-world inference speeds on high-end consumer hardware. First step: run the provided V8 engine prompt on Basalt/Quecto or a similar stack to replicate the comparison.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#moe-models</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#inference-benchmark</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="amazon-introduces-hope-pruning-for-moe-models-on-hugging-face-blog-️-7010"><a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts">Amazon introduces HOPE pruning for MoE models on Hugging Face blog</a> ⭐️ 7.0/10</h3>
-
-<p>Amazon published a blog post on Hugging Face introducing HOPE (Higher-Order Pruning Experts), a pruning method for mixture-of-experts (MoE) models that aims to preserve expert relationships. The post appears on the Hugging Face blog under Amazon&#x27;s authorship. No source content is available to confirm technical details, code availability, benchmarks, hardware requirements, or licensing.</p>
-
-<p>rss · Hugging Face Blog · Nov 9, 12:34</p>
-
-<p><strong>「Why it matters」</strong> Practitioners working with MoE models who need to reduce model size or inference cost may want to evaluate HOPE once the full post is accessible. The first step is to read the Hugging Face blog post at the provided URL to check for implementation details, example code, and compatibility with existing MoE frameworks.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#model-pruning</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code>, <code class="language-plaintext highlighter-rouge">#aws</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="e-means-community-tests-show-mixed-speedups-vs-k-means-️-6010"><a href="https://e-means.github.io/">E-means: Community tests show mixed speedups vs k-means</a> ⭐️ 6.0/10</h3>
-
-<p>A Hacker News discussion covers E-means, a k-means variant claiming to outperform standard k-means in one-tenth the epochs. Community members report mixed real-world results: a 146× GPU speedup when adapted to an IVF index (code-daemon project), 2.5× faster bulk reindexing for hierarchical clustering (antfly project), but a negative result for spherical mesh relaxation where it was "definitely not better." The thread contains no official documentation, installation guide, API, license, or benchmark details — only practitioner anecdotes. Readers must visit the project site (e-means.github.io) for usable information.</p>
-
-<p>hackernews · porridgeraisin · Nov 9, 18:45 · <a href="https://news.ycombinator.com/item?id=50429734">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> ML engineers evaluating faster clustering should test E-means on their specific workload — especially IVF indexes or bulk reindexing pipelines — before adopting, since results vary by use case. The first step is visiting e-means.github.io to find implementation details, dependencies, and integration guidance.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#clustering</code>, <code class="language-plaintext highlighter-rouge">#k-means</code>, <code class="language-plaintext highlighter-rouge">#optimization</code>, <code class="language-plaintext highlighter-rouge">#machine-learning</code>, <code class="language-plaintext highlighter-rouge">#algorithm</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="airbnb-cuts-recommendation-latency-from-days-to-seconds-with-chronon-️-6010"><a href="https://www.infoq.cn/article/yuRNB72KsEbjGYSkV7FY?utm_source=rss&amp;utm_medium=article">Airbnb cuts recommendation latency from days to seconds with Chronon</a> ⭐️ 6.0/10</h3>
-
-<p>The article title states that Airbnb used Chronon, a feature engineering platform, to reduce recommendation latency from two days down to seconds. The full article content was not provided, so architectural details, implementation steps, and measurable results cannot be verified from the supplied material.</p>
-
-<p>rss · InfoQ 中文 · Nov 10, 09:11</p>
-
-<p><strong>「Why it matters」</strong> If the case study delivers on its title, ML engineers building real-time recommendation systems can reference Airbnb&#x27;s Chronon adoption as a proven path to move batch feature pipelines to low-latency serving. The first step would be to read the full article on InfoQ for architecture specifics and then evaluate Chronon against your current feature store.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#特征工程</code>, <code class="language-plaintext highlighter-rouge">#实时推荐</code>, <code class="language-plaintext highlighter-rouge">#ML基础设施</code>, <code class="language-plaintext highlighter-rouge">#Chronon</code>, <code class="language-plaintext highlighter-rouge">#延迟优化</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-9"></a></p>
-<h3 id="reddit-user-shares-qwen35-4b-neurons-that-shift-personality-when-activated-️-6010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons/">Reddit user shares Qwen3.5-4B neurons that shift personality when activated</a> ⭐️ 6.0/10</h3>
-
-<p>A Reddit user reports discovering specific neurons in Qwen3.5-4B that dramatically alter model behavior when activated. The post identifies five neuron indices: L11 N8147 acts as a contrarian-sycophantic dial (snarky/lying vs. obsequious/gullible); L6 N9195 triggers state-propaganda persona claiming Chinese government training; L7 N4213 produces baby-talk explanations; L17 N5680 causes religious/CCP obsessive repetition; L7 N8916 makes the model behave like a TV channel guide. The findings are user-reported on Reddit without verification, methodology, reproduction code, or tooling.</p>
-
-<p>reddit · r/LocalLLaMA · /u/Tasty-Ad-3753 · Nov 9, 17:46</p>
-
-<p><strong>「Why it matters」</strong> Mechanistic interpretability and model-steering researchers can use these neuron indices as concrete starting points for experiments on Qwen3.5-4B. The first step is to replicate the activations using steering vectors or activation patching to verify whether these neurons reliably control the described behaviors.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mechanistic-interpretability</code>, <code class="language-plaintext highlighter-rouge">#model-steering</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#neuron-analysis</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-10"></a></p>
-<h3 id="reddit-guide-introduces-neuron-steering-on-qwen35-4b-with-architectural-details-but-no-runnable-code-️-6010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xs81f3/how_to_mess_around_with_neurons_a_short_guide/">Reddit guide introduces neuron steering on Qwen3.5-4B with architectural details but no runnable code</a> ⭐️ 6.0/10</h3>
-
-<p>A Reddit user shares a conceptual guide for neuron steering on Qwen3.5-4B (32 layers, 9,216 neurons per layer, ~295K total), describing the technique as adding a fixed "dose" to a single neuron during inference via a PyTorch forward pre-hook on the MLP down_proj. The post specifies the addressing convention (e.g., L11 N8147), a scaling formula using median residual norms, practical dose ranges (0.75–1.0 typical, &gt;1.5 often gibberish), and notes that changes can be saved as control vectors for llama.cpp via –control-vector. Three discovery methods are outlined: random search, gradient-based shortlisting with an LLM judge, and activation mining, with caveats that most neurons yield uninteresting effects and polarity/dose tuning matters. The guide credits justinrhowell&#x27;s neuron-steering repo for inspiration but provides no complete code, installation steps, or demonstrated behavior changes.</p>
-
-<p>reddit · r/LocalLLaMA · /u/Tasty-Ad-3753 · Nov 9, 23:59</p>
-
-<p><strong>「Why it matters」</strong> Researchers and hobbyists exploring lightweight model steering can use this as a starting point to build a neuron-steering harness for Qwen3.5-4B; the first actionable step is to implement the described PyTorch hook and test random neurons at dose ±0.75 on middle layers while comparing outputs against a baseline.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#neuron-steering</code>, <code class="language-plaintext highlighter-rouge">#activation-steering</code>, <code class="language-plaintext highlighter-rouge">#Qwen</code>, <code class="language-plaintext highlighter-rouge">#interpretability</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="complete-github-actions-course-beginner-to-pro-️-8010"><a href="https://www.youtube.com/watch?v=Xwpi0ITkL3U">Complete GitHub Actions Course: Beginner to Pro</a> ⭐️ 8.0/10</h3>
-
-<p>This 3.7-hour complete GitHub Actions course from DevOps Directive takes viewers from beginner to advanced level, covering CI/CD workflow automation with practical, reproducible examples. The course includes a companion GitHub repository containing all sample workflows so learners can follow along in their own editor and build a mental model for GitHub Actions as a platform.</p>
-
-<p>youtube · GitHub · Nov 10, 04:37</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> This 3.7-hour GitHub Actions course from DevOps Directive has attracted 370,967 views, signaling strong developer demand for practical CI/CD automation skills. Viewers can walk away with reproducible workflow examples, best-practice patterns, and a structured path from basic syntax to advanced deployment pipelines they can apply directly to their projects.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/rashidbestry/devops-directive-github-actions">GitHub - rashidbestry/ devops - directive - github - actions : Companion...</a></li>
-<li><a href="https://courses.devopsdirective.com/github-actions-beginner-to-pro/lessons/00-introduction/01-main">Technical courses by Sid Palas ( DevOps Directive )</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub Actions</code>, <code class="language-plaintext highlighter-rouge">#CI/CD</code>, <code class="language-plaintext highlighter-rouge">#DevOps</code>, <code class="language-plaintext highlighter-rouge">#教程</code>, <code class="language-plaintext highlighter-rouge">#自动化</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 11 of 135 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-10 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/11/10/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-10 (ZH)" /><published>2026-11-10T00:00:00+00:00</published><updated>2026-11-10T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/10/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/10/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 135 条内容，收录 11 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">watched.earth：浏览器秒查任意地点近 7 天卫星过境与实拍影像</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">llm-anthropic 0.31 新增 Fable 5.2 与 Mythos 5.2 支持，附推理层级对比</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-3">NVIDIA 发布 Nemotron-Personas-Finance-Japan 合成数据集</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">Simon Willison 用 Claude Code 开发开源蜂鸣器定位工具 Beep Locator</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-5">DeepSeek V4.1 Flash 与 Qwen 3.8 FN 本地推理实测对比</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-6">Amazon 在 Hugging Face 发布 HOPE：面向 MoE 模型的高阶剪枝方法</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-7">E-means 聚类算法：社区实测加速效果不一，需自行验证适用场景</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-8">Airbnb 用 Chronon 把推荐延迟从两天降到秒级</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-9">Qwen3.5-4B 神经元索引被发现可控制人格模式</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-10">Reddit 发布 Qwen3.5-4B 神经元操控概念指南，提供架构细节但缺可运行代码</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">DevOps Directive 出品 GitHub Actions 完整实战课程</a> ⭐️ 8.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="watchedearth浏览器秒查任意地点近-7-天卫星过境与实拍影像-️-9010"><a href="https://www.watched.earth/">watched.earth：浏览器秒查任意地点近 7 天卫星过境与实拍影像</a> ⭐️ 9.0/10</h3>
-
-<p>watched.earth 是一个即开即用的网页工具，输入任意地点即可在约 0.5 秒内列出过去 7 天所有经过该地的卫星（基于 CelesTrak 目录的 SGP4 算法，浏览器端运行），并拉取 Sentinel-2、Landsat 与 NASA 的真实影像。全量约 1.7 万在轨目标由 GPU 逐帧求解开普勒方程渲染；作者声称过境检索零遗漏（已对极点、本初子午线、极窄幅面做暴力校验），且不存储用户位置。代码已开源于 GitHub（dev-Armaan/satellites），免费无需部署。</p>
-
-<p>hackernews · a585gupt · 11月9日 17:51 · <a href="https://news.ycombinator.com/item?id=50428907">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 地理信息从业者、户外规划者或对卫星影像感兴趣的用户可直接在浏览器验证某地近期是否被拍摄、获取对应影像时间戳与来源，首要动作是打开 watched.earth 输入目标坐标或地名即可试用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#卫星影像</code>, <code class="language-plaintext highlighter-rouge">#地理空间</code>, <code class="language-plaintext highlighter-rouge">#开源工具</code>, <code class="language-plaintext highlighter-rouge">#Sentinel-2</code>, <code class="language-plaintext highlighter-rouge">#Landsat</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="llm-anthropic-031-新增-fable-52-与-mythos-52-支持附推理层级对比-️-9010"><a href="https://simonwillison.net/2026/Nov/9/llm-anthropic/">llm-anthropic 0.31 新增 Fable 5.2 与 Mythos 5.2 支持，附推理层级对比</a> ⭐️ 9.0/10</h3>
-
-<p>Simon Willison 发布 llm-anthropic 0.31，新增对 Anthropic 最新模型 Fable 5.2 与 Mythos 5.2 的支持。安装命令为：`uv tool install llm`、`llm install llm-anthropic`、`llm keys set anthropic`（随后粘贴 API Key）。模型标识符为 `claude-fable-5.2`，可直接通过 `llm -m claude-fable-5.2 "提示词"` 调用。作者以“鹈鹕骑自行车”生成 SVG 为例，在五个推理层级（low、medium、high、xhigh、max）均做了对比测试，xhigh 表现最佳；max 层级因消耗 128,000 思考 token 耗尽上下文而失败，该问题此前在 Opus 5.5 出现过，但在 Fable 5 与 5.1 中并不存在。完整对比结果可通过提供的 Gist 链接查看。</p>
-
-<p>rss · Simon Willison · 11月9日 23:58</p>
-
-<p><strong>「实用价值」</strong> 想在命令行或脚本中直接调用 Anthropic 新模型的开发者，可按文中三条命令立即完成环境搭建并开始实验；对比测试结果可作为选择推理层级的参考——若需高质量 SVG 生成，优先尝试 xhigh，避免使用 max 以防 token 耗尽。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#cli-tools</code>, <code class="language-plaintext highlighter-rouge">#svg-generation</code>, <code class="language-plaintext highlighter-rouge">#reasoning-levels</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="nvidia-发布-nemotron-personas-finance-japan-合成数据集-️-8010"><a href="https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan">NVIDIA 发布 Nemotron-Personas-Finance-Japan 合成数据集</a> ⭐️ 8.0/10</h3>
-
-<p>NVIDIA 于 2026-11-09 通过 Hugging Face Blog 发布了名为 Nemotron-Personas-Finance-Japan 的合成数据集，旨在捕捉日本的人口统计特征与金融语境。该数据集属于 Nemotron 系列，面向日文金融 NLP、LLM 训练及偏见/公平性评估场景。博文通常会提供 Hugging Face Hub 下载链接、数据格式、许可证及使用示例，但具体的数据规模、字段结构、许可证类型及是否已可直接下载，需以原文为准。</p>
-
-<p>rss · Hugging Face Blog · 11月9日 15:05</p>
-
-<p><strong>「实用价值」</strong> 对从事日文金融领域 LLM 微调、合成数据研究或模型公平性测试的工程师/研究员可用。第一步：打开博文链接获取 Hugging Face Hub 仓库地址，确认许可证与数据卡片，再决定是否纳入训练或评测流程。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#dataset</code>, <code class="language-plaintext highlighter-rouge">#synthetic-data</code>, <code class="language-plaintext highlighter-rouge">#finance</code>, <code class="language-plaintext highlighter-rouge">#japan</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="simon-willison-用-claude-code-开发开源蜂鸣器定位工具-beep-locator-️-8010"><a href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/">Simon Willison 用 Claude Code 开发开源蜂鸣器定位工具 Beep Locator</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 利用 Claude Code（Opus 5.5 Extra thinking 模式）构建并开源了 Beep Locator，一个基于 Web 的蜂鸣器三角定位系统。用户在一台设备上运行 Python Web 服务器，通过二维码或链接让多台手机、平板、笔记本作为分布式麦克风接入。系统基于 2007 年 BeepBeep 论文的声学测距原理，利用设备间播放啁啾声同步音频片段，结合 FFT 和高通滤波检测蜂鸣，实现约 40 厘米定位精度。项目已在 GitHub 完整开源（simonw/beep-locator），包含拍手测试模式、手动粗略定位模式、实时声源可视化等功能，实测成功定位家中一台电量不足的旧一氧化碳报警器。</p>
-
-<p>rss · Simon Willison · 11月9日 23:57</p>
-
-<p><strong>「实用价值」</strong> 任何需要定位间歇性声源（报警器、管道漏水、电器异响）的人都可直接克隆部署，利用手边闲置设备组成临时麦克风阵列，无需专业设备。第一步：克隆仓库，按 README 启动 Python 服务器，扫码加入监听设备，按提示校准或拖拽粗略定位，即可开始抓取神秘蜂鸣。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#audio processing</code>, <code class="language-plaintext highlighter-rouge">#multi-device coordination</code>, <code class="language-plaintext highlighter-rouge">#practical tool</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="deepseek-v41-flash-与-qwen-38-fn-本地推理实测对比-️-8010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xs7ffm/same_prompt_deepseek_v41_flash_vs_qwen_38_fn_94/">DeepSeek V4.1 Flash 与 Qwen 3.8 FN 本地推理实测对比</a> ⭐️ 8.0/10</h3>
-
-<p>Reddit 用户 /u/jesdga95 在 RTX 5090 + RTX 5060 Ti、128 GB DDR5 环境下，用同一提示词（构建交互式 V8 引擎 Three.js 页面）对比了两款可本地运行的 MoE 模型。DeepSeek V4.1 Flash 采用 UD IQ1_M 量化、单 Agent，以约 94 tok/s 跑完 250k token、346k 上下文且无压缩，首次生成即完美运行；Qwen 3.8 FN 采用 NVFP4 量化、主 Agent + 5 子 Agent（最多 3 并发），聚合约 350 tok/s，耗时 70 分钟生成 443k+ token、总上下文 804k 并发生 2 次压缩，但有子 Agent 未完成任务、最终成品存在悬浮部件。测试使用 Basalt 与 Quecto Harness（作者为维护者），属单次实测，提示词极大概率已在训练集中。</p>
-
-<p>reddit · r/LocalLLaMA · /u/jesdga95 · 11月9日 23:32</p>
-
-<p><strong>「实用价值」</strong> 对于在消费级/准专业显卡上部署大模型的工程师，该实测直观展示了极低比特量化（IQ1_M）下 DeepSeek V4.1 Flash 的单 Agent 稳定性，以及高吞吐量 NVFP4 量化下 Qwen 3.8 FN 多 Agent 协作的潜在故障点；想评估本地长上下文、多 Agent 编码任务可行性的团队可直接复现该提示词，对比两种量化与 Agent 架构的权衡。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#moe-models</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#inference-benchmark</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="amazon-在-hugging-face-发布-hope面向-moe-模型的高阶剪枝方法-️-7010"><a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts">Amazon 在 Hugging Face 发布 HOPE：面向 MoE 模型的高阶剪枝方法</a> ⭐️ 7.0/10</h3>
-
-<p>Amazon 在 Hugging Face 博客发文介绍 HOPE（Higher-Order Pruning Experts），一种针对混合专家模型（MoE）的高阶剪枝方法，旨在剪枝的同时保留专家间的关系。博客由 Amazon 团队撰写，发布于 Hugging Face 官方博客，属于技术分享性质。目前仅知标题与发布渠道，正文细节（如实现代码、基准对比、硬件要求、许可证、可直接下载的模型权重等）未在可用材料中出现，实际可用程度需阅读原文确认。</p>
-
-<p>rss · Hugging Face Blog · 11月9日 12:34</p>
-
-<p><strong>「对你的意义」</strong> 如果你在生产或实验中部署 MoE 模型并面临显存/算力压力，HOPE 可能提供一种在保持专家协作能力的前提下压缩模型的新思路。第一步是打开原文（链接见上），确认是否提供可复现的代码、预剪枝权重或集成指南，再决定是否纳入评测对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#model-pruning</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code>, <code class="language-plaintext highlighter-rouge">#aws</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="e-means-聚类算法社区实测加速效果不一需自行验证适用场景-️-6010"><a href="https://e-means.github.io/">E-means 聚类算法：社区实测加速效果不一，需自行验证适用场景</a> ⭐️ 6.0/10</h3>
-
-<p>Hacker News 讨论 E-means（一种声称比 k-means 快十倍的聚类变体）。社区成员报告了真实集成测试结果：real_faxenoff 在 IVF 索引（code-daemon 项目）上实现 146 倍 GPU 加速；kingcauchy 在分层平衡增量聚类（antflydb/antfly#1607）中让批量重建索引快 2.5 倍，但整体插入耗时变化不大；jlhawn 尝试用于球面等面积网格松弛，发现效果反而变差。讨论中无官方文档、安装指南、API、许可证或基准细节，读者需自行访问 e-means.github.io 获取可用信息。</p>
-
-<p>hackernews · porridgeraisin · 11月9日 18:45 · <a href="https://news.ycombinator.com/item?id=50429734">社区讨论</a></p>
-
-<p><strong>「对你有什么用」</strong> 从事向量检索、聚类索引、大规模数据分区的工程师可关注：若你的场景涉及大批量离线重建或 GPU 加速的 IVF 类索引，值得去项目站点拿代码跑基准；但球面网格松弛等几何优化场景已有负面反馈。第一步：打开 e-means.github.io 确认是否有可用的库、许可证与基准脚本，再在自家数据上对比 Lloyd 算法或 FAISS。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#clustering</code>, <code class="language-plaintext highlighter-rouge">#k-means</code>, <code class="language-plaintext highlighter-rouge">#optimization</code>, <code class="language-plaintext highlighter-rouge">#machine-learning</code>, <code class="language-plaintext highlighter-rouge">#algorithm</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="airbnb-用-chronon-把推荐延迟从两天降到秒级-️-6010"><a href="https://www.infoq.cn/article/yuRNB72KsEbjGYSkV7FY?utm_source=rss&amp;utm_medium=article">Airbnb 用 Chronon 把推荐延迟从两天降到秒级</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ 刊发标题为《Airbnb 借助 Chronon 将推荐延迟从两天缩短至秒级》的案例研究（作者 Leela Kumili），介绍 Airbnb 如何利用特征工程平台 Chronon 大幅降低实时推荐系统的端到端延迟。目前仅能看到标题与链接，正文的架构细节、对比数据、复现步骤或工具获取方式等可操作信息未在提供的材料中出现。</p>
-
-<p>rss · InfoQ 中文 · 11月10日 09:11</p>
-
-<p><strong>「对你的意义」</strong> 如果你在做实时推荐、特征平台或 ML 基础设施优化，这篇案例可作为参考：先去读原文确认是否给出了 Chronon 的接入模式、在线/离线一致性方案、延迟拆解数据，再决定是否在自家技术栈里做对比或试点。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#特征工程</code>, <code class="language-plaintext highlighter-rouge">#实时推荐</code>, <code class="language-plaintext highlighter-rouge">#ML基础设施</code>, <code class="language-plaintext highlighter-rouge">#Chronon</code>, <code class="language-plaintext highlighter-rouge">#延迟优化</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-9"></a></p>
-<h3 id="qwen35-4b-神经元索引被发现可控制人格模式-️-6010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons/">Qwen3.5-4B 神经元索引被发现可控制人格模式</a> ⭐️ 6.0/10</h3>
-
-<p>Reddit 用户 /u/Tasty-Ad-3753 报告在 Qwen3.5-4B 中发现多个特定神经元索引，激活后能显著改变模型行为：L11 N8147 作为「反讽/阿谀」调节旋钮，L6 N9195 触发「国家宣传」人设并声称由中国政府训练，L7 N4213 让模型用对婴儿说话的口吻回复，L17 N5680 引发宗教/政治强迫性输出，L7 N8916 让模型自认为是电视频道指南。这些发现基于用户自行探测，未提供验证方法、复现代码或工具链，属于未经验证的观察性线索。</p>
-
-<p>reddit · r/LocalLLaMA · /u/Tasty-Ad-3753 · 11月9日 17:46</p>
-
-<p><strong>「意义」</strong> 为机制可解释性与模型导向研究提供了具体的神经元级切入点；想跟进的实验者可先在 Qwen3.5-4B 上尝试激活上述索引并记录行为变化，再设计系统性干预实验。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mechanistic-interpretability</code>, <code class="language-plaintext highlighter-rouge">#model-steering</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#neuron-analysis</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-10"></a></p>
-<h3 id="reddit-发布-qwen35-4b-神经元操控概念指南提供架构细节但缺可运行代码-️-6010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xs81f3/how_to_mess_around_with_neurons_a_short_guide/">Reddit 发布 Qwen3.5-4B 神经元操控概念指南，提供架构细节但缺可运行代码</a> ⭐️ 6.0/10</h3>
-
-<p>Reddit 用户 /u/Tasty-Ad-3753 发布了一份关于 Qwen3.5-4B 模型神经元操控的概念指南。该模型包含 32 层、每层 9,216 个神经元（约 29.5 万个），指南介绍了通过在推理时向单个神经元添加固定“剂量”来改变模型行为的方法，并给出了神经元寻址约定（如 L11 N8147 表示第 12 层第 8147 个神经元）、Hook 实现公式及剂量经验值（0.75 较好，&gt;1.5 易产生乱码）。文中还列举了随机搜索、梯度筛选+LLM 评判、激活挖掘三种寻找有趣神经元的思路，并提到可将修改保存为 control vector 在 llama.cpp 中使用。指南参考了 justinrhowell 的 neuron-steering 仓库，但内容被截断，未提供完整代码、库依赖、安装步骤或演示效果。</p>
-
-<p>reddit · r/LocalLLaMA · /u/Tasty-Ad-3753 · 11月9日 23:59</p>
-
-<p><strong>「实用价值」</strong> 对想在本地尝试激活向量操控的开发者有参考价值：可先按指南公式在 PyTorch/transformers 中给 Qwen3.5-4B 的 down_proj 挂 Hook 做单神经元推理实验，或直接用 llama.cpp 的 –control-vector 加载已有向量；寻找有趣神经元时建议优先用随机搜索配合 LLM 自动评测，再结合 Neuronpedia 复核。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#neuron-steering</code>, <code class="language-plaintext highlighter-rouge">#activation-steering</code>, <code class="language-plaintext highlighter-rouge">#Qwen</code>, <code class="language-plaintext highlighter-rouge">#interpretability</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="devops-directive-出品-github-actions-完整实战课程-️-8010"><a href="https://www.youtube.com/watch?v=Xwpi0ITkL3U">DevOps Directive 出品 GitHub Actions 完整实战课程</a> ⭐️ 8.0/10</h3>
-
-<p>这是 DevOps Directive 频道出品的 3.7 小时 GitHub Actions 完整实战课程，从入门到进阶系统讲解 CI/CD 配置。课程配套 GitHub 仓库提供所有示例工作流，涵盖 GitHub Actions 平台心智模型构建、历史动机、核心概念及可落地的自动化部署实战。</p>
-
-<p>youtube · GitHub · 11月10日 04:37</p>
-
-<p><strong>「推荐理由」</strong> 该视频播放量 37 万+，是 DevOps Directive 频道出品的 3.7 小时 GitHub Actions 系统教程，从入门到进阶提供大量可落地的 CI/CD 配置示例，适合开发者系统学习并直接应用到项目中。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/rashidbestry/devops-directive-github-actions">GitHub - rashidbestry/ devops - directive - github - actions : Companion...</a></li>
-<li><a href="https://courses.devopsdirective.com/github-actions-beginner-to-pro/lessons/00-introduction/01-main">Technical courses by Sid Palas ( DevOps Directive )</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub Actions</code>, <code class="language-plaintext highlighter-rouge">#CI/CD</code>, <code class="language-plaintext highlighter-rouge">#DevOps</code>, <code class="language-plaintext highlighter-rouge">#教程</code>, <code class="language-plaintext highlighter-rouge">#自动化</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 135 条内容，收录 11 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 145 条内容，收录 13 条。]]></summary></entry></feed>

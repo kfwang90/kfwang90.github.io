@@ -3,9 +3,182 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-11-14T03:18:19+00:00</updated>
+  <updated>2026-11-15T02:41:37+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-11-15 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html"/>
+    <updated>2026-11-15T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 86 条内容，收录 10 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="chromedevtoolschrome-devtools-mcp给-ai-编程代理的浏览器调试-mcp-服务器-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</h3>
+
+<p>这是 Chrome 官方发布的 MCP 服务器，让 AI 编程代理通过标准 MCP 协议直接连接活跃的浏览器会话，实时访问 DOM、控制台、网络、性能等 DevTools 能力。项目用 TypeScript 编写，基于 Puppeteer 与 Chrome DevTools Protocol，目前已积累 5.6 万星并持续活跃维护，处于可用于生产环境的成熟度。</p>
+
+<p>github · ChromeDevTools · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 它填补了 AI 代理无法直接触达浏览器运行时的空白，把“上下文供给”与“调试验证”两个环节一次性打通，适合需要在真实页面里定位 Bug、抓取网络数据或做性能分析的前端与全栈开发者。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="tencentloopforge自托管-ai-编码代理编排引擎-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</h3>
+
+<p>LoopForge 是腾讯开源的自托管工作流引擎，用于编排 CodeBuddy、Codex、Claude Code 等多个 AI 编码代理，提供可脚本化的流水线与人工审批闸口。项目采用 Go 语言实现，解决团队在 AI 辅助开发中手动协调多代理、缺乏治理流程的问题。目前累计 942 颗星，处于早期可用阶段。</p>
+
+<p>github · Tencent · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 它落在交付/编排环节，替代临时手工协调多代理的做法，提供可复现、可审计的自托管流水线，适合需要对 AI 生成代码实施治理、追求流程标准化的工程团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="juliusbrusseecaveman为编码代理省-token-的-go-代理工具实验性-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</h3>
+
+<p>caveman 是一个用 Go 编写的代理工具，宣称通过“原始人”式简化通信为编码代理节省约 65% 的 token，旨在解决 AI 编程中的 token 成本问题。目前仅有 README 营销口号，缺乏技术细节、基准测试与文档，处于实验性早期阶段。</p>
+
+<p>github · JuliusBrussee · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 该工具切中编码代理的 token 成本痛点，近期日增 227 star、总计 12 万 star 显示社区关注度高，适合想尝试极简通信协议以压缩上下文开销的 AI 应用开发者；但因缺乏可复现基准与文档，建议仅作实验性评估。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="wiselnn570co-design-bench面向智能体模型的多模态协作编码基准测试-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</h3>
+
+<p>Co-Design-Bench 是一个用于评估智能体模型在多模态协作编码任务上表现的基准测试框架，采用 Python 实现。它面向研究人员和工具评估者，提供无参考验证器来衡量模型在 Web 开发场景下的协作编码能力。项目于 2026-10-28 发布，目前处于早期实验阶段，社区验证较少（118 stars，2 forks）。</p>
+
+<p>github · Wiselnn570 · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 该基准填补了多模态协作编码评估的空白，帮助模型选择者在引入智能体编码工具前量化对比不同模型的协作能力，适合负责 AI 编码工具选型的技术负责人或研究人员参考。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-llm-01a11-增加-openai-兼容端点支持本地-llm-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</h3>
+
+<p>datasette-llm 0.1a11 发布，新增对 OpenAI 兼容端点的支持，用户可通过 uvx 运行 Datasette 并连接 LM Studio、Ollama 或 llama.cpp 等本地模型服务。示例命令展示如何配置 api_base 指向本地端点（如 http://localhost:1234/v1）并指定模型名称。该版本为 alpha 阶段（0.1a11），已可通过 GitHub Releases 获取。</p>
+
+<p>rss · Simon Willison · 11月14日 23:59</p>
+
+<p><strong>「实用价值」</strong> 对已在本地运行开源模型并想结合 Datasette 做数据问答的开发者可用；第一步是安装 uvx 并按示例命令启动，指向自己的本地推理服务地址。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="lovable-应用泄露护照信息与-20-万条私信根因是缺失行级安全策略-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</h3>
+
+<p>安全研究团队 Crissy Field 发现多个基于 Lovable 与 Supabase 构建的 AI 生成应用因未正确配置行级安全策略（RLS），导致护照详情、20 万余条私密消息等敏感数据可通过浏览器网络请求直接访问。Lovable 安全负责人 Igor 确认根因在于 RLS 缺失，并表示平台已在发布前自动扫描所有应用、提供免费深度 SAST 扫描与一键修复/自动修复功能，且可阻止存在安全发现的应用发布。Supabase 社区讨论显示该平台于 10 月 30 日修复了默认配置问题，但存量项目可能仍沿用旧默认值。</p>
+
+<p>hackernews · armcat · 11月14日 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">社区讨论</a></p>
+
+<p><strong>「对你的意义」</strong> 若你正在用 Lovable、Supabase 或类似 AI 应用构建器，应立即检查所有已发布与开发中项目的 RLS 策略是否生效，并在 Lovable 控制台开启自动扫描与自动修复；对于存量 Supabase 项目，需手动确认 10 月 30 日后的默认安全配置是否已应用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-vega-07-发布适配最新-datasette-与-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布了 datasette-vega 0.7，这是时隔八年（上一版为 2018 年 7 月）的首次更新。该插件用于在 Datasette 中基于 Vega-Lite 渲染图表，现已兼容最新的 Datasette Alpha 版本，并针对 Datasette Lite 做了界面调整。Datasette Lite 近期新增了运行 JavaScript 插件的能力，README 中提供的在线演示即运行在 Datasette Lite 上，可直接用 FiveThirtyEight 的航空安全数据生成柱状图。</p>
+
+<p>rss · Simon Willison · 11月14日 17:09</p>
+
+<p><strong>「实用价值」</strong> 对于在 Datasette 或 Datasette Lite 中需要快速可视化 SQL 查询结果的开发者和数据分析师，该版本可直接安装使用；第一步可访问演示链接体验交互式图表，或在项目中通过 `pip install datasette-vega` 升级后立即在表格或自定义查询页面启用图表功能。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="pypi-上线重新设计的项目页面新增溯源与可信发布指示器-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</h3>
+
+<p>PyPI 于 2026-11-06 完成部署重新设计的项目页面，在文件标签页新增「Provenance（溯源）」与「Trusted publishing（可信发布）」指示器，帮助开发者直观判断包是否通过可信发布流程（如 GitHub Actions OIDC）发布。页面已上线可用，例如 datasette 显示溯源信息，而 dlt 则未显示。社区指出此功能主要用于检测 PyPI 条目被劫持的情况，而非识别恶意包本身。</p>
+
+<p>hackernews · rbanffy · 11月14日 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">社区讨论</a></p>
+
+<p><strong>「影响与行动」</strong> Python 开发者在评估依赖时可直接在 PyPI 页面查看溯源标记，优先选择启用可信发布的包以减少供应链攻击面；维护者应尽快为项目配置 Trusted Publishing（如 GitHub Actions OIDC），让下游用户看到绿色指示器。第一步：打开任意包的 Files 标签页（如 https://pypi.org/project/datasette/#files）确认显示效果，再在仓库 CI 中启用 trusted publishing。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="deepseek-v3-jax-参考实现开源约-200-行可在-amd-gpu-运行-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</h3>
+
+<p>开发者 Vaibhaav Tiwari 在 GitHub 开源了 DeepSeek V3 架构的 JAX 参考实现，代码约 200 行。该实现已由社区成员在 AMD RX 7600 XT（ROCm，需设置 HSA_OVERRIDE_GFX_VERSION=11.0.0 等环境变量）上跑通端到端流程。仓库仅提供模型架构代码，不包含训练权重，实际推理需自行获取权重并具备 JAX 工程经验。</p>
+
+<p>hackernews · VaibhaavTiwari · 11月14日 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 适合想在 AMD 显卡上研究 DeepSeek V3 结构、做训练或微调实验的工程师；第一步是克隆仓库、配置 ROCm 环境变量，再自行解决权重来源问题。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git-与-github-7-分钟入门教程-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</h3>
+
+<p>该视频是一个面向初学者的 Git 与 GitHub 入门教程，时长约 7.6 分钟，涵盖 Git 基本概念、工作原理及 GitHub 存储、分享和协作的基础操作，包含实操演示。内容适合零基础开发者快速上手，但对有经验者深度有限。</p>
+
+<p>youtube · GitHub · 11月15日 02:37</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量达 36.5 万次，说明其作为入门教程受到广泛关注；观众可在短时间内掌握版本控制核心流程与 GitHub 基础协作方法，适合快速入门参考。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-11-14 (ZH)</title>
@@ -1458,201 +1631,6 @@
 <p><strong>「实用价值」</strong> 对于预算有限但需 32GB 显存跑本地大模型的开发者，Arc Pro B70 提供了可用的价格/性能替代方案；首要步骤是按帖中清单配置软件栈 (Kernel、Mesa、Intel 运行时、SYCL 版 llama.cpp) 并验证自家硬件能否复现同等速度。若仅追求极致吞吐或依赖成熟 CUDA 生态，仍以 NVIDIA 为首选。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Intel Arc</code>, <code class="language-plaintext highlighter-rouge">#LLM inference</code>, <code class="language-plaintext highlighter-rouge">#hardware comparison</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#local LLM</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-08 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/11/08/summary-zh.html"/>
-    <updated>2026-11-08T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/11/08/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 93 条内容，收录 12 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">mksglu/context-mode：本地插件压缩 AI 编码助手上下文</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">ranxianglei/billion-context：上下文压缩插件，支持月级长会话</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">y5ez3g/facadecode：VS Code 多 Agent 编排扩展</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">ccch1mneyyy/dsh-Go：DeepSeek Harness 的 Flutter Android 客户端</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-5">meta/astryx：Meta 开源的企业级设计系统，支持 Agent 适配</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">开源应用 Observer 让手机跑本地小模型监控实时画面</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Qwen3.8 27B 实测：8-bit KV 缓存减半显存且几乎无质量损失</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Coldframe：伪装成超市冰箱控制器的开源蜜罐工具</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">NVIDIA Dory 4B 部署指南：基于 llama.cpp 的循环推理实战</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">macOS 自带未公开守护进程构建人际关系图谱</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">Nous Research 微调 Qwen3.8-27B 去偏见，宣传率降至 1% 以下</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">Obsessive-1.7B：1.1 GB 单次调用网页搜索子代理模型发布</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="mksglucontext-mode本地插件压缩-ai-编码助手上下文-️-8010"><a href="https://github.com/mksglu/context-mode">mksglu/context-mode：本地插件压缩 AI 编码助手上下文</a> ⭐️ 8.0/10</h3>
-
-<p>mksglu/context-mode 是一个免费的本地插件，通过沙箱隔离与 SQLite FTS5 全文检索将工具输出从 AI 编码助手的上下文窗口中剥离，号称可减少 99% 的上下文体积。它兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等 8 种主流 CLI Agent，采用 JavaScript 实现，零遥测、完全本地运行。项目已获 3.3 万星、仅 4 个开放 Issue，近期仍在活跃维护，处于可用且持续迭代阶段。</p>
-
-<p>github · mksglu · 11月8日 02:26</p>
-
-<p><strong>「推荐理由」</strong> 它直接解决 AI 编码助手上下文窗口膨胀的痛点，属于上下文供给环节的增强工具，适合频繁使用 CLI Agent 进行大规模代码生成或重构的开发者；3.3 万星与极低的 Issue 数表明社区活跃度高、维护稳健。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#context-management</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#local-first</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="ranxiangleibillion-context上下文压缩插件支持月级长会话-️-7010"><a href="https://github.com/ranxianglei/billion-context">ranxianglei/billion-context：上下文压缩插件，支持月级长会话</a> ⭐️ 7.0/10</h3>
-
-<p>这是一个 TypeScript 编写的上下文压缩插件，能在 100K 上下文窗口内运行月级、数十亿 token 的 AI 会话，并实现约 5 倍的 token 节省。它解决了 AI 编程助手在长对话中受限于上下文窗口大小和 token 成本的问题。项目已获 4.6k 星标且今日新增 191 星，显示出活跃的开发者关注度。</p>
-
-<p>github · ranxianglei · 11月8日 02:26</p>
-
-<p><strong>「推荐理由」</strong> 它处于 AI 辅助开发的「上下文供给」环节，通过压缩历史对话让 LLM 在不超出窗口限制、不爆增 token 预算的前提下看到更多上下文，适合因上下文窗口或成本瓶颈而受阻的开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#context-compression</code>, <code class="language-plaintext highlighter-rouge">#llm-context-management</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="y5ez3gfacadecodevs-code-多-agent-编排扩展-️-7010"><a href="https://github.com/y5ez3g/facadecode">y5ez3g/facadecode：VS Code 多 Agent 编排扩展</a> ⭐️ 7.0/10</h3>
-
-<p>facadecode 是一个面向 VS Code 的多 Agent 编排扩展，能在窗口与机器间启动、传递消息并协调 Claude Code、Codex 等 CLI 代理协同工作。它解决 AI 编码流程中多智能体协作的编排问题，使用 TypeScript 实现，目前处于早期可用阶段，星标 190、最近有提交但缺乏大规模验证。</p>
-
-<p>github · y5ez3g · 11月8日 02:26</p>
-
-<p><strong>「推荐理由」</strong> 它切中“写码/上下文供给”环节，让多个 AI 代理在 IDE 内直接互相调度，替代手动切换终端或脚本编排，适合尝试多 Agent 协作编码的开发者；190 星标显示社区已开始关注。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#vscode-extension</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="ccch1mneyyydsh-godeepseek-harness-的-flutter-android-客户端-️-6010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go：DeepSeek Harness 的 Flutter Android 客户端</a> ⭐️ 6.0/10</h3>
-
-<p>dsh-Go 是基于 Flutter/Dart 构建的 Android 应用，把 DeepSeek Harness (dsh) 编码代理装进手机，支持本地运行或远程控制电脑进行 AI 编程。它解决了开发者在移动端无法直接使用 dsh 进行代码生成、重构等任务的问题。项目目前拥有 1.4 万星但有 372 个开放 Issue，处于可用但仍在快速迭代的早期阶段。</p>
-
-<p>github · ccch1mneyyy · 11月8日 02:26</p>
-
-<p><strong>「推荐理由」</strong> 它落在「写码/编码辅助」环节，让开发者能在手机上随时启动或接管 dsh 代理，替代了必须坐在电脑前才能发起 AI 编码的限制，适合经常移动办公或想尝试移动端 AI 编程工作流的开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-client</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#deepseek</code>, <code class="language-plaintext highlighter-rouge">#android</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="metaastryxmeta-开源的企业级设计系统支持-agent-适配-️-5010"><a href="https://github.com/meta/astryx">meta/astryx：Meta 开源的企业级设计系统，支持 Agent 适配</a> ⭐️ 5.0/10</h3>
-
-<p>meta/astryx 是 Meta 发布的开源设计系统，提供可高度定制的 React/TypeScript 组件库与设计令牌，解决团队统一 UI 规范与加速界面开发的问题。项目代码完整、文档齐全且维护活跃，已达到生产就绪成熟度。其“Agent ready”特性指数据结构便于 AI Agent 消费，而非内置 AI 能力。</p>
-
-<p>github · meta · 11月8日 02:26</p>
-
-<p><strong>「推荐理由」</strong> 适合需要统一设计规范的 React/TypeScript 团队在“写码”环节直接复用企业级组件库，替代自建 UI 基础设施；1.4 万星证明社区活跃度高，但仅限于前端 UI 层，不涉及代码生成、测试或审查等 AI 原生提效场景。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#design-system</code>, <code class="language-plaintext highlighter-rouge">#ui-components</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#meta</code>, <code class="language-plaintext highlighter-rouge">#agent-ready</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="开源应用-observer-让手机跑本地小模型监控实时画面-️-9010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xqd058/use_your_phone_to_monitor_anything_with_local/">开源应用 Observer 让手机跑本地小模型监控实时画面</a> ⭐️ 9.0/10</h3>
-
-<p>开发者 Roy3838 发布开源应用 Observer，支持 iOS 与 Android 在设备端运行 OneJev-0.8b 与 qwen-0.8b 两个 0.8B 参数模型，通过摄像头画面触发自定义告警（如陌生人靠近车辆、鸟巢有鸟、洗衣机漂洗、狗吃完饭、健身器材空闲）。应用已上架 App Store 与 Google Play，GitHub 开源，免费且可在旧手机上运行。</p>
-
-<p>reddit · r/LocalLLaMA · /u/Roy3838 · 11月7日 18:16</p>
-
-<p><strong>「实用价值」</strong> 想把闲置手机变成低成本监控节点的开发者或爱好者可直接安装试用，首要步骤是从 GitHub、App Store 或 Google Play 下载并配置监控规则，随后即可在无云端依赖的情况下跑通「画面→本地推理→告警」全链路。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#mobile-ai</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#computer-vision</code>, <code class="language-plaintext highlighter-rouge">#edge-computing</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="qwen38-27b-实测8-bit-kv-缓存减半显存且几乎无质量损失-️-8010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xqbesv/effects_of_kv_cache_quantization_on_qwen38_27b/">Qwen3.8 27B 实测：8-bit KV 缓存减半显存且几乎无质量损失</a> ⭐️ 8.0/10</h3>
-
-<p>Reddit 用户 /u/Hefty_Wolverine_553 在 llama.cpp、ExLlamaV3、vLLM 三个推理引擎上对 Qwen3.8 27B 测试了 35 种权重量化配置下的 16/8/4-bit KV 缓存，使用 KLD 指标量化输出分布差异，数据集覆盖 64k 上下文并含工具调用场景。结果显示：8-bit KV 缓存（llama.cpp q8_0、EXL3 8-bit、vLLM fp8_e4m3）可将 64k 上下文缓存从 4.00 GiB 降至约 2.0–2.13 GiB，在 llama.cpp 与 ExLlamaV3 上 KLD 增量 &lt;0.00012（基本在噪声范围），vLLM 仅增 0.0004–0.0006；4-bit KV 缓存虽再省显存，但 KLD 惩罚随上下文增长，在 16–32k 处比前 4k 高 15–30%，Q8_0 权重下 KL 从 0.0007 跳至 0.0034，甚至劣于 16-bit 缓存下的 UD-Q5_K_XL。vLLM 因激活量化导致同权重下 KLD 仍高于更小的 GGUF/EXL3 量化；改用 Marlin 内核保持 bf16 激活后，NVFP4 KL 从 0.0256 降至 0.0117，FP8 从 0.0039 降至 0.0028。</p>
-
-<p>reddit · r/LocalLLaMA · /u/Hefty_Wolverine_553 · 11月7日 17:09</p>
-
-<p><strong>「实用价值」</strong> 显存受限的本地部署者可直接在 llama.cpp 或 ExLlamaV3 开启 8-bit KV 缓存（如 llama.cpp `–cache-type-k q8_0 –cache-type-v q8_0`），以近乎零质量损失换取一半 KV 显存；vLLM 用户权衡微小 KLD 增量后也可启用 FP8 缓存。需避免在长上下文（&gt;16k）场景使用 4-bit KV 缓存，除非权重已量化至 Q3 级别以下。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#KV缓存量化</code>, <code class="language-plaintext highlighter-rouge">#Qwen3</code>, <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#exllamav3</code>, <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#显存优化</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="coldframe伪装成超市冰箱控制器的开源蜜罐工具-️-7010"><a href="https://github.com/hedgerow-dev/coldframe">Coldframe：伪装成超市冰箱控制器的开源蜜罐工具</a> ⭐️ 7.0/10</h3>
-
-<p>开发者 hedgerow-dev 发布 Coldframe，一个单文件 Python 蜜罐，完整模拟 Danfoss AK-SM 800A 和 Dixell XWEB 两款超市制冷控制器的 Web 界面。该工具仅使用标准库，通过匹配真实设备的 HTTP 头顺序、页面标题、证书字段、TLS 版本及页面大小（Dixell 为 8,202 字节），在 Shodan 上被识别为真实设备而非蜜罐。Coldframe 能识别 CVE-2025-41450（Danfoss「每日代码」登录绕过）及另外三个 Danfoss CVE 与 XWEB 漏洞的利用尝试，并记录提交代码是否正确；默认凭据登录后会呈现带化霜按钮的虚假仪表盘，以便观察攻击者后续行为。目前已有两个实例运行一天，仅观测到通用扫描器和 Shodan 爬虫。代码托管于 GitHub，基于 eppser/danfoss-ak-sm-decoy 及 Synacktiv、Claroty、Ironhackers 的公开研究。</p>
-
-<p>hackernews · hedgerow-dev · 11月7日 17:27 · <a href="https://news.ycombinator.com/item?id=50406292">社区讨论</a></p>
-
-<p><strong>「意义」</strong> 面向工控安全研究人员和蓝队：可直接部署在暴露互联网的网段，低成本捕获针对超市制冷控制器的定向攻击与漏洞利用尝试，首要步骤是从 GitHub 克隆仓库并按说明运行单文件脚本。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#honeypot</code>, <code class="language-plaintext highlighter-rouge">#industrial-control-systems</code>, <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#security-research</code>, <code class="language-plaintext highlighter-rouge">#ics-security</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="nvidia-dory-4b-部署指南基于-llamacpp-的循环推理实战-️-7010"><a href="https://www.marktechpost.com/2026/11/07/coding-guide-nvidia-dory-4b-llama-cpp/">NVIDIA Dory 4B 部署指南：基于 llama.cpp 的循环推理实战</a> ⭐️ 7.0/10</h3>
-
-<p>MarkTechPost 于 2026-11-07 发布实操指南，介绍如何在 llama.cpp 上运行 NVIDIA Dory 1.0 4B 循环语言模型。文章涵盖构建 llama.cpp 固定分支、逐循环计算成本分析、内存缓存测试及配对评估等步骤，属第三方技术教程，非 NVIDIA 官方发布。</p>
-
-<p>rss · MarkTechPost · 11月7日 19:22</p>
-
-<p><strong>「实用价值」</strong> 面向想在本地部署 Dory 4B 的开发者，提供可直接跟随的构建与评估流程；第一步可按指南编译指定 llama.cpp 分支并运行配对测试验证效果。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#NVIDIA Dory</code>, <code class="language-plaintext highlighter-rouge">#local LLM deployment</code>, <code class="language-plaintext highlighter-rouge">#inference optimization</code>, <code class="language-plaintext highlighter-rouge">#model quantization</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="macos-自带未公开守护进程构建人际关系图谱-️-6010"><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">macOS 自带未公开守护进程构建人际关系图谱</a> ⭐️ 6.0/10</h3>
-
-<p>安全研究员 infwhispers 发现，自 2022 年起每台 Mac 都在后台运行一对未公开的守护进程，持续构建用户及其周围人员的个人知识图谱，包括身份、关系、通讯、位置与活动时间等信息。该机制属于 Apple Intelligence 本地推理体系的一部分，旨在为 Siri 等本地大模型提供上下文，但并未在官方文档或用户协议中明确披露，也缺乏显式的用户同意流程。研究者已发布技术细节与后续分析，但苹果官方尚未回应或提供关闭选项。</p>
-
-<p>hackernews · infwhispers · 11月7日 09:46 · <a href="https://news.ycombinator.com/item?id=50403097">社区讨论</a></p>
-
-<p><strong>「实用意义」</strong> 关注隐私合规、端侧 ML 行为审计或 macOS 企业部署的工程师与安全团队，可据此排查未授权的数据采集面，评估是否需通过 MDM 配置或防火墙规则限制相关守护进程；普通用户可先在活动监视器中确认进程存在，再决定是否向苹果提交反馈要求透明化控制。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#privacy</code>, <code class="language-plaintext highlighter-rouge">#on-device-ml</code>, <code class="language-plaintext highlighter-rouge">#apple</code>, <code class="language-plaintext highlighter-rouge">#macos</code>, <code class="language-plaintext highlighter-rouge">#personal-knowledge-graph</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="nous-research-微调-qwen38-27b-去偏见宣传率降至-1-以下-️-6010"><a href="https://the-decoder.com/state-propaganda-in-some-chinese-ai-models-is-only-a-thin-layer-that-fine-tuning-can-strip-away/">Nous Research 微调 Qwen3.8-27B 去偏见，宣传率降至 1% 以下</a> ⭐️ 6.0/10</h3>
-
-<p>Nous Research 基于阿里巴巴 Qwen3.8-27B 训练出 Arete-27B，使用 5300 万 token 的监督微调（SFT），将模型中的亲中宣传输出比例从 22% 降至 1% 以下，且通用能力测试基本保持不变。该消息来自 The Decoder 的二手报道，文章未提供模型权重、训练数据集、许可证、硬件需求或可复现的训练配方，因此目前无法直接下载、部署或完整复现该工作。</p>
-
-<p>rss · The Decoder · 11月7日 12:32</p>
-
-<p><strong>「实用意义」</strong> 该结果为研究中文大模型政治偏见去除提供了一个可量化的参考案例；若需在实际项目中复用或对比，第一步是寻找 Nous Research 官方发布的模型权重、数据与训练超参数，或自行在同规模基座模型上复现实验。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#fine-tuning</code>, <code class="language-plaintext highlighter-rouge">#bias mitigation</code>, <code class="language-plaintext highlighter-rouge">#Chinese LLMs</code>, <code class="language-plaintext highlighter-rouge">#Qwen</code>, <code class="language-plaintext highlighter-rouge">#Nous Research</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="obsessive-17b11-gb-单次调用网页搜索子代理模型发布-️-6010"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xq4yju/obsessive17b_a_11_gb_websearch_subagent/">Obsessive-1.7B：1.1 GB 单次调用网页搜索子代理模型发布</a> ⭐️ 6.0/10</h3>
-
-<p>Reddit 用户 /u/MuzafferMahi 发布了 Obsessive-1.7B，这是一个在 LFM3-1.7B 基础上微调的 1.1 GB 模型，专门作为单次调用网页搜索子代理：接收事实性问题、调用一次 web_search、返回简短答案、逐字引用与 URL。基准测试显示在 131 道保留的 SimpleQA 题目中，基础模型找到答案 50%、从不说“未找到”、编造 10%；Obsessive 则在答案存在时找到、不存在时说“未找到”、不编造，单题中位耗时 5.1 秒（RTX 4060 笔记本）。实时维基百科搜索（120 问 + 40 多事实请求）中，基础模型回复率 38%、正确 37/120，Obsessive 单次搜索仅引用可验证内容。已知问题：仅支持单轮、易将“X 声称 Y”误判为事实、约 10% 漏报、偶尔引用相邻事实、仅英语。训练用 LoRA rank 16、约 9k 条工具调用对话，在 RTX 4060 笔记本上完成。模型已上传 Hugging Face（banyohavlusu23/Obsessive-1.7B-GGUF，GGUF 格式），采用 LFM Open License，提供 llama-server 启动命令（-c 16384、temperature 0）及 Pi、OpenCode、Hermes 配置与无密钥 Python 脚本。</p>
-
-<p>reddit · r/LocalLLaMA · /u/MuzafferMahi · 11月7日 12:13</p>
-
-<p><strong>「实用价值」</strong> 面向构建工具调用智能体的开发者：需要一个轻量、单次搜索、仅引用可验证证据的子代理时可直接下载 GGUF 并用 llama-server 运行；首要步骤是按提供的命令在本地启动模型，再按需集成到主模型编排流程中。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#web-search</code>, <code class="language-plaintext highlighter-rouge">#fine-tuning</code>, <code class="language-plaintext highlighter-rouge">#subagent</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code></p>
 
 <hr />
  ]]></content>
