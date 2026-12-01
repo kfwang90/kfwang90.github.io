@@ -1,4 +1,278 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-11-30T04:17:52+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-30 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/30/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-30 (EN)" /><published>2026-11-30T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/30/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/30/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-01T11:58:42+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-01 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/01/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (EN)" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/01/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/01/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 8 of 138 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-6">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-7">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ibm-releases-granite-docling-v2-compact-vision-language-models-for-document-conversion-️-9010"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</h3>
+
+<p>IBM announced Granite Docling V2, a family of compact vision-language models for end-to-end document conversion, via the Hugging Face Hub. The blog post on Hugging Face&#x27;s IBM Granite blog provides the release details. Specific model names, sizes, licensing, benchmarks, and usage code are not included in the supplied material.</p>
+
+<p>rss · Hugging Face Blog · Nov 30, 15:10</p>
+
+<p><strong>「Why it matters」</strong> Practitioners needing smaller vision-language models for document understanding tasks (PDF parsing, table extraction, layout analysis) can evaluate these models on Hugging Face Hub. The first step is to visit the blog link for model cards, license terms, and inference examples before deciding whether to replace or supplement existing Docling or other document-conversion pipelines.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#document-conversion</code>, <code class="language-plaintext highlighter-rouge">#IBM-Granite</code>, <code class="language-plaintext highlighter-rouge">#Docling</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="allenai-releases-olmicro-small-open-hybrid-models-️-8010"><a href="https://huggingface.co/blog/allenai/olmicro">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</h3>
+
+<p>AllenAI announced Olmicro, a new family of small, efficient hybrid models built in the open, via a Hugging Face Blog post on 2026-11-30. The announcement indicates the models are available on the Hugging Face Hub, though the exact model versions, licensing terms, and usage examples were not provided in the supplied metadata. As the full article content is unavailable, details such as parameter counts, benchmark results, and access methods remain unverified.</p>
+
+<p>rss · Hugging Face Blog · Nov 30, 16:17</p>
+
+<p><strong>「Why it matters」</strong> Practitioners looking for compact hybrid architectures for edge or resource-constrained deployment can explore the Olmicro models on the Hugging Face Hub as a potential drop-in replacement for larger models. The first step is to visit the AllenAI organization on Hugging Face, locate the Olmicro model cards, and run the provided inference examples to evaluate fit for your use case.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hybrid-models</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="cloudflare-releases-open-weight-clairic-system-one-document-extraction-models-️-7010"><a href="https://blog.cloudflare.com/open-clairic/">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</h3>
+
+<p>Cloudflare has released the Clairic System One document extraction models as open-weight under the Apache 2.0 license, enabling local deployment for OCR and parsing tasks. The release includes multiple model variants (flash and full) that practitioners on Hacker News are actively benchmarking against commercial alternatives like Scaledown and Jev. Community testing indicates the models now perform comparably to Scaledown with few errors, though pricing for the flash and full tiers is reported at 2x and 5x higher than some competitors. Users are discussing integration into custom pipelines involving layout detection (Paddle, Docling Heron), table extraction, and LLM post-processing.</p>
+
+<p>hackernews · reddmachine · Dec 1, 03:08 · <a href="https://news.ycombinator.com/item?id=50710269">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Teams needing document extraction can now self-host a capable Apache 2.0-licensed model instead of relying solely on paid APIs, with the option to route simpler pages to lighter OCR and complex layouts to Clairic. First step: pull the model weights from Cloudflare&#x27;s blog post or Hugging Face, test on your document corpus against your current pipeline (e.g., Scaledown, Jev, or custom Paddle/Docling stacks), and evaluate whether the quality gain justifies the higher compute cost for flash/full variants.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#document-extraction</code>, <code class="language-plaintext highlighter-rouge">#OCR</code>, <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Apache-license</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="doordash-cuts-llm-search-costs-98-with-mcp-gateway-️-7010"><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</h3>
+
+<p>MarkTechPost reports that DoorDash deployed an MCP Search Gateway in production, moving web search out of the LLM API and behind a shared gateway. The change reduced search cost from $7.90 to $0.110 per 1,000 queries — a 98% reduction — while matching native search accuracy, according to the article. The piece is a third-party summary; no official DoorDash engineering write-up, architecture details, or code are linked in the excerpt.</p>
+
+<p>rss · MarkTechPost · Dec 1, 07:23</p>
+
+<p><strong>「Why It Matters」</strong> Teams running LLM-powered search grounding can evaluate this pattern to slash API costs without losing accuracy. The first step is to search for DoorDash&#x27;s own engineering blog or technical talk for implementation details before attempting a similar decoupled gateway.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#search grounding</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#LLM production</code>, <code class="language-plaintext highlighter-rouge">#AI engineering</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="hetzner-launches-eu-hosted-inference-api-with-kolibri-1-caching-️-6010"><a href="https://www.hetzner.com/ai/inference-api/">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</h3>
+
+<p>Hetzner has launched an EU-hosted inference API with a simple interface, caching support, and integrated billing for existing Hetzner customers. The service currently offers the Kolibri 1 model from Aleph Alpha without upfront commitments, but Hacker News commenters note the model selection is limited — DeepSeek-4.1 Flash 1017 is absent — and pricing appears higher than some European competitors like Entrim. Users also raise concerns about long-term model availability, especially for embedding workflows. Official pricing tiers, full model catalog, API documentation, rate limits, authentication details, SDKs, and benchmarks are not yet published.</p>
+
+<p>hackernews · PaoloBarbolini · Dec 1, 08:51 · <a href="https://news.ycombinator.com/item?id=50712416">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> European teams needing EU data residency and unified Hetzner billing can trial this API for Kolibri 1 workloads, but should compare pricing and model coverage against alternatives like Entrim before committing. First step: visit the official page to review current model list and request API access.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#inference-api</code>, <code class="language-plaintext highlighter-rouge">#hetzner</code>, <code class="language-plaintext highlighter-rouge">#eu-hosting</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code>, <code class="language-plaintext highlighter-rouge">#cloud-ai</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="geekpark-hands-on-test-zhipu-glm-54-loop-transformer-architecture-️-6010"><a href="http://www.geekpark.net/news/374703">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</h3>
+
+<p>GeekPark tested Zhipu AI&#x27;s new flagship GLM-5.4 (750B parameters), the first commercial model to deploy Loop Transformer architecture at this scale. The architecture loops 28 layers twice to deepen computation without adding parameters. In hands-on coding tasks — replicating a felt mini-game and a 3D pagoda — GLM-5.4 showed stronger long-chain logic decomposition and multi-file consistency than GLM-5.3, but exhibited over-thinking on short interactions, visual jitter, and less stable responsiveness. Zhipu addressed three engineering challenges: selective looping only for complex tasks, sliding-window KV cache sharing to control memory, and reusing first-pass sparse attention indices to limit latency. The company positions GLM-5.4 as a technical validation milestone, not a disruptive release, and confirms it is the final model on the current base before a larger next-generation base. No API pricing, access method, benchmark scores, or reproducible prompts were disclosed.</p>
+
+<p>rss · 极客公园 · Nov 30, 14:10</p>
+
+<p><strong>「Why it matters」</strong> Developers evaluating Chinese models for coding agents should note GLM-5.4&#x27;s improved stability on long, multi-file tasks — a direct result of the Loop architecture — but also its current roughness on short-turn interactions. If your workflow involves extended debugging loops or complex 3D/code generation, GLM-5.4 is worth a trial once API access opens; for rapid chat-style coding, wait for interaction polish. First step: monitor Zhipu&#x27;s developer platform for API availability and pricing, then run a side-by-side comparison on a representative long-context coding task against your current model.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GLM-5.4</code>, <code class="language-plaintext highlighter-rouge">#Loop Transformer</code>, <code class="language-plaintext highlighter-rouge">#智谱AI</code>, <code class="language-plaintext highlighter-rouge">#模型实测</code>, <code class="language-plaintext highlighter-rouge">#Coding Agent</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="doubaox27s-xiaodou-personal-ai-agent-enters-invite-only-public-beta-️-6010"><a href="http://www.geekpark.net/news/374701">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</h3>
+
+<p>ByteDance&#x27;s Doubao launched "Xiaodou" (小豆), a personal AI agent, in public beta on November 24, 2024, accessible only via invite codes with a free quota. Geekpark&#x27;s hands-on test shows deep Feishu integration for work tasks — daily briefings, meeting prep, document and chat summarization — but also surfaces privacy concerns as the agent reads private conversations. Life features (health data, stock alerts, Douyin content curation, restaurant phone booking) work but remain shallow; the agent cannot access internal app data such as Ziroom service details. Competing domestic agents from Tencent (Xiao Wei), Alibaba (Qwen Go), and others are still in limited testing.</p>
+
+<p>rss · 极客公园 · Nov 30, 14:05</p>
+
+<p><strong>「Why It Matters」</strong> For knowledge workers already on Feishu, Xiaodou offers an immediately testable assistant that automates daily briefings, meeting prep, and task extraction — request an invite code to evaluate whether the productivity gain outweighs the privacy trade-off. For general users, current life features add little beyond existing super-apps; wait for deeper ecosystem integrations before investing setup time.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Personal AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Doubao</code>, <code class="language-plaintext highlighter-rouge">#Product Review</code>, <code class="language-plaintext highlighter-rouge">#Beta Testing</code>, <code class="language-plaintext highlighter-rouge">#AI Assistant</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="githubx27s-top-repos-clone-apps-generate-videos-3d-print--more-️-7010"><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</h3>
+
+<p>This video from The Next New Thing channel showcases a curated list of top GitHub repositories for practical developer tools, including REA for reverse engineering apps, Hyperframes for AI-generated videos, and resources for 3D printing. Andrew Warner and Adam walk through each project with demos and link to a resource page for direct access to the repositories. The 26-minute overview is presented in partnership with Zapier and aims to help developers discover and evaluate open-source projects they can immediately use.</p>
+
+<p>youtube · GitHub · Dec 1, 11:45</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> The 26-minute video has attracted 86,000 views by curating practical GitHub repositories that let developers clone apps, generate videos, and 3D-print models, with a resource page linking directly to reproducible code.</p>
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub’s top: Copy any app, create gorgeous videos, 3d print ...</a></li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 8 of 138 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-01 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/01/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (ZH)" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/01/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/01/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 138 条内容，收录 8 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">IBM 发布 Granite Docling V2 紧凑型视觉语言模型用于文档转换</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">AllenAI 发布 Olmicro：开源小型高效混合模型系列</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Cloudflare 开源 Clairic System One 文档抽取模型，Apache 2.0 许可</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">DoorDash 用 MCP 网关将 LLM 搜索成本降 98%</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Hetzner 推出欧盟托管推理 API，提供 Kolibri 1 但缺 DeepSeek，定价高于竞品</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-6">智谱发布 GLM-5.4，首次在 750B 旗舰落地 Loop Transformer 架构</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-7">豆包个人智能体「小豆」开启邀请码公测，深度打通飞书但生态受限</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 热门开源项目合集：应用克隆、视频生成、3D 打印等实用工具</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ibm-发布-granite-docling-v2-紧凑型视觉语言模型用于文档转换-️-9010"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM 发布 Granite Docling V2 紧凑型视觉语言模型用于文档转换</a> ⭐️ 9.0/10</h3>
+
+<p>IBM 在 Hugging Face Hub 发布 Granite Docling V2，这是一系列紧凑型视觉语言模型，面向端到端文档转换任务。官方博客给出完整技术细节、模型权重获取链接、许可证与使用示例，开发者可立即下载评估或集成。具体模型规模、基准分数、推理要求等细节以博客原文为准。</p>
+
+<p>rss · Hugging Face Blog · 11月30日 15:10</p>
+
+<p><strong>「实用价值」</strong> 需要把 PDF、扫描件或复杂排版文档转为结构化文本/Markdown 的团队可直接在 Hugging Face Hub 拉取模型对比现有方案；首要步骤是跑通官方提供的推理脚本，再在自有数据上测量准确率与延迟，决定是否替换现有 OCR+LLM 流水线。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#document-conversion</code>, <code class="language-plaintext highlighter-rouge">#IBM-Granite</code>, <code class="language-plaintext highlighter-rouge">#Docling</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="allenai-发布-olmicro开源小型高效混合模型系列-️-8010"><a href="https://huggingface.co/blog/allenai/olmicro">AllenAI 发布 Olmicro：开源小型高效混合模型系列</a> ⭐️ 8.0/10</h3>
+
+<p>AllenAI 在 Hugging Face Blog 宣布推出 Olmicro，这是一个小型、高效的混合模型系列，并在开源社区中构建。公告很可能包含模型卡片、使用示例、Hub 链接和许可细节，但完整文章内容未提供，具体版本号、模型规模、确切获取方式、性能指标及许可限制等关键细节暂不确定。</p>
+
+<p>rss · Hugging Face Blog · 11月30日 16:17</p>
+
+<p><strong>「实用价值」</strong> 关注小模型部署的开发者可前往 Hugging Face Hub 搜索「Olmicro」或访问 AllenAI 组织页面，确认模型是否已上线并可直接下载试用；若已发布，首要步骤是阅读模型卡片了解适用场景、硬件需求与许可，再在本地或推理服务上跑通基准测试，评估是否可替换现有轻量级模型。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hybrid-models</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="cloudflare-开源-clairic-system-one-文档抽取模型apache-20-许可-️-7010"><a href="https://blog.cloudflare.com/open-clairic/">Cloudflare 开源 Clairic System One 文档抽取模型，Apache 2.0 许可</a> ⭐️ 7.0/10</h3>
+
+<p>Cloudflare 将 Clairic System One 文档抽取模型以开放权重形式发布，采用 Apache 2.0 许可证，可用于本地部署的 OCR 与文档解析任务。Hacker News 讨论显示从业者正在将其与商业替代方案（如 Scaledown、Jev）对比测试，并探讨定价、模型体量、硬件需求及自定义管线集成等细节。博客原文尚需进一步核实具体模型规格、下载地址与部署要求。</p>
+
+<p>hackernews · reddmachine · 12月1日 03:08 · <a href="https://news.ycombinator.com/item?id=50710269">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 需要自建文档抽取/OCR 管线且希望避免商业 API 锁定的团队，可先下载模型在自有硬件上跑通基准测试，对比 Scaledown、Jev 等现有方案的准确率与成本，再决定是否接入生产流程。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#document-extraction</code>, <code class="language-plaintext highlighter-rouge">#OCR</code>, <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Apache-license</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="doordash-用-mcp-网关将-llm-搜索成本降-98-️-7010"><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash 用 MCP 网关将 LLM 搜索成本降 98%</a> ⭐️ 7.0/10</h3>
+
+<p>MarkTechPost 报道 DoorDash AI 团队在生产环境中部署了 MCP Search Gateway，将网页搜索从模型 API 中解耦并放到共享的 MCP 网关后端。据称搜索成本从每 1,000 次查询 7.90 美元降至 0.11 美元，降幅 98%，同时准确率与原生搜索持平。该结果来自第三方技术媒体报道，而非 DoorDash 官方工程博客，且文章未提供架构细节、代码或原始工程文档链接。</p>
+
+<p>rss · MarkTechPost · 12月1日 07:23</p>
+
+<p><strong>「对你的意义」</strong> 如果你在构建需要联网检索的 LLM 应用，且担心模型原生搜索 API 成本过高，可关注这种“解耦搜索 + 共享网关”模式。第一步：阅读全文并搜索 DoorDash 官方工程博客以获取实现细节；第二步：评估自有技术栈是否适合引入 MCP 网关，或对比现有检索方案的成本结构。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#search grounding</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#LLM production</code>, <code class="language-plaintext highlighter-rouge">#AI engineering</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="hetzner-推出欧盟托管推理-api提供-kolibri-1-但缺-deepseek定价高于竞品-️-6010"><a href="https://www.hetzner.com/ai/inference-api/">Hetzner 推出欧盟托管推理 API，提供 Kolibri 1 但缺 DeepSeek，定价高于竞品</a> ⭐️ 6.0/10</h3>
+
+<p>Hetzner 上线欧盟托管的 LLM 推理 API，界面简洁并支持缓存，可复用现有 Hetzner 账单体系。目前可用模型包含 Aleph Alpha 的 Kolibri 1（无前期承诺），但缺少 DeepSeek-V3 等热门模型；Hacker News 讨论指出其定价高于斯洛文尼亚竞品 Entrim，且社区担忧模型长期可用性。官方尚未公开完整模型目录、定价分级、速率限制、认证方式、SDK 及基准测试。</p>
+
+<p>hackernews · PaoloBarbolini · 12月1日 08:51 · <a href="https://news.ycombinator.com/item?id=50712416">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 需欧盟数据驻留且已用 Hetzner 基础设施的团队可先在控制台试用 Kolibri 1 嵌入或聊天接口；若需 DeepSeek 或更低价格，应对比 Entrim 等替代方案后再决定是否迁移。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#inference-api</code>, <code class="language-plaintext highlighter-rouge">#hetzner</code>, <code class="language-plaintext highlighter-rouge">#eu-hosting</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code>, <code class="language-plaintext highlighter-rouge">#cloud-ai</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="智谱发布-glm-54首次在-750b-旗舰落地-loop-transformer-架构-️-6010"><a href="http://www.geekpark.net/news/374703">智谱发布 GLM-5.4，首次在 750B 旗舰落地 Loop Transformer 架构</a> ⭐️ 6.0/10</h3>
+
+<p>智谱 AI 发布新一代旗舰模型 GLM-5.4（750B 参数），核心变化是首次在商用旗舰级模型上落地 Loop Transformer 架构：让 28 层网络对信息做两轮循环推演，在不增加参数量的前提下加深等效计算深度。极客公园实测显示，GLM-5.4 在代码生成、3D 场景复刻等长链条任务上拆解更细、稳定性优于 GLM-5.3，但短交互场景易出现过度循环思考、画面抖动等适配问题。智谱采用“成熟基座改造”而非从头训练，通过选择性触发二轮推演、滑窗共享 KV 缓存、复用稀疏注意力索引三大工程手段控制训练震荡、显存增量与推理延迟。官方定位 GLM-5.4 为当前基座收官之作及下一代更大基座的技术前哨，尚未在文中披露 API 定价、获取方式或基准测试分数。</p>
+
+<p>rss · 极客公园 · 11月30日 14:10</p>
+
+<p><strong>「对你的意义」</strong> 如果你在做需要多轮调试、多文件协同的复杂编码或 Agent 任务，GLM-5.4 的长链路稳定性在国产模型中属第一梯队，值得在实项目中对比现用模型；但若主要面向短对话、创意生成或对响应延迟敏感的场景，当前版本的抖动与过度思考可能抵消收益。第一步建议：在智谱开放平台或已接入渠道申请试用，用典型的长任务提示词（如完整前端原型生成、多模块重构）跑一轮对比，重点观察多轮修复的一致性与部署成功率。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GLM-5.4</code>, <code class="language-plaintext highlighter-rouge">#Loop Transformer</code>, <code class="language-plaintext highlighter-rouge">#智谱AI</code>, <code class="language-plaintext highlighter-rouge">#模型实测</code>, <code class="language-plaintext highlighter-rouge">#Coding Agent</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="豆包个人智能体小豆开启邀请码公测深度打通飞书但生态受限-️-6010"><a href="http://www.geekpark.net/news/374701">豆包个人智能体「小豆」开启邀请码公测，深度打通飞书但生态受限</a> ⭐️ 6.0/10</h3>
+
+<p>字节跳动旗下豆包于 11 月 24 日推出个人智能体「小豆」邀请码公测版，极客公园实测显示其核心优势在于深度整合飞书生态（读取任务、文档、会议记录、私聊并生成每日简报与待办），但生活场景受限于应用内部权限不足（如自如无法抓取服务详情）、电话助手仅覆盖国内餐饮酒店场景，且读取私密对话引发隐私担忧。产品尚未面向全量用户开放，定价与能力边界未公布。</p>
+
+<p>rss · 极客公园 · 11月30日 14:05</p>
+
+<p><strong>「实用价值」</strong> 对于深度使用飞书办公的知识工作者，小豆可作为自动化工作助理尝试接入；首要步骤是获取邀请码体验其飞书任务聚合与会前准备能力，但需权衡私密对话被读取的隐私代价。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Personal AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Doubao</code>, <code class="language-plaintext highlighter-rouge">#Product Review</code>, <code class="language-plaintext highlighter-rouge">#Beta Testing</code>, <code class="language-plaintext highlighter-rouge">#AI Assistant</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-热门开源项目合集应用克隆视频生成3d-打印等实用工具-️-7010"><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub 热门开源项目合集：应用克隆、视频生成、3D 打印等实用工具</a> ⭐️ 7.0/10</h3>
+
+<p>该视频由 The Next New Thing 频道的 Andrew Warner 与 Adam 主持，盘点本周 GitHub 热门仓库，涵盖 REA 逆向工程应用、Matt Pocock 的开发者技能指南、Hyperframes AI 视频生成工具以及 Ghidra 等项目。视频时长约 26 分钟，配套资源页提供仓库直链，适合想快速了解并上手开源工具的开发者。</p>
+
+<p>youtube · GitHub · 12月1日 11:45</p>
+
+<p><strong>「推荐理由」</strong> 该视频精选多个高星 GitHub 仓库，涵盖应用克隆、AI 视频生成、3D 打印模型等实用开发工具，附带资源链接可直接获取代码。8.6 万次播放量印证了开发者对「开箱即用」开源项目的强需求，适合想快速落地副业或提升工作流的工程师参考。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub’s top: Copy any app, create gorgeous videos, 3d print ...</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 138 条内容，收录 8 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-30 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/30/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-30 (EN)" /><published>2026-11-30T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/30/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/30/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 2 of 96 fetched items.</p>
 </blockquote>
 
@@ -1571,332 +1845,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 122 条内容，收录 31 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-11-15 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/11/15/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-15 (EN)" /><published>2026-11-15T00:00:00+00:00</published><updated>2026-11-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/15/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/15/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 10 of 86 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp-mcp-server-for-ai-browser-debugging-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</h3>
-
-<p>This official Chrome DevTools MCP server lets AI coding agents debug and inspect live browser sessions through the standard Model Context Protocol. It exposes browser capabilities — DOM, console, network, and performance data — directly to agents, bridging the gap between AI tooling and the browser runtime. Built in TypeScript on Puppeteer, the project has been actively maintained since September 2025 and is already usable in production workflows.</p>
-
-<p>github · ChromeDevTools · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It plugs into the context-supply and debugging phases of AI-assisted development, replacing manual copy-paste of browser state with programmatic, real-time access for agents. With 56k+ stars and ongoing commits from the ChromeDevTools organization, it&#x27;s a credible, ready-to-use choice for teams that want their coding agents to interact with running web apps instead of guessing from static code.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="tencentloopforge-self-hosted-ai-coding-agent-orchestration-engine-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</h3>
-
-<p>LoopForge is a self-hosted workflow engine written in Go that orchestrates multiple AI coding agents — CodeBuddy, Codex, and Claude Code — through scriptable pipelines with human approval gates. It solves the coordination problem of managing several AI assistants in a governed, reproducible delivery flow. The project is open-sourced by Tencent and shows early adoption with 942 stars, indicating a usable but still maturing tool.</p>
-
-<p>github · Tencent · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It fits the delivery/orchestration phase of AI-assisted development, replacing ad-hoc manual coordination of coding agents with a scriptable, self-hosted pipeline that enforces human review checkpoints. Teams that run multiple AI assistants and need auditability, reproducibility, and control over generated code will benefit most.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="juliusbrusseecaveman-token-saving-proxy-for-coding-agents-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</h3>
-
-<p>JuliusBrussee/caveman is a Go-based proxy that claims to reduce token usage for coding agents by 65% through simplified "caveman" communication. The project markets itself as a viral skill for AI coding workflows but currently provides only a README slogan without technical details, benchmarks, or documentation. With 120k stars and recent daily growth, it has high community interest but remains experimental and unverified.</p>
-
-<p>github · JuliusBrussee · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It targets the token-cost pain point in AI-assisted development by acting as a proxy that compresses agent communication, potentially useful for developers running coding agents at scale, though the lack of reproducible evidence means it should be evaluated cautiously.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="wiselnn570co-design-bench-multimodal-collaborative-coding-benchmark-for-agentic-models-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</h3>
-
-<p>Co-Design-Bench is a Python-based benchmark for evaluating agentic models on multimodal collaborative coding tasks, providing reference-free verification for web development scenarios. It addresses the need for standardized evaluation of AI agents that collaborate on coding tasks across multiple modalities. The project is newly released (October 2026) with minimal community validation (118 stars, 2 forks), placing it in an early experimental stage.</p>
-
-<p>github · Wiselnn570 · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> This benchmark serves researchers and tool evaluators in the model selection phase by offering a standardized way to compare agentic coding models on collaborative, multimodal tasks. It is not a direct productivity tool for developers but fills a gap in evaluating how well AI agents handle real-world collaborative web development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-llm-01a11-adds-openai-compatible-endpoints-for-local-llms-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</h3>
-
-<p>Simon Willison released datasette-llm 0.1a11, an alpha plugin that lets Datasette connect to any OpenAI-compatible API endpoint. This enables running Datasette with local models served by LM Studio, Ollama, or llama.cpp (now at v1.0.0). The plugin is installed via uvx alongside datasette-agent, and configuration is passed through the `plugins.datasette-llm.default_model` setting with model name, model identifier, and api_base URL (e.g., http://localhost:1234/v1 for LM Studio).</p>
-
-<p>rss · Simon Willison · Nov 14, 23:59</p>
-
-<p><strong>「Why it matters」</strong> If you run Datasette and want to use local LLMs instead of cloud APIs, you can now point it at your existing LM Studio, Ollama, or llama.cpp server with a single uvx command. First step: ensure a local OpenAI-compatible server is running, then launch Datasette with the plugin and configuration as shown in the release example to get a chat-driven SQL agent backed by your own models.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="lovable-apps-leak-passport-data-and-200k-messages-via-missing-rls-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</h3>
-
-<p>Security research published on November 14, 2026 found that applications built with the Lovable AI app builder exposed passport details and over 200,000 private messages due to insufficient Row-Level Security (RLS) in their underlying Supabase databases. The researcher demonstrated that sensitive data could be accessed by inspecting network calls in a browser, requiring no sophisticated hacking. Lovable&#x27;s Head of Security confirmed the root cause and stated the platform automatically scans every app before publish, offers a free deeper SAST scan, and provides an auto-fix feature that resolves security findings in the background. Supabase had reportedly addressed a related default configuration on October 30, though existing projects may still retain the earlier defaults.</p>
-
-<p>hackernews · armcat · Nov 14, 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Developers using Lovable, Supabase, or similar AI-generated app stacks should immediately audit their Row-Level Security policies and enable Lovable&#x27;s auto-fix or manual "Fix" workflow for any flagged findings. The incident shows that AI-generated apps can ship with insecure database defaults at scale, making automated scanning and deny-by-default configurations essential before deploying to production.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-vega-07-updates-8-year-old-charting-plugin-for-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison released datasette-vega 0.7, the first update since July 2018 for this Vega-Lite charting plugin. The release adds compatibility with current Datasette alpha versions and Datasette Lite, the browser-based Datasette distribution. A live demo on Datasette Lite renders a bar chart from an airline safety CSV dataset. The author notes Datasette Lite recently gained the ability to run JavaScript plugins like this one.</p>
-
-<p>rss · Simon Willison · Nov 14, 17:09</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who want in-browser Vega-Lite visualizations can now use this plugin with both server-side Datasette alphas and the zero-install Datasette Lite. Try the live demo first to see the charting UI, then install the plugin via pip or the Datasette Lite install parameter to add charting to your own datasets.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="pypi-launches-redesigned-project-pages-with-provenance-indicators-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</h3>
-
-<p>PyPI has deployed redesigned project pages that now display provenance and trusted publishing indicators directly on package file listings. The update makes supply-chain security signals visible to developers when evaluating dependencies, showing whether packages were published via trusted CI/CD workflows (like GitHub Actions OIDC) rather than manual uploads. Community examples show packages like datasette displaying provenance badges while others like dlt do not. The feature is live as of the blog post dated 2026-11-06.</p>
-
-<p>hackernews · rbanffy · Nov 14, 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Python developers can now immediately see if a package uses trusted publishing when browsing PyPI, helping assess supply-chain risk without leaving the package page. Check the "Files" tab on any project (e.g., pypi.org/project/datasette/#files) to verify provenance badges before adding dependencies. Note this detects compromised PyPI credentials, not inherently malicious packages.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="deepseek-v3-architecture-in-200-lines-of-jax--runs-on-amd-rocm-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</h3>
-
-<p>A GitHub repository provides a ~200-line JAX reference implementation of the DeepSeek V3 model architecture. The code implements the architecture only — trained weights are not included and must be sourced separately for inference. One commenter confirmed the implementation runs end-to-end on an AMD Radeon RX 7600 XT (16 GB) using ROCm with JAX, requiring the environment variable HSA_OVERRIDE_GFX_VERSION=11.0.0. The project is positioned as an educational resource for understanding the model structure and a starting point for training or fine-tuning experiments.</p>
-
-<p>hackernews · VaibhaavTiwari · Nov 14, 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> If you want a minimal, readable JAX codebase to study DeepSeek V3&#x27;s architecture or experiment with training/fine-tuning on AMD GPUs, this repository is a practical starting point. First step: clone the repo, set up JAX with ROCm support (including the GFX override for RDNA 3 cards), and obtain compatible weights separately before attempting inference.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-beginner-tutorial-in-7-minutes-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</h3>
-
-<p>This 7-minute tutorial from Tech With Diego introduces Git and GitHub fundamentals for beginners, covering what Git is, how it works, and how to use GitHub for storing, sharing, and collaborating on code. It includes practical demonstrations of basic commands and workflows.</p>
-
-<p>youtube · GitHub · Nov 15, 02:37</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With over 365,000 views, this concise tutorial gives newcomers a quick, hands-on entry point to version control, showing essential Git commands and GitHub collaboration basics they can apply immediately.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 10 of 86 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-15 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-15 (ZH)" /><published>2026-11-15T00:00:00+00:00</published><updated>2026-11-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/11/15/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/11/15/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 86 条内容，收录 10 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp给-ai-编程代理的浏览器调试-mcp-服务器-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：给 AI 编程代理的浏览器调试 MCP 服务器</a> ⭐️ 9.0/10</h3>
-
-<p>这是 Chrome 官方发布的 MCP 服务器，让 AI 编程代理通过标准 MCP 协议直接连接活跃的浏览器会话，实时访问 DOM、控制台、网络、性能等 DevTools 能力。项目用 TypeScript 编写，基于 Puppeteer 与 Chrome DevTools Protocol，目前已积累 5.6 万星并持续活跃维护，处于可用于生产环境的成熟度。</p>
-
-<p>github · ChromeDevTools · 11月15日 02:37</p>
-
-<p><strong>「推荐理由」</strong> 它填补了 AI 代理无法直接触达浏览器运行时的空白，把“上下文供给”与“调试验证”两个环节一次性打通，适合需要在真实页面里定位 Bug、抓取网络数据或做性能分析的前端与全栈开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="tencentloopforge自托管-ai-编码代理编排引擎-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge：自托管 AI 编码代理编排引擎</a> ⭐️ 7.0/10</h3>
-
-<p>LoopForge 是腾讯开源的自托管工作流引擎，用于编排 CodeBuddy、Codex、Claude Code 等多个 AI 编码代理，提供可脚本化的流水线与人工审批闸口。项目采用 Go 语言实现，解决团队在 AI 辅助开发中手动协调多代理、缺乏治理流程的问题。目前累计 942 颗星，处于早期可用阶段。</p>
-
-<p>github · Tencent · 11月15日 02:37</p>
-
-<p><strong>「推荐理由」</strong> 它落在交付/编排环节，替代临时手工协调多代理的做法，提供可复现、可审计的自托管流水线，适合需要对 AI 生成代码实施治理、追求流程标准化的工程团队。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="juliusbrusseecaveman为编码代理省-token-的-go-代理工具实验性-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman：为编码代理省 token 的 Go 代理工具（实验性）</a> ⭐️ 5.0/10</h3>
-
-<p>caveman 是一个用 Go 编写的代理工具，宣称通过“原始人”式简化通信为编码代理节省约 65% 的 token，旨在解决 AI 编程中的 token 成本问题。目前仅有 README 营销口号，缺乏技术细节、基准测试与文档，处于实验性早期阶段。</p>
-
-<p>github · JuliusBrussee · 11月15日 02:37</p>
-
-<p><strong>「推荐理由」</strong> 该工具切中编码代理的 token 成本痛点，近期日增 227 star、总计 12 万 star 显示社区关注度高，适合想尝试极简通信协议以压缩上下文开销的 AI 应用开发者；但因缺乏可复现基准与文档，建议仅作实验性评估。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="wiselnn570co-design-bench面向智能体模型的多模态协作编码基准测试-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench：面向智能体模型的多模态协作编码基准测试</a> ⭐️ 5.0/10</h3>
-
-<p>Co-Design-Bench 是一个用于评估智能体模型在多模态协作编码任务上表现的基准测试框架，采用 Python 实现。它面向研究人员和工具评估者，提供无参考验证器来衡量模型在 Web 开发场景下的协作编码能力。项目于 2026-10-28 发布，目前处于早期实验阶段，社区验证较少（118 stars，2 forks）。</p>
-
-<p>github · Wiselnn570 · 11月15日 02:37</p>
-
-<p><strong>「推荐理由」</strong> 该基准填补了多模态协作编码评估的空白，帮助模型选择者在引入智能体编码工具前量化对比不同模型的协作能力，适合负责 AI 编码工具选型的技术负责人或研究人员参考。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-llm-01a11-增加-openai-兼容端点支持本地-llm-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 增加 OpenAI 兼容端点，支持本地 LLM</a> ⭐️ 9.0/10</h3>
-
-<p>datasette-llm 0.1a11 发布，新增对 OpenAI 兼容端点的支持，用户可通过 uvx 运行 Datasette 并连接 LM Studio、Ollama 或 llama.cpp 等本地模型服务。示例命令展示如何配置 api_base 指向本地端点（如 http://localhost:1234/v1）并指定模型名称。该版本为 alpha 阶段（0.1a11），已可通过 GitHub Releases 获取。</p>
-
-<p>rss · Simon Willison · 11月14日 23:59</p>
-
-<p><strong>「实用价值」</strong> 对已在本地运行开源模型并想结合 Datasette 做数据问答的开发者可用；第一步是安装 uvx 并按示例命令启动，指向自己的本地推理服务地址。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="lovable-应用泄露护照信息与-20-万条私信根因是缺失行级安全策略-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable 应用泄露护照信息与 20 万条私信，根因是缺失行级安全策略</a> ⭐️ 8.0/10</h3>
-
-<p>安全研究团队 Crissy Field 发现多个基于 Lovable 与 Supabase 构建的 AI 生成应用因未正确配置行级安全策略（RLS），导致护照详情、20 万余条私密消息等敏感数据可通过浏览器网络请求直接访问。Lovable 安全负责人 Igor 确认根因在于 RLS 缺失，并表示平台已在发布前自动扫描所有应用、提供免费深度 SAST 扫描与一键修复/自动修复功能，且可阻止存在安全发现的应用发布。Supabase 社区讨论显示该平台于 10 月 30 日修复了默认配置问题，但存量项目可能仍沿用旧默认值。</p>
-
-<p>hackernews · armcat · 11月14日 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">社区讨论</a></p>
-
-<p><strong>「对你的意义」</strong> 若你正在用 Lovable、Supabase 或类似 AI 应用构建器，应立即检查所有已发布与开发中项目的 RLS 策略是否生效，并在 Lovable 控制台开启自动扫描与自动修复；对于存量 Supabase 项目，需手动确认 10 月 30 日后的默认安全配置是否已应用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-vega-07-发布适配最新-datasette-与-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 发布，适配最新 Datasette 与 Datasette Lite</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-vega 0.7，这是时隔八年（上一版为 2018 年 7 月）的首次更新。该插件用于在 Datasette 中基于 Vega-Lite 渲染图表，现已兼容最新的 Datasette Alpha 版本，并针对 Datasette Lite 做了界面调整。Datasette Lite 近期新增了运行 JavaScript 插件的能力，README 中提供的在线演示即运行在 Datasette Lite 上，可直接用 FiveThirtyEight 的航空安全数据生成柱状图。</p>
-
-<p>rss · Simon Willison · 11月14日 17:09</p>
-
-<p><strong>「实用价值」</strong> 对于在 Datasette 或 Datasette Lite 中需要快速可视化 SQL 查询结果的开发者和数据分析师，该版本可直接安装使用；第一步可访问演示链接体验交互式图表，或在项目中通过 `pip install datasette-vega` 升级后立即在表格或自定义查询页面启用图表功能。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="pypi-上线重新设计的项目页面新增溯源与可信发布指示器-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI 上线重新设计的项目页面，新增溯源与可信发布指示器</a> ⭐️ 7.0/10</h3>
-
-<p>PyPI 于 2026-11-06 完成部署重新设计的项目页面，在文件标签页新增「Provenance（溯源）」与「Trusted publishing（可信发布）」指示器，帮助开发者直观判断包是否通过可信发布流程（如 GitHub Actions OIDC）发布。页面已上线可用，例如 datasette 显示溯源信息，而 dlt 则未显示。社区指出此功能主要用于检测 PyPI 条目被劫持的情况，而非识别恶意包本身。</p>
-
-<p>hackernews · rbanffy · 11月14日 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">社区讨论</a></p>
-
-<p><strong>「影响与行动」</strong> Python 开发者在评估依赖时可直接在 PyPI 页面查看溯源标记，优先选择启用可信发布的包以减少供应链攻击面；维护者应尽快为项目配置 Trusted Publishing（如 GitHub Actions OIDC），让下游用户看到绿色指示器。第一步：打开任意包的 Files 标签页（如 https://pypi.org/project/datasette/#files）确认显示效果，再在仓库 CI 中启用 trusted publishing。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="deepseek-v3-jax-参考实现开源约-200-行可在-amd-gpu-运行-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 JAX 参考实现开源，约 200 行可在 AMD GPU 运行</a> ⭐️ 6.0/10</h3>
-
-<p>开发者 Vaibhaav Tiwari 在 GitHub 开源了 DeepSeek V3 架构的 JAX 参考实现，代码约 200 行。该实现已由社区成员在 AMD RX 7600 XT（ROCm，需设置 HSA_OVERRIDE_GFX_VERSION=11.0.0 等环境变量）上跑通端到端流程。仓库仅提供模型架构代码，不包含训练权重，实际推理需自行获取权重并具备 JAX 工程经验。</p>
-
-<p>hackernews · VaibhaavTiwari · 11月14日 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 适合想在 AMD 显卡上研究 DeepSeek V3 结构、做训练或微调实验的工程师；第一步是克隆仓库、配置 ROCm 环境变量，再自行解决权重来源问题。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-与-github-7-分钟入门教程-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git 与 GitHub 7 分钟入门教程</a> ⭐️ 6.0/10</h3>
-
-<p>该视频是一个面向初学者的 Git 与 GitHub 入门教程，时长约 7.6 分钟，涵盖 Git 基本概念、工作原理及 GitHub 存储、分享和协作的基础操作，包含实操演示。内容适合零基础开发者快速上手，但对有经验者深度有限。</p>
-
-<p>youtube · GitHub · 11月15日 02:37</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量达 36.5 万次，说明其作为入门教程受到广泛关注；观众可在短时间内掌握版本控制核心流程与 GitHub 基础协作方法，适合快速入门参考。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 86 条内容，收录 10 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 122 条内容，收录 31 条。]]></summary></entry></feed>
