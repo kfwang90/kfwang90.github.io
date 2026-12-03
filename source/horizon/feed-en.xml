@@ -3,9 +3,120 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-02T18:21:37+00:00</updated>
+  <updated>2026-12-03T22:13:13+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-03 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/03/summary-en.html"/>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/03/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 6 of 126 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">jingyaogong/minimind: Train a 64M LLM from scratch in 2 hours</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Prelude 9B: Fully Open European LLM Released Under Apache 2.0</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Tailscale v1.106 adds hybrid Kyber-768 + X25519 post-quantum key exchange</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">Molmo 3 announced with 3D grounding for open VLM</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">VisionPsy2: Sub-1B VLM for On-Device Deployment</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Simon Willison releases Datasette Charts plugin for auto-suggested visualizations</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="jingyaogongminimind-train-a-64m-llm-from-scratch-in-2-hours-️-5010"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind: Train a 64M LLM from scratch in 2 hours</a> ⭐️ 5.0/10</h3>
+
+<p>This repository provides an educational demo for training a minimal 64M-parameter LLM from scratch in about two hours using PyTorch. It aims to teach LLM training fundamentals rather than serve as a production-ready tool. The project is in an experimental/educational stage.</p>
+
+<p>github · jingyaogong · Dec 3, 22:05</p>
+
+<p><strong>「Why Recommended」</strong> It is recommended for developers and researchers who want to understand the end-to-end process of building a small language model from scratch, offering a hands-on tutorial that replaces abstract theory with runnable code. Its 75k stars reflect its popularity as a learning resource, though it does not directly enhance daily coding, review, or delivery workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM-training</code>, <code class="language-plaintext highlighter-rouge">#educational</code>, <code class="language-plaintext highlighter-rouge">#PyTorch</code>, <code class="language-plaintext highlighter-rouge">#small-model</code>, <code class="language-plaintext highlighter-rouge">#from-scratch</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="prelude-9b-fully-open-european-llm-released-under-apache-20-️-9010"><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B: Fully Open European LLM Released Under Apache 2.0</a> ⭐️ 9.0/10</h3>
+
+<p>The OpenEuroLLM project has released Prelude 9B, a 9-billion-parameter language model with all training artifacts — base model, pre- and post-anneal checkpoints, intermediate checkpoints, training data, training code and configuration, Weights &amp; Biases logs, and evaluation results — under the Apache 2.0 license. The instruct-tuned variant is noted as pending. A 32B follow-up model is in progress, with public training monitoring available on Hugging Face Spaces. Everything except the instruct version is available for immediate download, use, fine-tuning, and research.</p>
+
+<p>hackernews · magru · Dec 3, 17:32 · <a href="https://news.ycombinator.com/item?id=50749376">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Practitioners and researchers who need a fully transparent, permissively licensed European model can now download Prelude 9B, run it locally, fine-tune it, study the complete training pipeline, or continue training from the published checkpoints. The first step is to fetch the model and artifacts from the OpenEuroLLM Hugging Face repository and begin experimentation.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-source-llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#apache-2.0</code>, <code class="language-plaintext highlighter-rouge">#training-transparency</code>, <code class="language-plaintext highlighter-rouge">#european-ai</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="tailscale-v1106-adds-hybrid-kyber-768--x25519-post-quantum-key-exchange-️-7010"><a href="https://tailscale.com/blog/pqc-key-exchange">Tailscale v1.106 adds hybrid Kyber-768 + X25519 post-quantum key exchange</a> ⭐️ 7.0/10</h3>
+
+<p>Tailscale v1.106 ships a hybrid Kyber-768 + X25519 key exchange for WireGuard tunnels, providing harvest-now-decrypt-later resistance. The upgrade is available now via the official release. The hybrid approach protects ephemeral key exchange against future quantum decryption but does not cover full MITM resistance, as authentication still relies on classical curves. Tailscale&#x27;s blog documents the implementation rationale, threat-model scope, and rollout details.</p>
+
+<p>hackernews · tatersolid · Dec 3, 18:29 · <a href="https://news.ycombinator.com/item?id=50750276">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Teams running Tailscale networks can upgrade to v1.106 today to add quantum-resistant key exchange to their WireGuard tunnels, mitigating harvest-now-decrypt-later risks with a single version bump.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Tailscale</code>, <code class="language-plaintext highlighter-rouge">#Post-Quantum Cryptography</code>, <code class="language-plaintext highlighter-rouge">#WireGuard</code>, <code class="language-plaintext highlighter-rouge">#Networking</code>, <code class="language-plaintext highlighter-rouge">#Security</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="molmo-3-announced-with-3d-grounding-for-open-vlm-️-7010"><a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3 announced with 3D grounding for open VLM</a> ⭐️ 7.0/10</h3>
+
+<p>AllenAI published a Hugging Face blog post announcing Molmo 3, an open vision-language model that adds 3D understanding and grounding capabilities. The article body was not provided, so details such as model weights availability, license, hardware requirements, benchmarks, or installation steps cannot be confirmed from the supplied evidence.</p>
+
+<p>rss · Hugging Face Blog · Dec 3, 15:55</p>
+
+<p><strong>「Why it matters」</strong> If the release follows prior AllenAI practice, practitioners may get immediate access to weights and Transformers integration for experimenting with 3D-grounded vision-language tasks. Until the blog content is read, the first step is to open the linked post to verify availability, license, and usage instructions before committing compute or integrating into pipelines.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Vision-Language Model</code>, <code class="language-plaintext highlighter-rouge">#3D Understanding</code>, <code class="language-plaintext highlighter-rouge">#Open Model</code>, <code class="language-plaintext highlighter-rouge">#AllenAI</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="visionpsy2-sub-1b-vlm-for-on-device-deployment-️-7010"><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">VisionPsy2: Sub-1B VLM for On-Device Deployment</a> ⭐️ 7.0/10</h3>
+
+<p>Hugging Face published a blog post introducing VisionPsy2, a vision-language model with under 1 billion parameters designed for on-device deployment. The post is authored by qvac on the Hugging Face blog and tagged as a sub-1B VLM optimized for local inference. Specific details such as exact parameter count, model architecture, licensing, quantization options, hardware requirements, and benchmark results are not confirmed from the available metadata.</p>
+
+<p>rss · Hugging Face Blog · Dec 3, 05:01</p>
+
+<p><strong>「Why It Matters」</strong> Developers targeting mobile or edge devices can evaluate VisionPsy2 as a lightweight VLM candidate for on-device vision-language tasks. The first step is to visit the Hugging Face blog post and model card to check licensing, download links, quantization formats, and hardware compatibility before integrating or benchmarking against alternatives.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#VLM</code>, <code class="language-plaintext highlighter-rouge">#on-device</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#sub-1B</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="simon-willison-releases-datasette-charts-plugin-for-auto-suggested-visualizations-️-7010"><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Simon Willison releases Datasette Charts plugin for auto-suggested visualizations</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison has released Datasette Charts, a new plugin for Datasette that automatically recommends chart types based on the structure of your data. The plugin is demonstrated in a video where Willison explores iNaturalist brown pelican sightings using maps, line charts, bar charts, calendar heatmaps, and box charts. The project is available at charts.datasette.io.</p>
+
+<p>rss · Simon Willison · Dec 2, 23:59</p>
+
+<p><strong>「Why it matters」</strong> Datasette users who need quick visual exploration of tabular or geospatial data can install this plugin to get instant chart suggestions without manual configuration. The first step is to visit charts.datasette.io or add the plugin to an existing Datasette instance to test it with your own datasets.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#data-exploration</code>, <code class="language-plaintext highlighter-rouge">#charts</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-02 (EN)</title>
@@ -1104,179 +1215,6 @@
 <p><strong>「Why It&#x27;s Hot」</strong> With 391K views, this tutorial has proven popular among developers learning version control basics. Viewers can walk away with reproducible Git commands and a clear mental model for pushing code to GitHub — useful for onboarding or a quick refresher.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-15 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/11/15/summary-en.html"/>
-    <updated>2026-11-15T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/11/15/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 10 of 86 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-4">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp-mcp-server-for-ai-browser-debugging-️-9010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 9.0/10</h3>
-
-<p>This official Chrome DevTools MCP server lets AI coding agents debug and inspect live browser sessions through the standard Model Context Protocol. It exposes browser capabilities — DOM, console, network, and performance data — directly to agents, bridging the gap between AI tooling and the browser runtime. Built in TypeScript on Puppeteer, the project has been actively maintained since September 2025 and is already usable in production workflows.</p>
-
-<p>github · ChromeDevTools · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It plugs into the context-supply and debugging phases of AI-assisted development, replacing manual copy-paste of browser state with programmatic, real-time access for agents. With 56k+ stars and ongoing commits from the ChromeDevTools organization, it&#x27;s a credible, ready-to-use choice for teams that want their coding agents to interact with running web apps instead of guessing from static code.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="tencentloopforge-self-hosted-ai-coding-agent-orchestration-engine-️-7010"><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge: Self-hosted AI coding agent orchestration engine</a> ⭐️ 7.0/10</h3>
-
-<p>LoopForge is a self-hosted workflow engine written in Go that orchestrates multiple AI coding agents — CodeBuddy, Codex, and Claude Code — through scriptable pipelines with human approval gates. It solves the coordination problem of managing several AI assistants in a governed, reproducible delivery flow. The project is open-sourced by Tencent and shows early adoption with 942 stars, indicating a usable but still maturing tool.</p>
-
-<p>github · Tencent · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It fits the delivery/orchestration phase of AI-assisted development, replacing ad-hoc manual coordination of coding agents with a scriptable, self-hosted pipeline that enforces human review checkpoints. Teams that run multiple AI assistants and need auditability, reproducibility, and control over generated code will benefit most.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent orchestration</code>, <code class="language-plaintext highlighter-rouge">#workflow automation</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#human-in-the-loop</code>, <code class="language-plaintext highlighter-rouge">#Go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="juliusbrusseecaveman-token-saving-proxy-for-coding-agents-️-5010"><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman: Token-saving proxy for coding agents</a> ⭐️ 5.0/10</h3>
-
-<p>JuliusBrussee/caveman is a Go-based proxy that claims to reduce token usage for coding agents by 65% through simplified "caveman" communication. The project markets itself as a viral skill for AI coding workflows but currently provides only a README slogan without technical details, benchmarks, or documentation. With 120k stars and recent daily growth, it has high community interest but remains experimental and unverified.</p>
-
-<p>github · JuliusBrussee · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> It targets the token-cost pain point in AI-assisted development by acting as a proxy that compresses agent communication, potentially useful for developers running coding agents at scale, though the lack of reproducible evidence means it should be evaluated cautiously.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#token-optimization</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#proxy</code>, <code class="language-plaintext highlighter-rouge">#experimental</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="wiselnn570co-design-bench-multimodal-collaborative-coding-benchmark-for-agentic-models-️-5010"><a href="https://github.com/Wiselnn570/Co-Design-Bench">Wiselnn570/Co-Design-Bench: Multimodal Collaborative Coding Benchmark for Agentic Models</a> ⭐️ 5.0/10</h3>
-
-<p>Co-Design-Bench is a Python-based benchmark for evaluating agentic models on multimodal collaborative coding tasks, providing reference-free verification for web development scenarios. It addresses the need for standardized evaluation of AI agents that collaborate on coding tasks across multiple modalities. The project is newly released (October 2026) with minimal community validation (118 stars, 2 forks), placing it in an early experimental stage.</p>
-
-<p>github · Wiselnn570 · Nov 15, 02:37</p>
-
-<p><strong>「Why Recommended」</strong> This benchmark serves researchers and tool evaluators in the model selection phase by offering a standardized way to compare agentic coding models on collaborative, multimodal tasks. It is not a direct productivity tool for developers but fills a gap in evaluating how well AI agents handle real-world collaborative web development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code>, <code class="language-plaintext highlighter-rouge">#evaluation</code>, <code class="language-plaintext highlighter-rouge">#webdev</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-llm-01a11-adds-openai-compatible-endpoints-for-local-llms-️-9010"><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11 adds OpenAI-compatible endpoints for local LLMs</a> ⭐️ 9.0/10</h3>
-
-<p>Simon Willison released datasette-llm 0.1a11, an alpha plugin that lets Datasette connect to any OpenAI-compatible API endpoint. This enables running Datasette with local models served by LM Studio, Ollama, or llama.cpp (now at v1.0.0). The plugin is installed via uvx alongside datasette-agent, and configuration is passed through the `plugins.datasette-llm.default_model` setting with model name, model identifier, and api_base URL (e.g., http://localhost:1234/v1 for LM Studio).</p>
-
-<p>rss · Simon Willison · Nov 14, 23:59</p>
-
-<p><strong>「Why it matters」</strong> If you run Datasette and want to use local LLMs instead of cloud APIs, you can now point it at your existing LM Studio, Ollama, or llama.cpp server with a single uvx command. First step: ensure a local OpenAI-compatible server is running, then launch Datasette with the plugin and configuration as shown in the release example to get a chat-driven SQL agent backed by your own models.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm-plugin</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#openai-compatible</code>, <code class="language-plaintext highlighter-rouge">#uvx</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="lovable-apps-leak-passport-data-and-200k-messages-via-missing-rls-️-8010"><a href="https://www.crissyfield.de/research/lovable-en/">Lovable apps leak passport data and 200K+ messages via missing RLS</a> ⭐️ 8.0/10</h3>
-
-<p>Security research published on November 14, 2026 found that applications built with the Lovable AI app builder exposed passport details and over 200,000 private messages due to insufficient Row-Level Security (RLS) in their underlying Supabase databases. The researcher demonstrated that sensitive data could be accessed by inspecting network calls in a browser, requiring no sophisticated hacking. Lovable&#x27;s Head of Security confirmed the root cause and stated the platform automatically scans every app before publish, offers a free deeper SAST scan, and provides an auto-fix feature that resolves security findings in the background. Supabase had reportedly addressed a related default configuration on October 30, though existing projects may still retain the earlier defaults.</p>
-
-<p>hackernews · armcat · Nov 14, 17:43 · <a href="https://news.ycombinator.com/item?id=50499017">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Developers using Lovable, Supabase, or similar AI-generated app stacks should immediately audit their Row-Level Security policies and enable Lovable&#x27;s auto-fix or manual "Fix" workflow for any flagged findings. The incident shows that AI-generated apps can ship with insecure database defaults at scale, making automated scanning and deny-by-default configurations essential before deploying to production.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-disclosure</code>, <code class="language-plaintext highlighter-rouge">#AI-app-builder</code>, <code class="language-plaintext highlighter-rouge">#Lovable</code>, <code class="language-plaintext highlighter-rouge">#Supabase</code>, <code class="language-plaintext highlighter-rouge">#Row-Level-Security</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-vega-07-updates-8-year-old-charting-plugin-for-datasette-lite-️-8010"><a href="https://simonwillison.net/2026/Nov/14/datasette-vega/">datasette-vega 0.7 updates 8-year-old charting plugin for Datasette Lite</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison released datasette-vega 0.7, the first update since July 2018 for this Vega-Lite charting plugin. The release adds compatibility with current Datasette alpha versions and Datasette Lite, the browser-based Datasette distribution. A live demo on Datasette Lite renders a bar chart from an airline safety CSV dataset. The author notes Datasette Lite recently gained the ability to run JavaScript plugins like this one.</p>
-
-<p>rss · Simon Willison · Nov 14, 17:09</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who want in-browser Vega-Lite visualizations can now use this plugin with both server-side Datasette alphas and the zero-install Datasette Lite. Try the live demo first to see the charting UI, then install the plugin via pip or the Datasette Lite install parameter to add charting to your own datasets.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#vega-lite</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="pypi-launches-redesigned-project-pages-with-provenance-indicators-️-7010"><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/">PyPI launches redesigned project pages with provenance indicators</a> ⭐️ 7.0/10</h3>
-
-<p>PyPI has deployed redesigned project pages that now display provenance and trusted publishing indicators directly on package file listings. The update makes supply-chain security signals visible to developers when evaluating dependencies, showing whether packages were published via trusted CI/CD workflows (like GitHub Actions OIDC) rather than manual uploads. Community examples show packages like datasette displaying provenance badges while others like dlt do not. The feature is live as of the blog post dated 2026-11-06.</p>
-
-<p>hackernews · rbanffy · Nov 14, 15:40 · <a href="https://news.ycombinator.com/item?id=50497892">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Python developers can now immediately see if a package uses trusted publishing when browsing PyPI, helping assess supply-chain risk without leaving the package page. Check the "Files" tab on any project (e.g., pypi.org/project/datasette/#files) to verify provenance badges before adding dependencies. Note this detects compromised PyPI credentials, not inherently malicious packages.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#PyPI</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#supply-chain-security</code>, <code class="language-plaintext highlighter-rouge">#trusted-publishing</code>, <code class="language-plaintext highlighter-rouge">#provenance</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="deepseek-v3-architecture-in-200-lines-of-jax--runs-on-amd-rocm-️-6010"><a href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax">DeepSeek V3 architecture in ~200 lines of JAX — runs on AMD ROCm</a> ⭐️ 6.0/10</h3>
-
-<p>A GitHub repository provides a ~200-line JAX reference implementation of the DeepSeek V3 model architecture. The code implements the architecture only — trained weights are not included and must be sourced separately for inference. One commenter confirmed the implementation runs end-to-end on an AMD Radeon RX 7600 XT (16 GB) using ROCm with JAX, requiring the environment variable HSA_OVERRIDE_GFX_VERSION=11.0.0. The project is positioned as an educational resource for understanding the model structure and a starting point for training or fine-tuning experiments.</p>
-
-<p>hackernews · VaibhaavTiwari · Nov 14, 15:04 · <a href="https://news.ycombinator.com/item?id=50497589">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> If you want a minimal, readable JAX codebase to study DeepSeek V3&#x27;s architecture or experiment with training/fine-tuning on AMD GPUs, this repository is a practical starting point. First step: clone the repo, set up JAX with ROCm support (including the GFX override for RDNA 3 cards), and obtain compatible weights separately before attempting inference.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#deepseek-v3</code>, <code class="language-plaintext highlighter-rouge">#jax</code>, <code class="language-plaintext highlighter-rouge">#model-architecture</code>, <code class="language-plaintext highlighter-rouge">#reference-implementation</code>, <code class="language-plaintext highlighter-rouge">#amd-rocm</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-beginner-tutorial-in-7-minutes-️-6010"><a href="https://www.youtube.com/watch?v=y-an0v208A0">Git and GitHub Beginner Tutorial in 7 Minutes</a> ⭐️ 6.0/10</h3>
-
-<p>This 7-minute tutorial from Tech With Diego introduces Git and GitHub fundamentals for beginners, covering what Git is, how it works, and how to use GitHub for storing, sharing, and collaborating on code. It includes practical demonstrations of basic commands and workflows.</p>
-
-<p>youtube · GitHub · Nov 15, 02:37</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With over 365,000 views, this concise tutorial gives newcomers a quick, hands-on entry point to version control, showing essential Git commands and GitHub collaboration basics they can apply immediately.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
 
 <hr />
  ]]></content>
