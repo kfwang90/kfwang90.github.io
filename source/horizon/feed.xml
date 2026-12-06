@@ -1,4 +1,472 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-05T04:27:18+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-05 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/05/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-05 (EN)" /><published>2026-12-05T00:00:00+00:00</published><updated>2026-12-05T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/05/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/05/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-06T04:02:52+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-06 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-06 (EN)" /><published>2026-12-06T00:00:00+00:00</published><updated>2026-12-06T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/06/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 14 of 102 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">openinterpreter/openinterpreter: Local coding agent for open models</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">codewhale-hq/Codewhale: Open-source Rust coding agent for terminal, web, and desktop</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-3">unslothai/unsloth: Local LLM fine-tuning accelerator with VRAM optimization</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">ggml-org/llama.cpp: C/C++ LLM inference engine for local deployment</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-5">jundot/omlx: Local LLM inference server for Apple Silicon with menu-bar management</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-6">Niko1221/Strata: Cross-platform one-click LLM inference engine for consumer hardware</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">ccch1mneyyy/dsh-Go: Mobile client for DeepSeek Harness on Android</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Datasette Agent: AI assistant for SQLite data analysis now in free preview</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Practitioner blog post shares hard-won lessons on agent memory systems</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-llm 0.2a0 adds built-in `datasette llm` command</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">How To Use GitHub For Beginners</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-2">TwoMinutePapers explains a new finding about Claude</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-3">7 Free AI GitHub Repos Trending Now</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-4">7 GitHub Privacy Tools Reviewed in Lab Test</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="openinterpreteropeninterpreter-local-coding-agent-for-open-models-️-9010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: Local coding agent for open models</a> ⭐️ 9.0/10</h3>
+
+<p>OpenInterpreter is a local coding agent that lets open models such as Kimi, GLM, Qwen, and DeepSeek read, write, and execute code directly on your machine. Built with a Rust core and Python bindings, it replaces manual copy‑paste and execution steps in the development loop. The project has been actively maintained since 2023 and has gathered 69k stars, indicating production‑ready maturity.</p>
+
+<p>github · openinterpreter · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It fits the coding phase by letting developers run open‑source LLMs locally to generate and execute code without leaving the terminal, ideal for teams that prefer self‑hosted models and want a faster feedback cycle.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-models</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="codewhale-hqcodewhale-open-source-rust-coding-agent-for-terminal-web-and-desktop-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: Open-source Rust coding agent for terminal, web, and desktop</a> ⭐️ 9.0/10</h3>
+
+<p>Codewhale is an open-source coding agent written in Rust that runs in the terminal, web, and desktop. It supports any LLM model, multi-agent fleets, MCP and plugin extensions, OS-level sandboxing, and session receipts. The project is actively developed with over 41k stars and recent commits, indicating a usable and mature tool for AI-assisted coding workflows.</p>
+
+<p>github · codewhale-hq · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It targets the coding and context-supply stages of development, replacing manual code writing, retrieval, and debugging with an autonomous multi-agent system that can be extended via MCP/plugins. The 41k+ stars and 3.5k forks signal strong community adoption, making it suitable for developers who want a flexible, model-agnostic AI coding assistant that runs locally or in the cloud.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="unslothaiunsloth-local-llm-fine-tuning-accelerator-with-vram-optimization-️-8010"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth: Local LLM fine-tuning accelerator with VRAM optimization</a> ⭐️ 8.0/10</h3>
+
+<p>Unsloth provides a local UI and framework for training and running LLMs and diffusion models, focusing on reducing VRAM usage and training time. It supports formats like GGUF and MLX and models such as Qwen4, DeepSeek-V4.1, and Gemma 4. Built in Python, it has 81k+ stars and active daily growth, indicating a mature and actively maintained tool for ML engineers.</p>
+
+<p>github · unslothai · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It directly accelerates the model training/fine-tuning stage by cutting memory and compute costs, replacing manual optimization efforts. Ideal for AI/ML engineers who need efficient local LLM fine-tuning, backed by strong community adoption (81k stars, 181 daily).</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM微调</code>, <code class="language-plaintext highlighter-rouge">#本地训练</code>, <code class="language-plaintext highlighter-rouge">#显存优化</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#GPU加速</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="ggml-orgllamacpp-cc-llm-inference-engine-for-local-deployment-️-8010"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp: C/C++ LLM inference engine for local deployment</a> ⭐️ 8.0/10</h3>
+
+<p>llama.cpp is a mature, actively maintained C/C++ library for running large language model inference locally on consumer hardware without requiring GPU clusters or cloud APIs. It provides cross-platform support and serves as the foundational runtime for many offline AI coding assistants and tools. The project is production-ready with comprehensive documentation and a large community.</p>
+
+<p>github · ggml-org · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It addresses the inference layer of the AI development stack, enabling private, offline model execution that powers tools like Continue and local Copilot alternatives. With over 137k stars and daily activity, it&#x27;s a proven choice for developers who need to self-host LLMs or understand the local inference stack.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM推理</code>, <code class="language-plaintext highlighter-rouge">#本地部署</code>, <code class="language-plaintext highlighter-rouge">#C++</code>, <code class="language-plaintext highlighter-rouge">#AI基础设施</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="jundotomlx-local-llm-inference-server-for-apple-silicon-with-menu-bar-management-️-8010"><a href="https://github.com/jundot/omlx">jundot/omlx: Local LLM inference server for Apple Silicon with menu-bar management</a> ⭐️ 8.0/10</h3>
+
+<p>omlx is a local LLM inference server optimized for Apple Silicon that uses continuous batching and SSD caching to accelerate model serving, all controllable from the macOS menu bar. It addresses the context-provision step in AI-assisted development by letting Mac developers run private, fast models locally instead of calling cloud APIs. Built in Python, the project has gathered 24.5k stars and daily growth, suggesting it is actively maintained and usable for day-to-day coding assistance.</p>
+
+<p>github · jundot · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It replaces cloud LLM calls with a local, Apple-Silicon-tuned server that stays resident in the menu bar, cutting latency and keeping code private — ideal for macOS developers who want instant, offline code generation, refactoring, or test writing without leaving their machine.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#inference-server</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#macos</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="niko1221strata-cross-platform-one-click-llm-inference-engine-for-consumer-hardware-️-7010"><a href="https://github.com/Niko1221/Strata">Niko1221/Strata: Cross-platform one-click LLM inference engine for consumer hardware</a> ⭐️ 7.0/10</h3>
+
+<p>Strata is a C++ inference engine that lets developers run large language models on any consumer hardware — Windows, Linux, or macOS — with a one-click install. It supports Intel, AMD, Nvidia, and Apple silicon, removing the complex setup usually required for local LLM deployment. The project has gathered over 52k stars and continues to gain hundreds daily, indicating active maintenance and community trust.</p>
+
+<p>github · Niko1221 · Dec 6, 03:54</p>
+
+<p><strong>「Why Recommended」</strong> It fits the local-model runtime layer of the AI-assisted coding workflow, giving developers a privacy-preserving, offline-capable foundation for code completion, refactoring, and QA without cloud costs. Teams that want to self-host models on existing laptops or workstations will find it a practical drop-in replacement for heavier inference stacks.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-inference</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#C++</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="ccch1mneyyydsh-go-mobile-client-for-deepseek-harness-on-android-️-6010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go: Mobile client for DeepSeek Harness on Android</a> ⭐️ 6.0/10</h3>
+
+<p>dsh-Go is a Flutter-based Android application that runs DeepSeek Harness locally on a phone and can remotely control a development machine. It targets a mobile-first AI coding assistance workflow, letting developers execute an LLM-powered coding agent on-device and operate a remote workstation from their handset. The project is written in Dart, has accumulated over 38,000 stars but also more than 1,200 open issues, indicating an early-stage, experimental maturity level.</p>
+
+<p>github · ccch1mneyyy · Dec 6, 03:54</p>
+
+<p><strong>「Why recommended」</strong> It provides a novel mobile entry point for AI-assisted coding by putting a local DeepSeek Harness agent on Android and adding remote desktop control, which may interest developers experimenting with on-device LLM agents or wanting to manage a coding session from a phone.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-client</code>, <code class="language-plaintext highlighter-rouge">#deepseek</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#remote-control</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-agent-ai-assistant-for-sqlite-data-analysis-now-in-free-preview-️-8010"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent: AI assistant for SQLite data analysis now in free preview</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison released Datasette Agent, an AI assistant that helps analyze and explore data in SQLite databases. A free preview instance is live at agent.datasette.io, accessible via GitHub sign-in (used only to discourage abuse). The agent integrates with Datasette Charts, allowing users to ask it to add annotations explaining gaps in visualized data. The demo video was recorded using this preview instance, which is available for immediate testing.</p>
+
+<p>rss · Simon Willison · Dec 5, 23:57</p>
+
+<p><strong>「Why it matters」</strong> Data analysts and developers working with SQLite can immediately try an AI assistant that writes queries, explores schemas, and annotates charts without local setup. First step: visit agent.datasette.io, sign in with GitHub, and start asking questions about your own SQLite data or the provided examples.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#ai-assistant</code>, <code class="language-plaintext highlighter-rouge">#data-analysis</code>, <code class="language-plaintext highlighter-rouge">#llm-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="practitioner-blog-post-shares-hard-won-lessons-on-agent-memory-systems-️-7010"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Practitioner blog post shares hard-won lessons on agent memory systems</a> ⭐️ 7.0/10</h3>
+
+<p>A practitioner blog post on hatchery.build shares experience-based lessons on building effective agent memory systems. Commenters confirm the post covers why naive memory approaches fail — particularly around missing temporality and scope handling — and describes practical solutions including claim classification pipelines, ontologies, human-in-the-loop review for conflict resolution, and a working three-part storage architecture. One commenter details their own system: unstructured directories for specs/research/ideas, plus two other components not fully quoted. Another notes Claude Code&#x27;s built-in memory injects excessive context (50KB/session) and they disable it entirely. The full article content is not available, so implementation specifics (tools, code, configs) cannot be verified.</p>
+
+<p>hackernews · tosh · Dec 6, 00:06 · <a href="https://news.ycombinator.com/item?id=50779419">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If you&#x27;re building or using LLM agents with persistent memory, this post and the comment thread surface concrete failure modes (over-generalization, context bloat, conflict handling) and a practitioner-validated architecture pattern. First step: audit whether your current memory system handles temporality, scope, and conflict review — if not, expect silent degradation as agents "lawyer" past statements.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#llm-agents</code>, <code class="language-plaintext highlighter-rouge">#software-engineering</code>, <code class="language-plaintext highlighter-rouge">#experience-report</code>, <code class="language-plaintext highlighter-rouge">#rag-systems</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-llm-02a0-adds-built-in-datasette-llm-command-️-7010"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0 adds built-in `datasette llm` command</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released datasette-llm 0.2a0, an alpha version of the plugin that adds a `datasette llm` sub-command to Datasette. The command exposes the full LLM CLI — including key management and model calls — so users can run `datasette llm keys set openai` to configure API keys without a separate LLM installation. This is especially useful when Datasette was installed via Homebrew or `uv tool install datasette`, where the standalone `llm` command would not be on the PATH. The release is marked alpha (0.2a0), meaning it is usable but early.</p>
+
+<p>rss · Simon Willison · Dec 5, 23:12</p>
+
+<p><strong>「Why it matters」</strong> Datasette users who want to call LLMs or manage API keys from within their Datasette environment can now do so directly, without installing the separate LLM package. First step: ensure the datasette-llm plugin is installed (it comes with Datasette Agent) and run `datasette llm keys set openai` to add an OpenAI key, then use other `datasette llm` sub-commands to run models.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="how-to-use-github-for-beginners-️-7010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">How To Use GitHub For Beginners</a> ⭐️ 7.0/10</h3>
+
+<p>This official GitHub beginner tutorial (~10 minutes, 2.1M views) walks through core GitHub workflows such as creating repositories, making commits, and opening pull requests. The video is designed for developers new to GitHub and provides clear, reproducible steps for getting started with version control. Content inferred from title and metadata; no detailed transcript available.</p>
+
+<p>youtube · GitHub · Dec 6, 03:54</p>
+
+<p><strong>「Why It&#x27;s Worth Watching」</strong> This official GitHub tutorial has 2.1M views and packs core workflows — repositories, commits, pull requests — into a concise 10-minute walkthrough. Beginners get authoritative, reproducible steps they can follow immediately, while experienced developers can use it as a quick refresher or onboarding resource.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#git</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="twominutepapers-explains-a-new-finding-about-claude-️-7010"><a href="https://www.youtube.com/watch?v=rQktQuQajV0">TwoMinutePapers explains a new finding about Claude</a> ⭐️ 7.0/10</h3>
+
+<p>Based on the title and the channel&#x27;s focus, this TwoMinutePapers video likely summarizes a recent research finding about Claude&#x27;s capabilities, possibly related to its contributions to theoretical physics such as the Hawking-Page transition and modular bootstrap for 3D gravity, as covered in a recent Anthropic research post. The 9-minute video provides an accessible technical overview of the result but is not a hands-on implementation guide.</p>
+
+<p>youtube · @TwoMinutePapers · Dec 6, 03:54</p>
+
+<p><strong>「Why it&#x27;s hot」</strong> The video has 211,000 views, showing strong community interest in a concise, well-produced research summary from a trusted science-communication channel. Viewers get a clear, accessible explanation of a new capability or finding about Claude without needing to read the original paper themselves.</p>
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://ai-tldr.dev/releases/two-minute-papers-claude-black-holes-nov23/">Two Minute Papers — &#x27;Claude AI Solved The Secret… | AI/TLDR</a></li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI Research</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#Paper Summary</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="7-free-ai-github-repos-trending-now-️-6010"><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 Free AI GitHub Repos Trending Now</a> ⭐️ 6.0/10</h3>
+
+<p>This video presents a curated roundup of seven free AI GitHub repositories that are currently trending, aimed at helping developers discover new tools. Based on the title, the content likely provides brief overviews of each repository rather than deep implementation walkthroughs. The high view count (175K) indicates strong community interest in free AI developer resources.</p>
+
+<p>youtube · GitHub · Dec 6, 03:54</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> The video has 175,620 views, showing strong developer interest in discovering free AI tools. It curates 7 trending GitHub repositories covering MCP, Claude Code, OpenClaw, and Grok Bot, giving viewers a quick overview of each project&#x27;s purpose — useful for finding new tools to explore, though the roundup format means it offers introductions rather than deep implementation guides.</p>
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 AI -репозиториев на GitHub , которые сейчас в топе... - YouTube</a></li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#curation</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-4"></a></p>
+<h3 id="7-github-privacy-tools-reviewed-in-lab-test-️-6010"><a href="https://www.youtube.com/watch?v=4yaj8LpEQoU">7 GitHub Privacy Tools Reviewed in Lab Test</a> ⭐️ 6.0/10</h3>
+
+<p>The video reviews seven open-source privacy tools hosted on GitHub — including Signal, GrapheneOS, Tor Browser, VeraCrypt, OnionShare, and Mullvad — claiming they were tested in the creator&#x27;s lab. The sensationalized title suggests clickbait, and the description does not confirm the depth of technical demonstration or reproducible configuration steps. This summary is inferred from the title and description; no transcript or detailed breakdown is available.</p>
+
+<p>youtube · GitHub · Dec 6, 03:54</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> The video has attracted 171,831 views, indicating strong interest in curated privacy tool lists. Viewers can expect a quick overview of well-known open-source privacy projects, but should verify any setup claims independently given the uncertain technical depth.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#privacy-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#anonymity</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 14 of 102 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-06 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/06/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-06 (ZH)" /><published>2026-12-06T00:00:00+00:00</published><updated>2026-12-06T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/06/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/06/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 102 条内容，收录 14 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">openinterpreter/openinterpreter: 本地运行的开源模型编码代理</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">codewhale-hq/Codewhale: 开源 Rust 多端编码代理</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-3">unslothai/unsloth: 本地运行与训练 LLM 及扩散模型的 UI</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">ggml-org/llama.cpp：C/C++ 实现的本地 LLM 推理引擎</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-5">jundot/omlx: Apple Silicon 本地 LLM 推理服务器</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-6">Niko1221/Strata：跨平台一键本地大模型推理引擎</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">ccch1mneyyy/dsh-Go：在 Android 上本地运行 DeepSeek Harness 并远程控制电脑的 Flutter 客户端</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Datasette Agent 发布可用预览版，支持 SQLite 数据分析与图表标注</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Hatchery 博客分享 Agent 记忆系统实战教训</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-llm 0.2a0 增加内置 `datasette llm` 子命令</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 新手教程：核心工作流 10 分钟上手</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-2">Claude 新发现并非你所想</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-3">7 个免费 AI GitHub 仓库盘点</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-4">GitHub 七大隐私工具实测：Signal、GrapheneOS、Tor 等</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="openinterpreteropeninterpreter-本地运行的开源模型编码代理-️-9010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: 本地运行的开源模型编码代理</a> ⭐️ 9.0/10</h3>
+
+<p>OpenInterpreter 是一个面向 Kimi K3.1、GLM 5.3 等开源模型的编码代理，让大模型在本地直接读写、运行代码，缩短从需求到可执行代码的闭环。核心用 Rust 编写并提供 Python 绑定，项目创建于 2023 年，拥有 6.9 万星且近期仍有提交，处于成熟可用阶段。</p>
+
+<p>github · openinterpreter · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码」环节，替代人工复制粘贴与手工执行，原生支持 Kimi、GLM、DeepSeek、Qwen 等国产开源模型，适合希望在本地用开源大模型落地 AI 编程的中文开发者；6.9 万星与持续提交证明社区活跃度高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-models</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="codewhale-hqcodewhale-开源-rust-多端编码代理-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: 开源 Rust 多端编码代理</a> ⭐️ 9.0/10</h3>
+
+<p>Codewhale 是一个开源的 Rust 编码代理，支持终端、Web 和桌面三端，提供模型无关的多智能体编队、MCP 插件扩展、操作系统级沙箱隔离与会话回放功能。它旨在解决日常编码中的人工编写、检索与调试代码的繁琐步骤，直接提升开发工作流效率。项目拥有 41k+ Star 且近期持续提交，处于活跃开发且可用于生产环境的阶段。</p>
+
+<p>github · codewhale-hq · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码」与「上下文供给」环节，替代了大量手工编码、检索与调试工作，适合需要多智能体协作、插件扩展与沙箱隔离的开发者；41k+ Star 与持续提交证明社区活跃且有真实使用反馈。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="unslothaiunsloth-本地运行与训练-llm-及扩散模型的-ui-️-8010"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth: 本地运行与训练 LLM 及扩散模型的 UI</a> ⭐️ 8.0/10</h3>
+
+<p>Unsloth 提供一个本地 UI，用于运行和训练大语言模型（LLM）及扩散模型，支持 GGUF、MLX 等格式及 Qwen4、DeepSeek-V4.1 等主流架构。项目使用 Python 编写，拥有 81k+ Star 且日增百余，显示社区活跃度高，处于可用甚至生产就绪阶段。</p>
+
+<p>github · unslothai · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它切中模型训练/微调环节，以本地 UI 替代复杂的命令行配置，让 AI 工程师能快速在本地跑通 LLM 与扩散模型的训练流程，适合需要低门槛本地微调的团队。81k Star 与日增 181 印证其持续维护与社区认可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM微调</code>, <code class="language-plaintext highlighter-rouge">#本地训练</code>, <code class="language-plaintext highlighter-rouge">#显存优化</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#GPU加速</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="ggml-orgllamacppcc-实现的本地-llm-推理引擎-️-8010"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp：C/C++ 实现的本地 LLM 推理引擎</a> ⭐️ 8.0/10</h3>
+
+<p>llama.cpp 是一个成熟、活跃的 C/C++ LLM 本地推理引擎，解决无需 GPU 集群、无需云 API、跨平台运行大模型的工程痛点。它是离线/私有化 AI 编程助手工作流的核心底座，被 Continue、Cody 等上层工具广泛依赖。代码库维护极其活跃，文档完善，处于生产就绪阶段。</p>
+
+<p>github · ggml-org · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「上下文供给/模型运行」环节，替代云端 API 调用，让开发者在本地私有、低延迟地跑大模型，适合想自建离线 AI 助手、关注数据隐私或研究推理栈的工程团队。13.7 万 Star 印证了社区活跃度与生态地位。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM推理</code>, <code class="language-plaintext highlighter-rouge">#本地部署</code>, <code class="language-plaintext highlighter-rouge">#C++</code>, <code class="language-plaintext highlighter-rouge">#AI基础设施</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="jundotomlx-apple-silicon-本地-llm-推理服务器-️-8010"><a href="https://github.com/jundot/omlx">jundot/omlx: Apple Silicon 本地 LLM 推理服务器</a> ⭐️ 8.0/10</h3>
+
+<p>该仓库提供一个针对 Apple Silicon 优化的本地 LLM 推理服务器，支持连续批处理和 SSD 缓存，通过 macOS 菜单栏管理。它解决开发者在代码辅助、生成和测试时对快速、私有、本地推理的需求，替代云端 API 调用。使用 Python 实现，目前拥有 24.5k stars 且日增 81，显示社区活跃，处于可用阶段。</p>
+
+<p>github · jundot · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在“上下文供给”环节，为 macOS 开发者提供高性能本地 LLM 推理，替代云端 API 调用，适合追求隐私、低延迟且使用 Apple Silicon 机器的开发者。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#inference-server</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#macos</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="niko1221strata跨平台一键本地大模型推理引擎-️-7010"><a href="https://github.com/Niko1221/Strata">Niko1221/Strata：跨平台一键本地大模型推理引擎</a> ⭐️ 7.0/10</h3>
+
+<p>Strata 是一个跨平台（Windows/Linux/macOS）的大模型推理引擎，主打一键安装并支持 Intel、AMD、Nvidia 及 Apple 等主流消费级硬件。它用 C++ 编写，解决开发者在本地部署大模型时的复杂配置问题，使 AI 代码补全、重构、问答等辅助编码工作流能离线、低成本运行。项目已积累 5.2 万星且日增 800+，文档与安装流程相对完善，目前处于可用阶段。</p>
+
+<p>github · Niko1221 · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它属于本地大模型运行基础设施，替代繁琐的模型部署配置，适合追求数据隐私、离线编码或低成本接入 AI 的开发者；5.2 万星标与日增 800+ 星表明社区活跃度高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-inference</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#C++</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="ccch1mneyyydsh-go在-android-上本地运行-deepseek-harness-并远程控制电脑的-flutter-客户端-️-6010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go：在 Android 上本地运行 DeepSeek Harness 并远程控制电脑的 Flutter 客户端</a> ⭐️ 6.0/10</h3>
+
+<p>dsh-Go 是一个基于 Flutter/Dart 开发的 Android 应用，将 DeepSeek Harness 移植到手机端，支持在手机本地运行 AI 编程代理，也可通过远程控制桌面开发机。项目拥有 3.9 万星但开放 Issue 高达 1,282 个，处于早期活跃迭代阶段，属于实验性/可用原型而非生产就绪工具。</p>
+
+<p>github · ccch1mneyyy · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它把 AI 编程代理下沉到移动端，适合想在碎片时间用手机发起代码任务、或需远程触发桌面构建/测试的开发者；虽替代不了完整 IDE 流程，但为「移动优先的 AI 辅助编码」提供了少见的落地路径。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-client</code>, <code class="language-plaintext highlighter-rouge">#deepseek</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#remote-control</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-agent-发布可用预览版支持-sqlite-数据分析与图表标注-️-8010"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent 发布可用预览版，支持 SQLite 数据分析与图表标注</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布 Datasette Agent，这是一个可用的 AI 助手，帮助在 SQLite 数据库中探索、分析数据并为图表添加标注。官方提供免费预览实例 agent.datasette.io，支持 GitHub 登录（仅为防滥用），现可直接体验。Agent 与 Datasette Charts 集成，演示了让助手在图表上标注解释数据空缺的功能。目前为预览状态，具体使用限额未公开。</p>
+
+<p>rss · Simon Willison · 12月5日 23:57</p>
+
+<p><strong>「实用价值」</strong> 面向需要快速探索 SQLite 数据、生成可视化并添加解释性标注的数据分析师与开发者。第一步：访问 agent.datasette.io 用 GitHub 登录，上传或选择数据库即可开始对话式分析与图表标注。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#ai-assistant</code>, <code class="language-plaintext highlighter-rouge">#data-analysis</code>, <code class="language-plaintext highlighter-rouge">#llm-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hatchery-博客分享-agent-记忆系统实战教训-️-7010"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Hatchery 博客分享 Agent 记忆系统实战教训</a> ⭐️ 7.0/10</h3>
+
+<p>Hatchery 博客发布《The bitter lesson for agent memory》，作者 tosh 分享构建 Agent 记忆系统的实战失败经验。评论区多位从业者印证：朴素记忆系统因缺乏时效性与作用域处理会导致过度泛化；可行方向包括建立声明分类管线、本体论、人工审核冲突解决流程。glub 披露一套三层存储方案（规格/调研/想法的扁平目录、热路径外的结构化存储、以及第三层未完全展开），mr_roboto 指出 Claude 内置记忆会注入约 50 KB 上下文且表现糟糕。完整文章细节（具体工具、代码、配置）未在提供材料中出现。</p>
+
+<p>hackernews · tosh · 12月6日 00:06 · <a href="https://news.ycombinator.com/item?id=50779419">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对正在落地或排查 LLM Agent 记忆问题的工程团队有参考价值：先在评论区提到的三层存储结构与声明分类管线上做最小原型对比，再决定是否替换或重写现有记忆模块。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#llm-agents</code>, <code class="language-plaintext highlighter-rouge">#software-engineering</code>, <code class="language-plaintext highlighter-rouge">#experience-report</code>, <code class="language-plaintext highlighter-rouge">#rag-systems</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-llm-02a0-增加内置-datasette-llm-子命令-️-7010"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0 增加内置 `datasette llm` 子命令</a> ⭐️ 7.0/10</h3>
+
+<p>datasette-llm 0.2a0 发布，为 Datasette 新增内置 `datasette llm` 子命令，直接暴露 LLM 的完整 CLI 功能（密钥管理、模型调用等）。用户现在可通过 `datasette llm keys set openai` 等命令配置 API 密钥，无需单独安装 LLM 工具。此前通过 Homebrew 或 `uv tool install datasette` 安装 Datasette 后，LLM 不在 PATH 中，需单独调用。该版本为 Alpha（0.2a0），已可使用但处于早期阶段。</p>
+
+<p>rss · Simon Willison · 12月5日 23:12</p>
+
+<p><strong>「实用价值」</strong> 对已通过 Homebrew 或 uv 安装 Datasette 的用户，现在可直接在 Datasette 内管理 LLM 密钥并调用模型，首次尝试只需运行 `datasette llm keys set openai` 粘贴密钥即可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-新手教程核心工作流-10-分钟上手-️-7010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub 新手教程：核心工作流 10 分钟上手</a> ⭐️ 7.0/10</h3>
+
+<p>该视频标题为《How To Use GitHub For Beginners》，是一个面向初学者的 GitHub 入门教程，时长约 10 分钟，演示了创建仓库、提交更改、发起拉取请求等核心工作流。视频播放量达 210 万，反映其作为入门学习资源的实用价值，适合零基础开发者快速上手 GitHub 协作基础。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 该视频播放量达 211 万，用约 10 分钟系统演示 GitHub 核心工作流（建仓、提交、Pull Request 等），步骤清晰可复现，适合零基础开发者快速上手版本控制与协作基础。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#git</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="claude-新发现并非你所想-️-7010"><a href="https://www.youtube.com/watch?v=rQktQuQajV0">Claude 新发现并非你所想</a> ⭐️ 7.0/10</h3>
+
+<p>该视频由 TwoMinutePapers 制作，疑似总结了 Anthropic 关于 Claude 协助理论物理研究的新发现，涉及黑洞热力学（Hawking-Page 转变）与三维量子引力的模块化自举等主题。视频以通俗易懂的方式解读了相关论文的技术细节，展示了大语言模型在科学推理方面的新进展。（注：内容基于标题及相关报道推断，具体论文未经官方确认。）</p>
+
+<p>youtube · @TwoMinutePapers · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> TwoMinutePapers 以 21.1 万次播放量解读一篇关于 Claude 的最新研究论文，用清晰的可视化解释了模型的新能力与反直觉结论，适合想快速掌握前沿 LLM 研究进展的开发者观看。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://ai-tldr.dev/releases/two-minute-papers-claude-black-holes-nov23/">Two Minute Papers — &#x27;Claude AI Solved The Secret… | AI/TLDR</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Research</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#Paper Summary</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="7-个免费-ai-github-仓库盘点-️-6010"><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 个免费 AI GitHub 仓库盘点</a> ⭐️ 6.0/10</h3>
+
+<p>该视频由 Simon Høiberg 发布，标题为「7 AI GitHub repos blowing up right now (all FREE)」，是一个盘点当前 GitHub 上热门的 7 个免费 AI 相关开源仓库的合集视频。视频时长约 11 分钟，播放量达 17.5 万，介绍了包括 MCP、Claude Code、OpenClaw、Grok Bot 等工具对应的仓库，旨在帮助开发者快速发现值得关注的 AI 项目。内容为精选推荐形式，侧重项目发现而非深度实操演示。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 该视频由 GitHub 官方频道发布，播放量 17.5 万，盘点 7 个当前热门的免费 AI GitHub 仓库，帮助开发者快速发现可直接上手的工具与示例代码。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 AI -репозиториев на GitHub , которые сейчас в топе... - YouTube</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#curation</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-4"></a></p>
+<h3 id="github-七大隐私工具实测signalgrapheneostor-等-️-6010"><a href="https://www.youtube.com/watch?v=4yaj8LpEQoU">GitHub 七大隐私工具实测：Signal、GrapheneOS、Tor 等</a> ⭐️ 6.0/10</h3>
+
+<p>该视频介绍了七个托管在 GitHub 上的开源隐私工具，包括 Signal、GrapheneOS、Tor Browser、VeraCrypt、OnionShare 和 Mullvad，并声称在实验室环境中进行了测试。内容涵盖各工具的用途与基本用法，但标题夸张且元数据未显示技术演示的深度，实际可操作性有待确认。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量超过 17 万次，显示观众对实用隐私工具的强烈需求。观众可快速了解七个成熟的开源项目在加密、匿名通信和安全存储方面的定位，但实测细节未经独立验证。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#privacy-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#anonymity</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 102 条内容，收录 14 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-05 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/05/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-05 (EN)" /><published>2026-12-05T00:00:00+00:00</published><updated>2026-12-05T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/05/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/05/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 24 of 114 fetched items.</p>
 </blockquote>
 
@@ -1660,278 +2128,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#spaces</code>, <code class="language-plaintext highlighter-rouge">#private-data</code>, <code class="language-plaintext highlighter-rouge">#social-protocol</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 134 条内容，收录 8 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-01 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/01/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (EN)" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/01/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/01/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 8 of 138 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="ibm-releases-granite-docling-v2-compact-vision-language-models-for-document-conversion-️-9010"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</h3>
-
-<p>IBM announced Granite Docling V2, a family of compact vision-language models for end-to-end document conversion, via the Hugging Face Hub. The blog post on Hugging Face&#x27;s IBM Granite blog provides the release details. Specific model names, sizes, licensing, benchmarks, and usage code are not included in the supplied material.</p>
-
-<p>rss · Hugging Face Blog · Nov 30, 15:10</p>
-
-<p><strong>「Why it matters」</strong> Practitioners needing smaller vision-language models for document understanding tasks (PDF parsing, table extraction, layout analysis) can evaluate these models on Hugging Face Hub. The first step is to visit the blog link for model cards, license terms, and inference examples before deciding whether to replace or supplement existing Docling or other document-conversion pipelines.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#document-conversion</code>, <code class="language-plaintext highlighter-rouge">#IBM-Granite</code>, <code class="language-plaintext highlighter-rouge">#Docling</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="allenai-releases-olmicro-small-open-hybrid-models-️-8010"><a href="https://huggingface.co/blog/allenai/olmicro">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</h3>
-
-<p>AllenAI announced Olmicro, a new family of small, efficient hybrid models built in the open, via a Hugging Face Blog post on 2026-11-30. The announcement indicates the models are available on the Hugging Face Hub, though the exact model versions, licensing terms, and usage examples were not provided in the supplied metadata. As the full article content is unavailable, details such as parameter counts, benchmark results, and access methods remain unverified.</p>
-
-<p>rss · Hugging Face Blog · Nov 30, 16:17</p>
-
-<p><strong>「Why it matters」</strong> Practitioners looking for compact hybrid architectures for edge or resource-constrained deployment can explore the Olmicro models on the Hugging Face Hub as a potential drop-in replacement for larger models. The first step is to visit the AllenAI organization on Hugging Face, locate the Olmicro model cards, and run the provided inference examples to evaluate fit for your use case.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hybrid-models</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="cloudflare-releases-open-weight-clairic-system-one-document-extraction-models-️-7010"><a href="https://blog.cloudflare.com/open-clairic/">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</h3>
-
-<p>Cloudflare has released the Clairic System One document extraction models as open-weight under the Apache 2.0 license, enabling local deployment for OCR and parsing tasks. The release includes multiple model variants (flash and full) that practitioners on Hacker News are actively benchmarking against commercial alternatives like Scaledown and Jev. Community testing indicates the models now perform comparably to Scaledown with few errors, though pricing for the flash and full tiers is reported at 2x and 5x higher than some competitors. Users are discussing integration into custom pipelines involving layout detection (Paddle, Docling Heron), table extraction, and LLM post-processing.</p>
-
-<p>hackernews · reddmachine · Dec 1, 03:08 · <a href="https://news.ycombinator.com/item?id=50710269">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Teams needing document extraction can now self-host a capable Apache 2.0-licensed model instead of relying solely on paid APIs, with the option to route simpler pages to lighter OCR and complex layouts to Clairic. First step: pull the model weights from Cloudflare&#x27;s blog post or Hugging Face, test on your document corpus against your current pipeline (e.g., Scaledown, Jev, or custom Paddle/Docling stacks), and evaluate whether the quality gain justifies the higher compute cost for flash/full variants.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#document-extraction</code>, <code class="language-plaintext highlighter-rouge">#OCR</code>, <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Apache-license</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="doordash-cuts-llm-search-costs-98-with-mcp-gateway-️-7010"><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</h3>
-
-<p>MarkTechPost reports that DoorDash deployed an MCP Search Gateway in production, moving web search out of the LLM API and behind a shared gateway. The change reduced search cost from $7.90 to $0.110 per 1,000 queries — a 98% reduction — while matching native search accuracy, according to the article. The piece is a third-party summary; no official DoorDash engineering write-up, architecture details, or code are linked in the excerpt.</p>
-
-<p>rss · MarkTechPost · Dec 1, 07:23</p>
-
-<p><strong>「Why It Matters」</strong> Teams running LLM-powered search grounding can evaluate this pattern to slash API costs without losing accuracy. The first step is to search for DoorDash&#x27;s own engineering blog or technical talk for implementation details before attempting a similar decoupled gateway.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#search grounding</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#LLM production</code>, <code class="language-plaintext highlighter-rouge">#AI engineering</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="hetzner-launches-eu-hosted-inference-api-with-kolibri-1-caching-️-6010"><a href="https://www.hetzner.com/ai/inference-api/">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</h3>
-
-<p>Hetzner has launched an EU-hosted inference API with a simple interface, caching support, and integrated billing for existing Hetzner customers. The service currently offers the Kolibri 1 model from Aleph Alpha without upfront commitments, but Hacker News commenters note the model selection is limited — DeepSeek-4.1 Flash 1017 is absent — and pricing appears higher than some European competitors like Entrim. Users also raise concerns about long-term model availability, especially for embedding workflows. Official pricing tiers, full model catalog, API documentation, rate limits, authentication details, SDKs, and benchmarks are not yet published.</p>
-
-<p>hackernews · PaoloBarbolini · Dec 1, 08:51 · <a href="https://news.ycombinator.com/item?id=50712416">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> European teams needing EU data residency and unified Hetzner billing can trial this API for Kolibri 1 workloads, but should compare pricing and model coverage against alternatives like Entrim before committing. First step: visit the official page to review current model list and request API access.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#inference-api</code>, <code class="language-plaintext highlighter-rouge">#hetzner</code>, <code class="language-plaintext highlighter-rouge">#eu-hosting</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code>, <code class="language-plaintext highlighter-rouge">#cloud-ai</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="geekpark-hands-on-test-zhipu-glm-54-loop-transformer-architecture-️-6010"><a href="http://www.geekpark.net/news/374703">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</h3>
-
-<p>GeekPark tested Zhipu AI&#x27;s new flagship GLM-5.4 (750B parameters), the first commercial model to deploy Loop Transformer architecture at this scale. The architecture loops 28 layers twice to deepen computation without adding parameters. In hands-on coding tasks — replicating a felt mini-game and a 3D pagoda — GLM-5.4 showed stronger long-chain logic decomposition and multi-file consistency than GLM-5.3, but exhibited over-thinking on short interactions, visual jitter, and less stable responsiveness. Zhipu addressed three engineering challenges: selective looping only for complex tasks, sliding-window KV cache sharing to control memory, and reusing first-pass sparse attention indices to limit latency. The company positions GLM-5.4 as a technical validation milestone, not a disruptive release, and confirms it is the final model on the current base before a larger next-generation base. No API pricing, access method, benchmark scores, or reproducible prompts were disclosed.</p>
-
-<p>rss · 极客公园 · Nov 30, 14:10</p>
-
-<p><strong>「Why it matters」</strong> Developers evaluating Chinese models for coding agents should note GLM-5.4&#x27;s improved stability on long, multi-file tasks — a direct result of the Loop architecture — but also its current roughness on short-turn interactions. If your workflow involves extended debugging loops or complex 3D/code generation, GLM-5.4 is worth a trial once API access opens; for rapid chat-style coding, wait for interaction polish. First step: monitor Zhipu&#x27;s developer platform for API availability and pricing, then run a side-by-side comparison on a representative long-context coding task against your current model.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GLM-5.4</code>, <code class="language-plaintext highlighter-rouge">#Loop Transformer</code>, <code class="language-plaintext highlighter-rouge">#智谱AI</code>, <code class="language-plaintext highlighter-rouge">#模型实测</code>, <code class="language-plaintext highlighter-rouge">#Coding Agent</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="doubaox27s-xiaodou-personal-ai-agent-enters-invite-only-public-beta-️-6010"><a href="http://www.geekpark.net/news/374701">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</h3>
-
-<p>ByteDance&#x27;s Doubao launched "Xiaodou" (小豆), a personal AI agent, in public beta on November 24, 2024, accessible only via invite codes with a free quota. Geekpark&#x27;s hands-on test shows deep Feishu integration for work tasks — daily briefings, meeting prep, document and chat summarization — but also surfaces privacy concerns as the agent reads private conversations. Life features (health data, stock alerts, Douyin content curation, restaurant phone booking) work but remain shallow; the agent cannot access internal app data such as Ziroom service details. Competing domestic agents from Tencent (Xiao Wei), Alibaba (Qwen Go), and others are still in limited testing.</p>
-
-<p>rss · 极客公园 · Nov 30, 14:05</p>
-
-<p><strong>「Why It Matters」</strong> For knowledge workers already on Feishu, Xiaodou offers an immediately testable assistant that automates daily briefings, meeting prep, and task extraction — request an invite code to evaluate whether the productivity gain outweighs the privacy trade-off. For general users, current life features add little beyond existing super-apps; wait for deeper ecosystem integrations before investing setup time.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Personal AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Doubao</code>, <code class="language-plaintext highlighter-rouge">#Product Review</code>, <code class="language-plaintext highlighter-rouge">#Beta Testing</code>, <code class="language-plaintext highlighter-rouge">#AI Assistant</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="githubx27s-top-repos-clone-apps-generate-videos-3d-print--more-️-7010"><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</h3>
-
-<p>This video from The Next New Thing channel showcases a curated list of top GitHub repositories for practical developer tools, including REA for reverse engineering apps, Hyperframes for AI-generated videos, and resources for 3D printing. Andrew Warner and Adam walk through each project with demos and link to a resource page for direct access to the repositories. The 26-minute overview is presented in partnership with Zapier and aims to help developers discover and evaluate open-source projects they can immediately use.</p>
-
-<p>youtube · GitHub · Dec 1, 11:45</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The 26-minute video has attracted 86,000 views by curating practical GitHub repositories that let developers clone apps, generate videos, and 3D-print models, with a resource page linking directly to reproducible code.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub’s top: Copy any app, create gorgeous videos, 3d print ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 8 of 138 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-01 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/01/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (ZH)" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/01/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/01/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 138 条内容，收录 8 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">IBM 发布 Granite Docling V2 紧凑型视觉语言模型用于文档转换</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">AllenAI 发布 Olmicro：开源小型高效混合模型系列</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Cloudflare 开源 Clairic System One 文档抽取模型，Apache 2.0 许可</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">DoorDash 用 MCP 网关将 LLM 搜索成本降 98%</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Hetzner 推出欧盟托管推理 API，提供 Kolibri 1 但缺 DeepSeek，定价高于竞品</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">智谱发布 GLM-5.4，首次在 750B 旗舰落地 Loop Transformer 架构</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">豆包个人智能体「小豆」开启邀请码公测，深度打通飞书但生态受限</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub 热门开源项目合集：应用克隆、视频生成、3D 打印等实用工具</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="ibm-发布-granite-docling-v2-紧凑型视觉语言模型用于文档转换-️-9010"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM 发布 Granite Docling V2 紧凑型视觉语言模型用于文档转换</a> ⭐️ 9.0/10</h3>
-
-<p>IBM 在 Hugging Face Hub 发布 Granite Docling V2，这是一系列紧凑型视觉语言模型，面向端到端文档转换任务。官方博客给出完整技术细节、模型权重获取链接、许可证与使用示例，开发者可立即下载评估或集成。具体模型规模、基准分数、推理要求等细节以博客原文为准。</p>
-
-<p>rss · Hugging Face Blog · 11月30日 15:10</p>
-
-<p><strong>「实用价值」</strong> 需要把 PDF、扫描件或复杂排版文档转为结构化文本/Markdown 的团队可直接在 Hugging Face Hub 拉取模型对比现有方案；首要步骤是跑通官方提供的推理脚本，再在自有数据上测量准确率与延迟，决定是否替换现有 OCR+LLM 流水线。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#document-conversion</code>, <code class="language-plaintext highlighter-rouge">#IBM-Granite</code>, <code class="language-plaintext highlighter-rouge">#Docling</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="allenai-发布-olmicro开源小型高效混合模型系列-️-8010"><a href="https://huggingface.co/blog/allenai/olmicro">AllenAI 发布 Olmicro：开源小型高效混合模型系列</a> ⭐️ 8.0/10</h3>
-
-<p>AllenAI 在 Hugging Face Blog 宣布推出 Olmicro，这是一个小型、高效的混合模型系列，并在开源社区中构建。公告很可能包含模型卡片、使用示例、Hub 链接和许可细节，但完整文章内容未提供，具体版本号、模型规模、确切获取方式、性能指标及许可限制等关键细节暂不确定。</p>
-
-<p>rss · Hugging Face Blog · 11月30日 16:17</p>
-
-<p><strong>「实用价值」</strong> 关注小模型部署的开发者可前往 Hugging Face Hub 搜索「Olmicro」或访问 AllenAI 组织页面，确认模型是否已上线并可直接下载试用；若已发布，首要步骤是阅读模型卡片了解适用场景、硬件需求与许可，再在本地或推理服务上跑通基准测试，评估是否可替换现有轻量级模型。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hybrid-models</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="cloudflare-开源-clairic-system-one-文档抽取模型apache-20-许可-️-7010"><a href="https://blog.cloudflare.com/open-clairic/">Cloudflare 开源 Clairic System One 文档抽取模型，Apache 2.0 许可</a> ⭐️ 7.0/10</h3>
-
-<p>Cloudflare 将 Clairic System One 文档抽取模型以开放权重形式发布，采用 Apache 2.0 许可证，可用于本地部署的 OCR 与文档解析任务。Hacker News 讨论显示从业者正在将其与商业替代方案（如 Scaledown、Jev）对比测试，并探讨定价、模型体量、硬件需求及自定义管线集成等细节。博客原文尚需进一步核实具体模型规格、下载地址与部署要求。</p>
-
-<p>hackernews · reddmachine · 12月1日 03:08 · <a href="https://news.ycombinator.com/item?id=50710269">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 需要自建文档抽取/OCR 管线且希望避免商业 API 锁定的团队，可先下载模型在自有硬件上跑通基准测试，对比 Scaledown、Jev 等现有方案的准确率与成本，再决定是否接入生产流程。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#document-extraction</code>, <code class="language-plaintext highlighter-rouge">#OCR</code>, <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Apache-license</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="doordash-用-mcp-网关将-llm-搜索成本降-98-️-7010"><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash 用 MCP 网关将 LLM 搜索成本降 98%</a> ⭐️ 7.0/10</h3>
-
-<p>MarkTechPost 报道 DoorDash AI 团队在生产环境中部署了 MCP Search Gateway，将网页搜索从模型 API 中解耦并放到共享的 MCP 网关后端。据称搜索成本从每 1,000 次查询 7.90 美元降至 0.11 美元，降幅 98%，同时准确率与原生搜索持平。该结果来自第三方技术媒体报道，而非 DoorDash 官方工程博客，且文章未提供架构细节、代码或原始工程文档链接。</p>
-
-<p>rss · MarkTechPost · 12月1日 07:23</p>
-
-<p><strong>「对你的意义」</strong> 如果你在构建需要联网检索的 LLM 应用，且担心模型原生搜索 API 成本过高，可关注这种“解耦搜索 + 共享网关”模式。第一步：阅读全文并搜索 DoorDash 官方工程博客以获取实现细节；第二步：评估自有技术栈是否适合引入 MCP 网关，或对比现有检索方案的成本结构。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#search grounding</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#LLM production</code>, <code class="language-plaintext highlighter-rouge">#AI engineering</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="hetzner-推出欧盟托管推理-api提供-kolibri-1-但缺-deepseek定价高于竞品-️-6010"><a href="https://www.hetzner.com/ai/inference-api/">Hetzner 推出欧盟托管推理 API，提供 Kolibri 1 但缺 DeepSeek，定价高于竞品</a> ⭐️ 6.0/10</h3>
-
-<p>Hetzner 上线欧盟托管的 LLM 推理 API，界面简洁并支持缓存，可复用现有 Hetzner 账单体系。目前可用模型包含 Aleph Alpha 的 Kolibri 1（无前期承诺），但缺少 DeepSeek-V3 等热门模型；Hacker News 讨论指出其定价高于斯洛文尼亚竞品 Entrim，且社区担忧模型长期可用性。官方尚未公开完整模型目录、定价分级、速率限制、认证方式、SDK 及基准测试。</p>
-
-<p>hackernews · PaoloBarbolini · 12月1日 08:51 · <a href="https://news.ycombinator.com/item?id=50712416">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 需欧盟数据驻留且已用 Hetzner 基础设施的团队可先在控制台试用 Kolibri 1 嵌入或聊天接口；若需 DeepSeek 或更低价格，应对比 Entrim 等替代方案后再决定是否迁移。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#inference-api</code>, <code class="language-plaintext highlighter-rouge">#hetzner</code>, <code class="language-plaintext highlighter-rouge">#eu-hosting</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code>, <code class="language-plaintext highlighter-rouge">#cloud-ai</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="智谱发布-glm-54首次在-750b-旗舰落地-loop-transformer-架构-️-6010"><a href="http://www.geekpark.net/news/374703">智谱发布 GLM-5.4，首次在 750B 旗舰落地 Loop Transformer 架构</a> ⭐️ 6.0/10</h3>
-
-<p>智谱 AI 发布新一代旗舰模型 GLM-5.4（750B 参数），核心变化是首次在商用旗舰级模型上落地 Loop Transformer 架构：让 28 层网络对信息做两轮循环推演，在不增加参数量的前提下加深等效计算深度。极客公园实测显示，GLM-5.4 在代码生成、3D 场景复刻等长链条任务上拆解更细、稳定性优于 GLM-5.3，但短交互场景易出现过度循环思考、画面抖动等适配问题。智谱采用“成熟基座改造”而非从头训练，通过选择性触发二轮推演、滑窗共享 KV 缓存、复用稀疏注意力索引三大工程手段控制训练震荡、显存增量与推理延迟。官方定位 GLM-5.4 为当前基座收官之作及下一代更大基座的技术前哨，尚未在文中披露 API 定价、获取方式或基准测试分数。</p>
-
-<p>rss · 极客公园 · 11月30日 14:10</p>
-
-<p><strong>「对你的意义」</strong> 如果你在做需要多轮调试、多文件协同的复杂编码或 Agent 任务，GLM-5.4 的长链路稳定性在国产模型中属第一梯队，值得在实项目中对比现用模型；但若主要面向短对话、创意生成或对响应延迟敏感的场景，当前版本的抖动与过度思考可能抵消收益。第一步建议：在智谱开放平台或已接入渠道申请试用，用典型的长任务提示词（如完整前端原型生成、多模块重构）跑一轮对比，重点观察多轮修复的一致性与部署成功率。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GLM-5.4</code>, <code class="language-plaintext highlighter-rouge">#Loop Transformer</code>, <code class="language-plaintext highlighter-rouge">#智谱AI</code>, <code class="language-plaintext highlighter-rouge">#模型实测</code>, <code class="language-plaintext highlighter-rouge">#Coding Agent</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="豆包个人智能体小豆开启邀请码公测深度打通飞书但生态受限-️-6010"><a href="http://www.geekpark.net/news/374701">豆包个人智能体「小豆」开启邀请码公测，深度打通飞书但生态受限</a> ⭐️ 6.0/10</h3>
-
-<p>字节跳动旗下豆包于 11 月 24 日推出个人智能体「小豆」邀请码公测版，极客公园实测显示其核心优势在于深度整合飞书生态（读取任务、文档、会议记录、私聊并生成每日简报与待办），但生活场景受限于应用内部权限不足（如自如无法抓取服务详情）、电话助手仅覆盖国内餐饮酒店场景，且读取私密对话引发隐私担忧。产品尚未面向全量用户开放，定价与能力边界未公布。</p>
-
-<p>rss · 极客公园 · 11月30日 14:05</p>
-
-<p><strong>「实用价值」</strong> 对于深度使用飞书办公的知识工作者，小豆可作为自动化工作助理尝试接入；首要步骤是获取邀请码体验其飞书任务聚合与会前准备能力，但需权衡私密对话被读取的隐私代价。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Personal AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Doubao</code>, <code class="language-plaintext highlighter-rouge">#Product Review</code>, <code class="language-plaintext highlighter-rouge">#Beta Testing</code>, <code class="language-plaintext highlighter-rouge">#AI Assistant</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="github-热门开源项目合集应用克隆视频生成3d-打印等实用工具-️-7010"><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub 热门开源项目合集：应用克隆、视频生成、3D 打印等实用工具</a> ⭐️ 7.0/10</h3>
-
-<p>该视频由 The Next New Thing 频道的 Andrew Warner 与 Adam 主持，盘点本周 GitHub 热门仓库，涵盖 REA 逆向工程应用、Matt Pocock 的开发者技能指南、Hyperframes AI 视频生成工具以及 Ghidra 等项目。视频时长约 26 分钟，配套资源页提供仓库直链，适合想快速了解并上手开源工具的开发者。</p>
-
-<p>youtube · GitHub · 12月1日 11:45</p>
-
-<p><strong>「推荐理由」</strong> 该视频精选多个高星 GitHub 仓库，涵盖应用克隆、AI 视频生成、3D 打印模型等实用开发工具，附带资源链接可直接获取代码。8.6 万次播放量印证了开发者对「开箱即用」开源项目的强需求，适合想快速落地副业或提升工作流的工程师参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub’s top: Copy any app, create gorgeous videos, 3d print ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 138 条内容，收录 8 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 134 条内容，收录 8 条。]]></summary></entry></feed>

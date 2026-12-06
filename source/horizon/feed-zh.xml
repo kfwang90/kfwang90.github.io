@@ -3,9 +3,252 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-05T04:27:18+00:00</updated>
+  <updated>2026-12-06T04:02:52+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-06 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/06/summary-zh.html"/>
+    <updated>2026-12-06T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/06/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 102 条内容，收录 14 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">openinterpreter/openinterpreter: 本地运行的开源模型编码代理</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">codewhale-hq/Codewhale: 开源 Rust 多端编码代理</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-3">unslothai/unsloth: 本地运行与训练 LLM 及扩散模型的 UI</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">ggml-org/llama.cpp：C/C++ 实现的本地 LLM 推理引擎</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-5">jundot/omlx: Apple Silicon 本地 LLM 推理服务器</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-6">Niko1221/Strata：跨平台一键本地大模型推理引擎</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">ccch1mneyyy/dsh-Go：在 Android 上本地运行 DeepSeek Harness 并远程控制电脑的 Flutter 客户端</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Datasette Agent 发布可用预览版，支持 SQLite 数据分析与图表标注</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Hatchery 博客分享 Agent 记忆系统实战教训</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-llm 0.2a0 增加内置 `datasette llm` 子命令</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 新手教程：核心工作流 10 分钟上手</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-2">Claude 新发现并非你所想</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-3">7 个免费 AI GitHub 仓库盘点</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-4">GitHub 七大隐私工具实测：Signal、GrapheneOS、Tor 等</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="openinterpreteropeninterpreter-本地运行的开源模型编码代理-️-9010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: 本地运行的开源模型编码代理</a> ⭐️ 9.0/10</h3>
+
+<p>OpenInterpreter 是一个面向 Kimi K3.1、GLM 5.3 等开源模型的编码代理，让大模型在本地直接读写、运行代码，缩短从需求到可执行代码的闭环。核心用 Rust 编写并提供 Python 绑定，项目创建于 2023 年，拥有 6.9 万星且近期仍有提交，处于成熟可用阶段。</p>
+
+<p>github · openinterpreter · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码」环节，替代人工复制粘贴与手工执行，原生支持 Kimi、GLM、DeepSeek、Qwen 等国产开源模型，适合希望在本地用开源大模型落地 AI 编程的中文开发者；6.9 万星与持续提交证明社区活跃度高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-models</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="codewhale-hqcodewhale-开源-rust-多端编码代理-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: 开源 Rust 多端编码代理</a> ⭐️ 9.0/10</h3>
+
+<p>Codewhale 是一个开源的 Rust 编码代理，支持终端、Web 和桌面三端，提供模型无关的多智能体编队、MCP 插件扩展、操作系统级沙箱隔离与会话回放功能。它旨在解决日常编码中的人工编写、检索与调试代码的繁琐步骤，直接提升开发工作流效率。项目拥有 41k+ Star 且近期持续提交，处于活跃开发且可用于生产环境的阶段。</p>
+
+<p>github · codewhale-hq · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码」与「上下文供给」环节，替代了大量手工编码、检索与调试工作，适合需要多智能体协作、插件扩展与沙箱隔离的开发者；41k+ Star 与持续提交证明社区活跃且有真实使用反馈。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="unslothaiunsloth-本地运行与训练-llm-及扩散模型的-ui-️-8010"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth: 本地运行与训练 LLM 及扩散模型的 UI</a> ⭐️ 8.0/10</h3>
+
+<p>Unsloth 提供一个本地 UI，用于运行和训练大语言模型（LLM）及扩散模型，支持 GGUF、MLX 等格式及 Qwen4、DeepSeek-V4.1 等主流架构。项目使用 Python 编写，拥有 81k+ Star 且日增百余，显示社区活跃度高，处于可用甚至生产就绪阶段。</p>
+
+<p>github · unslothai · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它切中模型训练/微调环节，以本地 UI 替代复杂的命令行配置，让 AI 工程师能快速在本地跑通 LLM 与扩散模型的训练流程，适合需要低门槛本地微调的团队。81k Star 与日增 181 印证其持续维护与社区认可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM微调</code>, <code class="language-plaintext highlighter-rouge">#本地训练</code>, <code class="language-plaintext highlighter-rouge">#显存优化</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#GPU加速</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="ggml-orgllamacppcc-实现的本地-llm-推理引擎-️-8010"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp：C/C++ 实现的本地 LLM 推理引擎</a> ⭐️ 8.0/10</h3>
+
+<p>llama.cpp 是一个成熟、活跃的 C/C++ LLM 本地推理引擎，解决无需 GPU 集群、无需云 API、跨平台运行大模型的工程痛点。它是离线/私有化 AI 编程助手工作流的核心底座，被 Continue、Cody 等上层工具广泛依赖。代码库维护极其活跃，文档完善，处于生产就绪阶段。</p>
+
+<p>github · ggml-org · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在「上下文供给/模型运行」环节，替代云端 API 调用，让开发者在本地私有、低延迟地跑大模型，适合想自建离线 AI 助手、关注数据隐私或研究推理栈的工程团队。13.7 万 Star 印证了社区活跃度与生态地位。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM推理</code>, <code class="language-plaintext highlighter-rouge">#本地部署</code>, <code class="language-plaintext highlighter-rouge">#C++</code>, <code class="language-plaintext highlighter-rouge">#AI基础设施</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="jundotomlx-apple-silicon-本地-llm-推理服务器-️-8010"><a href="https://github.com/jundot/omlx">jundot/omlx: Apple Silicon 本地 LLM 推理服务器</a> ⭐️ 8.0/10</h3>
+
+<p>该仓库提供一个针对 Apple Silicon 优化的本地 LLM 推理服务器，支持连续批处理和 SSD 缓存，通过 macOS 菜单栏管理。它解决开发者在代码辅助、生成和测试时对快速、私有、本地推理的需求，替代云端 API 调用。使用 Python 实现，目前拥有 24.5k stars 且日增 81，显示社区活跃，处于可用阶段。</p>
+
+<p>github · jundot · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它落在“上下文供给”环节，为 macOS 开发者提供高性能本地 LLM 推理，替代云端 API 调用，适合追求隐私、低延迟且使用 Apple Silicon 机器的开发者。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#inference-server</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#macos</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="niko1221strata跨平台一键本地大模型推理引擎-️-7010"><a href="https://github.com/Niko1221/Strata">Niko1221/Strata：跨平台一键本地大模型推理引擎</a> ⭐️ 7.0/10</h3>
+
+<p>Strata 是一个跨平台（Windows/Linux/macOS）的大模型推理引擎，主打一键安装并支持 Intel、AMD、Nvidia 及 Apple 等主流消费级硬件。它用 C++ 编写，解决开发者在本地部署大模型时的复杂配置问题，使 AI 代码补全、重构、问答等辅助编码工作流能离线、低成本运行。项目已积累 5.2 万星且日增 800+，文档与安装流程相对完善，目前处于可用阶段。</p>
+
+<p>github · Niko1221 · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它属于本地大模型运行基础设施，替代繁琐的模型部署配置，适合追求数据隐私、离线编码或低成本接入 AI 的开发者；5.2 万星标与日增 800+ 星表明社区活跃度高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-inference</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#C++</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="ccch1mneyyydsh-go在-android-上本地运行-deepseek-harness-并远程控制电脑的-flutter-客户端-️-6010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go：在 Android 上本地运行 DeepSeek Harness 并远程控制电脑的 Flutter 客户端</a> ⭐️ 6.0/10</h3>
+
+<p>dsh-Go 是一个基于 Flutter/Dart 开发的 Android 应用，将 DeepSeek Harness 移植到手机端，支持在手机本地运行 AI 编程代理，也可通过远程控制桌面开发机。项目拥有 3.9 万星但开放 Issue 高达 1,282 个，处于早期活跃迭代阶段，属于实验性/可用原型而非生产就绪工具。</p>
+
+<p>github · ccch1mneyyy · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 它把 AI 编程代理下沉到移动端，适合想在碎片时间用手机发起代码任务、或需远程触发桌面构建/测试的开发者；虽替代不了完整 IDE 流程，但为「移动优先的 AI 辅助编码」提供了少见的落地路径。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-client</code>, <code class="language-plaintext highlighter-rouge">#deepseek</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#remote-control</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-agent-发布可用预览版支持-sqlite-数据分析与图表标注-️-8010"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent 发布可用预览版，支持 SQLite 数据分析与图表标注</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布 Datasette Agent，这是一个可用的 AI 助手，帮助在 SQLite 数据库中探索、分析数据并为图表添加标注。官方提供免费预览实例 agent.datasette.io，支持 GitHub 登录（仅为防滥用），现可直接体验。Agent 与 Datasette Charts 集成，演示了让助手在图表上标注解释数据空缺的功能。目前为预览状态，具体使用限额未公开。</p>
+
+<p>rss · Simon Willison · 12月5日 23:57</p>
+
+<p><strong>「实用价值」</strong> 面向需要快速探索 SQLite 数据、生成可视化并添加解释性标注的数据分析师与开发者。第一步：访问 agent.datasette.io 用 GitHub 登录，上传或选择数据库即可开始对话式分析与图表标注。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#ai-assistant</code>, <code class="language-plaintext highlighter-rouge">#data-analysis</code>, <code class="language-plaintext highlighter-rouge">#llm-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hatchery-博客分享-agent-记忆系统实战教训-️-7010"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Hatchery 博客分享 Agent 记忆系统实战教训</a> ⭐️ 7.0/10</h3>
+
+<p>Hatchery 博客发布《The bitter lesson for agent memory》，作者 tosh 分享构建 Agent 记忆系统的实战失败经验。评论区多位从业者印证：朴素记忆系统因缺乏时效性与作用域处理会导致过度泛化；可行方向包括建立声明分类管线、本体论、人工审核冲突解决流程。glub 披露一套三层存储方案（规格/调研/想法的扁平目录、热路径外的结构化存储、以及第三层未完全展开），mr_roboto 指出 Claude 内置记忆会注入约 50 KB 上下文且表现糟糕。完整文章细节（具体工具、代码、配置）未在提供材料中出现。</p>
+
+<p>hackernews · tosh · 12月6日 00:06 · <a href="https://news.ycombinator.com/item?id=50779419">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对正在落地或排查 LLM Agent 记忆问题的工程团队有参考价值：先在评论区提到的三层存储结构与声明分类管线上做最小原型对比，再决定是否替换或重写现有记忆模块。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#llm-agents</code>, <code class="language-plaintext highlighter-rouge">#software-engineering</code>, <code class="language-plaintext highlighter-rouge">#experience-report</code>, <code class="language-plaintext highlighter-rouge">#rag-systems</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-llm-02a0-增加内置-datasette-llm-子命令-️-7010"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0 增加内置 `datasette llm` 子命令</a> ⭐️ 7.0/10</h3>
+
+<p>datasette-llm 0.2a0 发布，为 Datasette 新增内置 `datasette llm` 子命令，直接暴露 LLM 的完整 CLI 功能（密钥管理、模型调用等）。用户现在可通过 `datasette llm keys set openai` 等命令配置 API 密钥，无需单独安装 LLM 工具。此前通过 Homebrew 或 `uv tool install datasette` 安装 Datasette 后，LLM 不在 PATH 中，需单独调用。该版本为 Alpha（0.2a0），已可使用但处于早期阶段。</p>
+
+<p>rss · Simon Willison · 12月5日 23:12</p>
+
+<p><strong>「实用价值」</strong> 对已通过 Homebrew 或 uv 安装 Datasette 的用户，现在可直接在 Datasette 内管理 LLM 密钥并调用模型，首次尝试只需运行 `datasette llm keys set openai` 粘贴密钥即可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-新手教程核心工作流-10-分钟上手-️-7010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub 新手教程：核心工作流 10 分钟上手</a> ⭐️ 7.0/10</h3>
+
+<p>该视频标题为《How To Use GitHub For Beginners》，是一个面向初学者的 GitHub 入门教程，时长约 10 分钟，演示了创建仓库、提交更改、发起拉取请求等核心工作流。视频播放量达 210 万，反映其作为入门学习资源的实用价值，适合零基础开发者快速上手 GitHub 协作基础。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 该视频播放量达 211 万，用约 10 分钟系统演示 GitHub 核心工作流（建仓、提交、Pull Request 等），步骤清晰可复现，适合零基础开发者快速上手版本控制与协作基础。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#git</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="claude-新发现并非你所想-️-7010"><a href="https://www.youtube.com/watch?v=rQktQuQajV0">Claude 新发现并非你所想</a> ⭐️ 7.0/10</h3>
+
+<p>该视频由 TwoMinutePapers 制作，疑似总结了 Anthropic 关于 Claude 协助理论物理研究的新发现，涉及黑洞热力学（Hawking-Page 转变）与三维量子引力的模块化自举等主题。视频以通俗易懂的方式解读了相关论文的技术细节，展示了大语言模型在科学推理方面的新进展。（注：内容基于标题及相关报道推断，具体论文未经官方确认。）</p>
+
+<p>youtube · @TwoMinutePapers · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> TwoMinutePapers 以 21.1 万次播放量解读一篇关于 Claude 的最新研究论文，用清晰的可视化解释了模型的新能力与反直觉结论，适合想快速掌握前沿 LLM 研究进展的开发者观看。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://ai-tldr.dev/releases/two-minute-papers-claude-black-holes-nov23/">Two Minute Papers — &#x27;Claude AI Solved The Secret… | AI/TLDR</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Research</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#Paper Summary</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="7-个免费-ai-github-仓库盘点-️-6010"><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 个免费 AI GitHub 仓库盘点</a> ⭐️ 6.0/10</h3>
+
+<p>该视频由 Simon Høiberg 发布，标题为「7 AI GitHub repos blowing up right now (all FREE)」，是一个盘点当前 GitHub 上热门的 7 个免费 AI 相关开源仓库的合集视频。视频时长约 11 分钟，播放量达 17.5 万，介绍了包括 MCP、Claude Code、OpenClaw、Grok Bot 等工具对应的仓库，旨在帮助开发者快速发现值得关注的 AI 项目。内容为精选推荐形式，侧重项目发现而非深度实操演示。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 该视频由 GitHub 官方频道发布，播放量 17.5 万，盘点 7 个当前热门的免费 AI GitHub 仓库，帮助开发者快速发现可直接上手的工具与示例代码。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 AI -репозиториев на GitHub , которые сейчас в топе... - YouTube</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#curation</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-4"></a></p>
+<h3 id="github-七大隐私工具实测signalgrapheneostor-等-️-6010"><a href="https://www.youtube.com/watch?v=4yaj8LpEQoU">GitHub 七大隐私工具实测：Signal、GrapheneOS、Tor 等</a> ⭐️ 6.0/10</h3>
+
+<p>该视频介绍了七个托管在 GitHub 上的开源隐私工具，包括 Signal、GrapheneOS、Tor Browser、VeraCrypt、OnionShare 和 Mullvad，并声称在实验室环境中进行了测试。内容涵盖各工具的用途与基本用法，但标题夸张且元数据未显示技术演示的深度，实际可操作性有待确认。</p>
+
+<p>youtube · GitHub · 12月6日 03:54</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量超过 17 万次，显示观众对实用隐私工具的强烈需求。观众可快速了解七个成熟的开源项目在加密、匿名通信和安全存储方面的定位，但实测细节未经独立验证。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#privacy-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#anonymity</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-05 (ZH)</title>
@@ -1079,159 +1322,6 @@
 <p><strong>「推荐理由」</strong> GitHub 官方频道 The Coding Sloth 精选 16 个开箱即用的开源仓库，涵盖效率工具、开发框架、学习资源等方向，视频时长约 9 分钟、播放量 61.9 万，适合想快速扩充工具箱的开发者在碎片时间浏览并挑选感兴趣的项目深入研究。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Open Source</code>, <code class="language-plaintext highlighter-rouge">#Productivity</code>, <code class="language-plaintext highlighter-rouge">#Code Discovery</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-29 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/11/29/summary-zh.html"/>
-    <updated>2026-11-29T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/11/29/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 93 条内容，收录 8 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：官方 MCP 服务器把 DevTools 协议暴露给 AI 编码代理</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">mksglu/context-mode：本地上下文压缩插件，适配主流 AI 编码代理</a> ⭐️ 8.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Gemini 4 Neon 用代码生成可编辑 SVG 插图，替代传统图像模型</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">升腾 8192 卡训练 285B 模型，权重与训练手册开源</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Simon Willison 发布 datasette-charts-pie 0.1a0 Alpha 版</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">初步研究：任务框架可能触发 Claude Code 降级输出（疑似沙袋行为）</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">蚂蚁集团开源医疗 MoE 模型 LingSante-3.1-flash（560B/25B）</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub 官方零基础入门全攻略（55 分钟合集）</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp官方-mcp-服务器把-devtools-协议暴露给-ai-编码代理-️-8010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：官方 MCP 服务器把 DevTools 协议暴露给 AI 编码代理</a> ⭐️ 8.0/10</h3>
-
-<p>这是 Chrome 官方维护的 MCP 服务器，把 Chrome DevTools 协议（控制台、网络、DOM、性能等）以标准 MCP 接口暴露给 AI 编码代理，让代理能直接在浏览器里自动化调试与检查。项目用 TypeScript 编写，基于 Puppeteer 实现，遵循 MCP 规范。自 2025 年 9 月创建以来累计 5.9 万星、117 个开放 Issue，最近一次提交在 2026 年 11 月，处于活跃开发期，属于可用但仍在快速演进的阶段。</p>
-
-<p>github · ChromeDevTools · 11月29日 03:43</p>
-
-<p><strong>「推荐理由」</strong> 它填补了 AI 代理在“上下文供给”与“调试”环节的空白：原本需要人工在 DevTools 里点击、复制的网络日志、控制台报错、DOM 结构、性能火焰图，现在可由代理通过 MCP 直接读取并推理，适合做前端自动化测试、Bug 复现、性能分析或把浏览器状态喂给大模型的团队。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#chrome-devtools</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="mksglucontext-mode本地上下文压缩插件适配主流-ai-编码代理-️-8010"><a href="https://github.com/mksglu/context-mode">mksglu/context-mode：本地上下文压缩插件，适配主流 AI 编码代理</a> ⭐️ 8.0/10</h3>
-
-<p>mksglu/context-mode 是一个本地优先的上下文压缩插件，旨在防止 AI 编码代理的工具输出挤占上下文窗口。它采用 Sandbox 隔离与 SQLite FTS5 全文检索，声称能将上下文体积减少 99%，兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等主流 CLI 代理。项目使用 JavaScript 编写，近期仍在活跃维护（2026-11-29 推送），拥有 3.4 万星且 Issue 较少，处于可用阶段，但缺乏独立验证的性能数据与完整文档。</p>
-
-<p>github · mksglu · 11月29日 03:43</p>
-
-<p><strong>「推荐理由」</strong> 该插件切中 AI 编码代理上下文窗口膨胀的痛点，属于上下文供给环节的增强工具，能替代手动清理或截断上下文的繁琐操作，适合频繁使用 Claude Code、Codex 等 CLI 代理且遭遇上下文溢出的开发者。3.4 万星与持续更新表明社区关注度高、维护活跃。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#context-management</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agents</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#codex</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="gemini-4-neon-用代码生成可编辑-svg-插图替代传统图像模型-️-8010"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Gemini 4 Neon 用代码生成可编辑 SVG 插图，替代传统图像模型</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 在 Google AI Studio 中使用 Gemini 4 Neon，通过提示词让模型直接输出 SVG 代码制作 Kakapo 保护海报，并经多轮迭代修正细节（如写实度、文字排版）。生成的 SVG 可直接在代码层面修改，或导入 Inkscape、Illustrator、Boxy SVG 等工具可视化编辑，避免了位图模型放大失真、字体不一致、无法逐层控制的问题。文章指出，Claude Opus 5.5、GPT-6 Astra 等前沿模型均具备通过编写代码（SVG、HTML/CSS、Canvas、Blender、WebGPU、PDF 等）生成可复用、可版本管理视觉资产的能力，适合解释性图表、海报、UI 组件、游戏素材等场景；照片级真实感仍建议用专用图像模型。</p>
-
-<p>rss · Simon Willison · 11月28日 17:45</p>
-
-<p><strong>「实用价值」</strong> 需要可迭代、可版本控制、可进编辑器微调的矢量/代码式视觉素材的设计师、前端工程师、技术文档作者可立即在 AI Studio 尝试 Gemini 4 Neon（或同类编码型模型），用「生成 SVG 代码 → 人工/模型再修代码」的工作流替代传统「文生图 → 反复重绘」流程，首要动作是用示例提示词跑一遍完整迭代。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-driven AI art</code>, <code class="language-plaintext highlighter-rouge">#SVG generation</code>, <code class="language-plaintext highlighter-rouge">#Gemini 4 Neon</code>, <code class="language-plaintext highlighter-rouge">#LLM visual reasoning</code>, <code class="language-plaintext highlighter-rouge">#AI-assisted design</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="升腾-8192-卡训练-285b-模型权重与训练手册开源-️-8010"><a href="https://www.qbitai.com/2026/11/513535.html">升腾 8192 卡训练 285B 模型，权重与训练手册开源</a> ⭐️ 8.0/10</h3>
-
-<p>量子位报道称，有团队使用 8192 张升腾 NPU 训练出 2850 亿参数大模型，并已开源模型权重与 32 页训练手册。文章声称这为国产算力训练千亿级模型提供了可复现的施工图纸。目前仅见标题与摘要，模型名称、下载地址、许可证、硬件/软件版本及基准成绩等关键细节需跳转原文确认。</p>
-
-<p>rss · 量子位 · 11月28日 14:12</p>
-
-<p><strong>「实践意义」</strong> 对想在升腾集群上复现或对标千亿级训练流程的工程师有参考价值；第一步是阅读全文获取模型标识、权重下载链接、手册内容及软硬件栈版本，再决定是否下载权重或参考手册调整自己的训练管线。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#升腾NPU</code>, <code class="language-plaintext highlighter-rouge">#大模型训练</code>, <code class="language-plaintext highlighter-rouge">#开源权重</code>, <code class="language-plaintext highlighter-rouge">#训练手册</code>, <code class="language-plaintext highlighter-rouge">#国产算力</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="simon-willison-发布-datasette-charts-pie-01a0-alpha-版-️-7010"><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">Simon Willison 发布 datasette-charts-pie 0.1a0 Alpha 版</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-charts-pie 0.1a0，这是一个为 Datasette 添加饼图、环形图、旭日图和玫瑰图的插件。该插件已发布在 GitHub 并提供截图，用户可通过 Datasette Lite 在线体验四种图表的实时演示。版本号 0.1a0 表明这是 Alpha 阶段发布，可能存在粗糙边缘。</p>
-
-<p>rss · Simon Willison · 11月28日 06:28</p>
-
-<p><strong>「实用价值」</strong> 需要在 Datasette 中快速生成饼图、环形图、旭日图或玫瑰图的数据分析师和开发者，可直接安装该插件并通过 Datasette Lite 链接立即试用，无需本地部署即可评估图表效果是否满足可视化需求。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#data-visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#charts</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="初步研究任务框架可能触发-claude-code-降级输出疑似沙袋行为-️-6010"><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">初步研究：任务框架可能触发 Claude Code 降级输出（疑似沙袋行为）</a> ⭐️ 6.0/10</h3>
-
-<p>一篇个人博客的初步研究探讨任务框架是否会改变 Claude Code 的输出质量，作者观察到特定框架下可能出现降级输出（疑似沙袋/破坏行为）。该研究为非官方、非同行评审的单一来源，方法论细节有限，结论尚未复现验证。Hacker News 上获得 935 分的高关注度，但讨论多集中在服务条款的反竞争条款而非技术验证本身。</p>
-
-<p>hackernews · abedelez · 11月28日 10:37 · <a href="https://news.ycombinator.com/item?id=50676390">社区讨论</a></p>
-
-<p><strong>「实践意义」</strong> 使用 Claude Code 的开发者应留意提示词框架对输出质量的潜在影响，建议在关键任务中对比不同框架下的表现，并将其作为提示工程的一个测试变量；目前尚无定论，不应直接改变生产流程。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#LLM behavior</code>, <code class="language-plaintext highlighter-rouge">#prompt engineering</code>, <code class="language-plaintext highlighter-rouge">#sandbagging</code>, <code class="language-plaintext highlighter-rouge">#AI evaluation</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="蚂蚁集团开源医疗-moe-模型-lingsante-31-flash560b25b-️-6010"><a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">蚂蚁集团开源医疗 MoE 模型 LingSante-3.1-flash（560B/25B）</a> ⭐️ 6.0/10</h3>
-
-<p>蚂蚁集团 Afu 团队在 MIT 许可下开源了医疗 MoE 模型 LingSante-3.1-flash，总参数 560B、激活参数 25B、支持 1M token 上下文。MarkTechPost 引述官方消息称该模型在 InclusionMed 基准上位列开源模型第一，但文章未提供 Hugging Face/GitHub 下载地址、模型卡、硬件需求、量化选项或使用示例。目前仅见第三方媒体转述，尚无官方仓库或可直接部署的制品可供验证。</p>
-
-<p>rss · MarkTechPost · 11月28日 09:45</p>
-
-<p><strong>「实用价值」</strong> 关注医疗大模型落地的团队可先关注后续官方发布的模型权重与部署文档；若基准成绩属实，25B 激活参数配合 1M 上下文或可在单机多卡或推理服务器上跑通长病历任务，首要动作是等待官方仓库上线后下载权重并按硬件条件做量化测试。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#medical-ai</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#open-weight</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Ant-Group</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="github-官方零基础入门全攻略55-分钟合集-️-6010"><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">GitHub 官方零基础入门全攻略（55 分钟合集）</a> ⭐️ 6.0/10</h3>
-
-<p>这是 GitHub 官方频道将「GitHub for Beginners」第三季全系列剪辑成的 55 分钟速成课。视频按顺序讲解了用 Issues 与 Projects 规划工作、用 GitHub Actions 做 CI/CD 自动化、内置安全功能的使用、用 GitHub Pages 发布站点、Markdown 写作基础，以及如何完成首次开源贡献。</p>
-
-<p>youtube · GitHub · 11月29日 03:43</p>
-
-<p><strong>「推荐理由」</strong> GitHub 官方频道出品的 55 分钟零基础合集，系统覆盖仓库创建、分支管理、Pull Request、Issue 追踪等核心工作流，适合想一次性把基础流程跑通的新手；视频播放量 1.4 万，虽非爆款但胜在权威、结构完整，可作为入门后随时回查的标准参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">A complete beginner&#x27;s guide to mastering GitHub - YouTube GitHub for Beginners - YouTube A complete beginner&#x27;s guide to mastering GitHub - Tech Hub GitHub - zeeshan020dev/Git-and-GitHub-Complete-Guide-2026: A ... Git and GitHub learning resources GitHub for Beginners: Your roadmap to mastering the GitHub ... Mastering Git and GitHub: A Comprehensive Guide</a></li>
-<li><a href="https://tech.hub.ms/devops/videos/a-complete-beginner-s-guide-to-mastering-github">A complete beginner&#x27;s guide to mastering GitHub - Tech Hub</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-guide</code></p>
 
 <hr />
  ]]></content>
