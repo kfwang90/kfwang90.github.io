@@ -1,4 +1,152 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-06T04:02:52+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-06 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-06 (EN)" /><published>2026-12-06T00:00:00+00:00</published><updated>2026-12-06T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/06/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-07T04:18:33+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-07 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/07/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-07 (EN)" /><published>2026-12-07T00:00:00+00:00</published><updated>2026-12-07T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/07/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/07/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 4 of 86 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ruvnet/ruflo: Agent orchestration framework with MCP integration for coding agents</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-2">abjabd/codium-ai: Windows desktop app for AI unit test generation and PR analysis</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Claude Code auto-drafts feedback using your tokens; can be disabled</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-2">Datasette Apps plugin enables custom HTML/JS data dashboards</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="ruvnetruflo-agent-orchestration-framework-with-mcp-integration-for-coding-agents-️-5010"><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo: Agent orchestration framework with MCP integration for coding agents</a> ⭐️ 5.0/10</h3>
+
+<p>ruvnet/ruflo is an agent orchestration framework ("agent harness") built in TypeScript that coordinates multi-agent swarms and autonomous workflows with MCP server integration. It targets the context-supply phase by providing native integrations for coding agents like Claude Code and Codex, plus adaptive memory, vector RAG, and federation features. The project has high GitHub stars (83k) but its practical readiness for daily development workflows remains unclear from the available description.</p>
+
+<p>github · ruvnet · Dec 7, 04:14</p>
+
+<p><strong>「Why Recommended」</strong> It may interest developers building custom multi-agent coding workflows who want a TypeScript-based orchestration layer with MCP support for Claude Code and Codex, though the marketing-heavy description and lack of concrete usage evidence suggest evaluating maturity carefully before adoption.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#autonomous-workflows</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="abjabdcodium-ai-windows-desktop-app-for-ai-unit-test-generation-and-pr-analysis-️-5010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai: Windows desktop app for AI unit test generation and PR analysis</a> ⭐️ 5.0/10</h3>
+
+<p>This repository offers a Windows desktop application that claims to automate unit test generation and pull request analysis using AI. Built with an Electron-based frontend (HTML primary language), it targets the testing and code review phases of development. The project is very new (created late November 2026), has no forks or issues, and lacks published source code or documentation, making its maturity experimental and unverified.</p>
+
+<p>github · abjabd · Dec 7, 04:14</p>
+
+<p><strong>「Why Recommended」</strong> It aims to augment test writing and code review for Windows-only teams, potentially replacing manual unit test creation and PR inspection steps; the 118 stars indicate early interest but the absence of forks, issues, or accessible code means only early adopters willing to evaluate an opaque binary should consider it.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#test-generation</code>, <code class="language-plaintext highlighter-rouge">#pr-analysis</code>, <code class="language-plaintext highlighter-rouge">#windows-desktop</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#electron-app</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="claude-code-auto-drafts-feedback-using-your-tokens-can-be-disabled-️-7010"><a href="https://twitter.com/game00dev/status/2129709935953076495">Claude Code auto-drafts feedback using your tokens; can be disabled</a> ⭐️ 7.0/10</h3>
+
+<p>Claude Code automatically drafts feedback reports for Anthropic when tools repeatedly fail, it cannot help with a request, it notices a mistake, or the user explicitly asks. This feature, added in August 2024, consumes the user&#x27;s token quota during the session. Users can disable it by turning off "Claude-drafted feedback" in the /config settings.</p>
+
+<p>hackernews · bennydog224 · Dec 6, 22:53 · <a href="https://news.ycombinator.com/item?id=50788769">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers using Claude Code daily should check their token usage if they see unexpected consumption, and can disable the auto-feedback in settings if they prefer to control when reports are sent.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#token-usage</code>, <code class="language-plaintext highlighter-rouge">#bug-reporting</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="datasette-apps-plugin-enables-custom-htmljs-data-dashboards-️-7010"><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps plugin enables custom HTML/JS data dashboards</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison announced the datasette-apps plugin, which lets users build custom HTML and JavaScript applications that run inside Datasette with sandboxed, controlled access to query attached SQLite databases. A video demo shows a pelican sightings dashboard built against iNaturalist data. The plugin is installable now via the GitHub README at github.com/datasette/datasette-apps.</p>
+
+<p>rss · Simon Willison · Dec 6, 21:40</p>
+
+<p><strong>「Why it matters」</strong> Datasette users can now create tailored, interactive data dashboards without leaving the Datasette environment, using familiar web technologies. To try it, install the plugin from the GitHub repository and follow the README to build your first app against your own data.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#datasette-apps</code>, <code class="language-plaintext highlighter-rouge">#data-dashboard</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 4 of 86 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-07 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/07/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-07 (ZH)" /><published>2026-12-07T00:00:00+00:00</published><updated>2026-12-07T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/07/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/07/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 86 条内容，收录 4 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ruvnet/ruflo：面向编码代理的多智能体编排框架，含 MCP 集成</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-2">abjabd/codium-ai：Windows 桌面端 AI 单测生成与 PR 分析工具</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Claude Code 自动起草反馈消耗用户 Token，可在设置中关闭</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-2">Datasette Apps 插件发布：在 Datasette 内构建沙箱 HTML/JS 数据应用</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="ruvnetruflo面向编码代理的多智能体编排框架含-mcp-集成-️-5010"><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo：面向编码代理的多智能体编排框架，含 MCP 集成</a> ⭐️ 5.0/10</h3>
+
+<p>ruflo 是一个用 TypeScript 编写的智能体编排框架，定位为“原始智能体线束”，支持部署多智能体群、协调自主工作流并构建对话式 AI 系统。它提供自适应记忆、自学习智能、联邦化部署、向量 RAG 集成，并原生对接 Claude Code、Codex、Hermes 等编码代理与 MCP 服务器。项目创建于 2025 年 6 月，近期仍在活跃推送，但文档与可复现示例有限，成熟度处于实验性到可用的过渡期。</p>
+
+<p>github · ruvnet · 12月7日 04:14</p>
+
+<p><strong>「推荐理由」</strong> 它落在“上下文供给”环节，试图用多智能体协作增强单一编码助手的能力，适合想在自有工作流中尝试智能体编排、且愿意容忍早期文档不全的团队。8.3 万星表明社区关注度高，但实际落地收益仍需自行验证。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#autonomous-workflows</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="abjabdcodium-aiwindows-桌面端-ai-单测生成与-pr-分析工具-️-5010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai：Windows 桌面端 AI 单测生成与 PR 分析工具</a> ⭐️ 5.0/10</h3>
+
+<p>abjabd/codium-ai 是一个面向 Windows 的桌面应用，主打 AI 自动生成单元测试与 Pull Request 分析，旨在辅助测试编写与代码审查环节。仓库主语言为 HTML，推测基于 Electron 构建，后端实现细节未公开。项目于 2026 年 11 月底创建，目前无 Fork、无 Issue，代码与文档均未开放，处于极早期、可验证性极低的实验阶段。</p>
+
+<p>github · abjabd · 12月7日 04:14</p>
+
+<p><strong>「推荐理由」</strong> 若你在 Windows 上寻找可本地运行的 AI 测试生成与 PR 分析原型，且愿意自行承担早期软件的不稳定性，可关注该项目后续是否开源核心逻辑；跨平台或生产环境需求者暂不适用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#test-generation</code>, <code class="language-plaintext highlighter-rouge">#pr-analysis</code>, <code class="language-plaintext highlighter-rouge">#windows-desktop</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#electron-app</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="claude-code-自动起草反馈消耗用户-token可在设置中关闭-️-7010"><a href="https://twitter.com/game00dev/status/2129709935953076495">Claude Code 自动起草反馈消耗用户 Token，可在设置中关闭</a> ⭐️ 7.0/10</h3>
+
+<p>Claude Code 在 8 月新增自动起草反馈功能：当工具持续失败、无法完成请求、发现错误或用户显式要求时，会自动调用 send_feedback 工具生成反馈报告并发送给 Anthropic，过程消耗用户的 Token 配额。用户可在设置中将「Claude-drafted feedback」关闭以禁用该行为。</p>
+
+<p>hackernews · bennydog224 · 12月6日 22:53 · <a href="https://news.ycombinator.com/item?id=50788769">社区讨论</a></p>
+
+<p><strong>「实用意义」</strong> 日常使用 Claude Code 的开发者若关注 Token 成本或不愿自动上报错误细节，应立即检查设置关闭自动起草反馈；若需保留该功能，只需知晓触发条件即可预估额外 Token 开销。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#token-usage</code>, <code class="language-plaintext highlighter-rouge">#bug-reporting</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="datasette-apps-插件发布在-datasette-内构建沙箱-htmljs-数据应用-️-7010"><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps 插件发布：在 Datasette 内构建沙箱 HTML/JS 数据应用</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布 Datasette Apps 插件（datasette-apps），允许在 Datasette 内编写运行于沙箱环境的 HTML+JavaScript 应用，并受控访问附属数据库执行查询。演示视频展示了基于 iNaturalist 白鹈鹕观测数据的自定义仪表盘。插件已可通过 GitHub README 安装使用，面向现有 Datasette 用户。</p>
+
+<p>rss · Simon Willison · 12月6日 21:40</p>
+
+<p><strong>「实用价值」</strong> 已在用 Datasette 的数据工程师或分析师可直接安装该插件，把原本需外部前端框架完成的交互式仪表盘迁移进 Datasette，利用其内置认证、权限和 SQL 接口，减少部署组件。第一步：阅读 GitHub README 完成 `pip install datasette-apps` 并按示例创建首个 `.html` 应用文件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#datasette-apps</code>, <code class="language-plaintext highlighter-rouge">#data-dashboard</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 86 条内容，收录 4 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-06 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-06 (EN)" /><published>2026-12-06T00:00:00+00:00</published><updated>2026-12-06T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/06/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 14 of 102 fetched items.</p>
 </blockquote>
 
@@ -1880,252 +2028,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#data-exploration</code>, <code class="language-plaintext highlighter-rouge">#charts</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 126 条内容，收录 6 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-02 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/02/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-02 (EN)" /><published>2026-12-02T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/02/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/02/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 8 of 134 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Datasette 1.0a46 adds browser-based streaming CSV/TSV imports of any size</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">MolmoWeb 2: Open visual web agent advanced via reinforcement learning</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Astral&#x27;s ty 1.0: Fast Python Type Checker Hits Production Ready</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">Simon Willison: Code-driven AI illustrations beat raster image models for developers</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Google DeepMind releases Cellgemma for single-GPU drug response prediction</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-6">Google Search Console adds AI traffic reports for Overviews and AI Mode</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">Amazon Releases Ergo 1.1T MoE Model for Agentic Coding</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-8">AT Protocol Spaces Public Beta Launches Private Data Sharing</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-10a46-adds-browser-based-streaming-csvtsv-imports-of-any-size-️-9010"><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">Datasette 1.0a46 adds browser-based streaming CSV/TSV imports of any size</a> ⭐️ 9.0/10</h3>
-
-<p>Datasette 1.0a46 (released 2026-12-01) introduces large CSV and TSV imports via the browser upload tool. Files of any size are streamed and parsed client-side, then sent to Datasette&#x27;s insert API in batches. The release demo imports 26,000 iNaturalist observation rows in seconds, and also shows new faceting and a column selection/reordering UI. The same alpha adds a "Related rows" panel on row pages that lists incoming many-to-one foreign key rows. The feature is available now in the alpha release; install or upgrade with `pip install -U datasette==1.0a46`.</p>
-
-<p>rss · Simon Willison · Dec 1, 23:59</p>
-
-<p><strong>「Why it matters」</strong> Data practitioners who use Datasette can now load arbitrarily large CSV/TSV files without server-side memory pressure or timeout issues — just drag and drop in the browser. If you currently script bulk loads or hit size limits, upgrade to 1.0a46 and try the new upload flow on a sample file first; the batched client-side parsing means you can import files larger than available server RAM.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#csv-import</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="molmoweb-2-open-visual-web-agent-advanced-via-reinforcement-learning-️-8010"><a href="https://huggingface.co/blog/allenai/molmoweb2">MolmoWeb 2: Open visual web agent advanced via reinforcement learning</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face&#x27;s blog announces MolmoWeb 2, an open-source visual web agent trained with reinforcement learning. The post introduces the model as an advancement for open visual web agents, though full details such as license, hardware requirements, and benchmark results are not provided in the announcement.</p>
-
-<p>rss · Hugging Face Blog · Dec 2, 15:59</p>
-
-<p><strong>「Why it matters」</strong> Developers building visual web agents can now experiment with an open-source model trained via reinforcement learning; the first step is to visit the Hugging Face Hub for model weights, code, and usage instructions.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#visual-web-agents</code>, <code class="language-plaintext highlighter-rouge">#reinforcement-learning</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="astralx27s-ty-10-fast-python-type-checker-hits-production-ready-️-8010"><a href="https://simonwillison.net/2026/Dec/1/ty/">Astral&#x27;s ty 1.0: Fast Python Type Checker Hits Production Ready</a> ⭐️ 8.0/10</h3>
-
-<p>Astral&#x27;s ty type checker for Python has reached version 1.0 and is now recommended for production use. The tool is the default type checker at OpenAI, covering many millions of lines of critical Python code, with internal migration yielding a median 24x speedup and 73% reduction in peak memory usage. ty includes built-in support for Django when the django-types package is installed. The release is announced on Astral&#x27;s blog with links to GitHub, documentation, and a Hacker News discussion.</p>
-
-<p>rss · Simon Willison · Dec 1, 21:53</p>
-
-<p><strong>「Why It Matters」</strong> Python teams evaluating type checkers can now consider ty as a production-validated alternative with dramatic performance gains; the first step is to install ty and, for Django projects, add django-types to enable framework-aware checking.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#type-checking</code>, <code class="language-plaintext highlighter-rouge">#astral</code>, <code class="language-plaintext highlighter-rouge">#django</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="simon-willison-code-driven-ai-illustrations-beat-raster-image-models-for-developers-️-7010"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison: Code-driven AI illustrations beat raster image models for developers</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison argues that having LLMs write code (SVG, HTML/CSS, Canvas) to generate illustrations is more useful for developers than raster image models. He notes Anthropic&#x27;s decision not to build a native text-to-image model hasn&#x27;t hurt Claude&#x27;s utility for visual design tasks, since regular Claude can produce editable, version-controllable code assets that business customers need. The Hacker News discussion includes practitioners confirming they already drive tools like Darktable and Blender via LLM-generated code.</p>
-
-<p>hackernews · gmays · Dec 2, 01:56 · <a href="https://news.ycombinator.com/item?id=50724017">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Developers who need editable, version-controllable visual assets can try prompting Claude (or other code-capable LLMs) to generate SVG, HTML/CSS, or Python/Blender code instead of reaching for raster image models — the output is directly tweakable and fits into existing code workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted coding</code>, <code class="language-plaintext highlighter-rouge">#code-driven visuals</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#SVG generation</code>, <code class="language-plaintext highlighter-rouge">#practical AI tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="google-deepmind-releases-cellgemma-for-single-gpu-drug-response-prediction-️-7010"><a href="https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/">Google DeepMind releases Cellgemma for single-GPU drug response prediction</a> ⭐️ 7.0/10</h3>
-
-<p>According to The Decoder, Google DeepMind has released Cellgemma, an open AI model built on Gemma 4 that predicts how human cells react to drugs. The model was trained on over 564 million cell states and can run on a single GPU. In an early lab test, researchers used Cellgemma to identify a way to resensitize thyroid cancer cells that had resisted treatment.</p>
-
-<p>rss · The Decoder · Dec 2, 12:59</p>
-
-<p><strong>「Why it matters」</strong> Academic labs without access to large compute clusters can now experiment with a model that predicts cellular drug responses without physical experiments. Practitioners should first locate the official release, license, and download link — details the article does not provide — before attempting to integrate Cellgemma into drug discovery workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI for biology</code>, <code class="language-plaintext highlighter-rouge">#drug discovery</code>, <code class="language-plaintext highlighter-rouge">#open models</code>, <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#computational biology</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="google-search-console-adds-ai-traffic-reports-for-overviews-and-ai-mode-️-6010"><a href="https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/">Google Search Console adds AI traffic reports for Overviews and AI Mode</a> ⭐️ 6.0/10</h3>
-
-<p>Google Search Console is rolling out four new features that let publishers track traffic from AI Overviews and AI Mode, including impression share, clicks, and CTR for generative AI query groups. New AI reports also cover referrals from YouTube, Instagram, TikTok, and X, while Property Groups aggregate cross-channel data into a single view. The Decoder reports these features are being added, but does not specify rollout timing, enablement steps, or data limitations.</p>
-
-<p>rss · The Decoder · Dec 1, 20:36</p>
-
-<p><strong>「Why It Matters」</strong> SEO and content teams using Search Console can now measure how much traffic AI-powered search actually sends, enabling data-driven decisions on content strategy for generative search. First step: open Search Console and look for the new AI query groups and AI reports sections to start monitoring AI Overview and AI Mode performance.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#SEO</code>, <code class="language-plaintext highlighter-rouge">#Google Search Console</code>, <code class="language-plaintext highlighter-rouge">#AI Search</code>, <code class="language-plaintext highlighter-rouge">#Analytics</code>, <code class="language-plaintext highlighter-rouge">#Traffic Analysis</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="amazon-releases-ergo-11t-moe-model-for-agentic-coding-️-6010"><a href="https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/">Amazon Releases Ergo 1.1T MoE Model for Agentic Coding</a> ⭐️ 6.0/10</h3>
-
-<p>According to MarkTechPost, Amazon has released Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts model with 55 billion active parameters and a 1-million-token context window, designed for agentic coding tasks. The model reportedly scores 74.2% on the DeepSWE benchmark and can be deployed on Amazon Bedrock or self-hosted using vLLM and SGLang. The article is a third-party summary; no primary Amazon announcement, license details, download links, or usage instructions are provided, so readers should verify availability and terms through official Amazon channels.</p>
-
-<p>rss · MarkTechPost · Dec 2, 06:25</p>
-
-<p><strong>「Why It Matters」</strong> Developers building coding agents can evaluate Ergo as a large-context, open-weight option that runs on managed Bedrock infrastructure or on self-hosted vLLM/SGLang setups. The practical first step is to check Amazon&#x27;s official model catalog or Bedrock console for access, licensing, and deployment guides before integrating it into agentic workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weight model</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#Amazon Bedrock</code>, <code class="language-plaintext highlighter-rouge">#vLLM</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="at-protocol-spaces-public-beta-launches-private-data-sharing-️-6010"><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol Spaces Public Beta Launches Private Data Sharing</a> ⭐️ 6.0/10</h3>
-
-<p>AT Protocol, the open protocol behind Bluesky, has released the Spaces public beta, introducing private and selectively shared data on users&#x27; Personal Data Servers (PDS). Previously all AT Protocol data was public; Spaces lets users attach private data to a group (a "space") whose members can read that data from the user&#x27;s PDS, such as the free Bluesky-hosted bsky.social. The feature is framed as a platform for developers to build applications with group-based sharing, not yet an end-user feature. The announcement comes from the official AT Protocol blog, summarized by Simon Willison.</p>
-
-<p>rss · Simon Willison · Dec 1, 20:48</p>
-
-<p><strong>「Why It Matters」</strong> Developers building on AT Protocol or Bluesky can now prototype private or community-scoped features (journals, team workspaces, gated communities) without leaving the user-owned PDS model. First step: read the official AT Protocol blog post and documentation for API details, authentication flows, and example implementations before integrating Spaces into an app.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#spaces</code>, <code class="language-plaintext highlighter-rouge">#private-data</code>, <code class="language-plaintext highlighter-rouge">#social-protocol</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 8 of 134 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-02 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/02/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-02 (ZH)" /><published>2026-12-02T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/02/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/02/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 134 条内容，收录 8 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Datasette 1.0a46 新增大文件 CSV/TSV 浏览器导入功能</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">MolmoWeb 2: 开源视觉网页代理通过强化学习进阶</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Astral 发布 ty 1.0，获生产环境推荐</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">Simon Willison: 代码驱动 AI 插图比图像模型更实用</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Google DeepMind 发布开源模型 Cellgemma，单 GPU 预测细胞药物响应</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-6">Google Search Console 新增 AI 搜索流量报告功能</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">Amazon 发布 Ergo：1.1T 开放权重 MoE 编程模型</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-8">AT Protocol 推出 Spaces 公测，支持私密与群组共享数据</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-10a46-新增大文件-csvtsv-浏览器导入功能-️-9010"><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">Datasette 1.0a46 新增大文件 CSV/TSV 浏览器导入功能</a> ⭐️ 9.0/10</h3>
-
-<p>Datasette 1.0a46（2026-12-01 发布）新增大文件 CSV/TSV 导入功能：用户可在浏览器直接上传任意大小的 CSV 或 TSV 文件，文件在客户端流式解析并分批发送至插入 API。演示中 26,000 行 iNaturalist 观测数据在几秒内完成导入。同版本还新增行页面显示反向多对一外键关联行、列选择与重排 UI。功能已在 alpha 版可用，配套视频演示与更新日志已公开。</p>
-
-<p>rss · Simon Willison · 12月1日 23:59</p>
-
-<p><strong>「实用价值」</strong> 数据分析师、研究人员或开发者可立即升级到 1.0a46（pip install -U datasette），无需编写脚本即可将大型 CSV/TSV 直接导入 Datasette 进行分面分析、SQL 查询或发布为 API。首要动作：安装/升级后在浏览器界面尝试上传一个实际数据文件，验证流式导入速度与后续分面功能。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#csv-import</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="molmoweb-2-开源视觉网页代理通过强化学习进阶-️-8010"><a href="https://huggingface.co/blog/allenai/molmoweb2">MolmoWeb 2: 开源视觉网页代理通过强化学习进阶</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face 官方博客发布 MolmoWeb 2，这是一个开源的视觉网页代理，通过强化学习进行改进。文章可能提供模型权重、代码及使用指南，托管于 Hugging Face Hub，供开发者立即试用。但许可证、硬件需求、基准测试结果等细节尚需进一步核实。</p>
-
-<p>rss · Hugging Face Blog · 12月2日 15:59</p>
-
-<p><strong>「实用价值」</strong> 对想尝试开源视觉网页自动化的开发者有用，首要步骤是访问 Hugging Face Hub 查找 MolmoWeb 2 仓库并按说明运行演示或微调。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#visual-web-agents</code>, <code class="language-plaintext highlighter-rouge">#reinforcement-learning</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="astral-发布-ty-10获生产环境推荐-️-8010"><a href="https://simonwillison.net/2026/Dec/1/ty/">Astral 发布 ty 1.0，获生产环境推荐</a> ⭐️ 8.0/10</h3>
-
-<p>Astral 发布 Python 快速类型检查器 ty 1.0，并正式推荐用于生产环境。据官方博客，ty 已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；迁移后实现中位数 24 倍加速和峰值内存占用降低 73%。ty 内置对 Django 的支持，前提是同时安装 django-types 包。该版本已在 GitHub 和官方文档开放获取。</p>
-
-<p>rss · Simon Willison · 12月1日 21:53</p>
-
-<p><strong>「实用价值」</strong> 对于维护大型 Python 代码库或使用 Django 的团队，ty 1.0 提供可直接投入生产的高性能类型检查替代方案；第一步可通过 pip 安装或克隆 GitHub 仓库，在现有项目中对比现有类型检查器的速度与内存表现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#type-checking</code>, <code class="language-plaintext highlighter-rouge">#astral</code>, <code class="language-plaintext highlighter-rouge">#django</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="simon-willison-代码驱动-ai-插图比图像模型更实用-️-7010"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison: 代码驱动 AI 插图比图像模型更实用</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison 在 11 月 28 日的博客文章中指出，让 LLM（如 Claude）编写 SVG、Canvas 等代码生成插图，对开发者比光栅图像模型更实用。他提到 Anthropic 选择不提供原生文生图模型，但这并未损害 Claude 在视觉设计任务上的效用。HN 评论区有从业者确认已在尝试类似工作流（如用代码驱动 Darktable、Photoshop、Blender、FreeCAD）。文章为实践者一手经验，非官方发布，具体提示词、模型版本、成本对比等细节需阅读全文确认。</p>
-
-<p>hackernews · gmays · 12月2日 01:56 · <a href="https://news.ycombinator.com/item?id=50724017">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对需要可编辑、可版本控制的视觉资产的开发者，可尝试让 Claude 直接生成 SVG/HTML/CSS/Blender 代码，首要步骤是用实际任务测试代码输出质量并对比现有光栅图像工作流。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted coding</code>, <code class="language-plaintext highlighter-rouge">#code-driven visuals</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#SVG generation</code>, <code class="language-plaintext highlighter-rouge">#practical AI tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="google-deepmind-发布开源模型-cellgemma单-gpu-预测细胞药物响应-️-7010"><a href="https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/">Google DeepMind 发布开源模型 Cellgemma，单 GPU 预测细胞药物响应</a> ⭐️ 7.0/10</h3>
-
-<p>Google DeepMind 发布开源模型 Cellgemma，基于 Gemma 4 构建，在 5.64 亿细胞状态上训练，可在单张 GPU 上运行。据 The Decoder 报道，早期实验室测试显示该模型帮助找到让耐药甲状腺癌细胞重新对现有疗法敏感的方法。文章为二手总结，未给出许可证、下载链接或模型卡片等官方发布细节。</p>
-
-<p>rss · The Decoder · 12月2日 12:59</p>
-
-<p><strong>「实用价值」</strong> 计算生物学和药物筛选团队可先行关注官方模型卡与权重发布，评估是否可替代部分湿实验筛选；学术实验室因单 GPU 即可运行，门槛较低，建议先在小规模数据上复现报告的耐药逆转案例。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI for biology</code>, <code class="language-plaintext highlighter-rouge">#drug discovery</code>, <code class="language-plaintext highlighter-rouge">#open models</code>, <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#computational biology</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="google-search-console-新增-ai-搜索流量报告功能-️-6010"><a href="https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/">Google Search Console 新增 AI 搜索流量报告功能</a> ⭐️ 6.0/10</h3>
-
-<p>Google Search Console 推出四项新功能，首次让发布者能详细追踪内容在 AI Overviews 和 AI Mode 中的表现。AI 查询组展示生成式 AI 功能的展示份额、点击数和点击率；新增 AI 报告覆盖 YouTube、Instagram、TikTok 和 X 等社交渠道；Property Groups 可将所有渠道汇总为单一概览。这些功能已在 Search Console 中上线，供发布者和品牌方使用。</p>
-
-<p>rss · The Decoder · 12月1日 20:36</p>
-
-<p><strong>「实用价值」</strong> 对依赖搜索流量的 SEO 从业者和内容运营者可用，首次能量化生成式搜索带来的实际引荐流量；第一步是登录 Search Console 查看新增的 AI 报告板块，对比 AI Overviews 与传统搜索的点击率差异，再决定是否调整内容策略。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SEO</code>, <code class="language-plaintext highlighter-rouge">#Google Search Console</code>, <code class="language-plaintext highlighter-rouge">#AI Search</code>, <code class="language-plaintext highlighter-rouge">#Analytics</code>, <code class="language-plaintext highlighter-rouge">#Traffic Analysis</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="amazon-发布-ergo11t-开放权重-moe-编程模型-️-6010"><a href="https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/">Amazon 发布 Ergo：1.1T 开放权重 MoE 编程模型</a> ⭐️ 6.0/10</h3>
-
-<p>Amazon 发布 Ergo，一个 1.1 万亿参数的开放权重 MoE 模型，激活参数 550 亿，支持 100 万 token 上下文，面向智能体编程场景。据第三方报道，该模型在 DeepSWE 基准上得分 74.2%，可在 Amazon Bedrock 上使用，或通过 vLLM 和 SGLang 自托管部署。目前缺乏官方渠道、许可证细节及下载指引的公开信息。</p>
-
-<p>rss · MarkTechPost · 12月2日 06:25</p>
-
-<p><strong>「实用价值」</strong> 对需要长上下文、高性能代码生成的工程团队有参考价值；想尝试者需先去 Amazon 官方渠道确认获取方式与许可条款，再决定是用 Bedrock 托管还是自建 vLLM/SGLang 推理。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weight model</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#Amazon Bedrock</code>, <code class="language-plaintext highlighter-rouge">#vLLM</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="at-protocol-推出-spaces-公测支持私密与群组共享数据-️-6010"><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol 推出 Spaces 公测，支持私密与群组共享数据</a> ⭐️ 6.0/10</h3>
-
-<p>AT Protocol（Bluesky 所用的开放协议）正式发布 Spaces 公测版。此前协议上所有内容均为完全公开，Spaces 引入私密与选择性共享模型：用户可在自己的 PDS（个人数据服务器，如 bsky.social）中托管附属于某个“空间”的私有数据，空间成员获得权限后即可读取。空间规模可从个人日记扩展到百万级社区。官方博客将其定位为开发者构建应用的平台能力，而非直接面向终端用户的功能。</p>
-
-<p>rss · Simon Willison · 12月1日 20:48</p>
-
-<p><strong>「实用价值」</strong> 对基于 AT Protocol/Bluesky 开发的工程师：可开始评估在应用中接入私密群组、协作文档、订阅制内容等场景；第一步去官方博客与文档查看 API 规范、鉴权流程与 PDS 部署要求，再决定是否替换现有私有数据方案。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#spaces</code>, <code class="language-plaintext highlighter-rouge">#private-data</code>, <code class="language-plaintext highlighter-rouge">#social-protocol</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 134 条内容，收录 8 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 126 条内容，收录 6 条。]]></summary></entry></feed>

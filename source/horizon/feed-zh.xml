@@ -3,9 +3,92 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-06T04:02:52+00:00</updated>
+  <updated>2026-12-07T04:18:33+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-07 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/07/summary-zh.html"/>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/07/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 86 条内容，收录 4 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ruvnet/ruflo：面向编码代理的多智能体编排框架，含 MCP 集成</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-2">abjabd/codium-ai：Windows 桌面端 AI 单测生成与 PR 分析工具</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Claude Code 自动起草反馈消耗用户 Token，可在设置中关闭</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-2">Datasette Apps 插件发布：在 Datasette 内构建沙箱 HTML/JS 数据应用</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="ruvnetruflo面向编码代理的多智能体编排框架含-mcp-集成-️-5010"><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo：面向编码代理的多智能体编排框架，含 MCP 集成</a> ⭐️ 5.0/10</h3>
+
+<p>ruflo 是一个用 TypeScript 编写的智能体编排框架，定位为“原始智能体线束”，支持部署多智能体群、协调自主工作流并构建对话式 AI 系统。它提供自适应记忆、自学习智能、联邦化部署、向量 RAG 集成，并原生对接 Claude Code、Codex、Hermes 等编码代理与 MCP 服务器。项目创建于 2025 年 6 月，近期仍在活跃推送，但文档与可复现示例有限，成熟度处于实验性到可用的过渡期。</p>
+
+<p>github · ruvnet · 12月7日 04:14</p>
+
+<p><strong>「推荐理由」</strong> 它落在“上下文供给”环节，试图用多智能体协作增强单一编码助手的能力，适合想在自有工作流中尝试智能体编排、且愿意容忍早期文档不全的团队。8.3 万星表明社区关注度高，但实际落地收益仍需自行验证。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#autonomous-workflows</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="abjabdcodium-aiwindows-桌面端-ai-单测生成与-pr-分析工具-️-5010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai：Windows 桌面端 AI 单测生成与 PR 分析工具</a> ⭐️ 5.0/10</h3>
+
+<p>abjabd/codium-ai 是一个面向 Windows 的桌面应用，主打 AI 自动生成单元测试与 Pull Request 分析，旨在辅助测试编写与代码审查环节。仓库主语言为 HTML，推测基于 Electron 构建，后端实现细节未公开。项目于 2026 年 11 月底创建，目前无 Fork、无 Issue，代码与文档均未开放，处于极早期、可验证性极低的实验阶段。</p>
+
+<p>github · abjabd · 12月7日 04:14</p>
+
+<p><strong>「推荐理由」</strong> 若你在 Windows 上寻找可本地运行的 AI 测试生成与 PR 分析原型，且愿意自行承担早期软件的不稳定性，可关注该项目后续是否开源核心逻辑；跨平台或生产环境需求者暂不适用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#test-generation</code>, <code class="language-plaintext highlighter-rouge">#pr-analysis</code>, <code class="language-plaintext highlighter-rouge">#windows-desktop</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#electron-app</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="claude-code-自动起草反馈消耗用户-token可在设置中关闭-️-7010"><a href="https://twitter.com/game00dev/status/2129709935953076495">Claude Code 自动起草反馈消耗用户 Token，可在设置中关闭</a> ⭐️ 7.0/10</h3>
+
+<p>Claude Code 在 8 月新增自动起草反馈功能：当工具持续失败、无法完成请求、发现错误或用户显式要求时，会自动调用 send_feedback 工具生成反馈报告并发送给 Anthropic，过程消耗用户的 Token 配额。用户可在设置中将「Claude-drafted feedback」关闭以禁用该行为。</p>
+
+<p>hackernews · bennydog224 · 12月6日 22:53 · <a href="https://news.ycombinator.com/item?id=50788769">社区讨论</a></p>
+
+<p><strong>「实用意义」</strong> 日常使用 Claude Code 的开发者若关注 Token 成本或不愿自动上报错误细节，应立即检查设置关闭自动起草反馈；若需保留该功能，只需知晓触发条件即可预估额外 Token 开销。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#token-usage</code>, <code class="language-plaintext highlighter-rouge">#bug-reporting</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="datasette-apps-插件发布在-datasette-内构建沙箱-htmljs-数据应用-️-7010"><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps 插件发布：在 Datasette 内构建沙箱 HTML/JS 数据应用</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布 Datasette Apps 插件（datasette-apps），允许在 Datasette 内编写运行于沙箱环境的 HTML+JavaScript 应用，并受控访问附属数据库执行查询。演示视频展示了基于 iNaturalist 白鹈鹕观测数据的自定义仪表盘。插件已可通过 GitHub README 安装使用，面向现有 Datasette 用户。</p>
+
+<p>rss · Simon Willison · 12月6日 21:40</p>
+
+<p><strong>「实用价值」</strong> 已在用 Datasette 的数据工程师或分析师可直接安装该插件，把原本需外部前端框架完成的交互式仪表盘迁移进 Datasette，利用其内置认证、权限和 SQL 接口，减少部署组件。第一步：阅读 GitHub README 完成 `pip install datasette-apps` 并按示例创建首个 `.html` 应用文件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#datasette-apps</code>, <code class="language-plaintext highlighter-rouge">#data-dashboard</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-06 (ZH)</title>
@@ -1267,61 +1350,6 @@
 </details>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-30 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/11/30/summary-zh.html"/>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/11/30/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 96 条内容，收录 2 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">herunan/herdr-over9k：多 AI 编码代理统一仪表盘布局</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub 官方频道推荐 16 个实用开源仓库</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="herunanherdr-over9k多-ai-编码代理统一仪表盘布局-️-5010"><a href="https://github.com/herunan/herdr-over9k">herunan/herdr-over9k：多 AI 编码代理统一仪表盘布局</a> ⭐️ 5.0/10</h3>
-
-<p>herdr-over9k 是一个 Herdr 布局，旨在将多个 AI 编码代理、模拟器、Web 预览、任务列表、提示时间线与 Token 用量汇总集中在一个视图中，并以七个独立模块形式提供。它针对代理式编码流程中的上下文供给与工作流管理环节，使用 JavaScript 实现。项目于 2026 年 11 月创建，目前仅 41 颗星、22 个开放 Issue，处于早期实验阶段，文档与生产就绪度均有待完善。</p>
-
-<p>github · herunan · 11月30日 04:12</p>
-
-<p><strong>「推荐理由」</strong> 适合正在尝试多代理并行开发、需要可视化协调与 Token 成本控制的前端或全栈开发者；它把原本分散在终端、浏览器与移动模拟器中的反馈回路聚合为单一面板，可作为探索代理式工作流的实验性工具参考。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#productivity</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="github-官方频道推荐-16-个实用开源仓库-️-7010"><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">GitHub 官方频道推荐 16 个实用开源仓库</a> ⭐️ 7.0/10</h3>
-
-<p>该视频由 The Coding Sloth 频道发布，标题为「16 Cool GitHub Repos You WILL Use (no pressure)」，是一个精选的 16 个 GitHub 仓库展示，面向开发者介绍各类实用工具与资源。视频时长约 9 分钟，播放量达 61.8 万，采用列表式快速介绍每个仓库的核心功能与使用场景，适合作为发现新工具的入门参考，而非深度教程。（摘要基于视频标题、描述片段及频道信息推断，完整仓库清单未在元数据中完全显示。）</p>
-
-<p>youtube · GitHub · 11月30日 04:12</p>
-
-<p><strong>「推荐理由」</strong> GitHub 官方频道 The Coding Sloth 精选 16 个开箱即用的开源仓库，涵盖效率工具、开发框架、学习资源等方向，视频时长约 9 分钟、播放量 61.9 万，适合想快速扩充工具箱的开发者在碎片时间浏览并挑选感兴趣的项目深入研究。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Open Source</code>, <code class="language-plaintext highlighter-rouge">#Productivity</code>, <code class="language-plaintext highlighter-rouge">#Code Discovery</code></p>
 
 <hr />
  ]]></content>
