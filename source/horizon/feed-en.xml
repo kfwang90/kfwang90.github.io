@@ -3,9 +3,224 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-07T04:18:33+00:00</updated>
+  <updated>2026-12-08T08:21:54+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-08 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html"/>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/08/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 13 of 124 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">magnitudedev/magnitude: Local LLM inference engine for everyday hardware</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-2">tt-a1i/archify: AI agent skill for interactive architecture diagrams from codebases</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">jackwener/OpenCLI: Browser automation CLI for AI agents with 170+ site adapters</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-4">ichikuruma22-star/agent-hub: Local-first desktop AI coding tool aggregator</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-5">RinDig/icm-architect: Python tool for ICM workspace folder structures</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Cohere Transcribe 2 released with live transcription web app</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face Hub Adds Post-Quantum SSH Key Support</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">LLM CLI 0.32 adds reasoning tokens and zero-config OpenAI endpoint command</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Cohere Transcribe 2: Open-Weight Speech Recognition Model</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git &amp; GitHub Crash Course for Beginners [2026] – freeCodeCamp Tutorial</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-social-hot-2">Beau Johnson Runs 5 Viral GitHub Repos: 2MB 3D Engine, 64M LLM</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-3">GitHub Official Git Beginner Tutorial (9 min) 2.6M Views</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-4">NetworkChuck Git Tutorial: AI-Assisted PR Review with CodeRabbit</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="magnitudedevmagnitude-local-llm-inference-engine-for-everyday-hardware-️-7010"><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude: Local LLM inference engine for everyday hardware</a> ⭐️ 7.0/10</h3>
+
+<p>Magnitude is a Rust-based open-source inference engine that distributes LLM workloads across GPU, RAM, and SSD to run models on consumer-grade Macs and PCs. It supports Apple Silicon, NVIDIA, AMD, Intel, and CPU-only setups, targeting AI application developers who need offline or low-cost local model serving. With 12k stars and active development, it appears usable for local inference workflows.</p>
+
+<p>github · magnitudedev · Dec 8, 08:10</p>
+
+<p><strong>「Why Recommended」</strong> It fits the model-serving stage of AI development, replacing cloud APIs or heavy GPU requirements by letting developers run LLMs locally on ordinary hardware. The 1,000+ stars gained today signals strong community interest, making it relevant for engineers building or testing AI features without dedicated accelerator access.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#llm-runtime</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#ai-infrastructure</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="tt-a1iarchify-ai-agent-skill-for-interactive-architecture-diagrams-from-codebases-️-7010"><a href="https://github.com/tt-a1i/archify">tt-a1i/archify: AI agent skill for interactive architecture diagrams from codebases</a> ⭐️ 7.0/10</h3>
+
+<p>Archify is an AI agent skill that generates interactive architecture diagrams and diagnoses from codebases, ideas, or plans, offering 10 diagram types plus PR walkthroughs and story videos. It integrates with Claude Code, Codex, and Cursor to address the challenge of visualizing and understanding codebase architecture during development. Built in JavaScript, the project has accumulated over 105k stars, suggesting active community interest, though its day-to-day maturity remains unverified without inspecting code or documentation.</p>
+
+<p>github · tt-a1i · Dec 8, 08:10</p>
+
+<p><strong>「Why Recommended」</strong> Archify fits into the codebase-understanding and documentation phase, replacing manual diagram creation with AI-generated interactive visuals that can be used directly inside popular AI coding assistants. It suits developers and teams who frequently need to explain, review, or onboard onto complex architectures and want diagrams that stay in sync with code changes.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#architecture-visualization</code>, <code class="language-plaintext highlighter-rouge">#diagram-generation</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#codebase-understanding</code>, <code class="language-plaintext highlighter-rouge">#documentation</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="jackweneropencli-browser-automation-cli-for-ai-agents-with-170-site-adapters-️-7010"><a href="https://github.com/jackwener/OpenCLI">jackwener/OpenCLI: Browser automation CLI for AI agents with 170+ site adapters</a> ⭐️ 7.0/10</h3>
+
+<p>OpenCLI provides a command-line interface that lets AI coding agents (Claude Code, Cursor, MCP) control a logged-in Chrome browser to automate authenticated web tasks. It ships with over 170 pre-built site adapters and general browser primitives, implemented in JavaScript. The project has accumulated over 32,000 stars, indicating strong community interest, though its production readiness cannot be verified from metadata alone.</p>
+
+<p>github · jackwener · Dec 8, 08:10</p>
+
+<p><strong>「Why Recommended」</strong> It fills the context-supply gap for AI agents that need to interact with authenticated websites, replacing manual browser scripting with a ready-to-use CLI and adapter library. The high star count suggests active adoption among developers building AI-driven web automation workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#web-scraping</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="ichikuruma22-staragent-hub-local-first-desktop-ai-coding-tool-aggregator-️-7010"><a href="https://github.com/ichikuruma22-star/agent-hub">ichikuruma22-star/agent-hub: Local-first desktop AI coding tool aggregator</a> ⭐️ 7.0/10</h3>
+
+<p>The repository provides a local-first desktop application built with Tauri v2 and Rust that aggregates 35 AI coding assistants (including Claude Code, Codex, Cursor, and Gemini CLI) and 29 MCP tools, offering auto-start, @mention wake-up, and one-click setup to unify context across multiple AI tools. It targets the context-supply and coding phase by reducing context-switching overhead. The project is very new (created 2026-11-26) with 93 stars, indicating an early experimental stage.</p>
+
+<p>github · ichikuruma22-star · Dec 8, 08:10</p>
+
+<p><strong>「Why Recommended」</strong> It consolidates multiple AI coding agents and MCP tools into a single desktop interface, replacing manual switching between terminals and IDE extensions, which benefits developers who regularly use several AI assistants and want a unified workflow. The 93 stars in 11 days suggest early community interest.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#local-first</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="rindigicm-architect-python-tool-for-icm-workspace-folder-structures-️-5010"><a href="https://github.com/RinDig/icm-architect">RinDig/icm-architect: Python tool for ICM workspace folder structures</a> ⭐️ 5.0/10</h3>
+
+<p>RinDig/icm-architect is a Python utility that converts processes, ideas, or problems into ICM workspaces — folder structures that serve as agent architectures — and can also restructure existing folders into that format. It targets developers building AI agent systems who want a standardized way to organize agent skills and knowledge as directory layouts. The project has accumulated 9,349 stars with a recent surge of 1,293 in one day, but its maturity, documentation quality, and real-world adoption remain unverified.</p>
+
+<p>github · RinDig · Dec 8, 08:10</p>
+
+<p><strong>「Why Recommended」</strong> It fits the context-supply and architecture-design phase of agent development by turning abstract workflows into concrete, version-controllable folder structures, replacing ad-hoc directory conventions with a repeatable ICM pattern. Agent framework authors and teams experimenting with modular, file-based agent designs may find it a useful scaffold, though the narrow scope means it only helps if you already buy into the ICM workspace paradigm.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#workspace-management</code>, <code class="language-plaintext highlighter-rouge">#folder-structure</code>, <code class="language-plaintext highlighter-rouge">#agent-architecture</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="cohere-transcribe-2-released-with-live-transcription-web-app-️-8010"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Cohere Transcribe 2 released with live transcription web app</a> ⭐️ 8.0/10</h3>
+
+<p>Cohere released the Transcribe 2 family — cohere-transcribe-2.0 (4.32GB) and cohere-transcribe-2.0-nano (933MB) — under Apache 2.0 license, both available on Hugging Face. The models score well on the OpenASR leaderboard. Simon Willison built an open-source web app (cohere-transcribe-ui) that adds live transcription by detecting pauses and reprocessing audio up to 20 seconds, with a live demo and video demonstration available.</p>
+
+<p>rss · Simon Willison · Dec 7, 21:46</p>
+
+<p><strong>「Why it matters」</strong> Developers needing open-source speech-to-text can immediately test both models via the Hugging Face demo or run the web app locally for live transcription; the first step is to try the Hugging Face Space or clone the GitHub repo for local deployment.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#Cohere</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#live-transcription</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-hub-adds-post-quantum-ssh-key-support-️-7010"><a href="https://huggingface.co/blog/ssh-post-quantum">Hugging Face Hub Adds Post-Quantum SSH Key Support</a> ⭐️ 7.0/10</h3>
+
+<p>Hugging Face has announced post-quantum SSH key support on the Hub, giving developers a way to future-proof repository access. The official blog post is expected to include setup instructions, key generation commands, and compatibility details for immediate adoption. This is an official Hugging Face announcement; specific implementation details should be verified in the published post.</p>
+
+<p>rss · Hugging Face Blog · Dec 8, 00:00</p>
+
+<p><strong>「Why It Matters」</strong> Developers who push to or pull from Hugging Face Hub repositories can start preparing for quantum-resistant authentication by following the blog&#x27;s guidance on generating post-quantum keys and updating their SSH config; the first actionable step is to read the post and test the new key format with their current workflow.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#SSH</code>, <code class="language-plaintext highlighter-rouge">#Post-Quantum Cryptography</code>, <code class="language-plaintext highlighter-rouge">#Security</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="llm-cli-032-adds-reasoning-tokens-and-zero-config-openai-endpoint-command-️-7010"><a href="https://simonwillison.net/2026/Dec/7/llm/">LLM CLI 0.32 adds reasoning tokens and zero-config OpenAI endpoint command</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison demonstrated two features from LLM CLI version 0.32 (released August 2026) in a Datasette Advent Day 7 video. The tool now displays reasoning tokens from models as grey text on standard error, with logging and Python API access. A new `llm openai endpoint` command runs prompts against any OpenAI-compatible API endpoint in a single command, and works via `uvx` without prior installation. The example shows Qwen 4 35B-A3B running locally via `llama-server` describing an image. Willison also previewed a datasette-llm interface for managing model availability.</p>
+
+<p>rss · Simon Willison · Dec 7, 23:57</p>
+
+<p><strong>「Why it matters」</strong> Developers can immediately test reasoning-capable models and call local or remote OpenAI-compatible endpoints without configuration overhead. Install or run via `uvx llm` to try the reasoning output and the `llm openai endpoint` command today.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM CLI</code>, <code class="language-plaintext highlighter-rouge">#command-line tools</code>, <code class="language-plaintext highlighter-rouge">#reasoning tokens</code>, <code class="language-plaintext highlighter-rouge">#OpenAI endpoints</code>, <code class="language-plaintext highlighter-rouge">#Datasette ecosystem</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="cohere-transcribe-2-open-weight-speech-recognition-model-️-6010"><a href="https://cohere.com/blog/transcribe-2">Cohere Transcribe 2: Open-Weight Speech Recognition Model</a> ⭐️ 6.0/10</h3>
+
+<p>Cohere announced Transcribe 2 as an open-weight automatic speech recognition model. Community reports indicate it runs locally on laptops, phones, and PCs, with one user noting strong accuracy for dictation even with rapid mumbling. However, a benchmark on radio recordings showed word error rate roughly double that of Whisper large-v3 (about 10% vs 5%), and another user warned of catastrophic hallucinations in practice despite good benchmark scores. No details on model weights location, license, hardware requirements, or API access are available from the primary blog post.</p>
+
+<p>hackernews · handfuloflight · Dec 7, 19:49 · <a href="https://news.ycombinator.com/item?id=50799662">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> AI practitioners evaluating open-weight ASR models can test Transcribe 2 locally for dictation or transcription tasks, but should expect it may not yet surpass Whisper large-v3 on noisy or radio audio. The first step is to locate the model weights (if released) and run a quick comparison on your own audio data.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#cohere</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#whisper-comparison</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git--github-crash-course-for-beginners-2026--freecodecamp-tutorial-️-8010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git &amp; GitHub Crash Course for Beginners [2026] – freeCodeCamp Tutorial</a> ⭐️ 8.0/10</h3>
+
+<p>This 1h21m tutorial from freeCodeCamp and logicBase Labs teaches Git and GitHub fundamentals from scratch using practical examples and real-world workflows. It covers core concepts including branching, merging, stashing, rebasing, and pull requests. The description and title indicate a beginner-focused, step-by-step crash course structure.</p>
+
+<p>youtube · GitHub · Dec 8, 08:10</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> With over 1 million views, this video has strong community validation as a go-to beginner resource. Viewers can walk away with a reproducible, end-to-end workflow they can apply daily: initializing repos, managing branches, resolving conflicts, and opening pull requests.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="beau-johnson-runs-5-viral-github-repos-2mb-3d-engine-64m-llm-️-7010"><a href="https://www.youtube.com/watch?v=SRDkKg_Lneo">Beau Johnson Runs 5 Viral GitHub Repos: 2MB 3D Engine, 64M LLM</a> ⭐️ 7.0/10</h3>
+
+<p>Beau Johnson tests and demonstrates five GitHub repositories that trended sharply during the week, including a sub-2 MB 3D engine designed for agent-driven use and a 64-million-parameter chat model. The video provides hands-on walkthroughs of each project so developers can see how they work and decide whether to explore further. This description is based on the video title and public metadata; full details of all five repos are not listed in the available information.</p>
+
+<p>youtube · GitHub · Dec 8, 08:10</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> The video demonstrates five trending GitHub repositories with hands-on tests, including a sub-2MB 3D engine and a 64-million-parameter chat model, giving developers concrete examples to explore. With 16,000+ views, it shows practical usage of lightweight AI and graphics tools.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#trending repositories</code>, <code class="language-plaintext highlighter-rouge">#3D engine</code>, <code class="language-plaintext highlighter-rouge">#language models</code>, <code class="language-plaintext highlighter-rouge">#developer tools</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="github-official-git-beginner-tutorial-9-min-26m-views-️-6010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">GitHub Official Git Beginner Tutorial (9 min) 2.6M Views</a> ⭐️ 6.0/10</h3>
+
+<p>This is GitHub&#x27;s official 9-minute beginner tutorial covering Git fundamentals: installation, configuration, staging changes, committing, and branching basics. As an institutional introductory video, it provides clear, actionable steps for newcomers but limited depth for practicing developers. The description confirms it walks through essential concepts with a practical focus.</p>
+
+<p>youtube · GitHub · Dec 8, 08:10</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> With 2.6 million views, this is the go-to starter video many beginners reach for first. Viewers can walk away with a working mental model of the core Git workflow (stage → commit → branch) and the exact commands to try immediately.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#github</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-4"></a></p>
+<h3 id="networkchuck-git-tutorial-ai-assisted-pr-review-with-coderabbit-️-6010"><a href="https://www.youtube.com/watch?v=c5TSRxrDEK8">NetworkChuck Git Tutorial: AI-Assisted PR Review with CodeRabbit</a> ⭐️ 6.0/10</h3>
+
+<p>This 36-minute NetworkChuck tutorial teaches Git fundamentals while demonstrating AI-assisted pull request review using CodeRabbit. The video covers core version-control skills and shows how CodeRabbit analyzes every file in a PR before the human reviewer merges it. The description suggests a mix of hands-on Git practice and a specific tool demo, though the exact balance between reusable workflow and product showcase isn&#x27;t clear from the metadata alone.</p>
+
+<p>youtube · GitHub · Dec 8, 08:10</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> This 36-minute Git tutorial from NetworkChuck has attracted 612,000 views, showing strong demand for practical version-control skills combined with AI-assisted pull-request review. Viewers can learn core Git workflows and see a live demo of CodeRabbit automatically analyzing PR changes, giving them both foundational knowledge and a concrete tool they can try immediately.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#AI code review</code>, <code class="language-plaintext highlighter-rouge">#CodeRabbit</code>, <code class="language-plaintext highlighter-rouge">#developer tutorial</code>, <code class="language-plaintext highlighter-rouge">#version control</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-07 (EN)</title>
@@ -1186,152 +1401,6 @@
 <p><strong>「Why It Matters」</strong> Developers building on AT Protocol or Bluesky can now prototype private or community-scoped features (journals, team workspaces, gated communities) without leaving the user-owned PDS model. First step: read the official AT Protocol blog post and documentation for API details, authentication flows, and example implementations before integrating Spaces into an app.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#spaces</code>, <code class="language-plaintext highlighter-rouge">#private-data</code>, <code class="language-plaintext highlighter-rouge">#social-protocol</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-01 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/01/summary-en.html"/>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/01/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 8 of 138 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="ibm-releases-granite-docling-v2-compact-vision-language-models-for-document-conversion-️-9010"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM releases Granite Docling V2 compact vision-language models for document conversion</a> ⭐️ 9.0/10</h3>
-
-<p>IBM announced Granite Docling V2, a family of compact vision-language models for end-to-end document conversion, via the Hugging Face Hub. The blog post on Hugging Face&#x27;s IBM Granite blog provides the release details. Specific model names, sizes, licensing, benchmarks, and usage code are not included in the supplied material.</p>
-
-<p>rss · Hugging Face Blog · Nov 30, 15:10</p>
-
-<p><strong>「Why it matters」</strong> Practitioners needing smaller vision-language models for document understanding tasks (PDF parsing, table extraction, layout analysis) can evaluate these models on Hugging Face Hub. The first step is to visit the blog link for model cards, license terms, and inference examples before deciding whether to replace or supplement existing Docling or other document-conversion pipelines.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#document-conversion</code>, <code class="language-plaintext highlighter-rouge">#IBM-Granite</code>, <code class="language-plaintext highlighter-rouge">#Docling</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="allenai-releases-olmicro-small-open-hybrid-models-️-8010"><a href="https://huggingface.co/blog/allenai/olmicro">AllenAI releases Olmicro: small open hybrid models</a> ⭐️ 8.0/10</h3>
-
-<p>AllenAI announced Olmicro, a new family of small, efficient hybrid models built in the open, via a Hugging Face Blog post on 2026-11-30. The announcement indicates the models are available on the Hugging Face Hub, though the exact model versions, licensing terms, and usage examples were not provided in the supplied metadata. As the full article content is unavailable, details such as parameter counts, benchmark results, and access methods remain unverified.</p>
-
-<p>rss · Hugging Face Blog · Nov 30, 16:17</p>
-
-<p><strong>「Why it matters」</strong> Practitioners looking for compact hybrid architectures for edge or resource-constrained deployment can explore the Olmicro models on the Hugging Face Hub as a potential drop-in replacement for larger models. The first step is to visit the AllenAI organization on Hugging Face, locate the Olmicro model cards, and run the provided inference examples to evaluate fit for your use case.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hybrid-models</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="cloudflare-releases-open-weight-clairic-system-one-document-extraction-models-️-7010"><a href="https://blog.cloudflare.com/open-clairic/">Cloudflare Releases Open-Weight Clairic System One Document Extraction Models</a> ⭐️ 7.0/10</h3>
-
-<p>Cloudflare has released the Clairic System One document extraction models as open-weight under the Apache 2.0 license, enabling local deployment for OCR and parsing tasks. The release includes multiple model variants (flash and full) that practitioners on Hacker News are actively benchmarking against commercial alternatives like Scaledown and Jev. Community testing indicates the models now perform comparably to Scaledown with few errors, though pricing for the flash and full tiers is reported at 2x and 5x higher than some competitors. Users are discussing integration into custom pipelines involving layout detection (Paddle, Docling Heron), table extraction, and LLM post-processing.</p>
-
-<p>hackernews · reddmachine · Dec 1, 03:08 · <a href="https://news.ycombinator.com/item?id=50710269">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Teams needing document extraction can now self-host a capable Apache 2.0-licensed model instead of relying solely on paid APIs, with the option to route simpler pages to lighter OCR and complex layouts to Clairic. First step: pull the model weights from Cloudflare&#x27;s blog post or Hugging Face, test on your document corpus against your current pipeline (e.g., Scaledown, Jev, or custom Paddle/Docling stacks), and evaluate whether the quality gain justifies the higher compute cost for flash/full variants.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#document-extraction</code>, <code class="language-plaintext highlighter-rouge">#OCR</code>, <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Apache-license</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="doordash-cuts-llm-search-costs-98-with-mcp-gateway-️-7010"><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash Cuts LLM Search Costs 98% with MCP Gateway</a> ⭐️ 7.0/10</h3>
-
-<p>MarkTechPost reports that DoorDash deployed an MCP Search Gateway in production, moving web search out of the LLM API and behind a shared gateway. The change reduced search cost from $7.90 to $0.110 per 1,000 queries — a 98% reduction — while matching native search accuracy, according to the article. The piece is a third-party summary; no official DoorDash engineering write-up, architecture details, or code are linked in the excerpt.</p>
-
-<p>rss · MarkTechPost · Dec 1, 07:23</p>
-
-<p><strong>「Why It Matters」</strong> Teams running LLM-powered search grounding can evaluate this pattern to slash API costs without losing accuracy. The first step is to search for DoorDash&#x27;s own engineering blog or technical talk for implementation details before attempting a similar decoupled gateway.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#search grounding</code>, <code class="language-plaintext highlighter-rouge">#cost optimization</code>, <code class="language-plaintext highlighter-rouge">#LLM production</code>, <code class="language-plaintext highlighter-rouge">#AI engineering</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="hetzner-launches-eu-hosted-inference-api-with-kolibri-1-caching-️-6010"><a href="https://www.hetzner.com/ai/inference-api/">Hetzner launches EU-hosted inference API with Kolibri 1, caching</a> ⭐️ 6.0/10</h3>
-
-<p>Hetzner has launched an EU-hosted inference API with a simple interface, caching support, and integrated billing for existing Hetzner customers. The service currently offers the Kolibri 1 model from Aleph Alpha without upfront commitments, but Hacker News commenters note the model selection is limited — DeepSeek-4.1 Flash 1017 is absent — and pricing appears higher than some European competitors like Entrim. Users also raise concerns about long-term model availability, especially for embedding workflows. Official pricing tiers, full model catalog, API documentation, rate limits, authentication details, SDKs, and benchmarks are not yet published.</p>
-
-<p>hackernews · PaoloBarbolini · Dec 1, 08:51 · <a href="https://news.ycombinator.com/item?id=50712416">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> European teams needing EU data residency and unified Hetzner billing can trial this API for Kolibri 1 workloads, but should compare pricing and model coverage against alternatives like Entrim before committing. First step: visit the official page to review current model list and request API access.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#inference-api</code>, <code class="language-plaintext highlighter-rouge">#hetzner</code>, <code class="language-plaintext highlighter-rouge">#eu-hosting</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code>, <code class="language-plaintext highlighter-rouge">#cloud-ai</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="geekpark-hands-on-test-zhipu-glm-54-loop-transformer-architecture-️-6010"><a href="http://www.geekpark.net/news/374703">GeekPark hands-on test: Zhipu GLM-5.4 Loop Transformer architecture</a> ⭐️ 6.0/10</h3>
-
-<p>GeekPark tested Zhipu AI&#x27;s new flagship GLM-5.4 (750B parameters), the first commercial model to deploy Loop Transformer architecture at this scale. The architecture loops 28 layers twice to deepen computation without adding parameters. In hands-on coding tasks — replicating a felt mini-game and a 3D pagoda — GLM-5.4 showed stronger long-chain logic decomposition and multi-file consistency than GLM-5.3, but exhibited over-thinking on short interactions, visual jitter, and less stable responsiveness. Zhipu addressed three engineering challenges: selective looping only for complex tasks, sliding-window KV cache sharing to control memory, and reusing first-pass sparse attention indices to limit latency. The company positions GLM-5.4 as a technical validation milestone, not a disruptive release, and confirms it is the final model on the current base before a larger next-generation base. No API pricing, access method, benchmark scores, or reproducible prompts were disclosed.</p>
-
-<p>rss · 极客公园 · Nov 30, 14:10</p>
-
-<p><strong>「Why it matters」</strong> Developers evaluating Chinese models for coding agents should note GLM-5.4&#x27;s improved stability on long, multi-file tasks — a direct result of the Loop architecture — but also its current roughness on short-turn interactions. If your workflow involves extended debugging loops or complex 3D/code generation, GLM-5.4 is worth a trial once API access opens; for rapid chat-style coding, wait for interaction polish. First step: monitor Zhipu&#x27;s developer platform for API availability and pricing, then run a side-by-side comparison on a representative long-context coding task against your current model.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GLM-5.4</code>, <code class="language-plaintext highlighter-rouge">#Loop Transformer</code>, <code class="language-plaintext highlighter-rouge">#智谱AI</code>, <code class="language-plaintext highlighter-rouge">#模型实测</code>, <code class="language-plaintext highlighter-rouge">#Coding Agent</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="doubaox27s-xiaodou-personal-ai-agent-enters-invite-only-public-beta-️-6010"><a href="http://www.geekpark.net/news/374701">Doubao&#x27;s Xiaodou Personal AI Agent Enters Invite-Only Public Beta</a> ⭐️ 6.0/10</h3>
-
-<p>ByteDance&#x27;s Doubao launched "Xiaodou" (小豆), a personal AI agent, in public beta on November 24, 2024, accessible only via invite codes with a free quota. Geekpark&#x27;s hands-on test shows deep Feishu integration for work tasks — daily briefings, meeting prep, document and chat summarization — but also surfaces privacy concerns as the agent reads private conversations. Life features (health data, stock alerts, Douyin content curation, restaurant phone booking) work but remain shallow; the agent cannot access internal app data such as Ziroom service details. Competing domestic agents from Tencent (Xiao Wei), Alibaba (Qwen Go), and others are still in limited testing.</p>
-
-<p>rss · 极客公园 · Nov 30, 14:05</p>
-
-<p><strong>「Why It Matters」</strong> For knowledge workers already on Feishu, Xiaodou offers an immediately testable assistant that automates daily briefings, meeting prep, and task extraction — request an invite code to evaluate whether the productivity gain outweighs the privacy trade-off. For general users, current life features add little beyond existing super-apps; wait for deeper ecosystem integrations before investing setup time.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Personal AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Doubao</code>, <code class="language-plaintext highlighter-rouge">#Product Review</code>, <code class="language-plaintext highlighter-rouge">#Beta Testing</code>, <code class="language-plaintext highlighter-rouge">#AI Assistant</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="githubx27s-top-repos-clone-apps-generate-videos-3d-print--more-️-7010"><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub&#x27;s Top Repos: Clone Apps, Generate Videos, 3D Print &amp; More</a> ⭐️ 7.0/10</h3>
-
-<p>This video from The Next New Thing channel showcases a curated list of top GitHub repositories for practical developer tools, including REA for reverse engineering apps, Hyperframes for AI-generated videos, and resources for 3D printing. Andrew Warner and Adam walk through each project with demos and link to a resource page for direct access to the repositories. The 26-minute overview is presented in partnership with Zapier and aims to help developers discover and evaluate open-source projects they can immediately use.</p>
-
-<p>youtube · GitHub · Dec 1, 11:45</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The 26-minute video has attracted 86,000 views by curating practical GitHub repositories that let developers clone apps, generate videos, and 3D-print models, with a resource page linking directly to reproducible code.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=kqn_mSjSWMs">GitHub’s top: Copy any app, create gorgeous videos, 3d print ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Open Source Repositories</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Video Generation</code>, <code class="language-plaintext highlighter-rouge">#3D Printing</code></p>
 
 <hr />
  ]]></content>
