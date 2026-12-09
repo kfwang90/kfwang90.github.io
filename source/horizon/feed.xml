@@ -1,4 +1,460 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-08T08:21:54+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-08 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-08 (EN)" /><published>2026-12-08T00:00:00+00:00</published><updated>2026-12-08T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/08/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-09T07:51:04+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-09 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/09/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-09 (EN)" /><published>2026-12-09T00:00:00+00:00</published><updated>2026-12-09T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/09/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/09/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 15 of 138 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">zeux/meshoptimizer: Mesh optimization library for smaller, faster rendering</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-2">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-3">jesdga95/basalt: Local inference engine for NVIDIA Blackwell GPUs</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Earshot: On-device speech-to-text runs in browser via WebAssembly</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google releases Nano Banana 3 image model in Gemini</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">HN thread: Qwen3 35B/27B 4-bit runs code tasks on decade-old GPUs</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Cloudflare CLI (cf) 1.0 reaches general availability</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Allen AI announces SPECTER3 embeddings for scientific search and patent retrieval</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Datasette 1.0a48 alpha adds filter autocomplete, token UI, and web trusted queries</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">Datasette 1.0 Alpha Adds Read/Write JSON API with API Keys</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">vLLM v0.35.0 adds 13+ new models, Python 3.14/CUDA 13.2/ROCm 10.1, major speedups</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">Google releases Anneal: Rust formal verification in Lean 4</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">dbshare.town publishes SQLite databases via AT Protocol and Bluesky Spaces</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">Depop Migrates 10k XCTest Tests to Swift Testing Using AI and Scripts</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-12">AWS publishes guide on evaluating skilled agents with Strands Evals and Bedrock AgentCore</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="zeuxmeshoptimizer-mesh-optimization-library-for-smaller-faster-rendering-️-6010"><a href="https://github.com/zeux/meshoptimizer">zeux/meshoptimizer: Mesh optimization library for smaller, faster rendering</a> ⭐️ 6.0/10</h3>
+
+<p>meshoptimizer is a mature C++ library for optimizing 3D meshes to reduce size and improve rendering performance. It addresses graphics pipeline bottlenecks like vertex cache efficiency, overdraw, and mesh simplification. The library is production-ready and integrated into engines such as Unity and Godot.</p>
+
+<p>github · zeux · Dec 9, 07:39</p>
+
+<p><strong>「Why Recommended」</strong> Recommended for graphics engineers and game developers optimizing asset pipelines; it replaces manual mesh optimization steps with automated, battle-tested algorithms and has 9.3k stars signaling strong community adoption.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#graphics</code>, <code class="language-plaintext highlighter-rouge">#mesh-optimization</code>, <code class="language-plaintext highlighter-rouge">#rendering-performance</code>, <code class="language-plaintext highlighter-rouge">#cpp</code>, <code class="language-plaintext highlighter-rouge">#game-dev</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="nocobasenocobase-ai-powered-low-code-platform-for-business-systems-️-6010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 6.0/10</h3>
+
+<p>NocoBase is an open-source low-code platform that lets AI agents write and evolve business applications while providing governance foundations. Built with TypeScript, it targets teams needing rapid internal tools like CRM systems and has accumulated over 25k stars with active maintenance since 2020.</p>
+
+<p>github · nocobase · Dec 9, 07:39</p>
+
+<p><strong>「Why Recommended」</strong> It fits the context-supply and delivery stages by letting agents generate full business apps instead of just code snippets, making it useful for product teams and internal-tool builders who want AI-driven app evolution without hand-coding every screen.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#low-code-platform</code>, <code class="language-plaintext highlighter-rouge">#ai-agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#business-app-builder</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#internal-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="jesdga95basalt-local-inference-engine-for-nvidia-blackwell-gpus-️-5010"><a href="https://github.com/jesdga95/basalt">jesdga95/basalt: Local inference engine for NVIDIA Blackwell GPUs</a> ⭐️ 5.0/10</h3>
+
+<p>Basalt is a local inference engine written in C++ and optimized specifically for NVIDIA&#x27;s Blackwell GPU architecture. It targets developers who have access to Blackwell hardware and need high-performance on-device LLM serving. The project gained 618 stars today (4,760 total), suggesting recent release or heightened interest around the hardware launch, but maturity, documentation completeness, and reproducible usage patterns cannot be determined from available metadata.</p>
+
+<p>github · jesdga95 · Dec 9, 07:39</p>
+
+<p><strong>「Why Recommended」</strong> This tool fits the model-serving and local-inference stage of AI development, replacing generic CPU/GPU runtimes with a Blackwell-tuned engine for developers who already own the scarce hardware. It is only relevant to the small subset of engineers with access to NVIDIA Blackwell GPUs; most developers without that hardware will not benefit.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#nvidia-blackwell</code>, <code class="language-plaintext highlighter-rouge">#cpp</code>, <code class="language-plaintext highlighter-rouge">#ai-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="earshot-on-device-speech-to-text-runs-in-browser-via-webassembly-️-9010"><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: On-device speech-to-text runs in browser via WebAssembly</a> ⭐️ 9.0/10</h3>
+
+<p>Robert Wittams ported Cohere Transcript 2 Nano to ONNX and quantized it to 4-bit, shrinking the model from 933 MB to ~290 MB. The resulting Earshot model runs real-time speech-to-text entirely in the browser via WebAssembly, with a live Hugging Face Spaces demo that works on iPhone Safari. The quantized model is available on Hugging Face at rjwittams/cohere-transcribe-2-nano-onnx-q4.</p>
+
+<p>rss · Simon Willison · Dec 8, 22:38</p>
+
+<p><strong>「Why it matters」</strong> Developers can immediately test on-device transcription in the browser without server calls, and pull the ~290 MB quantized ONNX model for integration into web apps that need private, offline-capable speech-to-text. First step: try the Hugging Face demo on mobile Safari or desktop to evaluate accuracy and latency for your use case.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#on-device-AI</code>, <code class="language-plaintext highlighter-rouge">#WebAssembly</code>, <code class="language-plaintext highlighter-rouge">#Cohere-Transcript-2-Nano</code>, <code class="language-plaintext highlighter-rouge">#quantization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-releases-nano-banana-3-image-model-in-gemini-️-8010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google releases Nano Banana 3 image model in Gemini</a> ⭐️ 8.0/10</h3>
+
+<p>Google announced Nano Banana 3, a new image generation model in the Gemini family, accessible now via gemini.google.com (surfaced as "Hydrogen" in the UI). Early testers report concrete gains: coherent diagram generation (e.g., a zipper-merge traffic diagram that earlier versions rendered as chaos), transparent image output, and integration with web parallax scrolling. A community-built side-by-side comparison tool (hn-nano-banana-vote.vercel.app) lets users judge Nano Banana 3 against 2.1 on random prompts. At least one tester notes the model still fails a "knot test" for complex sailing-knot diagrams. Pricing, rate limits, and API availability were not disclosed in the announcement.</p>
+
+<p>hackernews · ollin · Dec 8, 17:03 · <a href="https://news.ycombinator.com/item?id=50810966">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If you need usable diagrams, transparent assets, or quick web-ready visuals, try Nano Banana 3 today at gemini.google.com — select the Hydrogen model — and compare results against 2.1 using the community vote tool. The diagram coherence improvement makes it a practical replacement for earlier Gemini image models in technical illustration workflows, though complex topology (knots, intricate mechanical drawings) remains a weak spot.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#nano-banana</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="hn-thread-qwen3-35b27b-4-bit-runs-code-tasks-on-decade-old-gpus-️-7010"><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/">HN thread: Qwen3 35B/27B 4-bit runs code tasks on decade-old GPUs</a> ⭐️ 7.0/10</h3>
+
+<p>Hacker News commenters report that Qwen3 35B and 27B models at 4-bit quantization can reliably generate code in niche languages on 10-year-old GPUs, with small active-token counts allowing more context to fit in GPU memory. One user documents a serious failure mode for Qwen 35B-A3B (linked to a Reddit thread with mitigations) and notes the model handles CSS, HTML, Makefiles, shell scripts, and Python well but struggles with debugging. Another commenter argues the economic case still favors cloud APIs because developer time outweighs token costs.</p>
+
+<p>hackernews · mpweiher · Dec 8, 11:43 · <a href="https://news.ycombinator.com/item?id=50806994">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers with older GPUs can trial Qwen3 35B/27B 4-bit locally for routine coding tasks (boilerplate, scripts, markup) without cloud costs, but should first review the documented failure mode and mitigations before relying on it for debugging or production code.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#gpu-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="cloudflare-cli-cf-10-reaches-general-availability-️-7010"><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">Cloudflare CLI (cf) 1.0 reaches general availability</a> ⭐️ 7.0/10</h3>
+
+<p>Cloudflare&#x27;s cf CLI version 1.0 became generally available on 2026-12-08, providing full Cloudflare dashboard feature parity for command-line and AI-agent-driven infrastructure management. The CLI wraps Cloudflare&#x27;s public APIs and supports read-only tokens for safe agent debugging, according to the product manager and community comments. Specific installation methods, authentication flows, and version details are documented in the official changelog.</p>
+
+<p>hackernews · qainsights · Dec 8, 20:39 · <a href="https://news.ycombinator.com/item?id=50814250">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers automating Cloudflare resources or building AI-agent workflows (e.g., Claude Code) can now manage every Cloudflare feature via a production-ready CLI instead of the browser dashboard. First step: visit the changelog to install cf 1.0 and test with a read-only API token for agent-driven debugging.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#cloudflare</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#infrastructure-as-code</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="allen-ai-announces-specter3-embeddings-for-scientific-search-and-patent-retrieval-️-7010"><a href="https://huggingface.co/blog/allenai/specter3">Allen AI announces SPECTER3 embeddings for scientific search and patent retrieval</a> ⭐️ 7.0/10</h3>
+
+<p>Allen AI published a Hugging Face Blog post on 2026-12-08 announcing SPECTER3, a new embedding model for scientific search and patent retrieval. The post URL is huggingface.co/blog/allenai/specter3. The supplied evidence contains only the title and metadata; the full blog content — including model version, licensing, hardware requirements, benchmarks, API access, or usage examples — was not provided, so those details cannot be verified.</p>
+
+<p>rss · Hugging Face Blog · Dec 8, 20:06</p>
+
+<p><strong>「Why it matters」</strong> If the blog post includes a released model card and weights, practitioners building RAG or search systems for scientific literature or patents can evaluate SPECTER3 as a domain-specific alternative to general-purpose embeddings. The first step is to open the blog link and check for model access instructions, license terms, and benchmark comparisons before deciding whether to trial or adopt it.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#embeddings</code>, <code class="language-plaintext highlighter-rouge">#scientific-search</code>, <code class="language-plaintext highlighter-rouge">#patent-retrieval</code>, <code class="language-plaintext highlighter-rouge">#allenai</code>, <code class="language-plaintext highlighter-rouge">#huggingface</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="datasette-10a48-alpha-adds-filter-autocomplete-token-ui-and-web-trusted-queries-️-7010"><a href="https://simonwillison.net/2026/Dec/9/datasette/">Datasette 1.0a48 alpha adds filter autocomplete, token UI, and web trusted queries</a> ⭐️ 7.0/10</h3>
+
+<p>Datasette 1.0a48 alpha introduces a new table filter form with autocomplete for foreign keys and common values, a redesigned UI for creating restricted API tokens, and the ability to create trusted stored queries through the web interface (previously only via static config). Users can now drag-and-drop CSV, TSV, or JSON files onto a database page to import data or onto a table to insert rows, and CORS can be configured for specific domains. The release is installable via pip and includes video demos linked from the pull requests.</p>
+
+<p>rss · Simon Willison · Dec 9, 05:52</p>
+
+<p><strong>「Why it matters」</strong> Data practitioners who publish SQL databases with Datasette can immediately test the alpha to simplify exploratory filtering, manage API tokens without editing config files, and allow non-technical collaborators to create safe, reusable queries via the web UI. First step: install with `pip install datasette==1.0a48` and try the new filter form and token UI on a test instance.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#alpha</code>, <code class="language-plaintext highlighter-rouge">#sql-queries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="datasette-10-alpha-adds-readwrite-json-api-with-api-keys-️-7010"><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">Datasette 1.0 Alpha Adds Read/Write JSON API with API Keys</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released a video walkthrough and documentation for the Datasette 1.0 alpha JSON API, which supports both reading and writing data. Write operations require API keys, and a new UI lets users create keys with either full account permissions or a restricted subset. The feature is in alpha and accessible via the official docs at docs.datasette.io and a YouTube demo.</p>
+
+<p>rss · Simon Willison · Dec 8, 23:58</p>
+
+<p><strong>「Why It Matters」</strong> Developers who publish data with Datasette can now test programmatic read/write access with granular API key controls. The immediate next step is to watch the 15-minute video and review the JSON API reference to decide whether to adopt the alpha for internal tooling or external integrations.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#json-api</code>, <code class="language-plaintext highlighter-rouge">#api-keys</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#video-tutorial</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="vllm-v0350-adds-13-new-models-python-314cuda-132rocm-101-major-speedups-️-6010"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0">vLLM v0.35.0 adds 13+ new models, Python 3.14/CUDA 13.2/ROCm 10.1, major speedups</a> ⭐️ 6.0/10</h3>
+
+<p>vLLM v0.35.0 is released with 1,709 commits from 571 contributors. It adds support for over a dozen new models including Kimi K3.1 Pro, Tencent HY4/HY4 Flash, Inkling 2, Nemotron, LFM3-Omni, MiniCPM5, Granite Docling, ShieldGemma 2, and DeepSeek-V4.1 across NVIDIA Blackwell, AMD MI355X, Hopper, Ada, Ampere, and Rubin hardware. Default Docker images now use Python 3.14, CUDA 13.2.1, and ROCm 10.1. The release includes significant decode/prefill speedups on NVIDIA (up to 33% faster decode on GB300) and AMD (2.16x faster decode on MI300X), plus new speculative decoding, disaggregation, and Rust frontend API endpoints. Breaking changes remove Mamba1, lm-format-enforcer, several models, and deprecate legacy servers and TorchAO backend for v0.37.0.</p>
+
+<p>github · khluu · Dec 8, 11:07</p>
+
+<p><strong>「Why it matters」</strong> vLLM users can now serve newly supported models like Kimi K3.1 Pro and Tencent HY4 with speculative decoding on latest hardware; first step is to pull the updated Docker image (e.g., `vllm/vllm:v0.35.0`) or install via pip with the new CUDA 13.2/ROCm 10.1 wheels, then check the changelog for migration steps due to breaking changes.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#model-serving</code>, <code class="language-plaintext highlighter-rouge">#release-notes</code>, <code class="language-plaintext highlighter-rouge">#LLM-inference</code>, <code class="language-plaintext highlighter-rouge">#GPU-acceleration</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="google-releases-anneal-rust-formal-verification-in-lean-4-️-6010"><a href="https://github.com/google/anneal">Google releases Anneal: Rust formal verification in Lean 4</a> ⭐️ 6.0/10</h3>
+
+<p>Google has published Anneal, a tool for formal verification of Rust programs using the Lean 4 proof assistant. The project is available on GitHub at github.com/google/anneal. Hacker News discussion reveals practitioner interest and comparisons with Aeneas, another Rust verification framework targeting Lean. Commenters note uncertainty about whether Anneal focuses on memory safety for unsafe Rust or general program correctness, and whether the approach could extend to verifying C code.</p>
+
+<p>hackernews · droidjj · Dec 9, 03:30 · <a href="https://news.ycombinator.com/item?id=50818064">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Rust developers who need machine-checked proofs can now evaluate Anneal alongside Aeneas for Lean 4–based verification. The first step is to visit the GitHub repository for installation instructions, system requirements, and usage examples, since the HN thread provides no actionable details on version, setup, or tutorials.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#formal-verification</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#lean4</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#verification-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="dbsharetown-publishes-sqlite-databases-via-at-protocol-and-bluesky-spaces-️-6010"><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town publishes SQLite databases via AT Protocol and Bluesky Spaces</a> ⭐️ 6.0/10</h3>
+
+<p>dbshare.town, created by Alex Garcia, lets developers publish SQLite databases on their own Bluesky Personal Data Server (PDS) using the AT Protocol. Public databases are stored in repo collections (town.dbshare.database), while private databases use the new Spaces mechanism (town.dbshare.vault) which entered public beta on December 1. The service handles authorization via OAuth scopes for repo, blob (SQLite/images), and space access, but does not host files itself—content lives on the user&#x27;s PDS with stable CID-based URLs. Databases can be opened directly in Datasette Lite thanks to CORS headers on Bluesky&#x27;s PDS.</p>
+
+<p>rss · Simon Willison · Dec 9, 04:01</p>
+
+<p><strong>「Why it matters」</strong> Developers who want to share SQLite datasets without running their own file hosting can use dbshare.town to publish public or private databases on their existing Bluesky account, then query them in-browser via Datasette Lite or fetch them via the AT Protocol getBlob endpoint. First step: sign in at dbshare.town with an AT Protocol handle to authorize the app&#x27;s requested scopes.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#database-sharing</code>, <code class="language-plaintext highlighter-rouge">#distributed-systems</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="depop-migrates-10k-xctest-tests-to-swift-testing-using-ai-and-scripts-️-6010"><a href="https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&amp;utm_medium=article">Depop Migrates 10k XCTest Tests to Swift Testing Using AI and Scripts</a> ⭐️ 6.0/10</h3>
+
+<p>Depop migrated approximately 10,000 XCTest tests to Swift Testing, employing AI to drive the process and scripts to perform the conversion. The InfoQ article (published 2026-12-09) presents this as a practical case study, but the supplied material does not include the article&#x27;s details such as specific tools, script logic, duration, or pitfalls encountered.</p>
+
+<p>rss · InfoQ 中文 · Dec 9, 13:00</p>
+
+<p><strong>「Why It Matters」</strong> iOS teams considering a large-scale XCTest-to-Swift-Testing migration can use this case study as a reference for AI-assisted workflow and script-based conversion strategies. The immediate actionable step is to read the full article for concrete implementation details.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Swift Testing</code>, <code class="language-plaintext highlighter-rouge">#XCTest</code>, <code class="language-plaintext highlighter-rouge">#测试迁移</code>, <code class="language-plaintext highlighter-rouge">#AI 辅助开发</code>, <code class="language-plaintext highlighter-rouge">#工程实践</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-12"></a></p>
+<h3 id="aws-publishes-guide-on-evaluating-skilled-agents-with-strands-evals-and-bedrock-agentcore-️-6010"><a href="https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article">AWS publishes guide on evaluating skilled agents with Strands Evals and Bedrock AgentCore</a> ⭐️ 6.0/10</h3>
+
+<p>Amazon Web Services published an article on InfoQ titled "How to evaluate agents with Skills capabilities? Strands Evals and Amazon Bedrock AgentCore practical guide." The piece promises a hands-on guide for assessing AI agents that use Skills, leveraging two specific AWS tools: Strands Evals and Amazon Bedrock AgentCore. However, only the title and source link were supplied — no article body, code snippets, setup steps, version information, pricing, or limitations are available to verify the practical depth or actionable detail.</p>
+
+<p>rss · InfoQ 中文 · Dec 8, 18:33</p>
+
+<p><strong>「Why it matters」</strong> If the article delivers on its promise, it would give AI engineers a concrete evaluation framework for skilled agents using native AWS tooling — useful when building or auditing agentic workflows on Bedrock. The first step would be to open the full article at the provided InfoQ link and check whether it includes runnable examples, metric definitions, and integration patterns before investing time in adoption.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI agents</code>, <code class="language-plaintext highlighter-rouge">#agent evaluation</code>, <code class="language-plaintext highlighter-rouge">#AWS Bedrock</code>, <code class="language-plaintext highlighter-rouge">#Strands Evals</code>, <code class="language-plaintext highlighter-rouge">#practical guide</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 15 of 138 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-09 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/09/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-09 (ZH)" /><published>2026-12-09T00:00:00+00:00</published><updated>2026-12-09T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/09/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/09/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 138 条内容，收录 15 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">zeux/meshoptimizer: 成熟的网格优化库，提升渲染性能与体积</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-2">nocobase/nocobase：面向业务系统的 AI 低代码平台</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-3">jesdga95/basalt：面向 NVIDIA Blackwell 的本地推理引擎 (C++)</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Earshot: Cohere Transcript 2 Nano 量化至 290 MB 可在浏览器实时运行</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google 发布 Nano Banana 3 图像模型，已在 Gemini 可用</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">HN 实测：Qwen3 35B/27B 4-bit 在十年旧 GPU 上可跑代码任务</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Cloudflare CLI (cf) 1.0 正式发布，实现仪表盘功能全覆盖</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Allen AI 发布 SPECTER3 科学与专利检索嵌入模型</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Datasette 1.0a48 Alpha 发布：新增筛选自动补全、受限 Token UI 与可信查询 Web 创建</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">Datasette 1.0 Alpha 发布 JSON API 支持读写与密钥权限</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">vLLM v0.35.0 发布：新增十余模型支持、Python 3.14/CUDA 13.2/ROCm 10.1 默认化、多项解码与解聚加速</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">Anneal：Google 推出基于 Lean 4 的 Rust 形式化验证工具</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">dbshare.town 让开发者在 Bluesky PDS 上发布 SQLite 数据库，支持私有分享</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">Depop 将 1 万 XCTest 迁移至 Swift Testing，AI 加脚本自动化转换</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-12">AWS 发布具备 Skills 能力 Agent 评估实践指南，涉及 Strands Evals 与 Bedrock AgentCore</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="zeuxmeshoptimizer-成熟的网格优化库提升渲染性能与体积-️-6010"><a href="https://github.com/zeux/meshoptimizer">zeux/meshoptimizer: 成熟的网格优化库，提升渲染性能与体积</a> ⭐️ 6.0/10</h3>
+
+<p>meshoptimizer 是一个成熟的 C++ 网格优化库，专注于减小网格体积和提升渲染性能，解决图形开发中的性能与体积痛点。已在 Unity、Godot 等引擎落地，维护活跃，处于生产就绪阶段。</p>
+
+<p>github · zeux · 12月9日 07:39</p>
+
+<p><strong>「推荐理由」</strong> 适合图形/渲染工程师在资产管线中集成网格优化，替代手工优化步骤，显著降低运行时开销；但与 AI 辅助编码、测试等通用开发效能提升关联度低，非 AI 开发工具。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#graphics</code>, <code class="language-plaintext highlighter-rouge">#mesh-optimization</code>, <code class="language-plaintext highlighter-rouge">#rendering-performance</code>, <code class="language-plaintext highlighter-rouge">#cpp</code>, <code class="language-plaintext highlighter-rouge">#game-dev</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="nocobasenocobase面向业务系统的-ai-低代码平台-️-6010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase：面向业务系统的 AI 低代码平台</a> ⭐️ 6.0/10</h3>
+
+<p>NocoBase 是一个开源低代码平台，用于构建、运行和演进业务系统，集成 AI Agent 编排与代码生成能力，采用 TypeScript 实现，目前拥有 25184 颗星、活跃维护，文档与插件体系较完善，处于可用阶段。</p>
+
+<p>github · nocobase · 12月9日 07:39</p>
+
+<p><strong>「推荐理由」</strong> 适合需要快速搭建内部工具、CRM 等业务系统的团队，通过 AI Agent 自动生成代码并治理流程，替代传统手工开发与配置环节，25184 颗星证明社区活跃。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#low-code-platform</code>, <code class="language-plaintext highlighter-rouge">#ai-agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#business-app-builder</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#internal-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="jesdga95basalt面向-nvidia-blackwell-的本地推理引擎-c-️-5010"><a href="https://github.com/jesdga95/basalt">jesdga95/basalt：面向 NVIDIA Blackwell 的本地推理引擎 (C++)</a> ⭐️ 5.0/10</h3>
+
+<p>basalt 是一个用 C++ 编写的本地推理引擎，专门针对 NVIDIA Blackwell 架构进行优化，旨在为拥有该显卡的开发者提供高性能的大模型本地推理能力。项目属于 AI 基础设施/运行时层面的工具，而非直接面向写码、评审、测试或交付环节的开发效能工具。目前项目总计 4760 颗星、今日新增 618 颗星，疑似近期发布或因硬件发布引发关注，成熟度、文档完整性及可复现用法尚难以判断。</p>
+
+<p>github · jesdga95 · 12月9日 07:39</p>
+
+<p><strong>「推荐理由」</strong> 它落在模型部署与本地推理环节，替代或增强了在 Blackwell 硬件上跑通大模型推理的工程工作，适合已拥有或即将获得 NVIDIA Blackwell 显卡、需要极致本地推理性能的 AI 基础设施工程师或研究人员。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#nvidia-blackwell</code>, <code class="language-plaintext highlighter-rouge">#cpp</code>, <code class="language-plaintext highlighter-rouge">#ai-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#llm-serving</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="earshot-cohere-transcript-2-nano-量化至-290-mb-可在浏览器实时运行-️-9010"><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: Cohere Transcript 2 Nano 量化至 290 MB 可在浏览器实时运行</a> ⭐️ 9.0/10</h3>
+
+<p>Robert Wittams 将 Cohere Transcript 2 Nano 转换为 ONNX 并量化为 4-bit，体积从 933 MB 降至约 290 MB，实现了完全在浏览器端通过 WebAssembly 运行的实时语音转文字。Hugging Face Spaces 提供在线演示，已在 iPhone Safari 上验证可用。量化模型托管于 huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4，演示地址为 huggingface.co/spaces/rjwittams/earshot。</p>
+
+<p>rss · Simon Willison · 12月8日 22:38</p>
+
+<p><strong>「实用价值」</strong> 前端与移动端开发者可立即在浏览器中体验无服务器、隐私友好的实时语音转写，或直接下载量化模型集成到 Web/移动应用；首要步骤是打开演示页测试效果，再决定是否引入模型文件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#on-device-AI</code>, <code class="language-plaintext highlighter-rouge">#WebAssembly</code>, <code class="language-plaintext highlighter-rouge">#Cohere-Transcript-2-Nano</code>, <code class="language-plaintext highlighter-rouge">#quantization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-发布-nano-banana-3-图像模型已在-gemini-可用-️-8010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google 发布 Nano Banana 3 图像模型，已在 Gemini 可用</a> ⭐️ 8.0/10</h3>
+
+<p>Google 官方博客宣布推出 Nano Banana 3，这是 Gemini 系列的新图像生成模型。用户已可通过 gemini.google.com（界面显示为 Hydrogen）直接调用。早期测试者报告：在生成拉链式汇流车道图等结构化图表时连贯性显著提升，支持透明图像输出，并可结合视差滚动用于网页开发。社区成员已搭建对比工具（hn-nano-banana-vote.vercel.app）对比 3 与 2.1 版本；也有用户反馈绳结生成等细节任务仍会失败。定价与调用限额未在公告中披露。</p>
+
+<p>hackernews · ollin · 12月8日 17:03 · <a href="https://news.ycombinator.com/item?id=50810966">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 需要快速生成结构化示意图、透明素材或可直接嵌入网页的交互式视觉内容的设计师、前端开发者和产品经理可立即在 gemini.google.com 试用；第一步是用拉链式汇流、透明图标等提示词对比旧版输出，确认是否满足生产需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#nano-banana</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="hn-实测qwen3-35b27b-4-bit-在十年旧-gpu-上可跑代码任务-️-7010"><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/">HN 实测：Qwen3 35B/27B 4-bit 在十年旧 GPU 上可跑代码任务</a> ⭐️ 7.0/10</h3>
+
+<p>Hacker News 讨论披露：Qwen3 35B 与 27B 的 4-bit 量化版本已能在十年前的 GPU（如 RTX 3090/2080 Ti 级别）上稳定生成小众语言代码；小激活参数设计让更多上下文留在显存。评论者 dofm 指出 Qwen3 35B-A3B 存在一个严重已知失效模式（Reddit 帖有缓解方案），擅长 CSS/HTML/Makefile/Shell/Python，调试能力较弱。另一评论者以开发者时薪远高于 Token 成本为由，认为企业环境下用次优本地模型不划算。</p>
+
+<p>hackernews · mpweiher · 12月8日 11:43 · <a href="https://news.ycombinator.com/item?id=50806994">社区讨论</a></p>
+
+<p><strong>「对你的意义」</strong> 若你手头有闲置老显卡、想零成本跑代码补全/生成脚本，可先下载 Qwen3-35B/27B-4bit（GGUF/GPTQ）在 llama.cpp 或 vLLM 上跑通基准；但需先阅读失效模式帖子并准备缓解方案，且在商业项目中仍需对比云 API 的调试效率再决定是否替换。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#gpu-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="cloudflare-cli-cf-10-正式发布实现仪表盘功能全覆盖-️-7010"><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">Cloudflare CLI (cf) 1.0 正式发布，实现仪表盘功能全覆盖</a> ⭐️ 7.0/10</h3>
+
+<p>Cloudflare 官方于 2026-12-08 发布 cf CLI 1.0 正式版（GA），声称实现与 Cloudflare 仪表盘完全的功能对等，可用于自动化脚本和 AI Agent 驱动的基础设施管理。该工具封装公开 API，支持创建只读令牌供 Agent 调试使用。具体安装方式、认证流程及版本细节需查看官方变更日志。</p>
+
+<p>hackernews · qainsights · 12月8日 20:39 · <a href="https://news.ycombinator.com/item?id=50814250">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 面向管理 Cloudflare 资源的开发者、DevOps 工程师及 AI Agent 构建者：可立即安装 cf CLI 替代手动仪表盘操作，编写自动化脚本或接入 Agent 工作流；首步建议申请只读令牌在测试环境验证 Agent 调试能力，再扩展到写入权限的自动化部署。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#cloudflare</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#infrastructure-as-code</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="allen-ai-发布-specter3-科学与专利检索嵌入模型-️-7010"><a href="https://huggingface.co/blog/allenai/specter3">Allen AI 发布 SPECTER3 科学与专利检索嵌入模型</a> ⭐️ 7.0/10</h3>
+
+<p>Allen AI 在 Hugging Face 博客宣布推出 SPECTER3，面向科学文献搜索与专利检索的嵌入模型。目前仅有标题与元数据，博客正文未提供，因此模型版本、许可证、硬件需求、基准对比、获取方式（如 Hugging Face Hub 模型卡、API 或下载链接）等关键细节均无法核实。</p>
+
+<p>rss · Hugging Face Blog · 12月8日 20:06</p>
+
+<p><strong>「对你的意义」</strong> 若你在构建科研 RAG、专利检索或领域内语义搜索，SPECTER3 可能提供更贴合的向量表示；但因缺乏正文，暂无法给出试用步骤、替换建议或迁移成本评估。建议先访问原文链接确认模型卡与使用示例，再决定是否纳入对比测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#embeddings</code>, <code class="language-plaintext highlighter-rouge">#scientific-search</code>, <code class="language-plaintext highlighter-rouge">#patent-retrieval</code>, <code class="language-plaintext highlighter-rouge">#allenai</code>, <code class="language-plaintext highlighter-rouge">#huggingface</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="datasette-10a48-alpha-发布新增筛选自动补全受限-token-ui-与可信查询-web-创建-️-7010"><a href="https://simonwillison.net/2026/Dec/9/datasette/">Datasette 1.0a48 Alpha 发布：新增筛选自动补全、受限 Token UI 与可信查询 Web 创建</a> ⭐️ 7.0/10</h3>
+
+<p>Datasette 1.0a48 alpha 版本发布，主要新增四项功能：表格筛选表单现支持外键与常用值的自动补全搜索；受限 API Token 创建界面大幅改进；拥有 trust-query 权限的用户可在 Web 界面直接创建可信存储查询（此前仅支持静态配置文件）；支持将 CSV/TSV/JSON 文件拖拽至数据库页面导入或拖拽至表格追加数据。此外新增 CORS 域名白名单配置。所有功能均附带 PR 链接与视频演示，可通过 pip 安装体验，但属 alpha 阶段，不建议生产环境使用。</p>
+
+<p>rss · Simon Willison · 12月9日 05:52</p>
+
+<p><strong>「实用价值」</strong> 数据分析师与后端开发者可立即升级测试：自动补全筛选加速探索性查询，Web 端可信查询创建降低运维门槛，拖拽导入简化临时数据接入。建议先在测试环境 `pip install -U datasette==1.0a48` 验证核心工作流，再评估是否纳入内部工具链。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#alpha</code>, <code class="language-plaintext highlighter-rouge">#sql-queries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="datasette-10-alpha-发布-json-api-支持读写与密钥权限-️-7010"><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">Datasette 1.0 Alpha 发布 JSON API 支持读写与密钥权限</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布视频演示 Datasette 1.0 alpha 版本的 JSON API，该 API 已可用并支持数据读取与写入。写入操作需要 API 密钥，新增的密钥管理界面允许创建拥有账号全部或部分权限的密钥。官方文档（json_api.html）与 YouTube 视频已同步上线，当前为 alpha 阶段。</p>
+
+<p>rss · Simon Willison · 12月8日 23:58</p>
+
+<p><strong>「实用价值」</strong> 需要通过编程方式读写 Datasette 数据的开发者可直接阅读官方文档或观看视频试用 alpha 版 API，评估是否替换现有数据访问层；首要步骤是获取 alpha 版 Datasette 并按文档创建首个 API 密钥进行读写测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#json-api</code>, <code class="language-plaintext highlighter-rouge">#api-keys</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code>, <code class="language-plaintext highlighter-rouge">#video-tutorial</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="vllm-v0350-发布新增十余模型支持python-314cuda-132rocm-101-默认化多项解码与解聚加速-️-6010"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0">vLLM v0.35.0 发布：新增十余模型支持、Python 3.14/CUDA 13.2/ROCm 10.1 默认化、多项解码与解聚加速</a> ⭐️ 6.0/10</h3>
+
+<p>vLLM v0.35.0 于 2026-12-08 发布，包含 1709 个提交、571 位贡献者。新增 Kimi K3.1 Pro、Tencent HY4/HY4 Flash、Inkling 2 Small/Mini、Nemotron Shortcut、Nemotron Labs Diffusion 3B/8B、LFM3-Omni、MiniCPM5-15B-A2.5B、Granite Docling、ShieldGemma 2 等十余款模型的完整服务支持，覆盖 NVIDIA Blackwell、AMD MI355X、Hopper、Ada、Ampere、Rubin 及 ROCm 硬件，并引入推测解码、P/D 解聚、多模态等特性。默认构建切换至 Python 3.14、CUDA 13.2.1（FlashInfer 0.7.6.post1）、ROCm 10.1（AITER v0.1.30.post2、MORI v1.2.4）。NVIDIA 侧在 GB300 上实现 GLM-5.3-Flash 端到端吞吐 +27%、MiniMax-M3.1-Flash 解码步长加速 32-33%、Qwen4Exp Blackwell FP8 QSA 解码/验证 2.63 倍；AMD 侧 DeepSeek-V4.1-Flash TP8 单卡解码加速 2.16 倍、Kimi-K3 单卡输出吞吐 +46.2%。引擎层新增 DSpine 推测解码、可配置异步调度深度、双批次重叠、/health_generate 就绪端点、多结构化输出后端共存、HiSparse 扩展、GDS KV 卸载、Mooncake EP all2all 及跨引擎 NVLink/RDMA 池。Rust 前端新增增量流式工具调用参数、/v1/decisions 等路由、gRPC Render/GrpcLlm、客户端执行工具搜索。安全方面修复 24 个 PR，含 CUDA 内核 int64 指针扩展、认证中间件绕过、FFmpeg CVE、媒体预处理边界检查等。破坏性变更：移除 Mamba1、lm-format-enforcer、–mamba-cache-mode、–log-config-file、–disable-cascade-attn、DBRX、TeleChat2/3、TeleFLM、OpenPangu-VL、JinaEmbeddingsV5Model；embedding/lm_head LoRA 改为显式开启；legacy gRPC/API/批处理服务器及 TorchAO 量化后端标记为 v0.37.0 移除。安装方式：`pip install vllm`（CUDA 13.2 PyPI）、`pip install vllm –extra-index-url https://wheels.vllm.ai/rocm/0.35.0/rocm101`（ROCm 10.1）、Docker 镜像 `vllm/vllm-openai:v0.35.0` 等。</p>
+
+<p>github · khluu · 12月8日 11:07</p>
+
+<p><strong>「实用价值」</strong> 若你在用 vLLM 服务上述新模型（如 Kimi K3.1 Pro、HY4、Inkling 2、Nemotron、MiniCPM5 等）或在 Blackwell/MI355X/Hopper/Rubin/ROCm 10.1 上跑推理，升级可直接获得开箱即用的模型支持与显著吞吐提升；需注意 Python 3.14/CUDA 13.2/ROCm 10.1 的默认化可能要求重建镜像或调整依赖，且 Mamba1、lm-format-enforcer、若干旧模型与旧旗标已移除，迁移前请核对破坏性变更列表并按文档更新启动参数。首要动作：在测试环境拉取 `vllm/vllm-openai:v0.35.0` 或 `pip install vllm`，跑一遍现有模型与基准，确认兼容性后再推生产。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#model-serving</code>, <code class="language-plaintext highlighter-rouge">#release-notes</code>, <code class="language-plaintext highlighter-rouge">#LLM-inference</code>, <code class="language-plaintext highlighter-rouge">#GPU-acceleration</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="annealgoogle-推出基于-lean-4-的-rust-形式化验证工具-️-6010"><a href="https://github.com/google/anneal">Anneal：Google 推出基于 Lean 4 的 Rust 形式化验证工具</a> ⭐️ 6.0/10</h3>
+
+<p>Google 在 GitHub 上发布了 Anneal，这是一个用于 Rust 程序形式化验证的工具，采用 Lean 4 作为证明助手。目前项目处于早期阶段，HN 讨论中开发者将其与 Aeneas 等同类框架对比，但仓库尚未提供版本号、安装步骤或完整教程，需前往 GitHub 查看最新文档与示例。</p>
+
+<p>hackernews · droidjj · 12月9日 03:30 · <a href="https://news.ycombinator.com/item?id=50818064">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 适合关注 Rust 形式化验证的工程师或研究者，可用于评估是否在项目中引入 Lean 4 验证流程；第一步是访问 GitHub 仓库阅读 README 与示例，确认工具链成熟度与集成难度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#formal-verification</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#lean4</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#verification-tools</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="dbsharetown-让开发者在-bluesky-pds-上发布-sqlite-数据库支持私有分享-️-6010"><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town 让开发者在 Bluesky PDS 上发布 SQLite 数据库，支持私有分享</a> ⭐️ 6.0/10</h3>
+
+<p>Simon Willison 介绍 dbshare.town，这是一个由 Alex Garcia 开发的平台，允许开发者将 SQLite 数据库文件直接发布到自己的 AT Protocol 个人数据服务器（PDS）上。该平台利用 AT Protocol 的 blob 存储和新推出的 Spaces 机制（2026 年 12 月 1 日进入公测），支持公开和私有数据库分享。数据库文件存储在用户自己的 PDS（如 Bluesky 托管的 shimeji.us-east.host.bsky.network）上，通过稳定的 CID 寻址，并提供开放 CORS 头，可直接在浏览器端用 Datasette Lite 打开查询。授权时应用请求 repo:town.dbshare.*、blob:application/x-sqlite3 和 space:town.dbshare.vault 等作用域。示例数据库包括 616 KB 的 NYC 松鼠普查（CC0）和 956 KB 的私有健身数据。</p>
+
+<p>rss · Simon Willison · 12月9日 04:01</p>
+
+<p><strong>「实用价值」</strong> 适合想把结构化数据（如爬虫结果、公开数据集、个人项目）以 SQLite 形式分发、且不想自建文件托管的开发者。第一步：访问 dbshare.town，用 AT Protocol 账号（如 Bluesky handle）登录授权，即可上传 .db 文件并获得可直接在 Datasette Lite 打开的稳定链接；私有数据需在 Spaces 中配置访问权限。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#at-protocol</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#database-sharing</code>, <code class="language-plaintext highlighter-rouge">#distributed-systems</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="depop-将-1-万-xctest-迁移至-swift-testingai-加脚本自动化转换-️-6010"><a href="https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&amp;utm_medium=article">Depop 将 1 万 XCTest 迁移至 Swift Testing，AI 加脚本自动化转换</a> ⭐️ 6.0/10</h3>
+
+<p>Depop 工程团队将约 1 万个 XCTest 测试迁移到 Swift Testing，采用 AI 辅助流程编排与脚本自动化转换的方式完成。目前可获取的信息仅限于文章标题与简介，正文细节（如具体工具、脚本实现、耗时、遇到的坑点等）需打开原文查看。</p>
+
+<p>rss · InfoQ 中文 · 12月9日 13:00</p>
+
+<p><strong>「为何关注」</strong> 为计划从 XCTest 迁移到 Swift Testing 的 iOS/macOS 团队提供了一个大规模实战参考；第一步是阅读全文获取可复用的脚本与 AI 提示词细节，再评估是否套用到自有代码库。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Swift Testing</code>, <code class="language-plaintext highlighter-rouge">#XCTest</code>, <code class="language-plaintext highlighter-rouge">#测试迁移</code>, <code class="language-plaintext highlighter-rouge">#AI 辅助开发</code>, <code class="language-plaintext highlighter-rouge">#工程实践</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-12"></a></p>
+<h3 id="aws-发布具备-skills-能力-agent-评估实践指南涉及-strands-evals-与-bedrock-agentcore-️-6010"><a href="https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article">AWS 发布具备 Skills 能力 Agent 评估实践指南，涉及 Strands Evals 与 Bedrock AgentCore</a> ⭐️ 6.0/10</h3>
+
+<p>亚马逊云科技在 InfoQ 发布文章《如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南》，承诺提供针对具备 Skills 能力的 Agent 评估的实操指南，涉及 AWS 的 Strands Evals 与 Amazon Bedrock AgentCore 两个工具。目前仅有标题与链接，文章正文、代码示例、部署步骤、版本信息、定价或限制条件均未在提供材料中出现，无法确认指南的实际可用深度与适用范围。</p>
+
+<p>rss · InfoQ 中文 · 12月8日 18:33</p>
+
+<p><strong>「关注意义」</strong> 若文章兑现标题承诺，面向在 AWS 上构建、评估具备 Skills（技能/插件）能力 Agent 的工程师，可作为首批中文实操参考；第一步建议点击原文链接获取完整内容，确认是否包含可直接运行的评估流程、基准数据集或 CI/CD 集成示例，再决定是否纳入团队评估体系。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI agents</code>, <code class="language-plaintext highlighter-rouge">#agent evaluation</code>, <code class="language-plaintext highlighter-rouge">#AWS Bedrock</code>, <code class="language-plaintext highlighter-rouge">#Strands Evals</code>, <code class="language-plaintext highlighter-rouge">#practical guide</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 138 条内容，收录 15 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-08 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-08 (EN)" /><published>2026-12-08T00:00:00+00:00</published><updated>2026-12-08T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/08/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 13 of 124 fetched items.</p>
 </blockquote>
 
@@ -1769,471 +2225,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#copilot</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginners</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 114 条内容，收录 24 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-04 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/04/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-04 (EN)" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-04T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/04/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/04/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 14 of 128 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">Infisical/infisical: Open-source secret management for secrets, certs, and AI agents</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">thesysdev/openui: Open Standard for Generative UI</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-4">mattpocock/skills: AI agent skills collection from .agents directory</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Qwen4-35B-A3B MoE model released on Hugging Face with benchmarks and hardware stats</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Datasette 1.0a47 tutorial: table creation and label columns</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Hardware engineer quits Big Tech to build physics engine with AI agents, cuts pipeline 89→15 steps</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Raschka analyzes open-weight vs closed model gap</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">MiniMax-M4 open-weight multimodal MoE model released, testable on OpenRouter</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">datasette-graphql 3.1a0 adds auth, GraphiQL 4.1.2, Lite support</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">AICon Beijing: StartLux-Decision Post-Training Engineering &amp; RSI Practice Shared</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Complete Git and GitHub Course for Beginners</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-2">Git and GitHub Full Course by ThePrimeagen on Boot.dev</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-3">Graft Integration with Claude Code via Claude Skills Tutorial</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp-mcp-server-for-ai-browser-debugging-️-8010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 8.0/10</h3>
-
-<p>Chrome DevTools MCP server provides AI agents programmatic access to Chrome&#x27;s debugging and inspection tools, enabling them to interact with live web applications. Built in TypeScript as an official Chrome DevTools project, it addresses the context supply and testing/debugging phases of AI-assisted development. The repository has gained significant traction with over 60k stars, indicating active maintenance and production readiness.</p>
-
-<p>github · ChromeDevTools · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> It enhances the debugging and context-gathering steps for AI coding agents by letting them directly inspect browser state, replacing manual DevTools usage; ideal for developers building AI-assisted web development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#Chrome-DevTools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="infisicalinfisical-open-source-secret-management-for-secrets-certs-and-ai-agents-️-7010"><a href="https://github.com/Infisical/infisical">Infisical/infisical: Open-source secret management for secrets, certs, and AI agents</a> ⭐️ 7.0/10</h3>
-
-<p>Infisical is an open-source platform for managing secrets, certificates, access controls, and AI agent credentials. It solves secret sprawl and secure configuration in development pipelines, built with TypeScript. The project shows mature adoption with over 31k stars and active maintenance.</p>
-
-<p>github · Infisical · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> It fits the secrets-management and DevOps security layer, replacing scattered .env files and manual certificate handling with a centralized, auditable platform. Teams building AI agents or running modern CI/CD pipelines will benefit from its integrated approach to secret rotation and access control, backed by strong community activity (31k+ stars).</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#devops</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="thesysdevopenui-open-standard-for-generative-ui-️-6010"><a href="https://github.com/thesysdev/openui">thesysdev/openui: Open Standard for Generative UI</a> ⭐️ 6.0/10</h3>
-
-<p>thesysdev/openui defines an open specification for generative UI, aiming to standardize how AI systems produce frontend interfaces. It is implemented in TypeScript and targets AI-assisted UI development, though concrete tooling and integration evidence are not yet visible. The project appears to be in an early, experimental stage.</p>
-
-<p>github · thesysdev · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> With 16.7k stars indicating strong community interest, this specification could become a foundation for AI-driven UI generation tools, benefiting frontend developers and AI tool builders who want a common contract for generated interfaces.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#generative-ui</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#open-standard</code>, <code class="language-plaintext highlighter-rouge">#ui-generation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="mattpocockskills-ai-agent-skills-collection-from-agents-directory-️-5010"><a href="https://github.com/mattpocock/skills">mattpocock/skills: AI agent skills collection from .agents directory</a> ⭐️ 5.0/10</h3>
-
-<p>This repository is a collection of AI agent skills and scripts (Shell-based) drawn from the author&#x27;s personal .agents directory, marketed as "Skills for Real Engineers." It aims to provide reusable configurations or automation for AI agents, but the description is vague and does not clearly define which development problems it solves or how it integrates into coding, review, testing, or delivery workflows. With 338k stars it is clearly popular, yet its maturity appears experimental given the lack of concrete documentation or usage examples.</p>
-
-<p>github · mattpocock · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> The massive star count (338k) signals strong community curiosity, so developers exploring custom AI agent setups may find useful reference scripts here for the context-supplying or automation stage of their workflow. However, without clearer documentation it is uncertain how directly it replaces or enhances standard development steps, making it best suited for experimenters willing to reverse-engineer the shell scripts.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#shell-scripts</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="qwen4-35b-a3b-moe-model-released-on-hugging-face-with-benchmarks-and-hardware-stats-️-8010"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B MoE model released on Hugging Face with benchmarks and hardware stats</a> ⭐️ 8.0/10</h3>
-
-<p>Qwen4-35B-A3B, a 35B-parameter Mixture-of-Experts model, is now available on Hugging Face under Apache 2.0 license. Artificial Analysis benchmarks show a score of 25 on the AA Intelligence Index v5.0.2 (Mistral Large 4: 26, Qwen3.8-Flash-Next: 28). Community testing reports 438 tokens/sec on a 96GB RTX 6000 with NVFP4 quantization (359 tok/s with FP8), supporting 1M context with vision and video. Unsloth provides quantized GGUF weights with analysis charts. Users note strong coding ability and impressive image-to-HTML generation for a local model, with finetuning potential comparable to the Qwen3.8-27B ecosystem.</p>
-
-<p>hackernews · Philpax · Dec 4, 02:12 · <a href="https://news.ycombinator.com/item?id=50755448">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Practitioners with 96GB+ GPU memory can immediately test a state-of-the-art MoE model locally for coding, vision, and long-context tasks. The Apache 2.0 license permits commercial use and finetuning. Unsloth&#x27;s GGUF quantizations lower the hardware barrier. First step: evaluate hardware fit via the Unsloth quantization charts, then download from Hugging Face or Unsloth for benchmarking against Qwen3.8-Flash-Next or Mistral Large 4.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Qwen4</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#MoE-model</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="datasette-10a47-tutorial-table-creation-and-label-columns-️-8010"><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Datasette 1.0a47 tutorial: table creation and label columns</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison&#x27;s Day 3 Advent video demonstrates creating tables, inserting and updating data, altering schemas, and setting up foreign key and many-to-many relationships in Datasette 1.0a47. The tutorial highlights the new label-column feature (added in 1.0a47) that lets Datasette know which columns to use when summarizing related tables. Willison runs Datasette via a single uvx command: `uvx –pre datasette sightings.db –create –root`, where `–pre` fetches the latest alpha, `–create` initializes the database file, and `–root` provides a signed-in root URL for permission to modify schema and data.</p>
-
-<p>rss · Simon Willison · Dec 3, 23:59</p>
-
-<p><strong>「Why it matters」</strong> Developers exploring Datasette&#x27;s upcoming 1.0 release can immediately test table creation, data entry, relationship modeling, and the new label-column feature by running the provided uvx command — no prior installation required. The video serves as a practical entry point for evaluating whether Datasette 1.0a47 fits a project&#x27;s needs for browser-based database editing and relationship navigation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#database</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#data-entry</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="hardware-engineer-quits-big-tech-to-build-physics-engine-with-ai-agents-cuts-pipeline-8915-steps-️-6010"><a href="https://drawsolve.com/blog/building-with-ai">Hardware engineer quits Big Tech to build physics engine with AI agents, cuts pipeline 89→15 steps</a> ⭐️ 6.0/10</h3>
-
-<p>A mechanical/product-design engineer with 23 years in hardware left Big Tech in April 2026 to solo-build a first-principles engineering physics engine using coding agents. The LLMs formulate symbolic residual equations R(x)=0 while a deterministic solver handles math and goal-seeking. Across 1,000+ agent sessions and ~300k lines of code (with a test suite ~75% the size of the product), the author reports that newer frontier models — specifically Fable 5.2 and Carbon 4, per comments — obsoleted most of a 5-month, 89-step stateless pipeline by Week 2, enabling a refactor down to 15 steps and deletion of ~100k LOC while strengthening the engine across new domains. The post offers to discuss preventing architectural drift across 1,000+ sessions, solver/LLM boundaries, and the 89→15 step rebuild, but provides no tool names, setup instructions, prompt patterns, cost data, or reproducible methodology.</p>
-
-<p>hackernews · James_Stryker_D · Dec 4, 00:55 · <a href="https://news.ycombinator.com/item?id=50754860">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> This is a concrete case study for solo developers or small teams evaluating agentic coding for complex, math-heavy projects: it shows measurable pipeline compression (89→15 steps) and code reduction (~100k LOC deleted) after frontier model upgrades, while flagging the mental-load shift from routine work to continuous high-stakes architectural decisions. The lack of reproducible tooling means you cannot adopt the workflow directly; the practical first step is reading the full blog post for the author&#x27;s architectural drift prevention tactics and solver/LLM boundary design, then testing whether your own domain can isolate deterministic solvers from LLM-generated equations.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#LLM workflows</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#case study</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="raschka-analyzes-open-weight-vs-closed-model-gap-️-6010"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Raschka analyzes open-weight vs closed model gap</a> ⭐️ 6.0/10</h3>
-
-<p>Sebastian Raschka&#x27;s blog post examines the performance gap between open-weight and proprietary models. Hacker News discussion reveals practitioners find 1–2 year old open models adequate for many tasks, with one user reporting Deepseek Flash 1017 at ~100M tokens per dollar on a US provider. The post is an analytical overview, not a new model release.</p>
-
-<p>hackernews · ModelForge · Dec 3, 16:22 · <a href="https://news.ycombinator.com/item?id=50748168">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Engineers evaluating model options should test older open-weight models (e.g., Deepseek Flash) on their workloads to assess cost/quality trade-offs before committing to frontier APIs.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#model-comparison</code>, <code class="language-plaintext highlighter-rouge">#llm-evaluation</code>, <code class="language-plaintext highlighter-rouge">#practical-ai</code>, <code class="language-plaintext highlighter-rouge">#sebastian-raschka</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="minimax-m4-open-weight-multimodal-moe-model-released-testable-on-openrouter-️-6010"><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4 open-weight multimodal MoE model released, testable on OpenRouter</a> ⭐️ 6.0/10</h3>
-
-<p>MiniMax has released MiniMax-M4, an open-weight natively multimodal Mixture-of-Experts model available for testing on OpenRouter and hosted on GitHub. The vendor claims 3× throughput over Kimi K3.1 on NVIDIA GB300 when deployed on Huawei 950DT chips, though this relies on hardware inaccessible to most developers. Community members report that prior MiniMax models (M2/M3) overfit benchmarks and underperformed in real coding tasks, and the repository currently lacks licensing details, local deployment guides, and VRAM requirements. Independent evaluations and practical deployment information are not yet available.</p>
-
-<p>hackernews · cmrdporcupine · Dec 3, 15:52 · <a href="https://news.ycombinator.com/item?id=50747624">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Practitioners can immediately test MiniMax-M4 via OpenRouter to assess its multimodal and reasoning capabilities, but should treat it as an API-only evaluation target until licensing, local inference instructions, and independent benchmarks appear. The Huawei-chip throughput claim is not reproducible on common hardware, and prior version regressions warrant caution before considering it a drop-in replacement for existing coding or multimodal workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#openrouter</code>, <code class="language-plaintext highlighter-rouge">#huawei-chips</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="datasette-graphql-31a0-adds-auth-graphiql-412-lite-support-️-6010"><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0 adds auth, GraphiQL 4.1.2, Lite support</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison released datasette-graphql 3.1a0, an alpha version of the GraphQL plugin for Datasette. The release adds authenticated GraphQL queries that run as the signed-in actor, supporting both cookie and API token authentication. It upgrades the bundled GraphiQL explorer from 1.5.1 to 4.1.2 and fixes base_url support so GraphiQL works correctly in Datasette Lite. The plugin now requires Datasette 1.0a47 or later.</p>
-
-<p>rss · Simon Willison · Dec 3, 19:04</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who need GraphQL access to authenticated data can now query protected tables and instances using their existing credentials. Developers can share live GraphQL demos via Datasette Lite links without running a dedicated server. Anyone upgrading should verify compatibility with Datasette 1.0a47+ and test authentication flows, as this is an alpha release.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="aicon-beijing-startlux-decision-post-training-engineering--rsi-practice-shared-️-6010"><a href="https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&amp;utm_medium=article">AICon Beijing: StartLux-Decision Post-Training Engineering &amp; RSI Practice Shared</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ published an article from the AICon Beijing conference titled "Post-training Engineering Behind StartLux-Decision: RSI Practice." The piece presents a conference talk covering post-training engineering methods and recursive self-improvement (RSI) practices applied to the StartLux-Decision model. Only the title, source, and publication date (2026-12-04) are available; the full article content — including specific techniques, toolchains, hyperparameters, evaluation results, reproducibility steps, or open-source status — has not been provided.</p>
-
-<p>rss · InfoQ 中文 · Dec 4, 10:00</p>
-
-<p><strong>「Why It Matters」</strong> ML engineers and researchers working on post-training pipelines or recursive self-improvement may find the conference talk relevant for architectural ideas or process references. However, without access to the full article, no concrete techniques, benchmarks, or actionable steps can be extracted. The first step for interested practitioners is to read the complete article on InfoQ to assess whether the shared practices are applicable to their own workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#后训练工程</code>, <code class="language-plaintext highlighter-rouge">#RSI</code>, <code class="language-plaintext highlighter-rouge">#AICon</code>, <code class="language-plaintext highlighter-rouge">#大模型工程实践</code>, <code class="language-plaintext highlighter-rouge">#InfoQ</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="complete-git-and-github-course-for-beginners-️-9010"><a href="https://www.youtube.com/watch?v=3GymExBkKjE">Complete Git and GitHub Course for Beginners</a> ⭐️ 9.0/10</h3>
-
-<p>This 5-hour Spanish-language course teaches Git and GitHub from scratch with live command demonstrations, branching workflows, and real GitHub operations. The instructor, Brais Moure, is a practicing software engineer and freelance developer who creates free programming courses. The video&#x27;s 1.39M views indicate strong community trust for beginners learning version control.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> This 5-hour Spanish-language course has 1.39M views, showing strong community trust in Brais Moure&#x27;s hands-on teaching. Viewers walk away with practical Git commands, branching workflows, and real GitHub operations they can apply daily.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://moure.dev/">MoureDev | Aprende programación e inteligencia artificial ...</a></li>
-<li><a href="https://www.youtube.com/@mouredev">MoureDev by Brais Moure - YouTube</a></li>
-<li><a href="https://mouredev.pro/">mouredev pro by Brais Moure | Estudia fundamentos de ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="git-and-github-full-course-by-theprimeagen-on-bootdev-️-9010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub Full Course by ThePrimeagen on Boot.dev</a> ⭐️ 9.0/10</h3>
-
-<p>This 4.3-hour YouTube course, written by ThePrimeagen and hosted on the Boot.dev channel, teaches Git and GitHub from fundamentals through advanced workflows. Based on the title and description, viewers can expect hands-on instruction covering version control basics, branching, merging, rebasing, and collaborative GitHub practices used in daily development.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With 661,780 views, this course has strong community validation as a go-to resource for learning Git comprehensively. Developers can walk away with practical, immediately applicable version control skills — from basic commits to complex workflow patterns — taught by a recognized practitioner.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#theprimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="graft-integration-with-claude-code-via-claude-skills-tutorial-️-6010"><a href="https://www.youtube.com/watch?v=cyIWQHYoUg8">Graft Integration with Claude Code via Claude Skills Tutorial</a> ⭐️ 6.0/10</h3>
-
-<p>This AI LABS tutorial demonstrates how Graft — a GitHub-trending open-source tool — integrates with Claude Code via the new Claude Skills framework to give AI agents persistent, project-aware memory and tool access. The 12-minute walkthrough shows installing Graft, authoring a custom Skill, and running a live coding session where the agent recalls context across restarts, a capability the video frames as solving the "biggest problem" of stateless AI assistants. With 238 K views, the video targets developers who want reproducible, hands-on steps for adding long-term memory to Claude Code workflows.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The video has 238K views, showing strong developer interest in practical AI agent tooling. It demonstrates how Graft plugs into Claude Code through Claude Skills, giving viewers a reproducible integration pattern they can apply to their own AI-assisted development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#Graft</code>, <code class="language-plaintext highlighter-rouge">#Claude Skills</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 14 of 128 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-04 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/04/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-04 (ZH)" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-04T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/04/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/04/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 128 条内容，收录 14 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：官方 Chrome DevTools MCP 服务器，让 AI 代理直接操作浏览器调试工具</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">Infisical/infisical：开源密钥管理平台，保护密钥、证书与 AI Agent</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">thesysdev/openui: 生成式 UI 的开放标准规范</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-4">mattpocock/skills：AI 代理技能脚本集合</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Qwen4-35B-A3B MoE 模型发布，已上线 Hugging Face 并提供基准测试</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Datasette 1.0a47 新增标签列功能，演示建表与数据录入</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">硬件工程师独自用 AI Agent 构建物理引擎：89 步流程缩至 15 步</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Sebastian Raschka 分析开源权重模型与闭源模型的差距</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">MiniMax-M4 开源多模态 MoE 模型发布，可在 OpenRouter 试用</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">datasette-graphql 3.1a0 发布：支持认证查询与 GraphiQL 4.1.2</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">InfoQ 刊发 AICon 北京分享：StartLux-Decision 后训练与 RSI 实践（仅标题可用）</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git 与 GitHub 零基础完整实战教程</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-2">ThePrimeagen 讲解 Git 与 GitHub 完整教程</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-3">Graft 通过 Claude Skills 接入 Claude Code 实操</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp官方-chrome-devtools-mcp-服务器让-ai-代理直接操作浏览器调试工具-️-8010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：官方 Chrome DevTools MCP 服务器，让 AI 代理直接操作浏览器调试工具</a> ⭐️ 8.0/10</h3>
-
-<p>这是 Chrome DevTools 官方推出的 MCP 服务器，用 TypeScript 实现，为 AI 编码代理提供对浏览器调试与检查工具的程序化访问。项目目前已获 6 万多星，处于可用且活跃维护阶段，解决了 AI 在 Web 开发中无法直接观测、调试运行中页面的问题。</p>
-
-<p>github · ChromeDevTools · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 它落在“上下文供给”与“测试/调试”环节，让 AI 能像人类开发者一样实时审查 DOM、网络、Console 与性能面板，替代了人工复制粘贴 DevTools 信息的繁琐步骤，适合做 AI 辅助 Web 开发、自动化测试或故障复现的工程师。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#Chrome-DevTools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="infisicalinfisical开源密钥管理平台保护密钥证书与-ai-agent-️-7010"><a href="https://github.com/Infisical/infisical">Infisical/infisical：开源密钥管理平台，保护密钥、证书与 AI Agent</a> ⭐️ 7.0/10</h3>
-
-<p>Infisical 是一个开源的密钥管理平台，用于集中保护密钥、证书、访问权限以及 AI Agent 的凭据，解决开发流程中密钥分散、配置泄露的痛点。项目以 TypeScript 为主语言实现，已积累 3.1 万星并保持活跃维护，处于生产可用的成熟阶段。</p>
-
-<p>github · Infisical · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 它落在开发交付的「密钥与配置分发」环节，替代手动 .env 文件传递与多云厂商密钥碎片化管理，适合需要统一审计、动态注入密钥并接入 AI Agent 管线的团队；3.1 万星与日增百星印证了社区活跃度与落地验证。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#devops</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="thesysdevopenui-生成式-ui-的开放标准规范-️-6010"><a href="https://github.com/thesysdev/openui">thesysdev/openui: 生成式 UI 的开放标准规范</a> ⭐️ 6.0/10</h3>
-
-<p>该仓库定义了生成式 UI 的开放标准规范，旨在为 AI 辅助前端开发提供统一的接口与数据结构。采用 TypeScript 实现，目前处于实验性阶段，主要提供规范定义而非现成工具链。</p>
-
-<p>github · thesysdev · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 适合关注 AI 生成界面标准化的前端架构师与工具链开发者，可作为设计 AI 驱动 UI 系统的参考基准，16.7k Star 显示社区对该方向的高度关注。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#generative-ui</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#open-standard</code>, <code class="language-plaintext highlighter-rouge">#ui-generation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="mattpocockskillsai-代理技能脚本集合-️-5010"><a href="https://github.com/mattpocock/skills">mattpocock/skills：AI 代理技能脚本集合</a> ⭐️ 5.0/10</h3>
-
-<p>该仓库收集了作者个人 .agents 目录下的 AI 代理技能脚本，以 Shell 为主，旨在为工程师提供可复用的代理行为配置。但说明模糊，缺乏明确的使用文档与示例，难以直接判断其对日常开发流程（编码、审查、测试、交付）的实际帮助。目前拥有 33.8 万星标，显示社区关注度高，但成熟度与实用性仍待进一步验证。</p>
-
-<p>github · mattpocock · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 适合想自行定制 AI 代理行为、探索 Shell 级自动化脚本的工程师；可作为参考素材补充现有代理配置，但需自行评估脚本质量与适用性。高星数说明有一定社区活跃度，可作为调研素材。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#shell-scripts</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="qwen4-35b-a3b-moe-模型发布已上线-hugging-face-并提供基准测试-️-8010"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B MoE 模型发布，已上线 Hugging Face 并提供基准测试</a> ⭐️ 8.0/10</h3>
-
-<p>阿里巴巴发布 Qwen4-35B-A3B，这是一个 350 亿参数的 MoE（专家混合）模型，已在 Hugging Face 开放下载（Apache 2.0 许可）。Artificial Analysis 基准测试显示其 AA Intelligence Index 得分为 25（Mistral Large 4 为 26，Qwen3.8-Flash-Next 为 28）。社区实测：在 96 GB RTX 6000 上使用 NVFP4 量化可达 438 tok/s，支持 1M 上下文与视觉/视频输入；编码能力被评价为「quite good」，图生 HTML 效果在本地模型中表现突出。Unsloth 已提供 GGUF 量化版本及量化分析图表。</p>
-
-<p>hackernews · Philpax · 12月4日 02:12 · <a href="https://news.ycombinator.com/item?id=50755448">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对于拥有 80-96 GB 显存（单张或多张）的开发者，该模型可直接用于本地推理、编码辅助、多模态网页生成及微调实验；若显存更小，可下载 Unsloth 的 4-bit/8-bit GGUF 版本在消费级 GPU 上跑通。首要动作：按硬件条件在 Hugging Face 或 Unsloth 页面下载对应量化权重，配合 vLLM / llama.cpp / Ollama 进行基准对比，再决定是否替换现有 Qwen3.8-Flash-Next 或其他日常驱动模型。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Qwen4</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#MoE-model</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="datasette-10a47-新增标签列功能演示建表与数据录入-️-8010"><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Datasette 1.0a47 新增标签列功能，演示建表与数据录入</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 在 Datasette Advent Day 3 视频中演示了如何使用 Datasette 1.0a47 版本创建表、插入和更新数据、修改表结构，以及建立外键和多对多关系。视频同时展示了 1.0a47 新增的「标签列」功能，可指定表在关系中用于摘要显示的列。演示使用单条 `uvx –pre datasette sightings.db –create –root` 命令即可启动最新 Alpha 版并自动创建数据库、获取 root 权限。该功能已在 1.0a47 版本中可用，并附带了更新日志链接。</p>
-
-<p>rss · Simon Willison · 12月3日 23:59</p>
-
-<p><strong>「实用价值」</strong> 想要快速上手 Datasette 进行表结构设计、数据录入及关系建模的开发者，可直接运行文中命令在本地体验 1.0a47 的新功能，首要步骤是安装 uv 后执行该命令即可进入交互界面。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#database</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#data-entry</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="硬件工程师独自用-ai-agent-构建物理引擎89-步流程缩至-15-步-️-6010"><a href="https://drawsolve.com/blog/building-with-ai">硬件工程师独自用 AI Agent 构建物理引擎：89 步流程缩至 15 步</a> ⭐️ 6.0/10</h3>
-
-<p>一位拥有 23 年硬件经验的工程师在 2026 年 4 月离开大厂，独自用编码 Agent（LLM 生成符号残差方程 R(x)=0，确定性求解器负责数学与目标搜索）构建一阶原理工程物理引擎。历经 1000 多次会话、约 30 万行代码、测试套件约为产品代码 75% 的规模。第 2 周，更新后的前沿模型（评论区提到 Fable 5.2 与 Carbon 4）能一次性完成原本多步骤的管线任务，使他将 5 个月搭建的 89 步无状态管线重构为 15 步，并删除约 10 万行代码，同时增强了引擎在新领域的表现。文章为个人经验报告，未提供工具名称、搭建步骤、提示词模式、成本数据或可复现方法。</p>
-
-<p>hackernews · James_Stryker_D · 12月4日 00:55 · <a href="https://news.ycombinator.com/item?id=50754860">社区讨论</a></p>
-
-<p><strong>「意义」</strong> 适合想了解长周期、大代码量下 AI Agent 协作真实心智负荷与架构漂移风险的工程师或技术负责人；第一步可阅读原文并关注评论区提到的 Fable 5.2 与 Carbon 4 模型能力变化，再结合自身项目评估是否引入类似『LLM 写方程、求解器算数』的分工模式。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#LLM workflows</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#case study</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="sebastian-raschka-分析开源权重模型与闭源模型的差距-️-6010"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Sebastian Raschka 分析开源权重模型与闭源模型的差距</a> ⭐️ 6.0/10</h3>
-
-<p>Sebastian Raschka 于 2026-12-03 发布博客《How far behind are open-weight models?》，分析开源权重模型与闭源前沿模型的性能差距。Hacker News 讨论显示：有评论者认为两年旧模型配合护栏已足够应对许多任务；DeepSeek Flash 1017 在美区供应商上实现约 1 亿 token/美元的极低成本；也有观点指出中文模型约落后 6-7 个月，且基准测试不可靠。文章本身为分析综述，未发布可直接部署的新模型或工具。</p>
-
-<p>hackernews · ModelForge · 12月3日 16:22 · <a href="https://news.ycombinator.com/item?id=50748168">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 若你在评估是否可用开源模型替代闭源 API，可先按任务类型用两年旧开源模型（如 Llama 3 系列、Qwen 2.5 等）做离线测试，再对比 DeepSeek Flash 等低成本托管服务的价格与延迟；不要只看基准分，要在自有数据与护栏流程上跑端到端评估。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#model-comparison</code>, <code class="language-plaintext highlighter-rouge">#llm-evaluation</code>, <code class="language-plaintext highlighter-rouge">#practical-ai</code>, <code class="language-plaintext highlighter-rouge">#sebastian-raschka</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="minimax-m4-开源多模态-moe-模型发布可在-openrouter-试用-️-6010"><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4 开源多模态 MoE 模型发布，可在 OpenRouter 试用</a> ⭐️ 6.0/10</h3>
-
-<p>MiniMax 发布开源权重的原生多模态 MoE 模型 MiniMax-M4，现可通过 OpenRouter 在线测试。官方博客称其在华为 950DT 芯片上吞吐量是 Kimi K3.1 在英伟达 GB300 上的 3 倍，但该芯片对大多数开发者不可获取。社区反馈指出前代 M2/M3 存在过拟合基准、实战编码能力不足的问题。目前 GitHub 仓库尚未公开许可证、本地部署指南及显存需求等关键信息。</p>
-
-<p>hackernews · cmrdporcupine · 12月3日 15:52 · <a href="https://news.ycombinator.com/item?id=50747624">社区讨论</a></p>
-
-<p><strong>「实用建议」</strong> 想评估该模型的开发者可先在 OpenRouter 调用 API 对比实际效果，但因缺乏独立验证和本地部署细节，暂不建议直接替换现有工作流。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#openrouter</code>, <code class="language-plaintext highlighter-rouge">#huawei-chips</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="datasette-graphql-31a0-发布支持认证查询与-graphiql-412-️-6010"><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0 发布：支持认证查询与 GraphiQL 4.1.2</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 发布 datasette-graphql 3.1a0（Alpha 版）。主要变化：GraphQL 查询现在以登录用户身份运行，支持 Cookie 或 API Token 认证，可访问受保护的实例和表；内置 GraphiQL 从 1.5.1 升级到 4.1.2（未升级到 5/6 版因 Monaco 编辑器在移动端表现不佳）；修复 base_url 支持，使 GraphiQL 在 Datasette Lite 中也能正确指向端点；依赖 Datasette 1.0a47 或更高版本。作者已在 README 中提供多个可在 Lite 中直接运行的演示链接。</p>
-
-<p>rss · Simon Willison · 12月3日 19:04</p>
-
-<p><strong>「实用价值」</strong> 如果你在用 Datasette 1.0a47+ 并需要对外暴露 GraphQL 接口，升级后即可在受认证保护的数据上直接查询，且 GraphiQL 界面在 Lite 部署下也能正常工作，适合快速分享可交互的查询演示。第一步：将插件升级到 3.1a0 并确认 Datasette 版本满足要求，再在受保护实例上测试带 Token 的查询。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="infoq-刊发-aicon-北京分享startlux-decision-后训练与-rsi-实践仅标题可用-️-6010"><a href="https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&amp;utm_medium=article">InfoQ 刊发 AICon 北京分享：StartLux-Decision 后训练与 RSI 实践（仅标题可用）</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ 于 2026-12-04 发布来自 AICon 全球人工智能开发与应用大会的文章《StartLux-Decision 背后的后训练工程：RSI 实践》。目前仅能看到标题、来源与标签（后训练工程、RSI、大模型工程实践），正文内容无法获取，因此无法确认文中是否包含具体方法、工具链、超参数、评测结果、可复现步骤或开源情况。</p>
-
-<p>rss · InfoQ 中文 · 12月4日 10:00</p>
-
-<p><strong>「对你的意义」</strong> 关注大模型后训练流程与递归自我改进（RSI）工程落地的研发人员可将此作为会议专题线索，但需先点击原文链接阅读全文，确认是否有可直接参考的技术细节或开放资源，再决定是否投入试用或对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#后训练工程</code>, <code class="language-plaintext highlighter-rouge">#RSI</code>, <code class="language-plaintext highlighter-rouge">#AICon</code>, <code class="language-plaintext highlighter-rouge">#大模型工程实践</code>, <code class="language-plaintext highlighter-rouge">#InfoQ</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-与-github-零基础完整实战教程-️-9010"><a href="https://www.youtube.com/watch?v=3GymExBkKjE">Git 与 GitHub 零基础完整实战教程</a> ⭐️ 9.0/10</h3>
-
-<p>这是一个时长约 5 小时的西班牙语 Git 与 GitHub 入门完整课程，由资深软件工程师 Brais Moure 录制，涵盖从零开始的命令行操作、分支工作流、远程仓库协作等核心技能，并通过实时演示展示实际开发场景。视频播放量达 139 万次，说明该教程在西班牙语开发者社区中被广泛信赖。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 这条 5 小时长视频由实战开发者 Brais Moure 录制，从零开始现场演示 Git 命令、分支工作流与 GitHub 实操，播放量达 139 万次，证明社区高度认可；照着练完即可掌握日常开发必备的版本控制技能。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://moure.dev/">MoureDev | Aprende programación e inteligencia artificial ...</a></li>
-<li><a href="https://www.youtube.com/@mouredev">MoureDev by Brais Moure - YouTube</a></li>
-<li><a href="https://mouredev.pro/">mouredev pro by Brais Moure | Estudia fundamentos de ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="theprimeagen-讲解-git-与-github-完整教程-️-9010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">ThePrimeagen 讲解 Git 与 GitHub 完整教程</a> ⭐️ 9.0/10</h3>
-
-<p>这是一门由 ThePrimeagen 编写的 Git 与 GitHub 完整课程，时长约 4.3 小时，从基础版本控制概念讲到高级工作流，适合开发者系统掌握实用技能。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量已达 66 万次，说明社区高度认可；观众可直接学到日常开发中常用的分支管理、合并冲突解决、远程协作等实操技巧。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#theprimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="graft-通过-claude-skills-接入-claude-code-实操-️-6010"><a href="https://www.youtube.com/watch?v=cyIWQHYoUg8">Graft 通过 Claude Skills 接入 Claude Code 实操</a> ⭐️ 6.0/10</h3>
-
-<p>该视频由 AI LABS 频道发布，标题为「Github Top Trending Tool Just Fixed The AI Agent&#x27;s Biggest Problem」，时长约 12 分钟，播放量 23.8 万。视频介绍 Graft 这一 GitHub 热门工具如何通过 Claude Skills 与 Claude Code 集成，属于面向开发者的实操教程类内容。由于搜索结果未返回该工具的具体技术细节，以上摘要基于标题、频道描述及元数据推断，实际视频可能包含 Graft 的安装配置、Claude Skills 编写示例、与 AI Agent 协作的演示等实操环节。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 视频以 23.9 万次播放量展示 Graft 如何通过 Claude Skills 直接接入 Claude Code，完整演示了 Claude Skills 的配置与调用流程，适合想在 AI 编程工作流中落地工具链的开发者参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.m.wikipedia.org/wiki/Graft_%28politics%29">Graft (politics ) - Wikipedia</a></li>
-<li><a href="https://en.m.wikipedia.org/wiki/Graft">Graft - Wikipedia</a></li>
-<li><a href="https://www.merriam-webster.com/dictionary/graft">GRAFT Definition &amp; Meaning - Merriam-Webster</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#Graft</code>, <code class="language-plaintext highlighter-rouge">#Claude Skills</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 128 条内容，收录 14 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 114 条内容，收录 24 条。]]></summary></entry></feed>

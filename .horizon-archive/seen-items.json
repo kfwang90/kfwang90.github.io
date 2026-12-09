@@ -61,38 +61,6 @@
    "last_seen": "2026-12-06",
    "title": "How To Use GitHub For Beginners"
   },
-  "rss:huggingface.co_blog_feed.xml:d8ce1ccdf4ac4fcb": {
-   "last_seen": "2026-12-01",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-  },
-  "rss:huggingface.co_blog_feed.xml:b0781d4fb6cfd139": {
-   "last_seen": "2026-12-01",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-  },
-  "hackernews:story:50710269": {
-   "last_seen": "2026-12-01",
-   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
-  },
-  "rss:www.marktechpost.com_feed_:2b3927e0c6661b7a": {
-   "last_seen": "2026-12-01",
-   "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway"
-  },
-  "youtube:video:kqn_mSjSWMs": {
-   "last_seen": "2026-12-01",
-   "title": "GitHub’s top: Copy any app, create gorgeous videos, 3d print anything & more"
-  },
-  "hackernews:story:50712416": {
-   "last_seen": "2026-12-01",
-   "title": "Hetzner Inference API"
-  },
-  "rss:www.geekpark.net_rss:5868f53465677ef7": {
-   "last_seen": "2026-12-01",
-   "title": "GLM-5.4 实测：Loop 给大模型带来了什么"
-  },
-  "rss:www.geekpark.net_rss:09bd6352aade2825": {
-   "last_seen": "2026-12-01",
-   "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新"
-  },
   "rss:simonwillison.net_atom_everything_:8fdf28f61edc302e": {
    "last_seen": "2026-12-02",
    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)"
@@ -364,6 +332,66 @@
   "github:trending:RinDig/icm-architect": {
    "last_seen": "2026-12-08",
    "title": "RinDig/icm-architect"
+  },
+  "rss:simonwillison.net_atom_everything_:de77ce4ef05a038f": {
+   "last_seen": "2026-12-09",
+   "title": "Earshot: speech to text that stays on your device"
+  },
+  "hackernews:story:50810966": {
+   "last_seen": "2026-12-09",
+   "title": "Nano Banana 3"
+  },
+  "hackernews:story:50806994": {
+   "last_seen": "2026-12-09",
+   "title": "Local LLM development is here?"
+  },
+  "hackernews:story:50814250": {
+   "last_seen": "2026-12-09",
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available"
+  },
+  "rss:huggingface.co_blog_feed.xml:4816f202c85eefc0": {
+   "last_seen": "2026-12-09",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval"
+  },
+  "rss:simonwillison.net_atom_everything_:8a7d1a62092ecfa4": {
+   "last_seen": "2026-12-09",
+   "title": "datasette 1.0a48"
+  },
+  "rss:simonwillison.net_atom_everything_:dfd262922e582882": {
+   "last_seen": "2026-12-09",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)"
+  },
+  "github:release:473604175": {
+   "last_seen": "2026-12-09",
+   "title": "vllm-project/vllm released v0.35.0"
+  },
+  "hackernews:story:50818064": {
+   "last_seen": "2026-12-09",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4"
+  },
+  "rss:simonwillison.net_atom_everything_:0fc82d38e312d9f8": {
+   "last_seen": "2026-12-09",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+  },
+  "rss:www.infoq.cn_feed:e1cb960a9aa0060d": {
+   "last_seen": "2026-12-09",
+   "title": "从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换"
+  },
+  "rss:www.infoq.cn_feed:a3737aa94fba7274": {
+   "last_seen": "2026-12-09",
+   "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南"
+  },
+  "github:trending:zeux/meshoptimizer": {
+   "last_seen": "2026-12-09",
+   "title": "zeux/meshoptimizer"
+  },
+  "github:search:nocobase/nocobase": {
+   "last_seen": "2026-12-09",
+   "title": "nocobase/nocobase"
+  },
+  "github:trending:jesdga95/basalt": {
+   "last_seen": "2026-12-09",
+   "title": "jesdga95/basalt"
   }
  }
 }
