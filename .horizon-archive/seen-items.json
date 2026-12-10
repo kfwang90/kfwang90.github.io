@@ -61,38 +61,6 @@
    "last_seen": "2026-12-06",
    "title": "How To Use GitHub For Beginners"
   },
-  "rss:simonwillison.net_atom_everything_:8fdf28f61edc302e": {
-   "last_seen": "2026-12-02",
-   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)"
-  },
-  "rss:huggingface.co_blog_feed.xml:b63be8ae138dbd99": {
-   "last_seen": "2026-12-02",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-  },
-  "rss:simonwillison.net_atom_everything_:3e0f5d5d0d5d64ac": {
-   "last_seen": "2026-12-02",
-   "title": "ty 1.0"
-  },
-  "hackernews:story:50724017": {
-   "last_seen": "2026-12-02",
-   "title": "Code-driven AI illustrations are more useful than images from image models"
-  },
-  "rss:the-decoder.com_feed_:a7b044fbfc3d3e2d": {
-   "last_seen": "2026-12-02",
-   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior"
-  },
-  "rss:the-decoder.com_feed_:56077ed2a29868e9": {
-   "last_seen": "2026-12-02",
-   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them"
-  },
-  "rss:www.marktechpost.com_feed_:1b3846f9721e43e7": {
-   "last_seen": "2026-12-02",
-   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding"
-  },
-  "rss:simonwillison.net_atom_everything_:4f23a24025ba47db": {
-   "last_seen": "2026-12-02",
-   "title": "AT Protocol: The Spaces Public Beta is Now Live"
-  },
   "hackernews:story:50749376": {
    "last_seen": "2026-12-03",
    "title": "Prelude 9B open European model"
@@ -392,6 +360,74 @@
   "github:trending:jesdga95/basalt": {
    "last_seen": "2026-12-09",
    "title": "jesdga95/basalt"
+  },
+  "github:trending:mksglu/context-mode": {
+   "last_seen": "2026-12-10",
+   "title": "mksglu/context-mode"
+  },
+  "rss:simonwillison.net_atom_everything_:1bbd1bbba6b6a80e": {
+   "last_seen": "2026-12-10",
+   "title": "datasette-llama-server-mac 1.1.1a0"
+  },
+  "rss:huggingface.co_blog_feed.xml:83f53d7fcbd43b0d": {
+   "last_seen": "2026-12-10",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+  },
+  "rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b": {
+   "last_seen": "2026-12-10",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+  },
+  "rss:simonwillison.net_atom_everything_:8e1f3261dca77971": {
+   "last_seen": "2026-12-10",
+   "title": "datasette-llama-server 0.1a0"
+  },
+  "github:search:openqa-cn/codexqa": {
+   "last_seen": "2026-12-10",
+   "title": "openqa-cn/codexqa"
+  },
+  "github:search:novaspivack/eos": {
+   "last_seen": "2026-12-10",
+   "title": "novaspivack/eos"
+  },
+  "rss:huggingface.co_blog_feed.xml:28093f77227eb7cb": {
+   "last_seen": "2026-12-10",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+  },
+  "rss:huggingface.co_blog_feed.xml:43db9794c5546acd": {
+   "last_seen": "2026-12-10",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+  },
+  "rss:www.geekpark.net_rss:fdcd57263db7ae52": {
+   "last_seen": "2026-12-10",
+   "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
+  },
+  "youtube:video:9cAkSBXcPUk": {
+   "last_seen": "2026-12-10",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous"
+  },
+  "github:trending:hindsightai/hindsight": {
+   "last_seen": "2026-12-10",
+   "title": "hindsightai/hindsight"
+  },
+  "github:trending:zed-industries/gpui": {
+   "last_seen": "2026-12-10",
+   "title": "zed-industries/gpui"
+  },
+  "github:trending:PurpleDoubleD/locally-uncensored": {
+   "last_seen": "2026-12-10",
+   "title": "PurpleDoubleD/locally-uncensored"
+  },
+  "github:trending:langbot-app/LangBot": {
+   "last_seen": "2026-12-10",
+   "title": "langbot-app/LangBot"
+  },
+  "github:trending:MiniMax-AI/minimax-code": {
+   "last_seen": "2026-12-10",
+   "title": "MiniMax-AI/minimax-code"
+  },
+  "github:trending:forcedotcom/sf-skills": {
+   "last_seen": "2026-12-10",
+   "title": "forcedotcom/sf-skills"
   }
  }
 }

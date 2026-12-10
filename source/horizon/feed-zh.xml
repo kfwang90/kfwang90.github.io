@@ -3,9 +3,288 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-09T07:51:04+00:00</updated>
+  <updated>2026-12-10T11:35:18+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-10 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/10/summary-zh.html"/>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/10/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 131 条内容，收录 17 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">mksglu/context-mode：本地插件减少 AI 编码上下文膨胀 99% 并支持 FTS5 搜索</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">openqa-cn/codexqa：11 个本地化 Agent Skills 增强 AI 编码助手</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">novaspivack/eos: Git 原生多 AI 编码代理编排控制平面</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-4">hindsightai/hindsight：AI Agent 记忆框架，提供学习型上下文</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-5">zed-industries/gpui：Rust GPU 加速 UI 框架，驱动 Zed 编辑器</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-6">PurpleDoubleD/locally-uncensored: 本地桌面 AI 工作室，含编码代理</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-7">langbot-app/LangBot: 生产级多平台 IM 智能机器人开发平台</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-8">MiniMax-AI/minimax-code：面向成本与注意力约束的 AI 编码工具</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-9">forcedotcom/sf-skills: Salesforce 官方 AI Agent 技能库</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">datasette-llama-server-mac 1.1.1a0 发布，macOS 一键运行本地 LLM</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face 发布 QVAC TranscribePsy2 多语言语音识别模型，支持手机到 GPU 部署</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette 新插件支持本地运行 Qwen 模型离线分析数据</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">datasette-llama-server 0.1a0 发布：为 Datasette 增加本地 GGUF 模型管理界面</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-5">Hugging Face 博客展示 24 小时在 Lenovo ThinkStation PGX (NVIDIA GB10) 上用小语言模型构建的项目</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">IBM Research 发布 CUGA 智能体技术博客</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">TapNow 上线 HappyWan Prime 与 CreativeOS 2.0，支持 45 秒生成与三维世界搭建</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">TwoMinutePapers 评测：免费 AI 让付费订阅显得荒谬</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="mksglucontext-mode本地插件减少-ai-编码上下文膨胀-99-并支持-fts5-搜索-️-9010"><a href="https://github.com/mksglu/context-mode">mksglu/context-mode：本地插件减少 AI 编码上下文膨胀 99% 并支持 FTS5 搜索</a> ⭐️ 9.0/10</h3>
+
+<p>context-mode 是一个本地优先的 JavaScript 插件，通过沙箱隔离工具输出并引入 SQLite FTS5 全文搜索，将 AI 编码代理的上下文窗口体积缩减约 99%。它兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等 8 款主流 CLI 代理，零遥测、完全本地运行，目前已获 3.5 万星，处于可用且活跃维护阶段。</p>
+
+<p>github · mksglu · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 它直接解决上下文供给环节的“工具输出污染”痛点，替代了手动清理或截断上下文的繁琐步骤，适合日常依赖多款 CLI 代理、追求长会话连贯性且重视隐私的开发者；3.5 万星与日增百星印证了社区对该方案的实战认可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#context-management</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code>, <code class="language-plaintext highlighter-rouge">#local-first</code>, <code class="language-plaintext highlighter-rouge">#cli-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="openqa-cncodexqa11-个本地化-agent-skills-增强-ai-编码助手-️-7010"><a href="https://github.com/openqa-cn/codexqa">openqa-cn/codexqa：11 个本地化 Agent Skills 增强 AI 编码助手</a> ⭐️ 7.0/10</h3>
+
+<p>该仓库提供 11 个本地优先的 Agent Skills，可直接集成到 Cursor、Claude Code、Codex 等主流 AI 编码工具中，覆盖变更影响分析、AI 代码评审、缺陷扫描、测试用例生成及浏览器回放与根因分析等开发全链路场景。使用 Python 实现，目前拥有 343 颗星，显示出一定社区关注度，但文档完整度与维护活跃度仍需进一步验证。</p>
+
+<p>github · openqa-cn · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 它落在代码评审、测试生成与缺陷扫描等环节，以技能包形式增强现有 AI 编码助手，适合希望在本地快速接入自动化评审与测试能力的开发团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-testing</code>, <code class="language-plaintext highlighter-rouge">#change-impact-analysis</code>, <code class="language-plaintext highlighter-rouge">#agent-skills</code>, <code class="language-plaintext highlighter-rouge">#cursor</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="novaspivackeos-git-原生多-ai-编码代理编排控制平面-️-7010"><a href="https://github.com/novaspivack/eos">novaspivack/eos: Git 原生多 AI 编码代理编排控制平面</a> ⭐️ 7.0/10</h3>
+
+<p>EOS 是一个 Git 原生的 AI 软件工厂控制平面，专门解决多个 AI 编码代理（如 Claude Code、Codex、Cursor、Gemini CLI 等）并行工作时的冲突协调问题。它提供共享看板、实时仪表盘、原子声明、文件锁、内存、验证收据以及可选的自动驾驶模式（带 ≤5 秒熔断开关），通过 MCP/ACP/GitHub 集成实现本地运行、无需 API 密钥。项目使用 Python 编写，采用 AGPL-3.0 许可证，创建于 2026-11-24，目前处于极早期实验阶段，成熟度与生产可用性尚待验证。</p>
+
+<p>github · novaspivack · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> EOS 精准切中 agentic coding 编排这一具体痛点，属于开发流程中“多代理并行协作”环节的基础设施，可替代手动协调或临时脚本，适合正在尝试让多个 AI 编码代理同时落地的团队或个人。170 颗星在两周内快速增长，显示社区对该方向的强烈关注度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#multi-agent-coordination</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#ai-software-factory</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="hindsightaihindsightai-agent-记忆框架提供学习型上下文-️-5010"><a href="https://github.com/hindsightai/hindsight">hindsightai/hindsight：AI Agent 记忆框架，提供学习型上下文</a> ⭐️ 5.0/10</h3>
+
+<p>Hindsight 是一个面向 AI Agent 的记忆框架，旨在提供能够学习的上下文供给，解决智能体在长任务中遗忘或上下文不足的问题。项目使用 Python 实现，目前处于早期阶段，虽有 6.9 万星但缺乏代码、文档与实际案例验证，成熟度未可知。</p>
+
+<p>github · hindsightai · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 该项目定位于 AI 辅助开发的上下文供给环节，试图以可学习的记忆机制替代或增强现有的静态上下文注入，适合关注 Agent 记忆架构的开发者；6.9 万星表明社区关注度高，但需自行评估可用性。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Memory/Context</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#Early Stage</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="zed-industriesgpuirust-gpu-加速-ui-框架驱动-zed-编辑器-️-5010"><a href="https://github.com/zed-industries/gpui">zed-industries/gpui：Rust GPU 加速 UI 框架，驱动 Zed 编辑器</a> ⭐️ 5.0/10</h3>
+
+<p>gpui 是 Zed 编辑器背后的开源 Rust UI 框架，采用即时与保留模式混合的 GPU 加速渲染管线，旨在为高性能开发者工具提供流畅、低延迟的界面基础。目前已在 Zed 编辑器中投入生产使用，整体处于可用、持续迭代阶段。</p>
+
+<p>github · zed-industries · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 适合想用 Rust 自研高性能 IDE、调试器或可视化工具的团队；它替代了传统 CPU 渲染的 UI 库，直接把绘制卸载到 GPU，能显著降低大文件、高帧率场景下的延迟。仓库累计 3.9k+ Star 且日增 900+，说明社区关注度正在快速上升。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Rust</code>, <code class="language-plaintext highlighter-rouge">#UI-framework</code>, <code class="language-plaintext highlighter-rouge">#GPU-accelerated</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#Zed-editor</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="purpledoubledlocally-uncensored-本地桌面-ai-工作室含编码代理-️-5010"><a href="https://github.com/PurpleDoubleD/locally-uncensored">PurpleDoubleD/locally-uncensored: 本地桌面 AI 工作室，含编码代理</a> ⭐️ 5.0/10</h3>
+
+<p>PurpleDoubleD/locally-uncensored 是一个基于 TypeScript 的本地桌面 AI 工作室，集成聊天、图像/视频生成与编码代理，支持 Windows 和 Linux，无需 Docker、终端或云服务。它旨在为开发者提供隐私优先的本地编码辅助，但目前仅有一行描述和星标数据，缺乏代码、文档、安装步骤或使用示例，成熟度与实际可用性无法评估，处于早期或实验阶段。</p>
+
+<p>github · PurpleDoubleD · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 该项目切中开发流程中的“上下文供给与编码代理”环节，试图以本地一体化应用替代云端 AI 编程助手，适合追求数据隐私、离线工作的开发者关注。日增 504 颗星显示近期社区关注度高，但缺乏可验证的实现细节，目前更适合列入观察清单而非直接投入生产。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-ai</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#desktop-app</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#productivity-tool</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="langbot-applangbot-生产级多平台-im-智能机器人开发平台-️-5010"><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot: 生产级多平台 IM 智能机器人开发平台</a> ⭐️ 5.0/10</h3>
+
+<p>LangBot 是一个生产级多平台 IM 智能机器人开发平台，支持 Workflow、Agent、知识库编排与插件系统，集成主流大模型与 Discord、Slack、企业微信、飞书、钉钉等即时通讯渠道。使用 Python 实现，定位为应用层框架，帮助团队快速落地聊天机器人，而非通用研发效能工具。目前标注为生产级，拥有 21k+ Star，社区活跃度较高。</p>
+
+<p>github · langbot-app · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 适合需在企业微信、钉钉、飞书、Telegram 等多渠道快速构建智能机器人的团队，替代手动适配各平台 API 与大模型集成的繁琐工作，处于机器人开发的编排与交付环节。项目累计 21k Star 表明其在 IM 机器人领域有一定采用基础。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#IM机器人</code>, <code class="language-plaintext highlighter-rouge">#多平台适配</code>, <code class="language-plaintext highlighter-rouge">#Agent编排</code>, <code class="language-plaintext highlighter-rouge">#插件系统</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-8"></a></p>
+<h3 id="minimax-aiminimax-code面向成本与注意力约束的-ai-编码工具-️-5010"><a href="https://github.com/MiniMax-AI/minimax-code">MiniMax-AI/minimax-code：面向成本与注意力约束的 AI 编码工具</a> ⭐️ 5.0/10</h3>
+
+<p>MiniMax Code 是一个基于 TypeScript 的 AI 编码助手，主打在成本与注意力约束下提供智能代码生成能力，旨在解决开发者在 AI 辅助编程中的资源开销问题。目前仓库元数据未披露完整文档与集成细节，成熟度处于早期探索阶段。</p>
+
+<p>github · MiniMax-AI · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 它切入代码生成环节，试图以更低成本和注意力负担替代或增强现有 AI 编程工作流，适合关注性价比的开发者尝鲜；2781 颗星表明近期社区关注度较高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-9"></a></p>
+<h3 id="forcedotcomsf-skills-salesforce-官方-ai-agent-技能库-️-5010"><a href="https://github.com/forcedotcom/sf-skills">forcedotcom/sf-skills: Salesforce 官方 AI Agent 技能库</a> ⭐️ 5.0/10</h3>
+
+<p>该仓库是 Salesforce 官方维护的 AI Agent 技能精选集，面向构建 AI 辅助的 Salesforce 应用，主打与 Agentforce Vibes 配合，同时兼容其他 AI 工具。代码以 Python 为主，目前累计 1228 颗星，但仅凭元数据难以判断实际成熟度与可用范围。</p>
+
+<p>github · forcedotcom · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 为 Salesforce 生态开发者提供现成的 Agent 技能模板，填补了在编码与上下文供给环节快速接入 AI 能力的空白，适合需要在 Salesforce 平台上快速落地 AI 代理的团队；1228 星表明已有一定社区关注度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#Salesforce</code>, <code class="language-plaintext highlighter-rouge">#agent-skills</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#AI-framework</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-llama-server-mac-111a0-发布macos-一键运行本地-llm-️-9010"><a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/">datasette-llama-server-mac 1.1.1a0 发布，macOS 一键运行本地 LLM</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison 发布了 datasette-llama-server-mac 1.1.1a0（Alpha 版），这是一个仅限 macOS 的插件，打包了 llama.cpp 最新编译的 llama-server 二进制文件。通过一条 uvx 命令即可同时启动 Datasette、Datasette Agent 与内置的 llama-server，提供安装和运行本地模型的 UI 界面。该插件已在 GitHub Releases 可下载，但处于 Alpha 阶段，仅支持 macOS 平台。</p>
+
+<p>rss · Simon Willison · 12月9日 22:58</p>
+
+<p><strong>「实用价值」</strong> 想在 Mac 上零配置体验 Datasette + 本地 LLM 的开发者，可直接运行文中 uvx 命令即可在几秒内得到可交互的本地模型服务；首要步骤是确认已安装 uv，再在终端执行该单行命令验证是否满足原型开发需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#macos</code>, <code class="language-plaintext highlighter-rouge">#plugin</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-发布-qvac-transcribepsy2-多语言语音识别模型支持手机到-gpu-部署-️-8010"><a href="https://huggingface.co/blog/qvac/transcribepsy2">Hugging Face 发布 QVAC TranscribePsy2 多语言语音识别模型，支持手机到 GPU 部署</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face 官方博客宣布发布 QVAC TranscribePsy2，这是一个多语言语音识别模型，宣称可从手机端部署到 GPU。博客可能包含模型卡片、使用示例、Hugging Face Hub 链接及硬件要求。由于未获取到博客全文，具体模型架构、支持语言列表、基准测试成绩、许可证、模型大小、量化版本及确切部署方式等关键细节暂不确定。</p>
+
+<p>rss · Hugging Face Blog · 12月10日 09:18</p>
+
+<p><strong>「实用价值」</strong> 若博客提供的模型卡片与示例完整，语音识别开发者可直接在 Hugging Face Hub 拉取模型进行推理测试，首要步骤是查看模型页面确认许可证与硬件要求，再按文档在目标设备（手机、CPU、GPU）上跑通推理流程，评估其在多语言场景下的准确率与延迟是否满足业务需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#multilingual</code>, <code class="language-plaintext highlighter-rouge">#on-device</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#model-release</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-新插件支持本地运行-qwen-模型离线分析数据-️-8010"><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">Datasette 新插件支持本地运行 Qwen 模型离线分析数据</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布 Datasette 新插件 datasette-llama-server，通过 llama.cpp 的 llama-server 子进程在本地服务 Qwen 模型，配合 Datasette Agent 实现离线数据探索、问答与自定义仪表盘构建。演示使用了 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB）两个模型，模型下载后可完全离线运行。提供了 macOS 上的 uvx 启动命令与示例数据库 content.db 下载链接，代码托管于 GitHub。</p>
+
+<p>rss · Simon Willison · 12月9日 23:56</p>
+
+<p><strong>「实用价值」</strong> 适合需要在私有或离线环境下用自然语言分析结构化数据的开发者与分析师；首次尝试可按文中命令在 Mac 上拉起完整栈（含 Datasette Apps），再替换为自有 SQLite 数据库即可开始问答与生成仪表盘。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llms</code>, <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#data-analysis</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="datasette-llama-server-01a0-发布为-datasette-增加本地-gguf-模型管理界面-️-8010"><a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/">datasette-llama-server 0.1a0 发布：为 Datasette 增加本地 GGUF 模型管理界面</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布 datasette-llama-server 0.1a0（Alpha 版），这是一个 Datasette 插件，封装 llama.cpp 的 llama-server 子进程，提供 Web 界面管理并加载 Hugging Face 上的 GGUF 模型。插件安装后，Datasette 新增模型管理页面，显示磁盘空间、列出模型卡片（如 unsloth/Qwen3.5-4B-GGUF 2.7 GB、unsloth/Qwen3.6-27B-GGUF 16.8 GB，均为 Q4_K_M 量化、262k 上下文），支持一键加载、删除、切换“可供 Datasette Agent 使用”。llama-server 本身提供 OpenAI 兼容的聊天完成与 Responses API 及自带 JS 界面。GitHub Release：https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0；配套演示视频见 Datasette Advent Calendar。Alpha 状态，边缘情况可能尚不完善。</p>
+
+<p>rss · Simon Willison · 12月9日 22:49</p>
+
+<p><strong>「实用价值」</strong> 想在 Datasette 里直接用本地 GGUF 模型做数据问答、SQL 生成或 Agent 任务的开发者，可立即 `pip install datasette-llama-server` 试用；首要步骤是安装插件并确认系统已有 llama-server 二进制（或按文档安装），随后在 Datasette 界面从 Hugging Face 下载所需模型并加载，即可获得 OpenAI 兼容端点供后续集成。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="hugging-face-博客展示-24-小时在-lenovo-thinkstation-pgx-nvidia-gb10-上用小语言模型构建的项目-️-7010"><a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx">Hugging Face 博客展示 24 小时在 Lenovo ThinkStation PGX (NVIDIA GB10) 上用小语言模型构建的项目</a> ⭐️ 7.0/10</h3>
+
+<p>Hugging Face 博客发文介绍在 Lenovo ThinkStation PGX（搭载 NVIDIA GB10）硬件上，利用小语言模型可在 24 小时内完成的实战项目。文章为黑客松形式的实操展示，但完整正文、具体模型名称、版本、搭建步骤、成本、限制及可复现细节均未在提供材料中出现。</p>
+
+<p>rss · Hugging Face Blog · 12月9日 19:14</p>
+
+<p><strong>「对你的意义」</strong> 若你关注在本地工作站级硬件上快速落地小语言模型，可关注该博客后续放出的完整教程与代码，以评估是否复现或对比自有硬件方案。目前仅有标题与元信息，无法给出具体第一步操作。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#small-language-models</code>, <code class="language-plaintext highlighter-rouge">#lenovo-thinkstation</code>, <code class="language-plaintext highlighter-rouge">#nvidia-gb10</code>, <code class="language-plaintext highlighter-rouge">#hackathon</code>, <code class="language-plaintext highlighter-rouge">#practical-ai</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="ibm-research-发布-cuga-智能体技术博客-️-7010"><a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up">IBM Research 发布 CUGA 智能体技术博客</a> ⭐️ 7.0/10</h3>
+
+<p>IBM Research 在 Hugging Face 官方博客发布文章《Agents That Wake Up: How CUGA Listens, Acts and Reports Back》，介绍 CUGA 智能体的监听、行动与反馈机制。文章由 IBM Research 撰写，于 2026-12-09 发布。因未获取全文，无法确认是否包含可直接使用的代码、模型权重或部署指南，也无法判断 CUGA 是否已开源或处于何种发布阶段。</p>
+
+<p>rss · Hugging Face Blog · 12月9日 17:04</p>
+
+<p><strong>「对你的意义」</strong> 若你关注多智能体协作、长时任务执行或智能体的状态管理，可先阅读原文了解 CUGA 的架构设计；若文中提供开源链接或 Hugging Face Space，可尝试在本地或云端复现；目前信息不足以判断能否直接用于生产，建议以原文最新披露为准。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agents</code>, <code class="language-plaintext highlighter-rouge">#CUGA</code>, <code class="language-plaintext highlighter-rouge">#IBM Research</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#AI agents</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="tapnow-上线-happywan-prime-与-creativeos-20支持-45-秒生成与三维世界搭建-️-7010"><a href="http://www.geekpark.net/news/375204">TapNow 上线 HappyWan Prime 与 CreativeOS 2.0，支持 45 秒生成与三维世界搭建</a> ⭐️ 7.0/10</h3>
+
+<p>TapNow 于 12 月 8 日全网首发新一代国产视频模型 HappyWan Prime，单次原生生成时长达 45 秒、支持最高 1080P 输出及 70 个多模态参考素材；限时优惠下每秒消耗 5 Tapies，叠加年包折扣后 15 秒 480P 视频约 1.96 元，会员可享最长 7 天零积分无限畅用。同步推出 CreativeOS 2.0，升级 Agent 创作画布并新增 Cinemap 三维世界引擎（内置 165 款模板）与 Monta 后期引擎，采用 Code2Video 路线实现「代码定结构、模型出质感」。作者实测在 Cinemap 中搭建西部小镇、创建角色与冲突戏份，再调用 HappyWan Prime 渲染，展示了从预演到成片的低成本 AI 影视流程。注意：该模型与工具均为 TapNow 平台封闭生态，非开放 API 或可下载模型。</p>
+
+<p>rss · 极客公园 · 12月10日 07:23</p>
+
+<p><strong>「实用价值」</strong> 想低成本尝试 AI 长镜头叙事或预演复杂分镜的创作者，可先开通 TapNow 会员体验 7 天零门槛生成，再在 Cinemap 中用自然语言搭建固定场景与角色，最后用 HappyWan Prime 出片，适合需精确空间一致性的短片、预演或概念视频制作。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI视频生成</code>, <code class="language-plaintext highlighter-rouge">#视频模型</code>, <code class="language-plaintext highlighter-rouge">#创作工具</code>, <code class="language-plaintext highlighter-rouge">#实测体验</code>, <code class="language-plaintext highlighter-rouge">#国产AI</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="twominutepapers-评测免费-ai-让付费订阅显得荒谬-️-6010"><a href="https://www.youtube.com/watch?v=9cAkSBXcPUk">TwoMinutePapers 评测：免费 AI 让付费订阅显得荒谬</a> ⭐️ 6.0/10</h3>
+
+<p>该视频由 TwoMinutePapers 发布，标题表明其评测了一款免费 AI 工具，并认为该工具让付费 AI 订阅显得不再划算。作为以解读 AI 论文与实测演示著称的频道，视频大概率会展示该免费工具的核心能力、对比付费服务的优劣，并给出实测结论。因缺乏字幕与详细描述，以上内容系根据标题与频道风格推断，具体演示细节、基准数据及可复现步骤仍需观看原视频确认。</p>
+
+<p>youtube · @TwoMinutePapers · 12月10日 11:15</p>
+
+<p><strong>「推荐理由」</strong> 视频发布后获得 35.6 万次播放，来自知名 AI 科普频道 TwoMinutePapers，标题暗示内容会演示一个免费 AI 工具并对比付费订阅，开发者可借此快速判断该工具是否能替代现有付费服务、从而降低使用成本。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=OMtnLu6EtGU">This Free AI Just Made AI Subscriptions Look Ridiculous # ... Two Minute Papers - YouTube This Free AI Just Made AI Subscriptions Look Ridiculous Two Minute Papers YouTube: latest videos, cadence, free Two Minute Papers - YouTube Two minute papers - YouTube DeepMind’s New AI Just Changed The AI Race - YouTube</a></li>
+<li><a href="https://www.singularitymoments.com/video/this-free-ai-just-made-ai-subscriptions-look-ridiculous/">This Free AI Just Made AI Subscriptions Look Ridiculous</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI tools</code>, <code class="language-plaintext highlighter-rouge">#free AI</code>, <code class="language-plaintext highlighter-rouge">#AI subscriptions</code>, <code class="language-plaintext highlighter-rouge">#TwoMinutePapers</code>, <code class="language-plaintext highlighter-rouge">#practical AI</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-09 (ZH)</title>
@@ -1412,117 +1691,6 @@
 </details>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#Graft</code>, <code class="language-plaintext highlighter-rouge">#Claude Skills</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-03 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/03/summary-zh.html"/>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/03/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 126 条内容，收录 6 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">jingyaogong/minimind: 两小时从零训练 64M 参数 LLM 教学演示</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">OpenEuroLLM 发布 Prelude 9B，全套训练制品 Apache 2.0 开源</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Tailscale v1.106 加入 Kyber-768 混合密钥交换，抗收集即解密</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">Molmo 3：开源视觉语言模型新增 3D 理解与定位能力</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">Hugging Face 发布 VisionPsy2：面向端侧部署的亚 1B 参数视觉语言模型</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">Datasette Charts 插件发布：自动根据数据形状推荐图表</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="jingyaogongminimind-两小时从零训练-64m-参数-llm-教学演示-️-5010"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind: 两小时从零训练 64M 参数 LLM 教学演示</a> ⭐️ 5.0/10</h3>
-
-<p>该仓库提供一个教学演示，展示如何在约 2 小时内从零训练一个 64M 参数的小型 LLM，使用 Python 和 PyTorch 实现。它旨在帮助学习者理解 LLM 训练基础，而非直接提升日常开发工作流。项目处于实验性/教学阶段，非生产就绪工具。</p>
-
-<p>github · jingyaogong · 12月3日 22:05</p>
-
-<p><strong>「推荐理由」</strong> 适合想从零掌握 LLM 训练全流程的学生、研究者或爱好者，作为理解模型构建原理的入门教材；不适用于代码编写、审查、测试或交付等工程环节。目前累计 7.5 万星反映其在教学社区的关注度。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM-training</code>, <code class="language-plaintext highlighter-rouge">#educational</code>, <code class="language-plaintext highlighter-rouge">#PyTorch</code>, <code class="language-plaintext highlighter-rouge">#small-model</code>, <code class="language-plaintext highlighter-rouge">#from-scratch</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="openeurollm-发布-prelude-9b全套训练制品-apache-20-开源-️-9010"><a href="https://openeurollm.eu/blog/prelude-announcement">OpenEuroLLM 发布 Prelude 9B，全套训练制品 Apache 2.0 开源</a> ⭐️ 9.0/10</h3>
-
-<p>OpenEuroLLM 发布 Prelude 9B，这是一个 90 亿参数的欧洲开源大语言模型，基础模型、预/后退火检查点、中间检查点、训练数据、训练代码与配置、W&amp;B 训练日志及评测结果均已在 Apache 2.0 许可下公开，可立即下载、运行、微调或继续训练。指令微调版本尚未发布。32B 版本正在训练中，进度可在 Hugging Face Space 实时查看。模型在 Leonardo 与 LUMI 超算（EuroHPC JU 支持）上训练。</p>
-
-<p>hackernews · magru · 12月3日 17:32 · <a href="https://news.ycombinator.com/item?id=50749376">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 想研究完整训练流程、复现或继续预训练的工程师可直接拿走全部制品；需要合规可商用的中小型基座模型的团队可立即部署。第一步：从 Hugging Face 下载基础模型权重与训练代码，按 README 复现或微调。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-source-llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#apache-2.0</code>, <code class="language-plaintext highlighter-rouge">#training-transparency</code>, <code class="language-plaintext highlighter-rouge">#european-ai</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="tailscale-v1106-加入-kyber-768-混合密钥交换抗收集即解密-️-7010"><a href="https://tailscale.com/blog/pqc-key-exchange">Tailscale v1.106 加入 Kyber-768 混合密钥交换，抗收集即解密</a> ⭐️ 7.0/10</h3>
-
-<p>Tailscale 在 v1.106 版本中为 WireGuard 隧道引入了 Kyber-768 与 X25519 的混合密钥交换，现已可升级使用。该方案针对「收集即解密」（HNDL）威胁提供抗量子保护，但仅覆盖临时密钥交换环节，认证仍依赖经典椭圆曲线，不具备完整的中间人攻击抗量子能力。官方博客已公开实现细节与威胁模型说明。</p>
-
-<p>hackernews · tatersolid · 12月3日 18:29 · <a href="https://news.ycombinator.com/item?id=50750276">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 运行 Tailscale 网络的团队可立即升级到 v1.106 获得 HNDL 抗性，首要动作是更新客户端与服务端版本；需注意认证层仍为经典密码学，长期仍需关注后量子认证方案的演进。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Tailscale</code>, <code class="language-plaintext highlighter-rouge">#Post-Quantum Cryptography</code>, <code class="language-plaintext highlighter-rouge">#WireGuard</code>, <code class="language-plaintext highlighter-rouge">#Networking</code>, <code class="language-plaintext highlighter-rouge">#Security</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="molmo-3开源视觉语言模型新增-3d-理解与定位能力-️-7010"><a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3：开源视觉语言模型新增 3D 理解与定位能力</a> ⭐️ 7.0/10</h3>
-
-<p>AllenAI 在 Hugging Face 博客发布 Molmo 3，宣称这是一个具备 3D 理解与定位能力的开源视觉语言模型。目前仅有标题、来源与发布时间等元数据，文章正文、模型权重获取方式、许可证、基准测试结果等关键细节均未在提供的材料中出现，无法确认是否已可直接下载使用。</p>
-
-<p>rss · Hugging Face Blog · 12月3日 15:55</p>
-
-<p><strong>「对实践者的意义」</strong> 若博文后续给出权重、Transformers 集成代码与许可证（AllenAI 过往多采用 Apache 2.0），开发者可在本地或云端直接试用、对比或替换现有 VLM，用于需要 3D 空间推理的机器人、AR/VR 或具身智能任务。第一步是打开原文链接确认可用性与硬件要求。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Vision-Language Model</code>, <code class="language-plaintext highlighter-rouge">#3D Understanding</code>, <code class="language-plaintext highlighter-rouge">#Open Model</code>, <code class="language-plaintext highlighter-rouge">#AllenAI</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="hugging-face-发布-visionpsy2面向端侧部署的亚-1b-参数视觉语言模型-️-7010"><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">Hugging Face 发布 VisionPsy2：面向端侧部署的亚 1B 参数视觉语言模型</a> ⭐️ 7.0/10</h3>
-
-<p>Hugging Face 博客发布 VisionPsy2，这是一个参数量低于 1B 的视觉语言模型（VLM），主打端侧部署。博文通常会包含模型卡、安装说明、使用示例与基准测试，但目前仅有标题与标签信息，具体模型名称、版本、许可证、量化选项、硬件要求等可落地细节尚未在提供的材料中确认。</p>
-
-<p>rss · Hugging Face Blog · 12月3日 05:01</p>
-
-<p><strong>「实用价值」</strong> 关注端侧多模态应用的开发者可前往 Hugging Face 博客（https://huggingface.co/blog/qvac/visionpsy2-blog）查看完整技术细节与模型下载链接，首要步骤是确认模型许可证与量化格式是否满足目标设备的部署约束。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#VLM</code>, <code class="language-plaintext highlighter-rouge">#on-device</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#vision-language-model</code>, <code class="language-plaintext highlighter-rouge">#sub-1B</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="datasette-charts-插件发布自动根据数据形状推荐图表-️-7010"><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Datasette Charts 插件发布：自动根据数据形状推荐图表</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison 发布 Datasette Charts 插件，可根据数据结构自动推荐可视化图表。演示视频使用 iNaturalist 褐鹈鹕观测数据，展示了地图、折线图、柱状图、日历热力图和箱线图等多种图表类型。项目地址为 charts.datasette.io，视频演示可在 YouTube 查看。</p>
-
-<p>rss · Simon Willison · 12月2日 23:59</p>
-
-<p><strong>「实用价值」</strong> 适合使用 Datasette 做数据探索的开发者和分析师，首次尝试可访问 charts.datasette.io 了解安装方式，或观看演示视频评估是否适合现有数据集的可视化需求。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#data-exploration</code>, <code class="language-plaintext highlighter-rouge">#charts</code></p>
 
 <hr />
  ]]></content>
