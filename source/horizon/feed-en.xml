@@ -3,9 +3,261 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-10T11:35:18+00:00</updated>
+  <updated>2026-12-11T12:11:44+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-11 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/11/summary-en.html"/>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/11/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 15 of 119 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">cloudflare/security-audit-skill: Automated Security Audit Skill for Coding Agents</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-2">KKKKhazix/khazix-skills: 40+ AI agent skills for Claude Code &amp; Codex</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">xtool-org/xtool: Cross-platform Xcode replacement for iOS builds on Linux/Windows</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-4">weave-os/router: Go Model Router for Agentic LLM Systems</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Trail of Bits discloses unpatched critical orjson vulnerabilities; switch to meteorjson fork</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face launches petabyte-scale S3 to Buckets streaming copy</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">AllenAI trains next Olmo model on Google Cloud TPUs</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">sqlite-utils 4.3 adds CLI migration commands for repeatable schema changes</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-5">Google launches Gemini Transcribe 1 with speaker diarization and custom vocabulary</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Google updates SynthID Detector with C2PA support and Verify AI API</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">DoorDash cuts LLM search cost 98% but native search wins on timeliness</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">DeepMind announces improved real-world audio transcription; access details unrevealed</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">AWS Lambda timeout doubled to 30 minutes after 8 years at 15 minutes</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub Repository Beginner Tutorial: Create &amp; Navigate Repos</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-2">GitHub Official Beginner Tutorial Compilation (55 min)</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="cloudflaresecurity-audit-skill-automated-security-audit-skill-for-coding-agents-️-7010"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill: Automated Security Audit Skill for Coding Agents</a> ⭐️ 7.0/10</h3>
+
+<p>This Cloudflare-maintained repository provides a coding-agent skill that performs multi-phase security audits and produces independently verified, machine-readable findings. It targets the code review and testing phase of development, aiming to automate security auditing with structured output. The project is written in JavaScript and has accumulated over 84,000 stars, indicating strong community interest, though its exact maturity and integration details may require further evaluation.</p>
+
+<p>github · cloudflare · Dec 11, 12:00</p>
+
+<p><strong>「Why Recommended」</strong> It enhances the code review and testing step by adding automated, multi-phase security audits with machine-readable results, which can be directly consumed by CI/CD pipelines or other tooling. The high star count (84k total) signals active community validation, making it worth considering for teams that want to integrate automated security auditing into their AI-assisted development workflow.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-audit</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="kkkkhazixkhazix-skills-40-ai-agent-skills-for-claude-code--codex-️-7010"><a href="https://github.com/KKKKhazix/khazix-skills">KKKKhazix/khazix-skills: 40+ AI agent skills for Claude Code &amp; Codex</a> ⭐️ 7.0/10</h3>
+
+<p>The repository provides a collection of over 40 ready-to-use AI agent skills (e.g., multi-model collaboration, storage analysis, code writing) for Claude Code and Codex, aiming to streamline context supply and task delegation in AI-assisted coding. Implemented primarily in Python, it has garnered 23.3k stars with recent daily growth of 175, indicating active community interest, though individual skill maturity and documentation vary.</p>
+
+<p>github · KKKKhazix · Dec 11, 12:00</p>
+
+<p><strong>「Why Recommended」</strong> It plugs into the context-provisioning and task-distribution step of AI-assisted development, letting developers drop in specialized agents instead of hand-crafting prompts, which is useful for teams already using Claude Code or Codex who want a curated, extensible skill library.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI编码助手</code>, <code class="language-plaintext highlighter-rouge">#Agent技能包</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="xtool-orgxtool-cross-platform-xcode-replacement-for-ios-builds-on-linuxwindows-️-5010"><a href="https://github.com/xtool-org/xtool">xtool-org/xtool: Cross-platform Xcode replacement for iOS builds on Linux/Windows</a> ⭐️ 5.0/10</h3>
+
+<p>xtool is a cross-platform Xcode replacement that lets developers build and deploy iOS apps using Swift Package Manager on Linux, Windows, and macOS. It removes the macOS hardware requirement for iOS build and deploy workflows. Written in Swift, the project has accumulated over 17,000 stars and shows active maintenance.</p>
+
+<p>github · xtool-org · Dec 11, 12:00</p>
+
+<p><strong>「Why Recommended」</strong> It targets the build and deploy stage for iOS developers who want to run CI/CD or local builds on non-Apple hardware, replacing the need for macOS runners. The strong star count signals community traction for teams adopting cross-platform SwiftPM workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#iOS</code>, <code class="language-plaintext highlighter-rouge">#build-tool</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#SwiftPM</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="weave-osrouter-go-model-router-for-agentic-llm-systems-️-5010"><a href="https://github.com/weave-os/router">weave-os/router: Go Model Router for Agentic LLM Systems</a> ⭐️ 5.0/10</h3>
+
+<p>weave-os/router is a Go-based model router for agentic LLM systems that claims to route prompts to the appropriate model in under 50ms and reduce costs by 40-70% via a simple endpoint change. It targets the model routing layer in AI infrastructure, but the performance and cost claims are unverified and the project lacks visible documentation, benchmarks, or integration examples. The repository has 5,850 stars with recent activity, indicating community interest but not proven production readiness.</p>
+
+<p>github · weave-os · Dec 11, 12:00</p>
+
+<p><strong>「Why Recommended」</strong> It addresses the model selection and cost optimization step in LLM-powered development workflows, potentially replacing manual model switching or static routing logic for teams building agentic systems. The star count suggests active interest, but the unverified claims and missing evidence mean it&#x27;s best suited for developers willing to evaluate early-stage routing infrastructure themselves.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-routing</code>, <code class="language-plaintext highlighter-rouge">#agentic-systems</code>, <code class="language-plaintext highlighter-rouge">#llm-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="trail-of-bits-discloses-unpatched-critical-orjson-vulnerabilities-switch-to-meteorjson-fork-️-9010"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Trail of Bits discloses unpatched critical orjson vulnerabilities; switch to meteorjson fork</a> ⭐️ 9.0/10</h3>
+
+<p>Trail of Bits disclosed critical vulnerabilities in the orjson Python/C JSON parsing library on December 10, 2026, and reported that the maintainer has not released a patched version. orjson is the 155th most popular PyPI package with 227 million monthly downloads; high-profile dependents include vLLM, AutoGPT, Streamlit, and DSPy. The researchers recommend either removing orjson entirely or switching to their new meteorjson fork (https://github.com/trailofbits/meteorjson) as immediate mitigations.</p>
+
+<p>rss · Simon Willison · Dec 11, 08:30</p>
+
+<p><strong>「Why it matters」</strong> Any project that uses orjson to parse JSON from untrusted sources is exposed to these unpatched flaws. Developers should audit their dependency trees for orjson, then either replace it with the meteorjson fork (pip install meteorjson) or remove orjson altogether to eliminate the risk.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability</code>, <code class="language-plaintext highlighter-rouge">#orjson</code>, <code class="language-plaintext highlighter-rouge">#meteorjson</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-launches-petabyte-scale-s3-to-buckets-streaming-copy-️-8010"><a href="https://huggingface.co/blog/hf-s3ream">Hugging Face launches petabyte-scale S3 to Buckets streaming copy</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face has announced a streaming copy solution for moving petabyte-scale datasets directly from Amazon S3 into Hugging Face Buckets. The blog post introduces this capability but the full article content is not available to verify the tool name, installation steps, usage limits, pricing, or code examples. This appears to be an official Hugging Face announcement of a new data-engineering feature.</p>
+
+<p>rss · Hugging Face Blog · Dec 11, 00:00</p>
+
+<p><strong>「Why it matters」</strong> AI practitioners managing large datasets on S3 can evaluate this native streaming path to Hugging Face Buckets as a potential replacement for custom transfer scripts or intermediate storage. First step: read the full blog post at the source URL to learn the tool name, authentication requirements, and any throughput or cost constraints before testing with a subset of data.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#data-engineering</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code>, <code class="language-plaintext highlighter-rouge">#s3</code>, <code class="language-plaintext highlighter-rouge">#large-scale-data</code>, <code class="language-plaintext highlighter-rouge">#mlops</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="allenai-trains-next-olmo-model-on-google-cloud-tpus-️-8010"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">AllenAI trains next Olmo model on Google Cloud TPUs</a> ⭐️ 8.0/10</h3>
+
+<p>AllenAI published a technical blog post on Hugging Face describing practical experience training the next Olmo open language model on Google Cloud TPUs. The post is expected to cover configuration, performance, and cost insights for large-scale TPU training, though the full article content is not available in this feed.</p>
+
+<p>rss · Hugging Face Blog · Dec 10, 15:05</p>
+
+<p><strong>「Why it matters」</strong> Practitioners planning to train or fine-tune open LLMs on TPUs can use this case study as a reference for infrastructure setup, scaling decisions, and cost estimation. The first step is to read the full blog post on Hugging Face for concrete configuration details and lessons learned.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-training</code>, <code class="language-plaintext highlighter-rouge">#TPU</code>, <code class="language-plaintext highlighter-rouge">#Google-Cloud</code>, <code class="language-plaintext highlighter-rouge">#Olmo</code>, <code class="language-plaintext highlighter-rouge">#open-source-LLM</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="sqlite-utils-43-adds-cli-migration-commands-for-repeatable-schema-changes-️-8010"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils 4.3 adds CLI migration commands for repeatable schema changes</a> ⭐️ 8.0/10</h3>
+
+<p>sqlite-utils 4.3 has been released with new CLI migration commands. Developers can now use `sqlite-utils create-table` and `sqlite-utils add-column` with the `–record` (or `-R`) flag to write schema changes to a `migrations.py` file instead of applying them directly. The recorded migrations can then be applied to other database copies using `sqlite-utils migrate &lt;database&gt;`. The feature is available now via pip install and documented at sqlite-utils.datasette.io.</p>
+
+<p>rss · Simon Willison · Dec 10, 23:29</p>
+
+<p><strong>「Why It Matters」</strong> Teams using SQLite in multiple environments (development, testing, production) can now version-control schema changes as Python migration files and apply them consistently across databases. First step: upgrade to sqlite-utils 4.3 (`pip install -U sqlite-utils`) and try `sqlite-utils create-table my.db table col type –record` to generate a migrations.py file.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#schema-migrations</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#database-tooling</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="google-launches-gemini-transcribe-1-with-speaker-diarization-and-custom-vocabulary-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google launches Gemini Transcribe 1 with speaker diarization and custom vocabulary</a> ⭐️ 7.0/10</h3>
+
+<p>Google has released Gemini Transcribe 1, a speech-to-text model available via AI Studio with speaker diarization for up to 8 speakers, custom vocabulary support for technical terms and proper nouns, and a live transcription mode. Pricing is approximately $0.19 per hour for Transcribe 1 and $0.38 per hour for Live 1, billed per token. The supported languages list is published at aistudio.google.com/docs/transcribe. Community discussion notes that self-hosted alternatives like Parakeet and Cohere 2 are an order of magnitude cheaper, though Cohere 2 lacks custom vocabulary support.</p>
+
+<p>hackernews · acossta · Dec 10, 17:17 · <a href="https://news.ycombinator.com/item?id=50841026">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Teams needing accurate transcription with domain-specific terminology — such as city council meetings, medical dictation, or technical presentations — can now trial Gemini Transcribe 1 directly in AI Studio to compare its word error rate and speaker diarization against cheaper self-hosted models. The custom vocabulary feature may eliminate the need for a costly LLM cleanup pass, and the live mode enables real-time use cases. First step: test the API with your own audio and vocabulary list to evaluate cost versus accuracy trade-offs.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google-ai</code>, <code class="language-plaintext highlighter-rouge">#speaker-diarization</code>, <code class="language-plaintext highlighter-rouge">#ai-studio</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="google-updates-synthid-detector-with-c2pa-support-and-verify-ai-api-️-7010"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google updates SynthID Detector with C2PA support and Verify AI API</a> ⭐️ 7.0/10</h3>
+
+<p>Google&#x27;s official AI Blog announced that SynthID Detector now checks C2PA Content Credentials and introduced the Verify AI API for AI content verification. The announcement is an official company statement, but the provided snippet does not include implementation details such as access methods, pricing, or limitations. Readers must follow the linked blog post for actionable information.</p>
+
+<p>rss · Google AI Blog · Dec 10, 17:00</p>
+
+<p><strong>「Why it matters」</strong> Platform operators, content moderators, and journalists who need to detect AI-generated media can use the updated SynthID Detector and the new Verify AI API as additional verification tools. The first step is to visit the Google AI Blog post to review the updated detector capabilities and API documentation.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#SynthID</code>, <code class="language-plaintext highlighter-rouge">#C2PA</code>, <code class="language-plaintext highlighter-rouge">#AI detection</code>, <code class="language-plaintext highlighter-rouge">#Verify AI API</code>, <code class="language-plaintext highlighter-rouge">#Google</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="doordash-cuts-llm-search-cost-98-but-native-search-wins-on-timeliness-️-7010"><a href="https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article">DoorDash cuts LLM search cost 98% but native search wins on timeliness</a> ⭐️ 7.0/10</h3>
+
+<p>InfoQ reports that DoorDash reduced its large-model search costs by 98% in a production case study, though the article notes that native search still outperforms on information timeliness. Specific model names, retrieval architecture, latency figures, and fallback strategies are not provided in the available excerpt. The claim comes from an InfoQ article dated 2026-12-11; full details require reading the original piece.</p>
+
+<p>rss · InfoQ 中文 · Dec 11, 14:00</p>
+
+<p><strong>「Why It Matters」</strong> Engineers evaluating LLM-based search for cost-sensitive, real-time applications can use this case as a reference point for cost–latency trade-offs. The immediate next step is to read the full InfoQ article to extract concrete implementation details and assess applicability.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM-search</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#search-architecture</code>, <code class="language-plaintext highlighter-rouge">#DoorDash</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="deepmind-announces-improved-real-world-audio-transcription-access-details-unrevealed-️-6010"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">DeepMind announces improved real-world audio transcription; access details unrevealed</a> ⭐️ 6.0/10</h3>
+
+<p>Google DeepMind published a blog post titled "Accurate, robust transcription for real-world audio" on December 10, 2026. The announcement describes research advances in speech recognition for challenging audio conditions. However, the full article content is unavailable in the supplied data, so it is unclear whether a model, API, code release, or demo is immediately accessible, and no pricing, limits, or integration details are known.</p>
+
+<p>rss · Google DeepMind Blog · Dec 10, 17:06</p>
+
+<p><strong>「Why it matters」</strong> This may interest speech-recognition researchers and developers building transcription features, but without the article text or confirmed access information, the practical next step is to read the full DeepMind blog post to learn whether a usable model or API is offered and under what terms.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#google-deepmind</code>, <code class="language-plaintext highlighter-rouge">#research-announcement</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="aws-lambda-timeout-doubled-to-30-minutes-after-8-years-at-15-minutes-️-6010"><a href="https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article">AWS Lambda timeout doubled to 30 minutes after 8 years at 15 minutes</a> ⭐️ 6.0/10</h3>
+
+<p>AWS Lambda&#x27;s maximum execution timeout has been increased from 15 minutes to 30 minutes, ending an eight-year limit. The change was reported by InfoQ on December 11, 2026, but the article provides only the headline and a link; key rollout details such as effective date, regional availability, pricing impact, and quota request process are not included in the available material.</p>
+
+<p>rss · InfoQ 中文 · Dec 11, 13:00</p>
+
+<p><strong>「Why it matters」</strong> Engineers running long-running workloads on Lambda (e.g., video processing, large data transformations, ML inference) can now consider using a single function instead of chaining Step Functions or splitting work into multiple invocations. The practical first step is to check the AWS Lambda console or official documentation for the new 30-minute limit in your region and update any timeout configurations or monitoring thresholds accordingly.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AWS Lambda</code>, <code class="language-plaintext highlighter-rouge">#Serverless</code>, <code class="language-plaintext highlighter-rouge">#Cloud Computing</code>, <code class="language-plaintext highlighter-rouge">#Timeout</code>, <code class="language-plaintext highlighter-rouge">#AWS</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-repository-beginner-tutorial-create--navigate-repos-️-7010"><a href="https://www.youtube.com/watch?v=0IkPdwGrpCc">GitHub Repository Beginner Tutorial: Create &amp; Navigate Repos</a> ⭐️ 7.0/10</h3>
+
+<p>This official GitHub tutorial walks beginners through creating a repository, choosing public or private visibility, and navigating the file structure including README.md. The 19-minute video covers practical basics for first-time users. (Inferred from title and description; confirmed by GitHub docs.)</p>
+
+<p>youtube · GitHub · Dec 11, 12:00</p>
+
+<p><strong>「Why it&#x27;s worth watching」</strong> This 19.5-minute official GitHub tutorial has 6.6k views and walks beginners through creating a repository, choosing public vs private visibility, and navigating files like README.md — a practical, step-by-step guide for first-time users.</p>
+
+<details><summary>References</summary>
+<ul>
+<li>Quickstart for repositories - GitHub Docs</li>
+<li>Hello World - GitHub Docs</li>
+<li>Beginner’s guide to GitHub repositories: How to create your first repo - The GitHub Blog</li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#repository</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="github-official-beginner-tutorial-compilation-55-min-️-6010"><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">GitHub Official Beginner Tutorial Compilation (55 min)</a> ⭐️ 6.0/10</h3>
+
+<p>This 55-minute compilation from the official GitHub channel stitches together every episode of the "GitHub for beginners" series, walking newcomers through core platform skills such as creating repositories, making commits, branching, opening pull requests, and using issues. The video is structured as a step-by-step tutorial aimed at developers who are new to GitHub.</p>
+
+<p>youtube · GitHub · Dec 11, 12:00</p>
+
+<p><strong>「Why It&#x27;s Worth Watching」</strong> With 15.5k views, the video serves as an authoritative, single-sitting introduction straight from GitHub itself, letting beginners learn the full workflow without hunting across multiple short clips. Viewers can walk away with a practical, end-to-end understanding of everyday GitHub operations they can apply immediately.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#development-tools</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-10 (EN)</title>
@@ -1436,244 +1688,6 @@
 <p><strong>「Why it&#x27;s worth watching」</strong> This official GitHub tutorial (23.9k views, 18.5 minutes) walks beginners through using GitHub&#x27;s AI features — likely Copilot — with a companion blog post for reference. Viewers can expect a structured, first-party walkthrough of AI-assisted workflows on GitHub, useful for developers new to AI coding tools who want a guided starting point.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#copilot</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginners</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-04 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/04/summary-en.html"/>
-    <updated>2026-12-04T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/04/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 14 of 128 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">Infisical/infisical: Open-source secret management for secrets, certs, and AI agents</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">thesysdev/openui: Open Standard for Generative UI</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-4">mattpocock/skills: AI agent skills collection from .agents directory</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Qwen4-35B-A3B MoE model released on Hugging Face with benchmarks and hardware stats</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Datasette 1.0a47 tutorial: table creation and label columns</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Hardware engineer quits Big Tech to build physics engine with AI agents, cuts pipeline 89→15 steps</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Raschka analyzes open-weight vs closed model gap</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">MiniMax-M4 open-weight multimodal MoE model released, testable on OpenRouter</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">datasette-graphql 3.1a0 adds auth, GraphiQL 4.1.2, Lite support</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">AICon Beijing: StartLux-Decision Post-Training Engineering &amp; RSI Practice Shared</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Complete Git and GitHub Course for Beginners</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-2">Git and GitHub Full Course by ThePrimeagen on Boot.dev</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-3">Graft Integration with Claude Code via Claude Skills Tutorial</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp-mcp-server-for-ai-browser-debugging-️-8010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp: MCP server for AI browser debugging</a> ⭐️ 8.0/10</h3>
-
-<p>Chrome DevTools MCP server provides AI agents programmatic access to Chrome&#x27;s debugging and inspection tools, enabling them to interact with live web applications. Built in TypeScript as an official Chrome DevTools project, it addresses the context supply and testing/debugging phases of AI-assisted development. The repository has gained significant traction with over 60k stars, indicating active maintenance and production readiness.</p>
-
-<p>github · ChromeDevTools · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> It enhances the debugging and context-gathering steps for AI coding agents by letting them directly inspect browser state, replacing manual DevTools usage; ideal for developers building AI-assisted web development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#Chrome-DevTools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="infisicalinfisical-open-source-secret-management-for-secrets-certs-and-ai-agents-️-7010"><a href="https://github.com/Infisical/infisical">Infisical/infisical: Open-source secret management for secrets, certs, and AI agents</a> ⭐️ 7.0/10</h3>
-
-<p>Infisical is an open-source platform for managing secrets, certificates, access controls, and AI agent credentials. It solves secret sprawl and secure configuration in development pipelines, built with TypeScript. The project shows mature adoption with over 31k stars and active maintenance.</p>
-
-<p>github · Infisical · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> It fits the secrets-management and DevOps security layer, replacing scattered .env files and manual certificate handling with a centralized, auditable platform. Teams building AI agents or running modern CI/CD pipelines will benefit from its integrated approach to secret rotation and access control, backed by strong community activity (31k+ stars).</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#devops</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="thesysdevopenui-open-standard-for-generative-ui-️-6010"><a href="https://github.com/thesysdev/openui">thesysdev/openui: Open Standard for Generative UI</a> ⭐️ 6.0/10</h3>
-
-<p>thesysdev/openui defines an open specification for generative UI, aiming to standardize how AI systems produce frontend interfaces. It is implemented in TypeScript and targets AI-assisted UI development, though concrete tooling and integration evidence are not yet visible. The project appears to be in an early, experimental stage.</p>
-
-<p>github · thesysdev · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> With 16.7k stars indicating strong community interest, this specification could become a foundation for AI-driven UI generation tools, benefiting frontend developers and AI tool builders who want a common contract for generated interfaces.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#generative-ui</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#open-standard</code>, <code class="language-plaintext highlighter-rouge">#ui-generation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="mattpocockskills-ai-agent-skills-collection-from-agents-directory-️-5010"><a href="https://github.com/mattpocock/skills">mattpocock/skills: AI agent skills collection from .agents directory</a> ⭐️ 5.0/10</h3>
-
-<p>This repository is a collection of AI agent skills and scripts (Shell-based) drawn from the author&#x27;s personal .agents directory, marketed as "Skills for Real Engineers." It aims to provide reusable configurations or automation for AI agents, but the description is vague and does not clearly define which development problems it solves or how it integrates into coding, review, testing, or delivery workflows. With 338k stars it is clearly popular, yet its maturity appears experimental given the lack of concrete documentation or usage examples.</p>
-
-<p>github · mattpocock · Dec 4, 11:31</p>
-
-<p><strong>「Why Recommended」</strong> The massive star count (338k) signals strong community curiosity, so developers exploring custom AI agent setups may find useful reference scripts here for the context-supplying or automation stage of their workflow. However, without clearer documentation it is uncertain how directly it replaces or enhances standard development steps, making it best suited for experimenters willing to reverse-engineer the shell scripts.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#shell-scripts</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="qwen4-35b-a3b-moe-model-released-on-hugging-face-with-benchmarks-and-hardware-stats-️-8010"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B MoE model released on Hugging Face with benchmarks and hardware stats</a> ⭐️ 8.0/10</h3>
-
-<p>Qwen4-35B-A3B, a 35B-parameter Mixture-of-Experts model, is now available on Hugging Face under Apache 2.0 license. Artificial Analysis benchmarks show a score of 25 on the AA Intelligence Index v5.0.2 (Mistral Large 4: 26, Qwen3.8-Flash-Next: 28). Community testing reports 438 tokens/sec on a 96GB RTX 6000 with NVFP4 quantization (359 tok/s with FP8), supporting 1M context with vision and video. Unsloth provides quantized GGUF weights with analysis charts. Users note strong coding ability and impressive image-to-HTML generation for a local model, with finetuning potential comparable to the Qwen3.8-27B ecosystem.</p>
-
-<p>hackernews · Philpax · Dec 4, 02:12 · <a href="https://news.ycombinator.com/item?id=50755448">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Practitioners with 96GB+ GPU memory can immediately test a state-of-the-art MoE model locally for coding, vision, and long-context tasks. The Apache 2.0 license permits commercial use and finetuning. Unsloth&#x27;s GGUF quantizations lower the hardware barrier. First step: evaluate hardware fit via the Unsloth quantization charts, then download from Hugging Face or Unsloth for benchmarking against Qwen3.8-Flash-Next or Mistral Large 4.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Qwen4</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#MoE-model</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="datasette-10a47-tutorial-table-creation-and-label-columns-️-8010"><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Datasette 1.0a47 tutorial: table creation and label columns</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison&#x27;s Day 3 Advent video demonstrates creating tables, inserting and updating data, altering schemas, and setting up foreign key and many-to-many relationships in Datasette 1.0a47. The tutorial highlights the new label-column feature (added in 1.0a47) that lets Datasette know which columns to use when summarizing related tables. Willison runs Datasette via a single uvx command: `uvx –pre datasette sightings.db –create –root`, where `–pre` fetches the latest alpha, `–create` initializes the database file, and `–root` provides a signed-in root URL for permission to modify schema and data.</p>
-
-<p>rss · Simon Willison · Dec 3, 23:59</p>
-
-<p><strong>「Why it matters」</strong> Developers exploring Datasette&#x27;s upcoming 1.0 release can immediately test table creation, data entry, relationship modeling, and the new label-column feature by running the provided uvx command — no prior installation required. The video serves as a practical entry point for evaluating whether Datasette 1.0a47 fits a project&#x27;s needs for browser-based database editing and relationship navigation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#database</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#data-entry</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="hardware-engineer-quits-big-tech-to-build-physics-engine-with-ai-agents-cuts-pipeline-8915-steps-️-6010"><a href="https://drawsolve.com/blog/building-with-ai">Hardware engineer quits Big Tech to build physics engine with AI agents, cuts pipeline 89→15 steps</a> ⭐️ 6.0/10</h3>
-
-<p>A mechanical/product-design engineer with 23 years in hardware left Big Tech in April 2026 to solo-build a first-principles engineering physics engine using coding agents. The LLMs formulate symbolic residual equations R(x)=0 while a deterministic solver handles math and goal-seeking. Across 1,000+ agent sessions and ~300k lines of code (with a test suite ~75% the size of the product), the author reports that newer frontier models — specifically Fable 5.2 and Carbon 4, per comments — obsoleted most of a 5-month, 89-step stateless pipeline by Week 2, enabling a refactor down to 15 steps and deletion of ~100k LOC while strengthening the engine across new domains. The post offers to discuss preventing architectural drift across 1,000+ sessions, solver/LLM boundaries, and the 89→15 step rebuild, but provides no tool names, setup instructions, prompt patterns, cost data, or reproducible methodology.</p>
-
-<p>hackernews · James_Stryker_D · Dec 4, 00:55 · <a href="https://news.ycombinator.com/item?id=50754860">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> This is a concrete case study for solo developers or small teams evaluating agentic coding for complex, math-heavy projects: it shows measurable pipeline compression (89→15 steps) and code reduction (~100k LOC deleted) after frontier model upgrades, while flagging the mental-load shift from routine work to continuous high-stakes architectural decisions. The lack of reproducible tooling means you cannot adopt the workflow directly; the practical first step is reading the full blog post for the author&#x27;s architectural drift prevention tactics and solver/LLM boundary design, then testing whether your own domain can isolate deterministic solvers from LLM-generated equations.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#LLM workflows</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#case study</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="raschka-analyzes-open-weight-vs-closed-model-gap-️-6010"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Raschka analyzes open-weight vs closed model gap</a> ⭐️ 6.0/10</h3>
-
-<p>Sebastian Raschka&#x27;s blog post examines the performance gap between open-weight and proprietary models. Hacker News discussion reveals practitioners find 1–2 year old open models adequate for many tasks, with one user reporting Deepseek Flash 1017 at ~100M tokens per dollar on a US provider. The post is an analytical overview, not a new model release.</p>
-
-<p>hackernews · ModelForge · Dec 3, 16:22 · <a href="https://news.ycombinator.com/item?id=50748168">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Engineers evaluating model options should test older open-weight models (e.g., Deepseek Flash) on their workloads to assess cost/quality trade-offs before committing to frontier APIs.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#model-comparison</code>, <code class="language-plaintext highlighter-rouge">#llm-evaluation</code>, <code class="language-plaintext highlighter-rouge">#practical-ai</code>, <code class="language-plaintext highlighter-rouge">#sebastian-raschka</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="minimax-m4-open-weight-multimodal-moe-model-released-testable-on-openrouter-️-6010"><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4 open-weight multimodal MoE model released, testable on OpenRouter</a> ⭐️ 6.0/10</h3>
-
-<p>MiniMax has released MiniMax-M4, an open-weight natively multimodal Mixture-of-Experts model available for testing on OpenRouter and hosted on GitHub. The vendor claims 3× throughput over Kimi K3.1 on NVIDIA GB300 when deployed on Huawei 950DT chips, though this relies on hardware inaccessible to most developers. Community members report that prior MiniMax models (M2/M3) overfit benchmarks and underperformed in real coding tasks, and the repository currently lacks licensing details, local deployment guides, and VRAM requirements. Independent evaluations and practical deployment information are not yet available.</p>
-
-<p>hackernews · cmrdporcupine · Dec 3, 15:52 · <a href="https://news.ycombinator.com/item?id=50747624">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Practitioners can immediately test MiniMax-M4 via OpenRouter to assess its multimodal and reasoning capabilities, but should treat it as an API-only evaluation target until licensing, local inference instructions, and independent benchmarks appear. The Huawei-chip throughput claim is not reproducible on common hardware, and prior version regressions warrant caution before considering it a drop-in replacement for existing coding or multimodal workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#openrouter</code>, <code class="language-plaintext highlighter-rouge">#huawei-chips</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="datasette-graphql-31a0-adds-auth-graphiql-412-lite-support-️-6010"><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0 adds auth, GraphiQL 4.1.2, Lite support</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison released datasette-graphql 3.1a0, an alpha version of the GraphQL plugin for Datasette. The release adds authenticated GraphQL queries that run as the signed-in actor, supporting both cookie and API token authentication. It upgrades the bundled GraphiQL explorer from 1.5.1 to 4.1.2 and fixes base_url support so GraphiQL works correctly in Datasette Lite. The plugin now requires Datasette 1.0a47 or later.</p>
-
-<p>rss · Simon Willison · Dec 3, 19:04</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who need GraphQL access to authenticated data can now query protected tables and instances using their existing credentials. Developers can share live GraphQL demos via Datasette Lite links without running a dedicated server. Anyone upgrading should verify compatibility with Datasette 1.0a47+ and test authentication flows, as this is an alpha release.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="aicon-beijing-startlux-decision-post-training-engineering--rsi-practice-shared-️-6010"><a href="https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&amp;utm_medium=article">AICon Beijing: StartLux-Decision Post-Training Engineering &amp; RSI Practice Shared</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ published an article from the AICon Beijing conference titled "Post-training Engineering Behind StartLux-Decision: RSI Practice." The piece presents a conference talk covering post-training engineering methods and recursive self-improvement (RSI) practices applied to the StartLux-Decision model. Only the title, source, and publication date (2026-12-04) are available; the full article content — including specific techniques, toolchains, hyperparameters, evaluation results, reproducibility steps, or open-source status — has not been provided.</p>
-
-<p>rss · InfoQ 中文 · Dec 4, 10:00</p>
-
-<p><strong>「Why It Matters」</strong> ML engineers and researchers working on post-training pipelines or recursive self-improvement may find the conference talk relevant for architectural ideas or process references. However, without access to the full article, no concrete techniques, benchmarks, or actionable steps can be extracted. The first step for interested practitioners is to read the complete article on InfoQ to assess whether the shared practices are applicable to their own workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#后训练工程</code>, <code class="language-plaintext highlighter-rouge">#RSI</code>, <code class="language-plaintext highlighter-rouge">#AICon</code>, <code class="language-plaintext highlighter-rouge">#大模型工程实践</code>, <code class="language-plaintext highlighter-rouge">#InfoQ</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="complete-git-and-github-course-for-beginners-️-9010"><a href="https://www.youtube.com/watch?v=3GymExBkKjE">Complete Git and GitHub Course for Beginners</a> ⭐️ 9.0/10</h3>
-
-<p>This 5-hour Spanish-language course teaches Git and GitHub from scratch with live command demonstrations, branching workflows, and real GitHub operations. The instructor, Brais Moure, is a practicing software engineer and freelance developer who creates free programming courses. The video&#x27;s 1.39M views indicate strong community trust for beginners learning version control.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> This 5-hour Spanish-language course has 1.39M views, showing strong community trust in Brais Moure&#x27;s hands-on teaching. Viewers walk away with practical Git commands, branching workflows, and real GitHub operations they can apply daily.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://moure.dev/">MoureDev | Aprende programación e inteligencia artificial ...</a></li>
-<li><a href="https://www.youtube.com/@mouredev">MoureDev by Brais Moure - YouTube</a></li>
-<li><a href="https://mouredev.pro/">mouredev pro by Brais Moure | Estudia fundamentos de ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="git-and-github-full-course-by-theprimeagen-on-bootdev-️-9010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub Full Course by ThePrimeagen on Boot.dev</a> ⭐️ 9.0/10</h3>
-
-<p>This 4.3-hour YouTube course, written by ThePrimeagen and hosted on the Boot.dev channel, teaches Git and GitHub from fundamentals through advanced workflows. Based on the title and description, viewers can expect hands-on instruction covering version control basics, branching, merging, rebasing, and collaborative GitHub practices used in daily development.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With 661,780 views, this course has strong community validation as a go-to resource for learning Git comprehensively. Developers can walk away with practical, immediately applicable version control skills — from basic commits to complex workflow patterns — taught by a recognized practitioner.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#theprimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="graft-integration-with-claude-code-via-claude-skills-tutorial-️-6010"><a href="https://www.youtube.com/watch?v=cyIWQHYoUg8">Graft Integration with Claude Code via Claude Skills Tutorial</a> ⭐️ 6.0/10</h3>
-
-<p>This AI LABS tutorial demonstrates how Graft — a GitHub-trending open-source tool — integrates with Claude Code via the new Claude Skills framework to give AI agents persistent, project-aware memory and tool access. The 12-minute walkthrough shows installing Graft, authoring a custom Skill, and running a live coding session where the agent recalls context across restarts, a capability the video frames as solving the "biggest problem" of stateless AI assistants. With 238 K views, the video targets developers who want reproducible, hands-on steps for adding long-term memory to Claude Code workflows.</p>
-
-<p>youtube · GitHub · Dec 4, 11:31</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The video has 238K views, showing strong developer interest in practical AI agent tooling. It demonstrates how Graft plugs into Claude Code through Claude Skills, giving viewers a reproducible integration pattern they can apply to their own AI-assisted development workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#Graft</code>, <code class="language-plaintext highlighter-rouge">#Claude Skills</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
 
 <hr />
  ]]></content>

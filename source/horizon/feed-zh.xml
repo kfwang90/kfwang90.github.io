@@ -3,9 +3,261 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-10T11:35:18+00:00</updated>
+  <updated>2026-12-11T12:11:44+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-11 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/11/summary-zh.html"/>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/11/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 119 条内容，收录 15 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">cloudflare/security-audit-skill：面向编码代理的多阶段安全审计技能</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-2">KKKKhazix/khazix-skills：面向 Claude Code 与 Codex 的 40+ AI Agent 技能包合集</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-3">xtool-org/xtool：跨平台 Xcode 替代，支持 Linux/Windows/macOS 用 SwiftPM 构建部署 iOS 应用</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-4">weave-os/router: 面向智能体系统的 Go 模型路由器</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">orjson 存在未修复关键漏洞，建议迁移至 meteorjson</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face 推出 S3 到 HF Buckets 的 PB 级流式复制工具</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Hugging Face 博客介绍在 Google Cloud TPU 上训练下一代 Olmo</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">sqlite-utils 4.3 新增 CLI 迁移命令，可记录并复用 Schema 变更</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-5">Google 发布 Gemini Transcribe 1：支持 8 人说话人分离与自定义词表</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Google SynthID Detector 新增 C2PA 支持并推出 Verify AI API</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">DoorDash 大模型搜索降本 98% 但时效性不及原生搜索</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">DeepMind 发布真实场景音频转录研究进展，可用性未明</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">AWS Lambda 超时上限从 15 分钟增至 30 分钟</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 官方新手教程：创建与使用仓库基础</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-2">GitHub 官方零基础入门全教程合集</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="cloudflaresecurity-audit-skill面向编码代理的多阶段安全审计技能-️-7010"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill：面向编码代理的多阶段安全审计技能</a> ⭐️ 7.0/10</h3>
+
+<p>该仓库提供一个编码代理技能，用于执行多阶段安全审计并输出经独立验证的机器可读发现结果。它针对代码审查与测试环节，旨在将安全审计自动化并产出结构化产物，便于下游工具消费。项目以 JavaScript 实现，目前已积累 8.4 万星，处于可用且社区活跃的阶段。</p>
+
+<p>github · cloudflare · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> 它直接落在代码审查/安全测试环节，替代人工逐行排查或通用 LLM 提示词，输出可被 CI/CD 与工单系统直接消费的结构化发现，适合需要在开发流水线中嵌入自动化安全审计的团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security-audit</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="kkkkhazixkhazix-skills面向-claude-code-与-codex-的-40-ai-agent-技能包合集-️-7010"><a href="https://github.com/KKKKhazix/khazix-skills">KKKKhazix/khazix-skills：面向 Claude Code 与 Codex 的 40+ AI Agent 技能包合集</a> ⭐️ 7.0/10</h3>
+
+<p>该仓库汇总了 40 多个开箱即用的 AI Agent 技能包，专为 Claude Code 和 Codex 设计，覆盖多模型协作、存储分析、代码写作等编码子任务，旨在解决 AI 辅助开发中的上下文供给与任务分发问题。项目以 Python 为主语言，目前拥有 2.3 万星且日增百余星，整体处于可用阶段，但各技能的成熟度、文档完整性与安装复用性仍需逐个验证。</p>
+
+<p>github · KKKKhazix · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> 它直接增强编码流程中的上下文构建与任务分发环节，替代手工编写提示词或搭建代理的工作，适合希望快速接入多模型协作、代码分析等专用代理的 Claude Code 或 Codex 用户；2.3 万星与持续的日增星数显示社区活跃度与关注度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI编码助手</code>, <code class="language-plaintext highlighter-rouge">#Agent技能包</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="xtool-orgxtool跨平台-xcode-替代支持-linuxwindowsmacos-用-swiftpm-构建部署-ios-应用-️-5010"><a href="https://github.com/xtool-org/xtool">xtool-org/xtool：跨平台 Xcode 替代，支持 Linux/Windows/macOS 用 SwiftPM 构建部署 iOS 应用</a> ⭐️ 5.0/10</h3>
+
+<p>xtool 是一个用 Swift 编写的跨平台 Xcode 替代工具，让开发者能在 Linux、Windows 和 macOS 上直接用 Swift Package Manager 构建并部署 iOS 应用，解决了必须依赖 macOS 硬件才能打包 iOS 的痛点。项目已获 1.7 万星且日增 500+，处于活跃维护、可用于生产的阶段。</p>
+
+<p>github · xtool-org · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> 它落在构建/交付环节，替代了 Xcode 的独占构建链路，适合需要在 CI/CD 或非 Mac 机器上自动化打包 iOS 应用的团队；高星数与日增星数印证了社区对跨平台 iOS 构建的强烈需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#iOS</code>, <code class="language-plaintext highlighter-rouge">#build-tool</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#SwiftPM</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="weave-osrouter-面向智能体系统的-go-模型路由器-️-5010"><a href="https://github.com/weave-os/router">weave-os/router: 面向智能体系统的 Go 模型路由器</a> ⭐️ 5.0/10</h3>
+
+<p>weave-os/router 是一个用 Go 编写的模型路由器，面向智能体系统，声称能在 50 毫秒内将提示路由到合适模型，并通过更换端点降低 40-70% 成本。目前仅有仓库描述和星标数据，缺乏代码、文档、基准测试或维护信息，性能与成本宣称未经验证，处于早期实验阶段。</p>
+
+<p>github · weave-os · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> 它定位于 AI 辅助开发的上下文供给层，可替代人工选择模型的步骤，适合构建智能体系统、关注成本优化的开发者。5850 颗星（今日 +65）显示社区有一定关注度，但实际可用性仍需进一步验证。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-routing</code>, <code class="language-plaintext highlighter-rouge">#agentic-systems</code>, <code class="language-plaintext highlighter-rouge">#llm-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="orjson-存在未修复关键漏洞建议迁移至-meteorjson-️-9010"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">orjson 存在未修复关键漏洞，建议迁移至 meteorjson</a> ⭐️ 9.0/10</h3>
+
+<p>Trail of Bits 披露 Python JSON 库 orjson 存在关键漏洞，维护者未响应且未发布补丁。orjson 在 PyPI 月下载量达 2.27 亿次，排名第 155 位，vLLM、AutoGPT、Streamlit、DSPy 等知名项目均依赖该库。官方建议立即移除 orjson 或切换到 Trail of Bits 维护的 meteorjson 分支（https://github.com/trailofbits/meteorjson）。</p>
+
+<p>rss · Simon Willison · 12月11日 08:30</p>
+
+<p><strong>「影响与行动」</strong> 所有从不可信来源解析 JSON 的 Python 项目均面临风险，首要步骤是检查依赖树中是否直接或间接引用 orjson，随后在 CI 中替换为 meteorjson 或移除该依赖并运行测试验证兼容性。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability</code>, <code class="language-plaintext highlighter-rouge">#orjson</code>, <code class="language-plaintext highlighter-rouge">#meteorjson</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-推出-s3-到-hf-buckets-的-pb-级流式复制工具-️-8010"><a href="https://huggingface.co/blog/hf-s3ream">Hugging Face 推出 S3 到 HF Buckets 的 PB 级流式复制工具</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face 官方博客于 2026-12-11 发文，宣布推出一种从 Amazon S3 向 Hugging Face Buckets 进行 PB 级数据集流式复制的解决方案。文章标题为 "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"。目前仅有标题与发布信息，完整文章内容（工具名称、安装方式、使用限制、定价、代码示例等关键细节）未获取，无法确认该功能是否已正式可用、是否为预览版，或具体的使用前提。</p>
+
+<p>rss · Hugging Face Blog · 12月11日 00:00</p>
+
+<p><strong>「对你的意义」</strong> 如果你需要在 S3 与 Hugging Face 平台之间迁移或同步 TB/PB 级数据集，这项工具一旦可用可避免本地落盘再上传的双倍带宽与时间成本。建议先关注 Hugging Face 官方文档或后续博客更新，确认工具名称、安装命令（如 `pip install hf-s3ream` 或 CLI 入口）、权限要求与计费模式，再在测试环境对比现有 `aws s3 sync` / `rclone` 方案的吞吐与稳定性。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#data-engineering</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code>, <code class="language-plaintext highlighter-rouge">#s3</code>, <code class="language-plaintext highlighter-rouge">#large-scale-data</code>, <code class="language-plaintext highlighter-rouge">#mlops</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="hugging-face-博客介绍在-google-cloud-tpu-上训练下一代-olmo-️-8010"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face 博客介绍在 Google Cloud TPU 上训练下一代 Olmo</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face 博客发布了一篇技术文章，记录 AllenAI 团队在 Google Cloud TPU 上训练下一代 Olmo 开源大语言模型的实践经验。文章标题表明内容涵盖配置、性能与成本等工程细节，但博客正文未在素材中提供，具体的模型版本、TPU 型号、训练规模、超参数、吞吐量或费用等关键可核实信息暂不可得。</p>
+
+<p>rss · Hugging Face Blog · 12月10日 15:05</p>
+
+<p><strong>「对你的意义」</strong> 若你计划在 TPU 上复现或扩展开源 LLM 训练，这篇博客可能提供可直接参考的集群拓扑、XLA 优化、数据加载管线及成本估算。第一步是打开原文链接确认细节是否覆盖你的硬件规模与框架版本，再决定是否按文中配置做小规模复现测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-training</code>, <code class="language-plaintext highlighter-rouge">#TPU</code>, <code class="language-plaintext highlighter-rouge">#Google-Cloud</code>, <code class="language-plaintext highlighter-rouge">#Olmo</code>, <code class="language-plaintext highlighter-rouge">#open-source-LLM</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="sqlite-utils-43-新增-cli-迁移命令可记录并复用-schema-变更-️-8010"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils 4.3 新增 CLI 迁移命令，可记录并复用 Schema 变更</a> ⭐️ 8.0/10</h3>
+
+<p>sqlite-utils 4.3 于 2026-12-10 发布，新增 CLI 迁移功能。开发者可用 `sqlite-utils create-table`、`add-column` 等命令加上 `-R/–record` 参数，将建表、加列等操作写入 `migrations.py`，随后用 `sqlite-utils migrate &lt;db&gt;` 在其它数据库副本上重放。该版本已在 PyPI 上线，文档与演示视频同步可用。</p>
+
+<p>rss · Simon Willison · 12月10日 23:29</p>
+
+<p><strong>「实用价值」</strong> 使用 SQLite 做本地开发、测试或嵌入式部署的团队，现在能像 PostgreSQL/MySQL 一样用版本化迁移管理 Schema，避免手写 SQL 或多库不一致。第一步：`pip install -U sqlite-utils` 后按文档尝试 `–record` 生成迁移文件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#schema-migrations</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#database-tooling</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="google-发布-gemini-transcribe-1支持-8-人说话人分离与自定义词表-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google 发布 Gemini Transcribe 1：支持 8 人说话人分离与自定义词表</a> ⭐️ 7.0/10</h3>
+
+<p>Google 正式推出 Gemini Transcribe 1 语音转文本模型，提供说话人分离（最多 8 人）、自定义领域词表（技术术语、人名）和实时转录模式。通过 AI Studio 以按 Token 计费方式提供：Transcribe 1 约 $0.19/小时，Live 1 约 $0.38/小时。支持语言列表已在 AI Studio 文档公开。社区对比显示，自托管的 Parakeet 或 Cohere 2 成本低一个数量级，但 Cohere 2 不支持自定义词表。</p>
+
+<p>hackernews · acossta · 12月10日 17:17 · <a href="https://news.ycombinator.com/item?id=50841026">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 若你需要处理含专业术语或固定人名的会议、听证会等音频，且不想再跑二次 LLM 纠错，可直接在 AI Studio 试用 Transcribe 1 对比自托管方案；首要动作是用真实音频跑一次准确率与成本测算。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google-ai</code>, <code class="language-plaintext highlighter-rouge">#speaker-diarization</code>, <code class="language-plaintext highlighter-rouge">#ai-studio</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="google-synthid-detector-新增-c2pa-支持并推出-verify-ai-api-️-7010"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google SynthID Detector 新增 C2PA 支持并推出 Verify AI API</a> ⭐️ 7.0/10</h3>
+
+<p>Google 官方博客宣布 SynthID Detector 现已支持检测 C2PA Content Credentials，并同步推出 Verify AI API 供开发者接入 AI 内容验证。该更新已于 2026 年 12 月 10 日发布，属官方已上线功能而非预告。博文未给出 API 访问方式、定价、调用限制或部署要求等实现细节，读者需前往原文进一步确认。</p>
+
+<p>rss · Google AI Blog · 12月10日 17:00</p>
+
+<p><strong>「实用价值」</strong> 需要在产品或审核流程中识别 AI 生成内容的开发者、平台方可评估接入 Verify AI API 或使用更新后的 SynthID Detector；第一步是访问原文链接获取 API 文档、申请入口及使用条款。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SynthID</code>, <code class="language-plaintext highlighter-rouge">#C2PA</code>, <code class="language-plaintext highlighter-rouge">#AI detection</code>, <code class="language-plaintext highlighter-rouge">#Verify AI API</code>, <code class="language-plaintext highlighter-rouge">#Google</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="doordash-大模型搜索降本-98-但时效性不及原生搜索-️-7010"><a href="https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article">DoorDash 大模型搜索降本 98% 但时效性不及原生搜索</a> ⭐️ 7.0/10</h3>
+
+<p>InfoQ 于 2026-12-11 发布文章，介绍 DoorDash 在大模型搜索场景下将成本降低 98% 的实战案例，但指出在信息时效性上原生搜索仍占优势，揭示了架构层面的权衡。文章作者为 Leela Kumili，具体使用的模型、检索架构、降本技术手段、延迟指标及回退策略等细节需阅读原文确认。</p>
+
+<p>rss · InfoQ 中文 · 12月11日 14:00</p>
+
+<p><strong>「实用价值」</strong> 对于评估 LLM 搜索在生产环境中成本与时效性权衡的工程师，此案例提供实测数据参考；第一步可阅读原文获取架构细节，再决定是否尝试类似混合检索方案。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM-search</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#search-architecture</code>, <code class="language-plaintext highlighter-rouge">#DoorDash</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="deepmind-发布真实场景音频转录研究进展可用性未明-️-6010"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">DeepMind 发布真实场景音频转录研究进展，可用性未明</a> ⭐️ 6.0/10</h3>
+
+<p>Google DeepMind 博客于 2026-12-10 发布标题为「Accurate, robust transcription for real-world audio」的文章，宣布在真实场景音频转录方面取得进展。由于缺乏文章全文，无法确认是否已发布可用的模型、API 或代码，也无法获取版本号、获取方式、价格、限制或适用条件等关键细节。目前仅知为研究层面的公开宣告，实际可用性待进一步信息披露。</p>
+
+<p>rss · Google DeepMind Blog · 12月10日 17:06</p>
+
+<p><strong>「对你有什么用」</strong> 目前无法判断该进展是否可直接用于生产或开发。关注语音识别的工程师或研究人员可先关注 DeepMind 后续的技术报告、GitHub 仓库或 API 文档，确认是否有开放权重、推理端点或集成指南后再决定是否试用或对比。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#google-deepmind</code>, <code class="language-plaintext highlighter-rouge">#research-announcement</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="aws-lambda-超时上限从-15-分钟增至-30-分钟-️-6010"><a href="https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article">AWS Lambda 超时上限从 15 分钟增至 30 分钟</a> ⭐️ 6.0/10</h3>
+
+<p>亚马逊云科技将 AWS Lambda 函数的最大超时时间从 15 分钟提升至 30 分钟，这是该限制维持八年后的首次调整。InfoQ 于 2026-12-11 报道此变更，但原文仅提供标题与链接，生效时间、区域覆盖、定价影响及配额申请流程等落地细节尚不清楚。</p>
+
+<p>rss · InfoQ 中文 · 12月11日 13:00</p>
+
+<p><strong>「实用意义」</strong> 运行长耗时任务（如视频转码、大规模数据处理、机器学习推理）的工程师可评估是否不再需要拆分函数或引入 Step Functions。建议先在 AWS 控制台或文档确认新上限是否已在目标区域生效，再在非生产环境测试 30 分钟执行的稳定性与成本。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AWS Lambda</code>, <code class="language-plaintext highlighter-rouge">#Serverless</code>, <code class="language-plaintext highlighter-rouge">#Cloud Computing</code>, <code class="language-plaintext highlighter-rouge">#Timeout</code>, <code class="language-plaintext highlighter-rouge">#AWS</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-官方新手教程创建与使用仓库基础-️-7010"><a href="https://www.youtube.com/watch?v=0IkPdwGrpCc">GitHub 官方新手教程：创建与使用仓库基础</a> ⭐️ 7.0/10</h3>
+
+<p>GitHub 官方频道发布的入门教程，演示如何创建仓库、选择公开或私有可见性、添加 README 以及浏览文件结构。视频时长 19.5 分钟，适合零基础用户跟着实操。</p>
+
+<p>youtube · GitHub · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> GitHub 官方频道出品的 19.5 分钟入门教程，系统讲解创建仓库、公开/私有可见性选择、README.md 与文件结构导航等核心基础操作，适合零基础开发者快速上手。视频播放量 6.5 万次，虽非爆款但官方权威性强、内容结构完整，可作为版本控制入门的标准参考。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Quickstart for repositories - GitHub Docs</li>
+<li>Hello World - GitHub Docs</li>
+<li>Beginner’s guide to GitHub repositories: How to create your first repo - The GitHub Blog</li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#repository</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="github-官方零基础入门全教程合集-️-6010"><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">GitHub 官方零基础入门全教程合集</a> ⭐️ 6.0/10</h3>
+
+<p>这是 GitHub 官方频道发布的零基础入门教程合集，时长约 55 分钟，汇总了「GitHub for beginners」系列的全部剧集。视频预计涵盖从创建账号、仓库管理、分支与 Pull Request、Issue 追踪到 GitHub Actions 等核心基础操作，帮助新手建立完整的 GitHub 使用认知。说明：以上内容基于标题与简介推断，未逐章验证。</p>
+
+<p>youtube · GitHub · 12月11日 12:00</p>
+
+<p><strong>「推荐理由」</strong> 官方出品权威可靠，1.5 万次播放印证了新手群体的持续需求；系统化合集省去了碎片化搜索成本，适合想一次性打通 GitHub 基础流程的开发者或非技术协作者快速上手。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#development-tools</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-10 (ZH)</title>
@@ -1444,253 +1696,6 @@
 <p><strong>「推荐理由」</strong> 该视频播放量达 2.39 万次，作为 18 分钟的入门级教程，适合想快速上手 GitHub 与 AI（如 Copilot）结合使用的开发者，可学到基础配置、常用提示词技巧及实战演示流程。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#copilot</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginners</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-04 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/04/summary-zh.html"/>
-    <updated>2026-12-04T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/04/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 128 条内容，收录 14 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ChromeDevTools/chrome-devtools-mcp：官方 Chrome DevTools MCP 服务器，让 AI 代理直接操作浏览器调试工具</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">Infisical/infisical：开源密钥管理平台，保护密钥、证书与 AI Agent</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">thesysdev/openui: 生成式 UI 的开放标准规范</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-4">mattpocock/skills：AI 代理技能脚本集合</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Qwen4-35B-A3B MoE 模型发布，已上线 Hugging Face 并提供基准测试</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Datasette 1.0a47 新增标签列功能，演示建表与数据录入</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">硬件工程师独自用 AI Agent 构建物理引擎：89 步流程缩至 15 步</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Sebastian Raschka 分析开源权重模型与闭源模型的差距</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">MiniMax-M4 开源多模态 MoE 模型发布，可在 OpenRouter 试用</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">datasette-graphql 3.1a0 发布：支持认证查询与 GraphiQL 4.1.2</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">InfoQ 刊发 AICon 北京分享：StartLux-Decision 后训练与 RSI 实践（仅标题可用）</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git 与 GitHub 零基础完整实战教程</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-2">ThePrimeagen 讲解 Git 与 GitHub 完整教程</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-social-hot-3">Graft 通过 Claude Skills 接入 Claude Code 实操</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="chromedevtoolschrome-devtools-mcp官方-chrome-devtools-mcp-服务器让-ai-代理直接操作浏览器调试工具-️-8010"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp：官方 Chrome DevTools MCP 服务器，让 AI 代理直接操作浏览器调试工具</a> ⭐️ 8.0/10</h3>
-
-<p>这是 Chrome DevTools 官方推出的 MCP 服务器，用 TypeScript 实现，为 AI 编码代理提供对浏览器调试与检查工具的程序化访问。项目目前已获 6 万多星，处于可用且活跃维护阶段，解决了 AI 在 Web 开发中无法直接观测、调试运行中页面的问题。</p>
-
-<p>github · ChromeDevTools · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 它落在“上下文供给”与“测试/调试”环节，让 AI 能像人类开发者一样实时审查 DOM、网络、Console 与性能面板，替代了人工复制粘贴 DevTools 信息的繁琐步骤，适合做 AI 辅助 Web 开发、自动化测试或故障复现的工程师。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#Chrome-DevTools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="infisicalinfisical开源密钥管理平台保护密钥证书与-ai-agent-️-7010"><a href="https://github.com/Infisical/infisical">Infisical/infisical：开源密钥管理平台，保护密钥、证书与 AI Agent</a> ⭐️ 7.0/10</h3>
-
-<p>Infisical 是一个开源的密钥管理平台，用于集中保护密钥、证书、访问权限以及 AI Agent 的凭据，解决开发流程中密钥分散、配置泄露的痛点。项目以 TypeScript 为主语言实现，已积累 3.1 万星并保持活跃维护，处于生产可用的成熟阶段。</p>
-
-<p>github · Infisical · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 它落在开发交付的「密钥与配置分发」环节，替代手动 .env 文件传递与多云厂商密钥碎片化管理，适合需要统一审计、动态注入密钥并接入 AI Agent 管线的团队；3.1 万星与日增百星印证了社区活跃度与落地验证。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#devops</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="thesysdevopenui-生成式-ui-的开放标准规范-️-6010"><a href="https://github.com/thesysdev/openui">thesysdev/openui: 生成式 UI 的开放标准规范</a> ⭐️ 6.0/10</h3>
-
-<p>该仓库定义了生成式 UI 的开放标准规范，旨在为 AI 辅助前端开发提供统一的接口与数据结构。采用 TypeScript 实现，目前处于实验性阶段，主要提供规范定义而非现成工具链。</p>
-
-<p>github · thesysdev · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 适合关注 AI 生成界面标准化的前端架构师与工具链开发者，可作为设计 AI 驱动 UI 系统的参考基准，16.7k Star 显示社区对该方向的高度关注。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#generative-ui</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#open-standard</code>, <code class="language-plaintext highlighter-rouge">#ui-generation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="mattpocockskillsai-代理技能脚本集合-️-5010"><a href="https://github.com/mattpocock/skills">mattpocock/skills：AI 代理技能脚本集合</a> ⭐️ 5.0/10</h3>
-
-<p>该仓库收集了作者个人 .agents 目录下的 AI 代理技能脚本，以 Shell 为主，旨在为工程师提供可复用的代理行为配置。但说明模糊，缺乏明确的使用文档与示例，难以直接判断其对日常开发流程（编码、审查、测试、交付）的实际帮助。目前拥有 33.8 万星标，显示社区关注度高，但成熟度与实用性仍待进一步验证。</p>
-
-<p>github · mattpocock · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 适合想自行定制 AI 代理行为、探索 Shell 级自动化脚本的工程师；可作为参考素材补充现有代理配置，但需自行评估脚本质量与适用性。高星数说明有一定社区活跃度，可作为调研素材。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#shell-scripts</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#configuration</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="qwen4-35b-a3b-moe-模型发布已上线-hugging-face-并提供基准测试-️-8010"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B MoE 模型发布，已上线 Hugging Face 并提供基准测试</a> ⭐️ 8.0/10</h3>
-
-<p>阿里巴巴发布 Qwen4-35B-A3B，这是一个 350 亿参数的 MoE（专家混合）模型，已在 Hugging Face 开放下载（Apache 2.0 许可）。Artificial Analysis 基准测试显示其 AA Intelligence Index 得分为 25（Mistral Large 4 为 26，Qwen3.8-Flash-Next 为 28）。社区实测：在 96 GB RTX 6000 上使用 NVFP4 量化可达 438 tok/s，支持 1M 上下文与视觉/视频输入；编码能力被评价为「quite good」，图生 HTML 效果在本地模型中表现突出。Unsloth 已提供 GGUF 量化版本及量化分析图表。</p>
-
-<p>hackernews · Philpax · 12月4日 02:12 · <a href="https://news.ycombinator.com/item?id=50755448">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对于拥有 80-96 GB 显存（单张或多张）的开发者，该模型可直接用于本地推理、编码辅助、多模态网页生成及微调实验；若显存更小，可下载 Unsloth 的 4-bit/8-bit GGUF 版本在消费级 GPU 上跑通。首要动作：按硬件条件在 Hugging Face 或 Unsloth 页面下载对应量化权重，配合 vLLM / llama.cpp / Ollama 进行基准对比，再决定是否替换现有 Qwen3.8-Flash-Next 或其他日常驱动模型。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Qwen4</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#MoE-model</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="datasette-10a47-新增标签列功能演示建表与数据录入-️-8010"><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Datasette 1.0a47 新增标签列功能，演示建表与数据录入</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 在 Datasette Advent Day 3 视频中演示了如何使用 Datasette 1.0a47 版本创建表、插入和更新数据、修改表结构，以及建立外键和多对多关系。视频同时展示了 1.0a47 新增的「标签列」功能，可指定表在关系中用于摘要显示的列。演示使用单条 `uvx –pre datasette sightings.db –create –root` 命令即可启动最新 Alpha 版并自动创建数据库、获取 root 权限。该功能已在 1.0a47 版本中可用，并附带了更新日志链接。</p>
-
-<p>rss · Simon Willison · 12月3日 23:59</p>
-
-<p><strong>「实用价值」</strong> 想要快速上手 Datasette 进行表结构设计、数据录入及关系建模的开发者，可直接运行文中命令在本地体验 1.0a47 的新功能，首要步骤是安装 uv 后执行该命令即可进入交互界面。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#database</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#data-entry</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="硬件工程师独自用-ai-agent-构建物理引擎89-步流程缩至-15-步-️-6010"><a href="https://drawsolve.com/blog/building-with-ai">硬件工程师独自用 AI Agent 构建物理引擎：89 步流程缩至 15 步</a> ⭐️ 6.0/10</h3>
-
-<p>一位拥有 23 年硬件经验的工程师在 2026 年 4 月离开大厂，独自用编码 Agent（LLM 生成符号残差方程 R(x)=0，确定性求解器负责数学与目标搜索）构建一阶原理工程物理引擎。历经 1000 多次会话、约 30 万行代码、测试套件约为产品代码 75% 的规模。第 2 周，更新后的前沿模型（评论区提到 Fable 5.2 与 Carbon 4）能一次性完成原本多步骤的管线任务，使他将 5 个月搭建的 89 步无状态管线重构为 15 步，并删除约 10 万行代码，同时增强了引擎在新领域的表现。文章为个人经验报告，未提供工具名称、搭建步骤、提示词模式、成本数据或可复现方法。</p>
-
-<p>hackernews · James_Stryker_D · 12月4日 00:55 · <a href="https://news.ycombinator.com/item?id=50754860">社区讨论</a></p>
-
-<p><strong>「意义」</strong> 适合想了解长周期、大代码量下 AI Agent 协作真实心智负荷与架构漂移风险的工程师或技术负责人；第一步可阅读原文并关注评论区提到的 Fable 5.2 与 Carbon 4 模型能力变化，再结合自身项目评估是否引入类似『LLM 写方程、求解器算数』的分工模式。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted development</code>, <code class="language-plaintext highlighter-rouge">#agentic coding</code>, <code class="language-plaintext highlighter-rouge">#LLM workflows</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#case study</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="sebastian-raschka-分析开源权重模型与闭源模型的差距-️-6010"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Sebastian Raschka 分析开源权重模型与闭源模型的差距</a> ⭐️ 6.0/10</h3>
-
-<p>Sebastian Raschka 于 2026-12-03 发布博客《How far behind are open-weight models?》，分析开源权重模型与闭源前沿模型的性能差距。Hacker News 讨论显示：有评论者认为两年旧模型配合护栏已足够应对许多任务；DeepSeek Flash 1017 在美区供应商上实现约 1 亿 token/美元的极低成本；也有观点指出中文模型约落后 6-7 个月，且基准测试不可靠。文章本身为分析综述，未发布可直接部署的新模型或工具。</p>
-
-<p>hackernews · ModelForge · 12月3日 16:22 · <a href="https://news.ycombinator.com/item?id=50748168">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 若你在评估是否可用开源模型替代闭源 API，可先按任务类型用两年旧开源模型（如 Llama 3 系列、Qwen 2.5 等）做离线测试，再对比 DeepSeek Flash 等低成本托管服务的价格与延迟；不要只看基准分，要在自有数据与护栏流程上跑端到端评估。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-models</code>, <code class="language-plaintext highlighter-rouge">#model-comparison</code>, <code class="language-plaintext highlighter-rouge">#llm-evaluation</code>, <code class="language-plaintext highlighter-rouge">#practical-ai</code>, <code class="language-plaintext highlighter-rouge">#sebastian-raschka</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="minimax-m4-开源多模态-moe-模型发布可在-openrouter-试用-️-6010"><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4 开源多模态 MoE 模型发布，可在 OpenRouter 试用</a> ⭐️ 6.0/10</h3>
-
-<p>MiniMax 发布开源权重的原生多模态 MoE 模型 MiniMax-M4，现可通过 OpenRouter 在线测试。官方博客称其在华为 950DT 芯片上吞吐量是 Kimi K3.1 在英伟达 GB300 上的 3 倍，但该芯片对大多数开发者不可获取。社区反馈指出前代 M2/M3 存在过拟合基准、实战编码能力不足的问题。目前 GitHub 仓库尚未公开许可证、本地部署指南及显存需求等关键信息。</p>
-
-<p>hackernews · cmrdporcupine · 12月3日 15:52 · <a href="https://news.ycombinator.com/item?id=50747624">社区讨论</a></p>
-
-<p><strong>「实用建议」</strong> 想评估该模型的开发者可先在 OpenRouter 调用 API 对比实际效果，但因缺乏独立验证和本地部署细节，暂不建议直接替换现有工作流。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#mixture-of-experts</code>, <code class="language-plaintext highlighter-rouge">#openrouter</code>, <code class="language-plaintext highlighter-rouge">#huawei-chips</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="datasette-graphql-31a0-发布支持认证查询与-graphiql-412-️-6010"><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0 发布：支持认证查询与 GraphiQL 4.1.2</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 发布 datasette-graphql 3.1a0（Alpha 版）。主要变化：GraphQL 查询现在以登录用户身份运行，支持 Cookie 或 API Token 认证，可访问受保护的实例和表；内置 GraphiQL 从 1.5.1 升级到 4.1.2（未升级到 5/6 版因 Monaco 编辑器在移动端表现不佳）；修复 base_url 支持，使 GraphiQL 在 Datasette Lite 中也能正确指向端点；依赖 Datasette 1.0a47 或更高版本。作者已在 README 中提供多个可在 Lite 中直接运行的演示链接。</p>
-
-<p>rss · Simon Willison · 12月3日 19:04</p>
-
-<p><strong>「实用价值」</strong> 如果你在用 Datasette 1.0a47+ 并需要对外暴露 GraphQL 接口，升级后即可在受认证保护的数据上直接查询，且 GraphiQL 界面在 Lite 部署下也能正常工作，适合快速分享可交互的查询演示。第一步：将插件升级到 3.1a0 并确认 Datasette 版本满足要求，再在受保护实例上测试带 Token 的查询。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#data-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="infoq-刊发-aicon-北京分享startlux-decision-后训练与-rsi-实践仅标题可用-️-6010"><a href="https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&amp;utm_medium=article">InfoQ 刊发 AICon 北京分享：StartLux-Decision 后训练与 RSI 实践（仅标题可用）</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ 于 2026-12-04 发布来自 AICon 全球人工智能开发与应用大会的文章《StartLux-Decision 背后的后训练工程：RSI 实践》。目前仅能看到标题、来源与标签（后训练工程、RSI、大模型工程实践），正文内容无法获取，因此无法确认文中是否包含具体方法、工具链、超参数、评测结果、可复现步骤或开源情况。</p>
-
-<p>rss · InfoQ 中文 · 12月4日 10:00</p>
-
-<p><strong>「对你的意义」</strong> 关注大模型后训练流程与递归自我改进（RSI）工程落地的研发人员可将此作为会议专题线索，但需先点击原文链接阅读全文，确认是否有可直接参考的技术细节或开放资源，再决定是否投入试用或对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#后训练工程</code>, <code class="language-plaintext highlighter-rouge">#RSI</code>, <code class="language-plaintext highlighter-rouge">#AICon</code>, <code class="language-plaintext highlighter-rouge">#大模型工程实践</code>, <code class="language-plaintext highlighter-rouge">#InfoQ</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-与-github-零基础完整实战教程-️-9010"><a href="https://www.youtube.com/watch?v=3GymExBkKjE">Git 与 GitHub 零基础完整实战教程</a> ⭐️ 9.0/10</h3>
-
-<p>这是一个时长约 5 小时的西班牙语 Git 与 GitHub 入门完整课程，由资深软件工程师 Brais Moure 录制，涵盖从零开始的命令行操作、分支工作流、远程仓库协作等核心技能，并通过实时演示展示实际开发场景。视频播放量达 139 万次，说明该教程在西班牙语开发者社区中被广泛信赖。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 这条 5 小时长视频由实战开发者 Brais Moure 录制，从零开始现场演示 Git 命令、分支工作流与 GitHub 实操，播放量达 139 万次，证明社区高度认可；照着练完即可掌握日常开发必备的版本控制技能。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://moure.dev/">MoureDev | Aprende programación e inteligencia artificial ...</a></li>
-<li><a href="https://www.youtube.com/@mouredev">MoureDev by Brais Moure - YouTube</a></li>
-<li><a href="https://mouredev.pro/">mouredev pro by Brais Moure | Estudia fundamentos de ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="theprimeagen-讲解-git-与-github-完整教程-️-9010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">ThePrimeagen 讲解 Git 与 GitHub 完整教程</a> ⭐️ 9.0/10</h3>
-
-<p>这是一门由 ThePrimeagen 编写的 Git 与 GitHub 完整课程，时长约 4.3 小时，从基础版本控制概念讲到高级工作流，适合开发者系统掌握实用技能。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量已达 66 万次，说明社区高度认可；观众可直接学到日常开发中常用的分支管理、合并冲突解决、远程协作等实操技巧。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#theprimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="graft-通过-claude-skills-接入-claude-code-实操-️-6010"><a href="https://www.youtube.com/watch?v=cyIWQHYoUg8">Graft 通过 Claude Skills 接入 Claude Code 实操</a> ⭐️ 6.0/10</h3>
-
-<p>该视频由 AI LABS 频道发布，标题为「Github Top Trending Tool Just Fixed The AI Agent&#x27;s Biggest Problem」，时长约 12 分钟，播放量 23.8 万。视频介绍 Graft 这一 GitHub 热门工具如何通过 Claude Skills 与 Claude Code 集成，属于面向开发者的实操教程类内容。由于搜索结果未返回该工具的具体技术细节，以上摘要基于标题、频道描述及元数据推断，实际视频可能包含 Graft 的安装配置、Claude Skills 编写示例、与 AI Agent 协作的演示等实操环节。</p>
-
-<p>youtube · GitHub · 12月4日 11:31</p>
-
-<p><strong>「推荐理由」</strong> 视频以 23.9 万次播放量展示 Graft 如何通过 Claude Skills 直接接入 Claude Code，完整演示了 Claude Skills 的配置与调用流程，适合想在 AI 编程工作流中落地工具链的开发者参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.m.wikipedia.org/wiki/Graft_%28politics%29">Graft (politics ) - Wikipedia</a></li>
-<li><a href="https://en.m.wikipedia.org/wiki/Graft">Graft - Wikipedia</a></li>
-<li><a href="https://www.merriam-webster.com/dictionary/graft">GRAFT Definition &amp; Meaning - Merriam-Webster</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#Graft</code>, <code class="language-plaintext highlighter-rouge">#Claude Skills</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
 
 <hr />
  ]]></content>

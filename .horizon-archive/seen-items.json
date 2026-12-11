@@ -61,30 +61,6 @@
    "last_seen": "2026-12-06",
    "title": "How To Use GitHub For Beginners"
   },
-  "hackernews:story:50749376": {
-   "last_seen": "2026-12-03",
-   "title": "Prelude 9B open European model"
-  },
-  "hackernews:story:50750276": {
-   "last_seen": "2026-12-03",
-   "title": "Post-quantum key exchange in Tailscale v1.106"
-  },
-  "rss:huggingface.co_blog_feed.xml:c86dc9c84cf7f490": {
-   "last_seen": "2026-12-03",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
-  },
-  "rss:huggingface.co_blog_feed.xml:cbe7fe7c43bf2c42": {
-   "last_seen": "2026-12-03",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-  },
-  "rss:simonwillison.net_atom_everything_:70f15eaf69d2d8ff": {
-   "last_seen": "2026-12-03",
-   "title": "Datasette Charts: Datasette Advent Day 2"
-  },
-  "github:trending:jingyaogong/minimind": {
-   "last_seen": "2026-12-03",
-   "title": "jingyaogong/minimind"
-  },
   "youtube:video:3GymExBkKjE": {
    "last_seen": "2026-12-04",
    "title": "Curso COMPLETO de GIT y GITHUB desde CERO para PRINCIPIANTES"
@@ -428,6 +404,66 @@
   "github:trending:forcedotcom/sf-skills": {
    "last_seen": "2026-12-10",
    "title": "forcedotcom/sf-skills"
+  },
+  "rss:simonwillison.net_atom_everything_:fb3cbca66bd377f5": {
+   "last_seen": "2026-12-11",
+   "title": "Unpatched critical vulnerabilities in orjson"
+  },
+  "rss:huggingface.co_blog_feed.xml:5232e4b68b587092": {
+   "last_seen": "2026-12-11",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+  },
+  "rss:huggingface.co_blog_feed.xml:33270ab39ee3c0db": {
+   "last_seen": "2026-12-11",
+   "title": "Training the next Olmo with Google Cloud TPUs"
+  },
+  "rss:simonwillison.net_atom_everything_:97b2f7d623d70c5d": {
+   "last_seen": "2026-12-11",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
+  },
+  "hackernews:story:50841026": {
+   "last_seen": "2026-12-11",
+   "title": "Gemini Transcribe 1"
+  },
+  "rss:blog.google_technology_ai_rss_:7ece8811cec0e5df": {
+   "last_seen": "2026-12-11",
+   "title": "New updates to SynthID Detector"
+  },
+  "rss:www.infoq.cn_feed:236e95a53b423d89": {
+   "last_seen": "2026-12-11",
+   "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了"
+  },
+  "github:trending:cloudflare/security-audit-skill": {
+   "last_seen": "2026-12-11",
+   "title": "cloudflare/security-audit-skill"
+  },
+  "github:trending:KKKKhazix/khazix-skills": {
+   "last_seen": "2026-12-11",
+   "title": "KKKKhazix/khazix-skills"
+  },
+  "youtube:video:0IkPdwGrpCc": {
+   "last_seen": "2026-12-11",
+   "title": "How To Use GitHub Repositories For Beginners"
+  },
+  "rss:deepmind.google_blog_rss.xml:6aa30f785d4a7dc8": {
+   "last_seen": "2026-12-11",
+   "title": "Accurate, robust transcription for real-world audio"
+  },
+  "rss:www.infoq.cn_feed:70557bf7d8d8197d": {
+   "last_seen": "2026-12-11",
+   "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟"
+  },
+  "youtube:video:zZuqjoLEYzo": {
+   "last_seen": "2026-12-11",
+   "title": "A complete beginner's guide to mastering GitHub"
+  },
+  "github:trending:xtool-org/xtool": {
+   "last_seen": "2026-12-11",
+   "title": "xtool-org/xtool"
+  },
+  "github:trending:weave-os/router": {
+   "last_seen": "2026-12-11",
+   "title": "weave-os/router"
   }
  }
 }
