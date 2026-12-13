@@ -3,9 +3,274 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-12T12:24:51+00:00</updated>
+  <updated>2026-12-13T10:08:34+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-13 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/13/summary-en.html"/>
+    <updated>2026-12-13T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/13/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 16 of 82 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">The-PR-Agent/pr-agent: Open-source AI PR reviewer with multi-model support</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">QwenLM/qwen-code: Terminal AI Coding Agent</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">coleam00/Archon: Open-source harness builder for deterministic AI coding workflows</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">n8n-io/n8n: Fair-code workflow automation with native AI and MCP support</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-5">google-gemini/gemini-cli: Terminal AI Agent with Gemini &amp; MCP Support</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-6">kodustech/kodus-ai: Self-hosted AI code review bot with BYOK</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-7">openqodex/openqodex: Self-hosted AI code review with pre-push and CI checks</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-8">can1357/oh-my-pi: IDE-integrated multi-provider AI coding agent</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-9">HexmosTech/git-lrc: AI micro code reviews on git commit via Gemini</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-10">stefanoginella/herdr-powertools: AI coding agent tools for Herdr desktop app</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-11">swarmcns/swarmcns: Git-native agent swarm orchestration with MCP server</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Datasette plugin adds zero-config Bluesky sign-in via AT Protocol</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Cloudflare Releases Clef 2 Open-Weight Decision Model on Workers AI</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Complete Git and GitHub Tutorial for Data Engineers (2025)</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-social-hot-2">Official GitHub Tutorial: Essential Steps for Beginners</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-3">Coder Coder: Git &amp; GitHub Beginner Tutorial (2026) | 124K Views</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="the-pr-agentpr-agent-open-source-ai-pr-reviewer-with-multi-model-support-️-9010"><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent: Open-source AI PR reviewer with multi-model support</a> ⭐️ 9.0/10</h3>
+
+<p>PR Agent is an open-source AI pull request reviewer written in Python that automates code review tasks such as generating PR summaries, code suggestions, and security checks. It supports multiple LLM backends including OpenAI, Anthropic, and Ollama, and can be self-hosted or integrated into CI/CD pipelines. With over 17,000 stars and recent active commits, it is a mature, production-ready tool.</p>
+
+<p>github · The-PR-Agent · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It plugs directly into the code review stage, cutting manual review effort by providing AI-generated summaries, suggestions, and security scans. Its multi-model support and self-hosting option avoid vendor lock-in, making it a good fit for teams that want an AI-assisted PR workflow they control.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#devtools</code>, <code class="language-plaintext highlighter-rouge">#pull-request-automation</code>, <code class="language-plaintext highlighter-rouge">#llm-integration</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="qwenlmqwen-code-terminal-ai-coding-agent-️-8010"><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code: Terminal AI Coding Agent</a> ⭐️ 8.0/10</h3>
+
+<p>Qwen Code is an open-source AI coding agent that runs in the terminal, letting developers get AI-assisted code generation, editing, and explanation without leaving their command-line workflow. It is written in TypeScript and distributed as an installable CLI tool. With over 31k stars and recent commits, the project is actively developed, though the high number of open issues suggests it is still maturing toward production readiness.</p>
+
+<p>github · QwenLM · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It targets the code-writing phase by embedding an AI agent directly into the terminal, replacing the need to switch to a separate IDE or web UI for AI help. The 31k+ stars indicate strong community interest and ongoing activity, making it a practical choice for developers who prefer a CLI-first coding assistant.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#terminal</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="coleam00archon-open-source-harness-builder-for-deterministic-ai-coding-workflows-️-8010"><a href="https://github.com/coleam00/Archon">coleam00/Archon: Open-source harness builder for deterministic AI coding workflows</a> ⭐️ 8.0/10</h3>
+
+<p>Archon is an open-source harness builder that makes AI-assisted coding deterministic and repeatable through a TypeScript/Bun CLI and YAML-defined workflows. It addresses the inconsistency problem in AI coding by providing structured, reproducible workflow configurations. The project is actively maintained with recent pushes and shows a working implementation, though 308 open issues suggest ongoing maturation.</p>
+
+<p>github · coleam00 · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> Archon fits into the context-supply and workflow-engine layer of the AI development loop, replacing ad-hoc prompt chains with version-controlled YAML workflows that can be shared across teams. With 24k stars and active development, it suits developers and teams who want reproducible AI coding pipelines without vendor lock-in.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#workflow-engine</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#deterministic-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript-cli</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="n8n-ion8n-fair-code-workflow-automation-with-native-ai-and-mcp-support-️-8010"><a href="https://github.com/n8n-io/n8n">n8n-io/n8n: Fair-code workflow automation with native AI and MCP support</a> ⭐️ 8.0/10</h3>
+
+<p>n8n is a mature visual workflow automation platform (created 2019, 214k+ stars) that natively supports AI capabilities and the MCP protocol. It lets developers connect LLMs to business processes and 400+ external services through a low-code interface while allowing custom TypeScript code, and can be self-hosted or used in the cloud. The project is production-ready with comprehensive documentation and active maintenance.</p>
+
+<p>github · n8n-io · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It fits the context-supply and delivery phases: developers can visually wire AI models into existing systems and data sources instead of writing glue code or building custom integration layers. The 214k stars signal strong community adoption, making it suitable for teams that need to rapidly embed AI into operational workflows across many services.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#workflow-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-integration</code>, <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="google-geminigemini-cli-terminal-ai-agent-with-gemini--mcp-support-️-8010"><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli: Terminal AI Agent with Gemini &amp; MCP Support</a> ⭐️ 8.0/10</h3>
+
+<p>google-gemini/gemini-cli is an open-source AI agent that brings Google&#x27;s Gemini model directly into the terminal via a command-line interface. It supports the Model Context Protocol (MCP) for tool integration, enabling developers to perform coding assistance, queries, and automation tasks without leaving the shell. Built in TypeScript, the project has over 109k stars and recent activity, indicating a usable, production-ready tool.</p>
+
+<p>github · google-gemini · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It plugs Gemini&#x27;s capabilities into the coding and context-supply phases of development, letting terminal-centric developers invoke AI assistance and MCP-connected tools inline. The high star count (109k) and frequent updates signal an active, reliable option for CLI-focused workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="kodustechkodus-ai-self-hosted-ai-code-review-bot-with-byok-️-8010"><a href="https://github.com/kodustech/kodus-ai">kodustech/kodus-ai: Self-hosted AI code review bot with BYOK</a> ⭐️ 8.0/10</h3>
+
+<p>kodus-ai is an open-source, self-hosted AI code review bot that lets teams bring their own LLM for pull request analysis, positioning itself as a CodeRabbit alternative. It addresses the code review phase by automating PR feedback while keeping code and data private through self-hosting. Built in TypeScript with 1.7k stars and recent activity, the project is usable but carries a high open issue count (288) that suggests ongoing development.</p>
+
+<p>github · kodustech · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It plugs directly into the PR review loop, replacing or augmenting manual reviews with configurable AI feedback that runs on your own infrastructure and API keys — ideal for teams that need privacy, cost control, or custom review policies without relying on a SaaS vendor.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#byok</code>, <code class="language-plaintext highlighter-rouge">#developer-tool</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="openqodexopenqodex-self-hosted-ai-code-review-with-pre-push-and-ci-checks-️-8010"><a href="https://github.com/openqodex/openqodex">openqodex/openqodex: Self-hosted AI code review with pre-push and CI checks</a> ⭐️ 8.0/10</h3>
+
+<p>OpenQodex is an open-source AI code review tool that runs a separate reviewer on your changes before you push, integrating with Claude Code, Codex, Cursor, Cline, and Goose. It also reviews pull requests in your CI via a GitHub Action, requiring no dedicated server. Built in TypeScript under Apache 2.0, the project has 1.6k stars and recent commits, indicating active maintenance but still early with 157 open issues.</p>
+
+<p>github · openqodex · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It fits the code-review stage by adding automated AI reviews both locally pre-push and in CI, replacing manual review steps for teams using popular AI coding assistants. The 1.6k stars and frequent updates suggest a growing community, making it suitable for developers wanting self-hosted, multi-assistant review without managing a server.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#github-actions</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-8"></a></p>
+<h3 id="can1357oh-my-pi-ide-integrated-multi-provider-ai-coding-agent-️-7010"><a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi: IDE-integrated multi-provider AI coding agent</a> ⭐️ 7.0/10</h3>
+
+<p>oh-my-pi is a coding agent that integrates directly with your IDE, supporting multiple LLM providers such as OpenAI and Anthropic. It aims to streamline the coding workflow by bringing AI assistance into the development environment. The project is written primarily in TypeScript and shows high community interest with over 41k stars, though its maturity remains uncertain due to many open issues and unusual timestamp metadata.</p>
+
+<p>github · can1357 · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It targets the code-writing phase by embedding an AI agent inside the IDE, replacing manual context switching between chat interfaces and the editor. The multi-provider design lets developers choose models without vendor lock-in, making it attractive for teams experimenting with AI-assisted coding. The 41k stars indicate strong community attention, but the high issue count suggests active development or unresolved bugs.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ide-integration</code>, <code class="language-plaintext highlighter-rouge">#multi-provider</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-9"></a></p>
+<h3 id="hexmostechgit-lrc-ai-micro-code-reviews-on-git-commit-via-gemini-️-7010"><a href="https://github.com/HexmosTech/git-lrc">HexmosTech/git-lrc: AI micro code reviews on git commit via Gemini</a> ⭐️ 7.0/10</h3>
+
+<p>HexmosTech/git-lrc is a free, lightweight AI code reviewer that runs on each git commit using Google&#x27;s Gemini model to automate micro-reviews. It targets the code review phase by providing immediate, automated feedback on small changes, reducing manual review overhead. Written in Go, the project has gathered 1.5k stars and recent commits, though limited documentation means its maturity is still emerging.</p>
+
+<p>github · HexmosTech · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It slots into the commit workflow to give instant AI micro-reviews via Gemini, replacing manual nit-picking for small changes and appealing to solo developers or teams wanting a zero-config review boost; its 1.5k stars signal active community interest.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#git-hook</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-10"></a></p>
+<h3 id="stefanoginellaherdr-powertools-ai-coding-agent-tools-for-herdr-desktop-app-️-5010"><a href="https://github.com/stefanoginella/herdr-powertools">stefanoginella/herdr-powertools: AI coding agent tools for Herdr desktop app</a> ⭐️ 5.0/10</h3>
+
+<p>stefanoginella/herdr-powertools provides a toolkit for the Herdr desktop app that integrates AI coding agents such as Claude Code and Codex, aiming to let developers stay in the Herdr environment instead of constantly switching to an IDE. The project is written in JavaScript and is very new (created three weeks ago) with 12 open issues, indicating an early, experimental stage.</p>
+
+<p>github · stefanoginella · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> It targets the context‑switching pain point in AI‑assisted coding by embedding agents directly into the Herdr workflow, which could benefit developers who already use Herdr and want a tighter loop without leaving the app; the 189 stars suggest some community interest despite the low maturity.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#herdr</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#codex</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-11"></a></p>
+<h3 id="swarmcnsswarmcns-git-native-agent-swarm-orchestration-with-mcp-server-️-5010"><a href="https://github.com/swarmcns/swarmcns">swarmcns/swarmcns: Git-native agent swarm orchestration with MCP server</a> ⭐️ 5.0/10</h3>
+
+<p>SwarmCNS is an agent-swarm orchestration framework that provides Git-native memory, coordination, verification, and an MCP server for AI agents. It is implemented in Python and targets the agentic-coding workflow, positioning itself as a central nervous system for multi-agent systems. The project appears to be in an early or experimental stage with limited public evidence of maturity or production readiness.</p>
+
+<p>github · swarmcns · Dec 13, 09:59</p>
+
+<p><strong>「Why Recommended」</strong> This project addresses the agent-orchestration layer of AI-assisted development, offering Git-backed memory and coordination for swarms of coding agents — relevant for developers building or experimenting with multi-agent workflows using tools like Claude Code, Cursor, or Codex. Its 174 stars indicate early community interest, though practical utility remains unverified.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#git-native</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="datasette-plugin-adds-zero-config-bluesky-sign-in-via-at-protocol-️-8010"><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">Datasette plugin adds zero-config Bluesky sign-in via AT Protocol</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison released datasette-auth-atproto 0.1, a new Datasette plugin that enables "Sign in with Bluesky" or any AT Protocol identity. Unlike GitHub or Google OAuth, this plugin requires no third-party dashboard configuration — install it and it works immediately. The release includes a video walkthrough and full documentation on Datasette&#x27;s authentication and permissions system.</p>
+
+<p>rss · Simon Willison · Dec 12, 23:54</p>
+
+<p><strong>「Why it matters」</strong> Datasette operators can now add Bluesky/AT Protocol login to their instances in minutes without OAuth app registration. First step: install datasette-auth-atproto from GitHub and follow the authentication docs to enable it.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#authentication</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#atproto</code>, <code class="language-plaintext highlighter-rouge">#plugin</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="cloudflare-releases-clef-2-open-weight-decision-model-on-workers-ai-️-7010"><a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/">Cloudflare Releases Clef 2 Open-Weight Decision Model on Workers AI</a> ⭐️ 7.0/10</h3>
+
+<p>Cloudflare released Clef 2, an Apache 2.0–licensed open-weight decision model built on a Qwen4 mixture-of-experts backbone, available on Workers AI. The model accepts text, JSON, and up to 32 images as input and returns probability scores instead of generated text, priced at $0.24 per million input tokens. The announcement comes from a third-party summary (MarkTechPost) dated 2026-12-12, not from Cloudflare&#x27;s official documentation, and no API docs, model card, or usage examples are linked in the source.</p>
+
+<p>rss · MarkTechPost · Dec 13, 02:41</p>
+
+<p><strong>「Why It Matters」</strong> Developers building edge-based classification, routing, or decision-making features can evaluate Clef 2 as a low-cost, multimodal probability model on Workers AI. The first step is to verify availability and details in Cloudflare&#x27;s official Workers AI documentation or API reference before integrating.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Workers AI</code>, <code class="language-plaintext highlighter-rouge">#decision model</code>, <code class="language-plaintext highlighter-rouge">#open-weight</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="complete-git-and-github-tutorial-for-data-engineers-2025-️-8010"><a href="https://www.youtube.com/watch?v=Kr8l7rQGwNs">Complete Git and GitHub Tutorial for Data Engineers (2025)</a> ⭐️ 8.0/10</h3>
+
+<p>This 4+ hour tutorial by Ansh Lamba teaches Git and GitHub fundamentals tailored for data engineers, covering version-control workflows, commands, and best practices. The description promises a comprehensive guide to mastering Git for data engineering tasks. (Inferred from title and description; full video not viewed.)</p>
+
+<p>youtube · GitHub · Dec 13, 09:59</p>
+
+<p><strong>「Why it&#x27;s hot」</strong> This 4+ hour tutorial from practitioner Ansh Lamba has garnered 123k views, offering hands-on Git/GitHub workflows, commands, and best practices tailored for data engineers.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Data Engineering</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="official-github-tutorial-essential-steps-for-beginners-️-6010"><a href="https://www.youtube.com/watch?v=pJYOG6klqj8">Official GitHub Tutorial: Essential Steps for Beginners</a> ⭐️ 6.0/10</h3>
+
+<p>This 46-minute tutorial from the Corbin channel walks through essential GitHub workflows — creating repositories, managing branches, making commits, and merging changes — aimed at beginners who want a single end-to-end guide. The description points to a companion blog post at boostmyagent.com for additional reference. (This summary is inferred from the title, description, and public metadata; no transcript was available.)</p>
+
+<p>youtube · GitHub · Dec 13, 09:59</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> This 46-minute official GitHub tutorial has attracted 638k views, offering beginners a comprehensive walkthrough of essential GitHub workflows from repository creation to collaboration. Viewers can follow along to master core version-control practices without prior experience.</p>
+
+<details><summary>References</summary>
+<ul>
+<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
+<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#workflow</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="coder-coder-git--github-beginner-tutorial-2026--124k-views-️-6010"><a href="https://www.youtube.com/watch?v=h2a3Kw-I_Ec">Coder Coder: Git &amp; GitHub Beginner Tutorial (2026) | 124K Views</a> ⭐️ 6.0/10</h3>
+
+<p>This 56-minute tutorial from Coder Coder walks absolute beginners through Git version control fundamentals and GitHub collaboration workflows. Based on the title and description, it covers installing Git, basic commands (init, add, commit, push, pull), branching, merging, and working with remote repositories on GitHub. The video appears structured as a complete end-to-end introduction for developers new to version control.</p>
+
+<p>youtube · GitHub · Dec 13, 09:59</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> With 124K views, this tutorial has proven demand from beginners seeking a single, coherent walkthrough rather than fragmented docs. Viewers can walk away with a working mental model of the Git → GitHub loop, ready to contribute to projects or manage their own code history.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-12 (EN)</title>
@@ -1235,249 +1500,6 @@
 <p><strong>「Why it matters」</strong> Datasette users can now create tailored, interactive data dashboards without leaving the Datasette environment, using familiar web technologies. To try it, install the plugin from the GitHub repository and follow the README to build your first app against your own data.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#datasette-apps</code>, <code class="language-plaintext highlighter-rouge">#data-dashboard</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-06 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/06/summary-en.html"/>
-    <updated>2026-12-06T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/06/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 14 of 102 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">openinterpreter/openinterpreter: Local coding agent for open models</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">codewhale-hq/Codewhale: Open-source Rust coding agent for terminal, web, and desktop</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-3">unslothai/unsloth: Local LLM fine-tuning accelerator with VRAM optimization</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-4">ggml-org/llama.cpp: C/C++ LLM inference engine for local deployment</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-5">jundot/omlx: Local LLM inference server for Apple Silicon with menu-bar management</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-6">Niko1221/Strata: Cross-platform one-click LLM inference engine for consumer hardware</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-7">ccch1mneyyy/dsh-Go: Mobile client for DeepSeek Harness on Android</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Datasette Agent: AI assistant for SQLite data analysis now in free preview</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Practitioner blog post shares hard-won lessons on agent memory systems</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-llm 0.2a0 adds built-in `datasette llm` command</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">How To Use GitHub For Beginners</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">TwoMinutePapers explains a new finding about Claude</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-3">7 Free AI GitHub Repos Trending Now</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-social-hot-4">7 GitHub Privacy Tools Reviewed in Lab Test</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="openinterpreteropeninterpreter-local-coding-agent-for-open-models-️-9010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: Local coding agent for open models</a> ⭐️ 9.0/10</h3>
-
-<p>OpenInterpreter is a local coding agent that lets open models such as Kimi, GLM, Qwen, and DeepSeek read, write, and execute code directly on your machine. Built with a Rust core and Python bindings, it replaces manual copy‑paste and execution steps in the development loop. The project has been actively maintained since 2023 and has gathered 69k stars, indicating production‑ready maturity.</p>
-
-<p>github · openinterpreter · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It fits the coding phase by letting developers run open‑source LLMs locally to generate and execute code without leaving the terminal, ideal for teams that prefer self‑hosted models and want a faster feedback cycle.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-models</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="codewhale-hqcodewhale-open-source-rust-coding-agent-for-terminal-web-and-desktop-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: Open-source Rust coding agent for terminal, web, and desktop</a> ⭐️ 9.0/10</h3>
-
-<p>Codewhale is an open-source coding agent written in Rust that runs in the terminal, web, and desktop. It supports any LLM model, multi-agent fleets, MCP and plugin extensions, OS-level sandboxing, and session receipts. The project is actively developed with over 41k stars and recent commits, indicating a usable and mature tool for AI-assisted coding workflows.</p>
-
-<p>github · codewhale-hq · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It targets the coding and context-supply stages of development, replacing manual code writing, retrieval, and debugging with an autonomous multi-agent system that can be extended via MCP/plugins. The 41k+ stars and 3.5k forks signal strong community adoption, making it suitable for developers who want a flexible, model-agnostic AI coding assistant that runs locally or in the cloud.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="unslothaiunsloth-local-llm-fine-tuning-accelerator-with-vram-optimization-️-8010"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth: Local LLM fine-tuning accelerator with VRAM optimization</a> ⭐️ 8.0/10</h3>
-
-<p>Unsloth provides a local UI and framework for training and running LLMs and diffusion models, focusing on reducing VRAM usage and training time. It supports formats like GGUF and MLX and models such as Qwen4, DeepSeek-V4.1, and Gemma 4. Built in Python, it has 81k+ stars and active daily growth, indicating a mature and actively maintained tool for ML engineers.</p>
-
-<p>github · unslothai · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It directly accelerates the model training/fine-tuning stage by cutting memory and compute costs, replacing manual optimization efforts. Ideal for AI/ML engineers who need efficient local LLM fine-tuning, backed by strong community adoption (81k stars, 181 daily).</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM微调</code>, <code class="language-plaintext highlighter-rouge">#本地训练</code>, <code class="language-plaintext highlighter-rouge">#显存优化</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#GPU加速</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="ggml-orgllamacpp-cc-llm-inference-engine-for-local-deployment-️-8010"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp: C/C++ LLM inference engine for local deployment</a> ⭐️ 8.0/10</h3>
-
-<p>llama.cpp is a mature, actively maintained C/C++ library for running large language model inference locally on consumer hardware without requiring GPU clusters or cloud APIs. It provides cross-platform support and serves as the foundational runtime for many offline AI coding assistants and tools. The project is production-ready with comprehensive documentation and a large community.</p>
-
-<p>github · ggml-org · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It addresses the inference layer of the AI development stack, enabling private, offline model execution that powers tools like Continue and local Copilot alternatives. With over 137k stars and daily activity, it&#x27;s a proven choice for developers who need to self-host LLMs or understand the local inference stack.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM推理</code>, <code class="language-plaintext highlighter-rouge">#本地部署</code>, <code class="language-plaintext highlighter-rouge">#C++</code>, <code class="language-plaintext highlighter-rouge">#AI基础设施</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="jundotomlx-local-llm-inference-server-for-apple-silicon-with-menu-bar-management-️-8010"><a href="https://github.com/jundot/omlx">jundot/omlx: Local LLM inference server for Apple Silicon with menu-bar management</a> ⭐️ 8.0/10</h3>
-
-<p>omlx is a local LLM inference server optimized for Apple Silicon that uses continuous batching and SSD caching to accelerate model serving, all controllable from the macOS menu bar. It addresses the context-provision step in AI-assisted development by letting Mac developers run private, fast models locally instead of calling cloud APIs. Built in Python, the project has gathered 24.5k stars and daily growth, suggesting it is actively maintained and usable for day-to-day coding assistance.</p>
-
-<p>github · jundot · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It replaces cloud LLM calls with a local, Apple-Silicon-tuned server that stays resident in the menu bar, cutting latency and keeping code private — ideal for macOS developers who want instant, offline code generation, refactoring, or test writing without leaving their machine.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#inference-server</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#macos</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="niko1221strata-cross-platform-one-click-llm-inference-engine-for-consumer-hardware-️-7010"><a href="https://github.com/Niko1221/Strata">Niko1221/Strata: Cross-platform one-click LLM inference engine for consumer hardware</a> ⭐️ 7.0/10</h3>
-
-<p>Strata is a C++ inference engine that lets developers run large language models on any consumer hardware — Windows, Linux, or macOS — with a one-click install. It supports Intel, AMD, Nvidia, and Apple silicon, removing the complex setup usually required for local LLM deployment. The project has gathered over 52k stars and continues to gain hundreds daily, indicating active maintenance and community trust.</p>
-
-<p>github · Niko1221 · Dec 6, 03:54</p>
-
-<p><strong>「Why Recommended」</strong> It fits the local-model runtime layer of the AI-assisted coding workflow, giving developers a privacy-preserving, offline-capable foundation for code completion, refactoring, and QA without cloud costs. Teams that want to self-host models on existing laptops or workstations will find it a practical drop-in replacement for heavier inference stacks.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-inference</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#C++</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-7"></a></p>
-<h3 id="ccch1mneyyydsh-go-mobile-client-for-deepseek-harness-on-android-️-6010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go: Mobile client for DeepSeek Harness on Android</a> ⭐️ 6.0/10</h3>
-
-<p>dsh-Go is a Flutter-based Android application that runs DeepSeek Harness locally on a phone and can remotely control a development machine. It targets a mobile-first AI coding assistance workflow, letting developers execute an LLM-powered coding agent on-device and operate a remote workstation from their handset. The project is written in Dart, has accumulated over 38,000 stars but also more than 1,200 open issues, indicating an early-stage, experimental maturity level.</p>
-
-<p>github · ccch1mneyyy · Dec 6, 03:54</p>
-
-<p><strong>「Why recommended」</strong> It provides a novel mobile entry point for AI-assisted coding by putting a local DeepSeek Harness agent on Android and adding remote desktop control, which may interest developers experimenting with on-device LLM agents or wanting to manage a coding session from a phone.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-client</code>, <code class="language-plaintext highlighter-rouge">#deepseek</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#remote-control</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-agent-ai-assistant-for-sqlite-data-analysis-now-in-free-preview-️-8010"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent: AI assistant for SQLite data analysis now in free preview</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison released Datasette Agent, an AI assistant that helps analyze and explore data in SQLite databases. A free preview instance is live at agent.datasette.io, accessible via GitHub sign-in (used only to discourage abuse). The agent integrates with Datasette Charts, allowing users to ask it to add annotations explaining gaps in visualized data. The demo video was recorded using this preview instance, which is available for immediate testing.</p>
-
-<p>rss · Simon Willison · Dec 5, 23:57</p>
-
-<p><strong>「Why it matters」</strong> Data analysts and developers working with SQLite can immediately try an AI assistant that writes queries, explores schemas, and annotates charts without local setup. First step: visit agent.datasette.io, sign in with GitHub, and start asking questions about your own SQLite data or the provided examples.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#ai-assistant</code>, <code class="language-plaintext highlighter-rouge">#data-analysis</code>, <code class="language-plaintext highlighter-rouge">#llm-tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="practitioner-blog-post-shares-hard-won-lessons-on-agent-memory-systems-️-7010"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Practitioner blog post shares hard-won lessons on agent memory systems</a> ⭐️ 7.0/10</h3>
-
-<p>A practitioner blog post on hatchery.build shares experience-based lessons on building effective agent memory systems. Commenters confirm the post covers why naive memory approaches fail — particularly around missing temporality and scope handling — and describes practical solutions including claim classification pipelines, ontologies, human-in-the-loop review for conflict resolution, and a working three-part storage architecture. One commenter details their own system: unstructured directories for specs/research/ideas, plus two other components not fully quoted. Another notes Claude Code&#x27;s built-in memory injects excessive context (50KB/session) and they disable it entirely. The full article content is not available, so implementation specifics (tools, code, configs) cannot be verified.</p>
-
-<p>hackernews · tosh · Dec 6, 00:06 · <a href="https://news.ycombinator.com/item?id=50779419">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> If you&#x27;re building or using LLM agents with persistent memory, this post and the comment thread surface concrete failure modes (over-generalization, context bloat, conflict handling) and a practitioner-validated architecture pattern. First step: audit whether your current memory system handles temporality, scope, and conflict review — if not, expect silent degradation as agents "lawyer" past statements.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#llm-agents</code>, <code class="language-plaintext highlighter-rouge">#software-engineering</code>, <code class="language-plaintext highlighter-rouge">#experience-report</code>, <code class="language-plaintext highlighter-rouge">#rag-systems</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-llm-02a0-adds-built-in-datasette-llm-command-️-7010"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0 adds built-in `datasette llm` command</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison released datasette-llm 0.2a0, an alpha version of the plugin that adds a `datasette llm` sub-command to Datasette. The command exposes the full LLM CLI — including key management and model calls — so users can run `datasette llm keys set openai` to configure API keys without a separate LLM installation. This is especially useful when Datasette was installed via Homebrew or `uv tool install datasette`, where the standalone `llm` command would not be on the PATH. The release is marked alpha (0.2a0), meaning it is usable but early.</p>
-
-<p>rss · Simon Willison · Dec 5, 23:12</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who want to call LLMs or manage API keys from within their Datasette environment can now do so directly, without installing the separate LLM package. First step: ensure the datasette-llm plugin is installed (it comes with Datasette Agent) and run `datasette llm keys set openai` to add an OpenAI key, then use other `datasette llm` sub-commands to run models.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="how-to-use-github-for-beginners-️-7010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">How To Use GitHub For Beginners</a> ⭐️ 7.0/10</h3>
-
-<p>This official GitHub beginner tutorial (~10 minutes, 2.1M views) walks through core GitHub workflows such as creating repositories, making commits, and opening pull requests. The video is designed for developers new to GitHub and provides clear, reproducible steps for getting started with version control. Content inferred from title and metadata; no detailed transcript available.</p>
-
-<p>youtube · GitHub · Dec 6, 03:54</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> This official GitHub tutorial has 2.1M views and packs core workflows — repositories, commits, pull requests — into a concise 10-minute walkthrough. Beginners get authoritative, reproducible steps they can follow immediately, while experienced developers can use it as a quick refresher or onboarding resource.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#git</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="twominutepapers-explains-a-new-finding-about-claude-️-7010"><a href="https://www.youtube.com/watch?v=rQktQuQajV0">TwoMinutePapers explains a new finding about Claude</a> ⭐️ 7.0/10</h3>
-
-<p>Based on the title and the channel&#x27;s focus, this TwoMinutePapers video likely summarizes a recent research finding about Claude&#x27;s capabilities, possibly related to its contributions to theoretical physics such as the Hawking-Page transition and modular bootstrap for 3D gravity, as covered in a recent Anthropic research post. The 9-minute video provides an accessible technical overview of the result but is not a hands-on implementation guide.</p>
-
-<p>youtube · @TwoMinutePapers · Dec 6, 03:54</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> The video has 211,000 views, showing strong community interest in a concise, well-produced research summary from a trusted science-communication channel. Viewers get a clear, accessible explanation of a new capability or finding about Claude without needing to read the original paper themselves.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://ai-tldr.dev/releases/two-minute-papers-claude-black-holes-nov23/">Two Minute Papers — &#x27;Claude AI Solved The Secret… | AI/TLDR</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI Research</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#Paper Summary</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="7-free-ai-github-repos-trending-now-️-6010"><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 Free AI GitHub Repos Trending Now</a> ⭐️ 6.0/10</h3>
-
-<p>This video presents a curated roundup of seven free AI GitHub repositories that are currently trending, aimed at helping developers discover new tools. Based on the title, the content likely provides brief overviews of each repository rather than deep implementation walkthroughs. The high view count (175K) indicates strong community interest in free AI developer resources.</p>
-
-<p>youtube · GitHub · Dec 6, 03:54</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The video has 175,620 views, showing strong developer interest in discovering free AI tools. It curates 7 trending GitHub repositories covering MCP, Claude Code, OpenClaw, and Grok Bot, giving viewers a quick overview of each project&#x27;s purpose — useful for finding new tools to explore, though the roundup format means it offers introductions rather than deep implementation guides.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=byR1sFpVlAI">7 AI -репозиториев на GitHub , которые сейчас в топе... - YouTube</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#curation</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-4"></a></p>
-<h3 id="7-github-privacy-tools-reviewed-in-lab-test-️-6010"><a href="https://www.youtube.com/watch?v=4yaj8LpEQoU">7 GitHub Privacy Tools Reviewed in Lab Test</a> ⭐️ 6.0/10</h3>
-
-<p>The video reviews seven open-source privacy tools hosted on GitHub — including Signal, GrapheneOS, Tor Browser, VeraCrypt, OnionShare, and Mullvad — claiming they were tested in the creator&#x27;s lab. The sensationalized title suggests clickbait, and the description does not confirm the depth of technical demonstration or reproducible configuration steps. This summary is inferred from the title and description; no transcript or detailed breakdown is available.</p>
-
-<p>youtube · GitHub · Dec 6, 03:54</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The video has attracted 171,831 views, indicating strong interest in curated privacy tool lists. Viewers can expect a quick overview of well-known open-source privacy projects, but should verify any setup claims independently given the uncertain technical depth.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#privacy-tools</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#anonymity</code></p>
 
 <hr />
  ]]></content>
