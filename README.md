@@ -103,6 +103,24 @@ category_map: { 开发: dev, 运维: ops, AI: ai, 软件: soft }   # 中文分�
 npm run server
 ```
 
+## 静态子应用
+
+`source/horizon/` 与 `source/chemistry3d/` 是独立构建的静态站点，通过 `_config.yml`
+的 `skip_render` 原样复制到 `public/<name>/`，不经过 Hexo 模板渲染。
+
+`chemistry3d/` 是 3D 化学晶体应用的构建产物，源码在同级目录
+`E:\workspace\vs_projects\chemistry`，线上入口为
+`https://www.01040610.xyz/chemistry3d/`。更新流程：
+
+```bash
+cd E:\workspace\vs_projects\chemistry
+npm run build
+# 清空本仓库 source/chemistry3d/ 后，把 dist/ 的内容完整复制进去
+```
+
+该应用固定使用 Vite `base: '/chemistry3d/'` 与 HashRouter（详情地址形如
+`/chemistry3d/#/nacl`）；更新时不要只提交源码，必须同步覆盖 `source/chemistry3d/`。
+
 ## 部署
 
 推送到 `main` 分支后，GitHub Actions 执行 `npm ci && hexo generate`，把 `public/` 发布到 GitHub Pages；
