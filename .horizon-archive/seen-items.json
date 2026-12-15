@@ -69,22 +69,6 @@
    "last_seen": "2026-12-14",
    "title": "ccch1mneyyy/dsh-Go"
   },
-  "hackernews:story:50788769": {
-   "last_seen": "2026-12-07",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic"
-  },
-  "rss:simonwillison.net_atom_everything_:3159b97282b2cc36": {
-   "last_seen": "2026-12-07",
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)"
-  },
-  "github:search:ruvnet/ruflo": {
-   "last_seen": "2026-12-07",
-   "title": "ruvnet/ruflo"
-  },
-  "github:search:abjabd/codium-ai": {
-   "last_seen": "2026-12-07",
-   "title": "abjabd/codium-ai"
-  },
   "rss:simonwillison.net_atom_everything_:8968235e411dff2d": {
    "last_seen": "2026-12-08",
    "title": "A web app for running live transcription through Cohere Transcribe 2"
@@ -400,6 +384,38 @@
   "github:trending:KeygraphHQ/shannon": {
    "last_seen": "2026-12-14",
    "title": "KeygraphHQ/shannon"
+  },
+  "rss:huggingface.co_blog_feed.xml:b8d15c129b8995d5": {
+   "last_seen": "2026-12-15",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+  },
+  "github:search:OthmanAdi/planning-with-files": {
+   "last_seen": "2026-12-15",
+   "title": "OthmanAdi/planning-with-files"
+  },
+  "hackernews:story:50903585": {
+   "last_seen": "2026-12-15",
+   "title": "Principles of Loop Engineering"
+  },
+  "rss:huggingface.co_blog_feed.xml:b0322f4778df8572": {
+   "last_seen": "2026-12-15",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+  },
+  "rss:simonwillison.net_atom_everything_:b578db562ab91744": {
+   "last_seen": "2026-12-15",
+   "title": "sqlite-utils 4.4"
+  },
+  "rss:simonwillison.net_atom_everything_:3d130829cffe16e6": {
+   "last_seen": "2026-12-15",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)"
+  },
+  "rss:www.infoq.cn_feed:6074d4d3fcb40ffa": {
+   "last_seen": "2026-12-15",
+   "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京"
+  },
+  "github:trending:mattpocock/skills": {
+   "last_seen": "2026-12-15",
+   "title": "mattpocock/skills"
   }
  }
 }

@@ -3,9 +3,148 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-14T10:53:56+00:00</updated>
+  <updated>2026-12-15T16:51:16+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-15 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/15/summary-en.html"/>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/15/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 8 of 121 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">OthmanAdi/planning-with-files: Markdown planning skill for AI coding agents</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-2">mattpocock/skills: Personal AI Agent Skills Collection for Engineers</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Hugging Face open-sources three tiny Phonon TTS models (12–22 MB)</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Principles of Loop Engineering: AI Agent Loop Guide Discussed on HN</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">Ash robot-arm policy runs on 8 GB Jetson via sim-to-real transfer</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">sqlite-utils 4.4 adds before_swap callback for table transforms</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Datasette merges "extract columns" UI for table refactoring</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-6">InfoQ Article: Huolala&#x27;s Six-Tier Agent Memory Architecture at AICon Beijing</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="othmanadiplanning-with-files-markdown-planning-skill-for-ai-coding-agents-️-8010"><a href="https://github.com/OthmanAdi/planning-with-files">OthmanAdi/planning-with-files: Markdown planning skill for AI coding agents</a> ⭐️ 8.0/10</h3>
+
+<p>Planning with Files (PWF) provides a Markdown-based planning skill that gives AI coding agents persistent, structured context across sessions, solving context rot and enabling resumable multi-task workflows. It works with major agents including Claude Code, Codex, Cursor, and GitHub Copilot. With 28k+ stars and active development, it appears production-ready for AI-assisted development.</p>
+
+<p>github · OthmanAdi · Dec 15, 16:45</p>
+
+<p><strong>「Why Recommended」</strong> It fits the context-engineering phase of AI-assisted development, replacing ad-hoc context management with a structured, file-based approach that survives context resets and keeps parallel tasks separated — ideal for developers who regularly use AI coding agents across multiple sessions.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#context-engineering</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-agents</code>, <code class="language-plaintext highlighter-rouge">#planning</code>, <code class="language-plaintext highlighter-rouge">#context-management</code>, <code class="language-plaintext highlighter-rouge">#markdown</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="mattpocockskills-personal-ai-agent-skills-collection-for-engineers-️-5010"><a href="https://github.com/mattpocock/skills">mattpocock/skills: Personal AI Agent Skills Collection for Engineers</a> ⭐️ 5.0/10</h3>
+
+<p>This repository is a personal collection of AI agent skills — prompts, scripts, and configurations — drawn from the author&#x27;s own .agents directory. It aims to give engineers ready-to-use building blocks for AI-assisted development workflows. The code is written in Shell and appears to be an experimental, personal configuration rather than a polished, documented toolkit.</p>
+
+<p>github · mattpocock · Dec 15, 16:45</p>
+
+<p><strong>「Why Recommended」</strong> It sits in the context-supplying stage of AI-assisted development, offering pre-made agent skills that can replace hand-crafted prompts and accelerate experimentation. The very high star count (347k total) signals strong community interest, though it mainly reflects the author&#x27;s prominence rather than proven, reproducible utility for all users.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#agent-skills</code>, <code class="language-plaintext highlighter-rouge">#productivity-tools</code>, <code class="language-plaintext highlighter-rouge">#shell-scripts</code>, <code class="language-plaintext highlighter-rouge">#personal-configuration</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="hugging-face-open-sources-three-tiny-phonon-tts-models-1222-mb-️-9010"><a href="https://huggingface.co/blog/phonon-small">Hugging Face open-sources three tiny Phonon TTS models (12–22 MB)</a> ⭐️ 9.0/10</h3>
+
+<p>Hugging Face has open-sourced three Phonon text-to-speech models ranging from 12 MB to 22 MB on the Hugging Face Hub. The release includes model cards, usage examples, and direct download links, making the models immediately available for experimentation and integration.</p>
+
+<p>rss · Hugging Face Blog · Dec 15, 00:00</p>
+
+<p><strong>「Why it matters」</strong> Developers needing lightweight, offline-capable TTS can now test and deploy these models without heavy infrastructure. First step: visit the Hugging Face Hub Phonon collection, pick a model size that fits your memory budget, and follow the provided usage example to run inference locally.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#text-to-speech</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#small-models</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code>, <code class="language-plaintext highlighter-rouge">#phonon</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="principles-of-loop-engineering-ai-agent-loop-guide-discussed-on-hn-️-7010"><a href="https://jonathannen.com/principles-of-loop-engineering/">Principles of Loop Engineering: AI Agent Loop Guide Discussed on HN</a> ⭐️ 7.0/10</h3>
+
+<p>Jonathan Nenn&#x27;s article "Principles of Loop Engineering" on jonathannen.com outlines practical patterns for building reliable AI agent feedback loops, drawing on production experience. The Hacker News discussion (343 points, 215 comments) features practitioners describing ticket-based instruction systems, context window management strategies, and test-driven development parallels applied to building 100+ integrations. Commenters report that larger context windows (e.g., 2M tokens) significantly improve goal retention in long-running loops, while others note the approach rediscoveries feedback-driven processes from manufacturing. The full article content is not available in the provided material, so specific implementation details cannot be verified.</p>
+
+<p>hackernews · goatley · Dec 15, 11:35 · <a href="https://news.ycombinator.com/item?id=50903585">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Teams building production AI agent workflows can use this discussion as a starting point to evaluate loop architectures — especially ticket-based task delegation, context window sizing, and TDD-style guardrails. First step: read the article at jonathannen.com/principles-of-loop-engineering/ and compare its patterns against your current agent orchestration approach.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI agents</code>, <code class="language-plaintext highlighter-rouge">#agent workflows</code>, <code class="language-plaintext highlighter-rouge">#feedback loops</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#LLM applications</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="ash-robot-arm-policy-runs-on-8-gb-jetson-via-sim-to-real-transfer-️-7010"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Ash robot-arm policy runs on 8 GB Jetson via sim-to-real transfer</a> ⭐️ 7.0/10</h3>
+
+<p>A Hugging Face Blog post reports that a simulated robot-arm control policy named "Ash" has been deployed onto a physical arm using an 8 GB NVIDIA Jetson device, demonstrating sim-to-real transfer. The article is described as a practical case study with actionable guidance, but the full article body — including the specific robot hardware, simulation environment, policy architecture, model repository links, setup steps, and performance metrics — is not available in the supplied material.</p>
+
+<p>rss · Hugging Face Blog · Dec 15, 15:47</p>
+
+<p><strong>「Why it matters」</strong> If the post includes reproducible code, model weights, or configuration details on the Hugging Face Hub, robotics engineers could use it as a reference for deploying sim-trained policies on memory-constrained edge hardware. The first step would be to open the blog post and check for links to the HF repository, then evaluate whether the described pipeline matches your robot platform and simulation stack.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#robotics</code>, <code class="language-plaintext highlighter-rouge">#sim2real</code>, <code class="language-plaintext highlighter-rouge">#jetson</code>, <code class="language-plaintext highlighter-rouge">#deployment</code>, <code class="language-plaintext highlighter-rouge">#huggingface</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="sqlite-utils-44-adds-before_swap-callback-for-table-transforms-️-7010"><a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">sqlite-utils 4.4 adds before_swap callback for table transforms</a> ⭐️ 7.0/10</h3>
+
+<p>sqlite-utils 4.4 has been released and introduces a new `before_swap=` callback for `table.transform()` and `table.extract()` methods. This callback lets developers inspect or modify the replacement table after rows are copied but before it replaces the original table. The feature was added via PR #1064 and is documented in the Python API reference. The release is available now on GitHub and PyPI.</p>
+
+<p>rss · Simon Willison · Dec 14, 22:41</p>
+
+<p><strong>「Why it matters」</strong> Python developers using sqlite-utils for SQLite database migrations can now add safety checks or last‑minute adjustments during table transformations, reducing risk of data loss during column extractions or schema changes. To use it, upgrade to sqlite-utils 4.4 and pass a `before_swap` callable to `table.transform()` or `table.extract()`.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#SQLite</code>, <code class="language-plaintext highlighter-rouge">#database-tools</code>, <code class="language-plaintext highlighter-rouge">#release-notes</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="datasette-merges-extract-columns-ui-for-table-refactoring-️-6010"><a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">Datasette merges "extract columns" UI for table refactoring</a> ⭐️ 6.0/10</h3>
+
+<p>Datasette has merged a new "extract columns" UI feature (PR #3225) that lets users refactor denormalized tables by extracting columns into separate foreign-key tables. The feature wraps the existing sqlite-utils extract mechanism but has not yet been released — not even in an alpha version — so it cannot be installed or used today. The underlying sqlite-utils extract functionality is already available via its Python API.</p>
+
+<p>rss · Simon Willison · Dec 14, 23:52</p>
+
+<p><strong>「Why it matters」</strong> Data engineers and Datasette users who need to normalize messy tables can monitor the PR for the upcoming UI release; in the meantime, they can use sqlite-utils extract directly from Python to achieve the same refactoring programmatically.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#data-cleaning</code>, <code class="language-plaintext highlighter-rouge">#refactoring</code>, <code class="language-plaintext highlighter-rouge">#sql</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="infoq-article-huolalax27s-six-tier-agent-memory-architecture-at-aicon-beijing-️-6010"><a href="https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&amp;utm_medium=article">InfoQ Article: Huolala&#x27;s Six-Tier Agent Memory Architecture at AICon Beijing</a> ⭐️ 6.0/10</h3>
+
+<p>An InfoQ article titled "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践" (From Remembering Facts to Understanding Users: Huolala Agent&#x27;s Six-Tier Layered Memory Architecture Trade-offs and Production Practice) was published on December 15, 2026, covering a presentation at AICon Beijing. The article promises a practical case study on Huolala&#x27;s production agent memory architecture with six memory tiers and architectural trade-offs. However, only the title and link were provided in the source feed; the full article content is not available for evaluation.</p>
+
+<p>rss · InfoQ 中文 · Dec 15, 19:30</p>
+
+<p><strong>「Why It Matters」</strong> Without access to the article content, the practical value for practitioners cannot be assessed. If the article delivers on its promised depth — detailing the six memory tiers, specific architecture decisions, production metrics, and lessons learned — it could serve as a reference for teams designing agent memory systems. The first step would be to read the full article at the provided InfoQ link to verify the level of technical detail and applicability to your use case.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#production-case-study</code>, <code class="language-plaintext highlighter-rouge">#architecture</code>, <code class="language-plaintext highlighter-rouge">#huolala</code>, <code class="language-plaintext highlighter-rouge">#ai-conference</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-14 (EN)</title>
@@ -1404,221 +1543,6 @@
 <p><strong>「Why it matters」</strong> If the article delivers on its promise, it would give AI engineers a concrete evaluation framework for skilled agents using native AWS tooling — useful when building or auditing agentic workflows on Bedrock. The first step would be to open the full article at the provided InfoQ link and check whether it includes runnable examples, metric definitions, and integration patterns before investing time in adoption.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI agents</code>, <code class="language-plaintext highlighter-rouge">#agent evaluation</code>, <code class="language-plaintext highlighter-rouge">#AWS Bedrock</code>, <code class="language-plaintext highlighter-rouge">#Strands Evals</code>, <code class="language-plaintext highlighter-rouge">#practical guide</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-08 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/08/summary-en.html"/>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/08/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 13 of 124 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">magnitudedev/magnitude: Local LLM inference engine for everyday hardware</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">tt-a1i/archify: AI agent skill for interactive architecture diagrams from codebases</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">jackwener/OpenCLI: Browser automation CLI for AI agents with 170+ site adapters</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">ichikuruma22-star/agent-hub: Local-first desktop AI coding tool aggregator</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-5">RinDig/icm-architect: Python tool for ICM workspace folder structures</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Cohere Transcribe 2 released with live transcription web app</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Hugging Face Hub Adds Post-Quantum SSH Key Support</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">LLM CLI 0.32 adds reasoning tokens and zero-config OpenAI endpoint command</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">Cohere Transcribe 2: Open-Weight Speech Recognition Model</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git &amp; GitHub Crash Course for Beginners [2026] – freeCodeCamp Tutorial</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">Beau Johnson Runs 5 Viral GitHub Repos: 2MB 3D Engine, 64M LLM</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-3">GitHub Official Git Beginner Tutorial (9 min) 2.6M Views</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-social-hot-4">NetworkChuck Git Tutorial: AI-Assisted PR Review with CodeRabbit</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="magnitudedevmagnitude-local-llm-inference-engine-for-everyday-hardware-️-7010"><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude: Local LLM inference engine for everyday hardware</a> ⭐️ 7.0/10</h3>
-
-<p>Magnitude is a Rust-based open-source inference engine that distributes LLM workloads across GPU, RAM, and SSD to run models on consumer-grade Macs and PCs. It supports Apple Silicon, NVIDIA, AMD, Intel, and CPU-only setups, targeting AI application developers who need offline or low-cost local model serving. With 12k stars and active development, it appears usable for local inference workflows.</p>
-
-<p>github · magnitudedev · Dec 8, 08:10</p>
-
-<p><strong>「Why Recommended」</strong> It fits the model-serving stage of AI development, replacing cloud APIs or heavy GPU requirements by letting developers run LLMs locally on ordinary hardware. The 1,000+ stars gained today signals strong community interest, making it relevant for engineers building or testing AI features without dedicated accelerator access.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#llm-runtime</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#ai-infrastructure</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="tt-a1iarchify-ai-agent-skill-for-interactive-architecture-diagrams-from-codebases-️-7010"><a href="https://github.com/tt-a1i/archify">tt-a1i/archify: AI agent skill for interactive architecture diagrams from codebases</a> ⭐️ 7.0/10</h3>
-
-<p>Archify is an AI agent skill that generates interactive architecture diagrams and diagnoses from codebases, ideas, or plans, offering 10 diagram types plus PR walkthroughs and story videos. It integrates with Claude Code, Codex, and Cursor to address the challenge of visualizing and understanding codebase architecture during development. Built in JavaScript, the project has accumulated over 105k stars, suggesting active community interest, though its day-to-day maturity remains unverified without inspecting code or documentation.</p>
-
-<p>github · tt-a1i · Dec 8, 08:10</p>
-
-<p><strong>「Why Recommended」</strong> Archify fits into the codebase-understanding and documentation phase, replacing manual diagram creation with AI-generated interactive visuals that can be used directly inside popular AI coding assistants. It suits developers and teams who frequently need to explain, review, or onboard onto complex architectures and want diagrams that stay in sync with code changes.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#architecture-visualization</code>, <code class="language-plaintext highlighter-rouge">#diagram-generation</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#codebase-understanding</code>, <code class="language-plaintext highlighter-rouge">#documentation</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="jackweneropencli-browser-automation-cli-for-ai-agents-with-170-site-adapters-️-7010"><a href="https://github.com/jackwener/OpenCLI">jackwener/OpenCLI: Browser automation CLI for AI agents with 170+ site adapters</a> ⭐️ 7.0/10</h3>
-
-<p>OpenCLI provides a command-line interface that lets AI coding agents (Claude Code, Cursor, MCP) control a logged-in Chrome browser to automate authenticated web tasks. It ships with over 170 pre-built site adapters and general browser primitives, implemented in JavaScript. The project has accumulated over 32,000 stars, indicating strong community interest, though its production readiness cannot be verified from metadata alone.</p>
-
-<p>github · jackwener · Dec 8, 08:10</p>
-
-<p><strong>「Why Recommended」</strong> It fills the context-supply gap for AI agents that need to interact with authenticated websites, replacing manual browser scripting with a ready-to-use CLI and adapter library. The high star count suggests active adoption among developers building AI-driven web automation workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#web-scraping</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="ichikuruma22-staragent-hub-local-first-desktop-ai-coding-tool-aggregator-️-7010"><a href="https://github.com/ichikuruma22-star/agent-hub">ichikuruma22-star/agent-hub: Local-first desktop AI coding tool aggregator</a> ⭐️ 7.0/10</h3>
-
-<p>The repository provides a local-first desktop application built with Tauri v2 and Rust that aggregates 35 AI coding assistants (including Claude Code, Codex, Cursor, and Gemini CLI) and 29 MCP tools, offering auto-start, @mention wake-up, and one-click setup to unify context across multiple AI tools. It targets the context-supply and coding phase by reducing context-switching overhead. The project is very new (created 2026-11-26) with 93 stars, indicating an early experimental stage.</p>
-
-<p>github · ichikuruma22-star · Dec 8, 08:10</p>
-
-<p><strong>「Why Recommended」</strong> It consolidates multiple AI coding agents and MCP tools into a single desktop interface, replacing manual switching between terminals and IDE extensions, which benefits developers who regularly use several AI assistants and want a unified workflow. The 93 stars in 11 days suggest early community interest.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#local-first</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="rindigicm-architect-python-tool-for-icm-workspace-folder-structures-️-5010"><a href="https://github.com/RinDig/icm-architect">RinDig/icm-architect: Python tool for ICM workspace folder structures</a> ⭐️ 5.0/10</h3>
-
-<p>RinDig/icm-architect is a Python utility that converts processes, ideas, or problems into ICM workspaces — folder structures that serve as agent architectures — and can also restructure existing folders into that format. It targets developers building AI agent systems who want a standardized way to organize agent skills and knowledge as directory layouts. The project has accumulated 9,349 stars with a recent surge of 1,293 in one day, but its maturity, documentation quality, and real-world adoption remain unverified.</p>
-
-<p>github · RinDig · Dec 8, 08:10</p>
-
-<p><strong>「Why Recommended」</strong> It fits the context-supply and architecture-design phase of agent development by turning abstract workflows into concrete, version-controllable folder structures, replacing ad-hoc directory conventions with a repeatable ICM pattern. Agent framework authors and teams experimenting with modular, file-based agent designs may find it a useful scaffold, though the narrow scope means it only helps if you already buy into the ICM workspace paradigm.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#workspace-management</code>, <code class="language-plaintext highlighter-rouge">#folder-structure</code>, <code class="language-plaintext highlighter-rouge">#agent-architecture</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="cohere-transcribe-2-released-with-live-transcription-web-app-️-8010"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Cohere Transcribe 2 released with live transcription web app</a> ⭐️ 8.0/10</h3>
-
-<p>Cohere released the Transcribe 2 family — cohere-transcribe-2.0 (4.32GB) and cohere-transcribe-2.0-nano (933MB) — under Apache 2.0 license, both available on Hugging Face. The models score well on the OpenASR leaderboard. Simon Willison built an open-source web app (cohere-transcribe-ui) that adds live transcription by detecting pauses and reprocessing audio up to 20 seconds, with a live demo and video demonstration available.</p>
-
-<p>rss · Simon Willison · Dec 7, 21:46</p>
-
-<p><strong>「Why it matters」</strong> Developers needing open-source speech-to-text can immediately test both models via the Hugging Face demo or run the web app locally for live transcription; the first step is to try the Hugging Face Space or clone the GitHub repo for local deployment.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#Cohere</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#live-transcription</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="hugging-face-hub-adds-post-quantum-ssh-key-support-️-7010"><a href="https://huggingface.co/blog/ssh-post-quantum">Hugging Face Hub Adds Post-Quantum SSH Key Support</a> ⭐️ 7.0/10</h3>
-
-<p>Hugging Face has announced post-quantum SSH key support on the Hub, giving developers a way to future-proof repository access. The official blog post is expected to include setup instructions, key generation commands, and compatibility details for immediate adoption. This is an official Hugging Face announcement; specific implementation details should be verified in the published post.</p>
-
-<p>rss · Hugging Face Blog · Dec 8, 00:00</p>
-
-<p><strong>「Why It Matters」</strong> Developers who push to or pull from Hugging Face Hub repositories can start preparing for quantum-resistant authentication by following the blog&#x27;s guidance on generating post-quantum keys and updating their SSH config; the first actionable step is to read the post and test the new key format with their current workflow.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Hugging Face</code>, <code class="language-plaintext highlighter-rouge">#SSH</code>, <code class="language-plaintext highlighter-rouge">#Post-Quantum Cryptography</code>, <code class="language-plaintext highlighter-rouge">#Security</code>, <code class="language-plaintext highlighter-rouge">#Developer Tools</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="llm-cli-032-adds-reasoning-tokens-and-zero-config-openai-endpoint-command-️-7010"><a href="https://simonwillison.net/2026/Dec/7/llm/">LLM CLI 0.32 adds reasoning tokens and zero-config OpenAI endpoint command</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison demonstrated two features from LLM CLI version 0.32 (released August 2026) in a Datasette Advent Day 7 video. The tool now displays reasoning tokens from models as grey text on standard error, with logging and Python API access. A new `llm openai endpoint` command runs prompts against any OpenAI-compatible API endpoint in a single command, and works via `uvx` without prior installation. The example shows Qwen 4 35B-A3B running locally via `llama-server` describing an image. Willison also previewed a datasette-llm interface for managing model availability.</p>
-
-<p>rss · Simon Willison · Dec 7, 23:57</p>
-
-<p><strong>「Why it matters」</strong> Developers can immediately test reasoning-capable models and call local or remote OpenAI-compatible endpoints without configuration overhead. Install or run via `uvx llm` to try the reasoning output and the `llm openai endpoint` command today.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM CLI</code>, <code class="language-plaintext highlighter-rouge">#command-line tools</code>, <code class="language-plaintext highlighter-rouge">#reasoning tokens</code>, <code class="language-plaintext highlighter-rouge">#OpenAI endpoints</code>, <code class="language-plaintext highlighter-rouge">#Datasette ecosystem</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="cohere-transcribe-2-open-weight-speech-recognition-model-️-6010"><a href="https://cohere.com/blog/transcribe-2">Cohere Transcribe 2: Open-Weight Speech Recognition Model</a> ⭐️ 6.0/10</h3>
-
-<p>Cohere announced Transcribe 2 as an open-weight automatic speech recognition model. Community reports indicate it runs locally on laptops, phones, and PCs, with one user noting strong accuracy for dictation even with rapid mumbling. However, a benchmark on radio recordings showed word error rate roughly double that of Whisper large-v3 (about 10% vs 5%), and another user warned of catastrophic hallucinations in practice despite good benchmark scores. No details on model weights location, license, hardware requirements, or API access are available from the primary blog post.</p>
-
-<p>hackernews · handfuloflight · Dec 7, 19:49 · <a href="https://news.ycombinator.com/item?id=50799662">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> AI practitioners evaluating open-weight ASR models can test Transcribe 2 locally for dictation or transcription tasks, but should expect it may not yet surpass Whisper large-v3 on noisy or radio audio. The first step is to locate the model weights (if released) and run a quick comparison on your own audio data.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#open-weight-model</code>, <code class="language-plaintext highlighter-rouge">#cohere</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#whisper-comparison</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git--github-crash-course-for-beginners-2026--freecodecamp-tutorial-️-8010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git &amp; GitHub Crash Course for Beginners [2026] – freeCodeCamp Tutorial</a> ⭐️ 8.0/10</h3>
-
-<p>This 1h21m tutorial from freeCodeCamp and logicBase Labs teaches Git and GitHub fundamentals from scratch using practical examples and real-world workflows. It covers core concepts including branching, merging, stashing, rebasing, and pull requests. The description and title indicate a beginner-focused, step-by-step crash course structure.</p>
-
-<p>youtube · GitHub · Dec 8, 08:10</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With over 1 million views, this video has strong community validation as a go-to beginner resource. Viewers can walk away with a reproducible, end-to-end workflow they can apply daily: initializing repos, managing branches, resolving conflicts, and opening pull requests.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="beau-johnson-runs-5-viral-github-repos-2mb-3d-engine-64m-llm-️-7010"><a href="https://www.youtube.com/watch?v=SRDkKg_Lneo">Beau Johnson Runs 5 Viral GitHub Repos: 2MB 3D Engine, 64M LLM</a> ⭐️ 7.0/10</h3>
-
-<p>Beau Johnson tests and demonstrates five GitHub repositories that trended sharply during the week, including a sub-2 MB 3D engine designed for agent-driven use and a 64-million-parameter chat model. The video provides hands-on walkthroughs of each project so developers can see how they work and decide whether to explore further. This description is based on the video title and public metadata; full details of all five repos are not listed in the available information.</p>
-
-<p>youtube · GitHub · Dec 8, 08:10</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> The video demonstrates five trending GitHub repositories with hands-on tests, including a sub-2MB 3D engine and a 64-million-parameter chat model, giving developers concrete examples to explore. With 16,000+ views, it shows practical usage of lightweight AI and graphics tools.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#trending repositories</code>, <code class="language-plaintext highlighter-rouge">#3D engine</code>, <code class="language-plaintext highlighter-rouge">#language models</code>, <code class="language-plaintext highlighter-rouge">#developer tools</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="github-official-git-beginner-tutorial-9-min-26m-views-️-6010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">GitHub Official Git Beginner Tutorial (9 min) 2.6M Views</a> ⭐️ 6.0/10</h3>
-
-<p>This is GitHub&#x27;s official 9-minute beginner tutorial covering Git fundamentals: installation, configuration, staging changes, committing, and branching basics. As an institutional introductory video, it provides clear, actionable steps for newcomers but limited depth for practicing developers. The description confirms it walks through essential concepts with a practical focus.</p>
-
-<p>youtube · GitHub · Dec 8, 08:10</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With 2.6 million views, this is the go-to starter video many beginners reach for first. Viewers can walk away with a working mental model of the core Git workflow (stage → commit → branch) and the exact commands to try immediately.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#github</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-4"></a></p>
-<h3 id="networkchuck-git-tutorial-ai-assisted-pr-review-with-coderabbit-️-6010"><a href="https://www.youtube.com/watch?v=c5TSRxrDEK8">NetworkChuck Git Tutorial: AI-Assisted PR Review with CodeRabbit</a> ⭐️ 6.0/10</h3>
-
-<p>This 36-minute NetworkChuck tutorial teaches Git fundamentals while demonstrating AI-assisted pull request review using CodeRabbit. The video covers core version-control skills and shows how CodeRabbit analyzes every file in a PR before the human reviewer merges it. The description suggests a mix of hands-on Git practice and a specific tool demo, though the exact balance between reusable workflow and product showcase isn&#x27;t clear from the metadata alone.</p>
-
-<p>youtube · GitHub · Dec 8, 08:10</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> This 36-minute Git tutorial from NetworkChuck has attracted 612,000 views, showing strong demand for practical version-control skills combined with AI-assisted pull-request review. Viewers can learn core Git workflows and see a live demo of CodeRabbit automatically analyzing PR changes, giving them both foundational knowledge and a concrete tool they can try immediately.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#AI code review</code>, <code class="language-plaintext highlighter-rouge">#CodeRabbit</code>, <code class="language-plaintext highlighter-rouge">#developer tutorial</code>, <code class="language-plaintext highlighter-rouge">#version control</code></p>
 
 <hr />
  ]]></content>
