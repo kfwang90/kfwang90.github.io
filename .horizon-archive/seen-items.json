@@ -69,57 +69,13 @@
    "last_seen": "2026-12-14",
    "title": "ccch1mneyyy/dsh-Go"
   },
-  "rss:simonwillison.net_atom_everything_:8968235e411dff2d": {
-   "last_seen": "2026-12-08",
-   "title": "A web app for running live transcription through Cohere Transcribe 2"
-  },
   "youtube:video:mAFoROnOfHs": {
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "title": "Git & GitHub Crash Course for Beginners [2026]"
   },
-  "rss:huggingface.co_blog_feed.xml:21baa3a3dd6fd4ff": {
-   "last_seen": "2026-12-08",
-   "title": "Post-quantum SSH on the Hub"
-  },
-  "rss:simonwillison.net_atom_everything_:3c8e42a7c31f40c7": {
-   "last_seen": "2026-12-08",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
-  },
-  "youtube:video:SRDkKg_Lneo": {
-   "last_seen": "2026-12-08",
-   "title": "I Ran the 5 GitHub Repos Blowing Up This Week"
-  },
-  "github:trending:magnitudedev/magnitude": {
-   "last_seen": "2026-12-08",
-   "title": "magnitudedev/magnitude"
-  },
-  "github:trending:tt-a1i/archify": {
-   "last_seen": "2026-12-08",
-   "title": "tt-a1i/archify"
-  },
-  "github:trending:jackwener/OpenCLI": {
-   "last_seen": "2026-12-08",
-   "title": "jackwener/OpenCLI"
-  },
   "github:search:ichikuruma22-star/agent-hub": {
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "title": "ichikuruma22-star/agent-hub"
-  },
-  "hackernews:story:50799662": {
-   "last_seen": "2026-12-08",
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition"
-  },
-  "youtube:video:r8jQ9hVA2qs": {
-   "last_seen": "2026-12-08",
-   "title": "A brief introduction to Git for beginners | GitHub"
-  },
-  "youtube:video:c5TSRxrDEK8": {
-   "last_seen": "2026-12-08",
-   "title": "you need to learn Git RIGHT NOW!!"
-  },
-  "github:trending:RinDig/icm-architect": {
-   "last_seen": "2026-12-08",
-   "title": "RinDig/icm-architect"
   },
   "rss:simonwillison.net_atom_everything_:de77ce4ef05a038f": {
    "last_seen": "2026-12-09",
@@ -416,6 +372,30 @@
   "github:trending:mattpocock/skills": {
    "last_seen": "2026-12-15",
    "title": "mattpocock/skills"
+  },
+  "rss:simonwillison.net_atom_everything_:9ffe27ef094a6aa3": {
+   "last_seen": "2026-12-16",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+  },
+  "hackernews:story:50909348": {
+   "last_seen": "2026-12-16",
+   "title": "OpenPilot 1.0"
+  },
+  "rss:huggingface.co_blog_feed.xml:a83e276b86e03943": {
+   "last_seen": "2026-12-16",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models"
+  },
+  "rss:simonwillison.net_atom_everything_:b84ea4c7f761c909": {
+   "last_seen": "2026-12-16",
+   "title": "datasette 1.0a49"
+  },
+  "rss:simonwillison.net_atom_everything_:185080442fe29985": {
+   "last_seen": "2026-12-16",
+   "title": "datasette-secrets 0.3a1"
+  },
+  "youtube:video:Vp_4em-d7SE": {
+   "last_seen": "2026-12-16",
+   "title": "I investigated 43 open source Github repos that print $$$"
   }
  }
 }

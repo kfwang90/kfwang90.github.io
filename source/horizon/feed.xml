@@ -1,4 +1,293 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-15T16:51:16+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-15 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/15/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-15 (EN)" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/15/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/15/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-16T10:27:56+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-16 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-16 (EN)" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/16/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 8 of 127 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ichikuruma22-star/agent-hub: Unified desktop hub for AI coding assistants and MCP tools</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Fly Sprites 2.0 sandbox plugin released for Datasette Agent</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">comma.ai Releases OpenPilot 1.0 Open-Source Driver Assistance</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">IBM Research Publishes Methodology for Robust Tabular Foundation Models on Hugging Face Blog</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Datasette 1.0a49 Alpha Adds Column Extraction, API Explorer, Permission Debugging</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">datasette-secrets 0.3a1 released with UI improvements</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git &amp; GitHub Crash Course for Beginners [2026]</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-social-hot-2">Investigated 43 Revenue-Generating Open Source Repos</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="ichikuruma22-staragent-hub-unified-desktop-hub-for-ai-coding-assistants-and-mcp-tools-️-7010"><a href="https://github.com/ichikuruma22-star/agent-hub">ichikuruma22-star/agent-hub: Unified desktop hub for AI coding assistants and MCP tools</a> ⭐️ 7.0/10</h3>
+
+<p>agent-hub is a Tauri v2 desktop application that consolidates 35-plus AI coding assistants (including Claude Code, Cursor, and Gemini CLI) and 29 MCP tools into a single local-first interface with one-click setup. It addresses the context-switching overhead developers face when juggling multiple AI agents by providing a private, self-starting hub with auto-wake @mentions and built-in Git diff/PR support. The project is written primarily in JavaScript, was created in late November 2026, and shows recent activity with zero open issues, indicating an early but runnable release.</p>
+
+<p>github · ichikuruma22-star · Dec 16, 10:11</p>
+
+<p><strong>「Why Recommended」</strong> It fits the "context supply" and "writing code" phases by replacing manual terminal switching and fragmented config with a unified launcher, making it useful for developers who regularly use several AI coding agents and want a local, privacy-preserving control center. The 241 stars and recent commits suggest active early adoption despite the project&#x27;s youth.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#mcp-integration</code>, <code class="language-plaintext highlighter-rouge">#tauri-app</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="fly-sprites-20-sandbox-plugin-released-for-datasette-agent-️-8010"><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Fly Sprites 2.0 sandbox plugin released for Datasette Agent</a> ⭐️ 8.0/10</h3>
+
+<p>Fly.io released Sprites 2.0, an upgraded sandboxing product, on December 15, 2026. Simon Willison published the datasette-agent-sandbox-sprites plugin (version 0.1a0) that connects Datasette Agent to Sprites 2.0 for sandboxed Python code execution. The plugin is available on GitHub and demonstrated in a video, serving as the first backend for the planned datasette-agent-sandbox abstraction layer. Willison notes Fly.io previously sponsored his work but this review is independent.</p>
+
+<p>rss · Simon Willison · Dec 15, 23:54</p>
+
+<p><strong>「Why it matters」</strong> Developers building AI agents with Datasette Agent can now add sandboxed code execution for data import and cleanup tasks that exceed SQL capabilities by installing the datasette-agent-sandbox-sprites plugin and configuring a Fly.io Sprites 2.0 backend. The plugin is ready to test today via the GitHub repository and video demo.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#sandboxed-code-execution</code>, <code class="language-plaintext highlighter-rouge">#fly-io-sprites</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-agent-tooling</code>, <code class="language-plaintext highlighter-rouge">#plugin-development</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="commaai-releases-openpilot-10-open-source-driver-assistance-️-7010"><a href="https://blog.comma.ai/openpilot1.0/">comma.ai Releases OpenPilot 1.0 Open-Source Driver Assistance</a> ⭐️ 7.0/10</h3>
+
+<p>comma.ai announced OpenPilot 1.0, an open-source driver-assistance system using end-to-end learning from 10 million minutes of human driving. Community reports indicate multi-year users on three hardware generations see significant quality-of-life improvements for stop-and-go freeway commutes, though the supplied material lacks the full feature list, installation steps, or supported-vehicle matrix. Safety concerns are raised via an NHTSA investigation citing at least two crashes and three fatalities, and some commenters question whether 10 million minutes of training data sufficiently covers edge cases.</p>
+
+<p>hackernews · aghuang · Dec 15, 19:14 · <a href="https://news.ycombinator.com/item?id=50909348">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Practitioners evaluating open-source driver-assistance stacks can use the Hacker News discussion as a signal to investigate the codebase and hardware, but should first review the official blog for installation details and supported vehicles, and weigh the reported safety incidents against their risk tolerance.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#openpilot</code>, <code class="language-plaintext highlighter-rouge">#comma.ai</code>, <code class="language-plaintext highlighter-rouge">#autonomous-driving</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#driver-assistance</code>, <code class="language-plaintext highlighter-rouge">#end-to-end-learning</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="ibm-research-publishes-methodology-for-robust-tabular-foundation-models-on-hugging-face-blog-️-7010"><a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM Research Publishes Methodology for Robust Tabular Foundation Models on Hugging Face Blog</a> ⭐️ 7.0/10</h3>
+
+<p>IBM Research published a blog post on the Hugging Face Blog titled "Building Robust and Domain-Adapted Tabular Foundation Models" on December 15, 2026. The post shares methodology for creating robust, domain-adapted tabular foundation models. No further technical details, model references, code links, or limitations are available from the provided metadata.</p>
+
+<p>rss · Hugging Face Blog · Dec 15, 15:13</p>
+
+<p><strong>「Why It Matters」</strong> Practitioners working with tabular data who need foundation models that generalize across domains may find this methodology relevant. The first step would be to read the full blog post at the provided URL to assess whether the approach, any released models, or code can be applied to their specific tabular data challenges.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#tabular-data</code>, <code class="language-plaintext highlighter-rouge">#foundation-models</code>, <code class="language-plaintext highlighter-rouge">#domain-adaptation</code>, <code class="language-plaintext highlighter-rouge">#IBM-Research</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="datasette-10a49-alpha-adds-column-extraction-api-explorer-permission-debugging-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette/">Datasette 1.0a49 Alpha Adds Column Extraction, API Explorer, Permission Debugging</a> ⭐️ 7.0/10</h3>
+
+<p>Datasette 1.0a49 alpha introduces column extraction — moving selected columns into a new table linked by a foreign key — plus a live API explorer at latest.datasette.io/-/api and improved permission debugging that tracks the 200 most recent checks and marks those that gate real user actions. The release is an alpha (not production-ready) and available via the GitHub release page.</p>
+
+<p>rss · Simon Willison · Dec 16, 05:30</p>
+
+<p><strong>「Why It Matters」</strong> Developers can immediately try the API explorer to evaluate Datasette&#x27;s API surface, test column extraction for schema refactoring tasks, and plugin authors can use the new request_permission_checks() hook to build custom permission debugging tools. First step: visit the live demo or install the alpha from GitHub to experiment.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code>, <code class="language-plaintext highlighter-rouge">#column-extraction</code>, <code class="language-plaintext highlighter-rouge">#api-explorer</code>, <code class="language-plaintext highlighter-rouge">#permission-debugging</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="datasette-secrets-03a1-released-with-ui-improvements-️-7010"><a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/">datasette-secrets 0.3a1 released with UI improvements</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released datasette-secrets 0.3a1, a Datasette plugin that stores encrypted API keys in the internal.db database. The alpha release fixes a minor bug and upgrades the user interface for managing secrets like SPRITES_API_KEY and OPENAI_API_KEY. The plugin is available on GitHub at the tagged release 0.3a1.</p>
+
+<p>rss · Simon Willison · Dec 15, 22:27</p>
+
+<p><strong>「Why It Matters」</strong> Datasette users who need to manage API keys securely can install this plugin to handle secrets through a built-in UI instead of environment variables. First step: add datasette-secrets to your Datasette installation and configure secrets via the admin interface.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git--github-crash-course-for-beginners-2026-️-8010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git &amp; GitHub Crash Course for Beginners [2026]</a> ⭐️ 8.0/10</h3>
+
+<p>This video provides a beginner-friendly crash course on Git and GitHub, covering core workflows, branching, merging, rebasing, stashing, and pull requests with practical examples. It is designed for newcomers and serves as a refresher for developers.</p>
+
+<p>youtube · GitHub · Dec 16, 10:11</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> With over 1,058,615 views, this freeCodeCamp tutorial is a trusted resource for learning version control fundamentals and real-world Git workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="investigated-43-revenue-generating-open-source-repos-️-6010"><a href="https://www.youtube.com/watch?v=Vp_4em-d7SE">Investigated 43 Revenue-Generating Open Source Repos</a> ⭐️ 6.0/10</h3>
+
+<p>The video investigates 43 open-source GitHub repositories that generate revenue and provides a playbook for selling them as a service, including buyer profiles, pricing, and lead generation details. Corey Ganim shares a step-by-step framework for turning open-source projects into client services, with case studies grouped into categories. The accompanying free playbook contains all 43 offers with specific buyer, price, and lead information.</p>
+
+<p>youtube · GitHub · Dec 16, 10:11</p>
+
+<p><strong>「Why It&#x27;s Hot」</strong> The video has 123,538 views and delivers a practical playbook covering 43 open-source GitHub repositories that generate revenue, including specific buyers, pricing, and lead details for selling them as a service. Developers exploring open-source monetization can walk away with concrete case studies and a ready-to-use framework for packaging their own projects.</p>
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://x.com/coreyganim/status/2120547852032024728">Corey Ganim on X: &quot;OPEN SOURCE ARBITRAGE 101 Watch Fable 5.2 ...</a></li>
+<li><a href="https://www.ai.joaoqueiros.com/blog/corey-ganim-43-github-repos-client-service-offers">43 GitHub Repositories You Can Turn Into Client Services</a></li>
+<li><a href="https://www.ai.joaoqueiros.com/blog/eight-github-repos-productized-services-corey-ganim">8 GitHub Repos to Turn Into Services: Corey Ganim&#x27;s Playbook</a></li>
+
+</ul>
+</details>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-source-monetization</code>, <code class="language-plaintext highlighter-rouge">#github-case-studies</code>, <code class="language-plaintext highlighter-rouge">#developer-entrepreneurship</code>, <code class="language-plaintext highlighter-rouge">#business-models</code>, <code class="language-plaintext highlighter-rouge">#service-based-sales</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 8 of 127 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-16 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/16/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-16 (ZH)" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/16/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/16/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 127 条内容，收录 8 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">ichikuruma22-star/agent-hub：统一管理多 AI 编码助手的桌面应用</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Fly Sprites 2.0 发布，Simon Willison 推出 Datasette Agent 沙箱插件</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">comma.ai 发布 OpenPilot 1.0 开源驾驶辅助系统</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">IBM Research 发布表格基础模型方法论博文</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Datasette 1.0a49 Alpha 发布：列提取、API 探索器与权限调试增强</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">datasette-secrets 0.3a1 发布：加密存储 API 密钥并改进 UI</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">Git 与 GitHub 入门速成课程 [2026]</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-social-hot-2">Corey Ganim 调研 43 个盈利开源仓库并提供变现指南</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="ichikuruma22-staragent-hub统一管理多-ai-编码助手的桌面应用-️-7010"><a href="https://github.com/ichikuruma22-star/agent-hub">ichikuruma22-star/agent-hub：统一管理多 AI 编码助手的桌面应用</a> ⭐️ 7.0/10</h3>
+
+<p>agent-hub 是一个基于 Tauri v2 构建的本地优先桌面应用，将 35 余款 AI 编码助手（如 Claude Code、Cursor、Gemini CLI）与 29 个 MCP 工具聚合在同一界面，提供一键配置与自动唤醒 @mentions 功能。它旨在解决开发者在多 AI 助手间频繁切换上下文的痛点，采用 Rust 与 JavaScript 实现，目前处于刚发布、可运行二进制分发的早期阶段。</p>
+
+<p>github · ichikuruma22-star · 12月16日 10:11</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码/上下文供给」环节，替代了手动启动、配置多个 CLI 与 MCP 服务的繁琐步骤，适合日常并行使用多款 AI 编码工具、希望在单一私有界面统一调度的开发者；241 颗星与零开放 Issue 显示社区初步关注度尚可。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#mcp-integration</code>, <code class="language-plaintext highlighter-rouge">#tauri-app</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="fly-sprites-20-发布simon-willison-推出-datasette-agent-沙箱插件-️-8010"><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Fly Sprites 2.0 发布，Simon Willison 推出 Datasette Agent 沙箱插件</a> ⭐️ 8.0/10</h3>
+
+<p>Fly.io 于 2026-12-15 发布 Sprites 2.0 沙箱产品。Simon Willison 同步推出 datasette-agent-sandbox-sprites 0.1a0 插件，将 Sprites 2.0 作为 Datasette Agent 的代码执行后端，插件已开源至 GitHub 并提供视频演示。该插件是计划中的通用 datasette-agent-sandbox 抽象层的首个后端实现，旨在让 Agent 会话在沙箱中运行 Python 代码，支持无法用 SQL 表达的数据导入与清洗操作。</p>
+
+<p>rss · Simon Willison · 12月15日 23:54</p>
+
+<p><strong>「实用价值」</strong> 需要给 Datasette Agent 或类似 AI Agent 增加安全代码执行能力的开发者，可直接安装 datasette-agent-sandbox-sprites 0.1a0 并配合 Fly.io 账号使用 Sprites 2.0 沙箱；第一步是观看演示视频了解集成方式，再从 GitHub 仓库获取插件代码进行试用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sandboxed-code-execution</code>, <code class="language-plaintext highlighter-rouge">#fly-io-sprites</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-agent-tooling</code>, <code class="language-plaintext highlighter-rouge">#plugin-development</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="commaai-发布-openpilot-10-开源驾驶辅助系统-️-7010"><a href="https://blog.comma.ai/openpilot1.0/">comma.ai 发布 OpenPilot 1.0 开源驾驶辅助系统</a> ⭐️ 7.0/10</h3>
+
+<p>comma.ai 正式发布 OpenPilot 1.0，这是一个开源的驾驶辅助系统，采用端到端学习，基于 1000 万分钟人类驾驶数据训练。Hacker News 讨论中，多年用户反馈在支持车型上显著提升通勤体验，已迭代三代硬件；但也有用户引用 NHTSA 调查文件指出该系统涉及至少 2 起事故和 3 起死亡案例，安全记录存疑。官方博客未在提供的材料中给出完整支持车型列表、安装步骤或详细功能清单。</p>
+
+<p>hackernews · aghuang · 12月15日 19:14 · <a href="https://news.ycombinator.com/item?id=50909348">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对想在自有车辆上尝试开源 L2+ 辅助驾驶的工程师或极客，可先确认车型是否在支持列表中，再评估硬件成本与安全风险；若仅作驾驶辅助参考（如预警行人），社区建议可作为「驾驶教练」用途先行体验。第一步：访问 comma.ai 官网查支持车型与硬件购买渠道。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#openpilot</code>, <code class="language-plaintext highlighter-rouge">#comma.ai</code>, <code class="language-plaintext highlighter-rouge">#autonomous-driving</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#driver-assistance</code>, <code class="language-plaintext highlighter-rouge">#end-to-end-learning</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="ibm-research-发布表格基础模型方法论博文-️-7010"><a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM Research 发布表格基础模型方法论博文</a> ⭐️ 7.0/10</h3>
+
+<p>IBM Research 在 Hugging Face 官方博客发文，分享构建鲁棒、领域自适应表格基础模型的方法论。博文标题为 "Building Robust and Domain-Adapted Tabular Foundation Models"，由 Hugging Face Blog 于 2026-12-15 发布。目前仅有标题与元数据，完整技术细节、模型链接、代码可用性及局限性说明均未在可用材料中出现。</p>
+
+<p>rss · Hugging Face Blog · 12月15日 15:13</p>
+
+<p><strong>「对你的意义」</strong> 若你关注表格数据上的基础模型应用或领域自适应技术，这篇官方博文可作为了解 IBM Research 相关方法论的入口。第一步是阅读全文（链接：https://huggingface.co/blog/ibm-research/rad-tfm），确认是否提供可复现的代码、模型权重或基准结果，再决定是否纳入技术选型或实验对比。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#tabular-data</code>, <code class="language-plaintext highlighter-rouge">#foundation-models</code>, <code class="language-plaintext highlighter-rouge">#domain-adaptation</code>, <code class="language-plaintext highlighter-rouge">#IBM-Research</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="datasette-10a49-alpha-发布列提取api-探索器与权限调试增强-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette/">Datasette 1.0a49 Alpha 发布：列提取、API 探索器与权限调试增强</a> ⭐️ 7.0/10</h3>
+
+<p>Datasette 1.0a49 Alpha 版本发布，新增列提取功能，可将表中一列或多列移至新表并建立外键关联；提供在线可试用的 API 探索器（latest.datasette.io/-/api）；改进权限调试机制，记录最近 200 次权限检查，并新增 request_permission_checks() 插件钩子，供插件对请求中实际使用的权限检查采取自定义动作。该版本为 Alpha 阶段，非生产就绪。</p>
+
+<p>rss · Simon Willison · 12月16日 05:30</p>
+
+<p><strong>「实用价值」</strong> 想评估 Datasette 新功能的开发者可直接在线体验 API 探索器，或在测试环境安装 1.0a49 尝试列提取重构表结构；维护复杂权限策略的团队可利用改进的调试视图与插件钩子排查权限问题。首要动作：访问演示地址或从 GitHub Release 拉取 Alpha 版进行试用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code>, <code class="language-plaintext highlighter-rouge">#column-extraction</code>, <code class="language-plaintext highlighter-rouge">#api-explorer</code>, <code class="language-plaintext highlighter-rouge">#permission-debugging</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="datasette-secrets-03a1-发布加密存储-api-密钥并改进-ui-️-7010"><a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/">datasette-secrets 0.3a1 发布：加密存储 API 密钥并改进 UI</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布了 datasette-secrets 0.3a1，这是一个 Datasette 插件，用于在 Datasette 实例中直接管理加密存储于 internal.db 的 API 密钥等机密信息。此版本修复了一个小错误并升级了用户界面，截图显示可通过 UI 添加 SPRITES_API_KEY 和 OPENAI_API_KEY 等密钥。当前为 alpha 预发布版本（0.3a1），详细安装与配置说明需参考 GitHub 发布页。</p>
+
+<p>rss · Simon Willison · 12月15日 22:27</p>
+
+<p><strong>「实用价值」</strong> 适用于需要在 Datasette 实例内安全管理 API 密钥的开发者；首要步骤是访问 GitHub 发布页面确认安装方法、兼容性要求并评估是否替换现有密钥管理方案。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="git-与-github-入门速成课程-2026-️-8010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git 与 GitHub 入门速成课程 [2026]</a> ⭐️ 8.0/10</h3>
+
+<p>该视频是一门面向初学者的 Git 与 GitHub 速成课程，涵盖核心工作流、分支、合并、暂存、变基及拉取请求等实战内容。由 freeCodeCamp.org 与 logicBase Labs 联合制作，时长约 81 分钟，采用清晰示例讲解从零开始的版本控制技能。</p>
+
+<p>youtube · GitHub · 12月16日 10:11</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量已超过 105 万次，显示社区广泛认可；观众可系统掌握从基础命令到团队协作的完整 Git/GitHub 技能，适合零基础入门或开发者复习。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="corey-ganim-调研-43-个盈利开源仓库并提供变现指南-️-6010"><a href="https://www.youtube.com/watch?v=Vp_4em-d7SE">Corey Ganim 调研 43 个盈利开源仓库并提供变现指南</a> ⭐️ 6.0/10</h3>
+
+<p>Corey Ganim 调研了 43 个能够产生收入的开源 GitHub 仓库，并整理出一份将这些项目打包为服务出售的实操手册，包含买家画像、定价区间与获客线索等细节。视频展示了如何把开源代码转化为可交付的服务产品，并给出了具体的商业化路径与案例拆解。</p>
+
+<p>youtube · GitHub · 12月16日 10:11</p>
+
+<p><strong>「为何值得看」</strong> 视频播放量 12.3 万，Corey Ganim 实地调研 43 个能赚钱的开源 GitHub 仓库，并附赠完整变现指南，包含买家画像、定价区间与获客线索，适合想把开源项目做成服务业务的开发者参考。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.ai.joaoqueiros.com/blog/corey-ganim-43-github-repos-client-service-offers">43 GitHub Repositories You Can Turn Into Client Services</a></li>
+<li><a href="https://www.ai.joaoqueiros.com/blog/eight-github-repos-productized-services-corey-ganim">8 GitHub Repos to Turn Into Services: Corey Ganim&#x27;s Playbook</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-source-monetization</code>, <code class="language-plaintext highlighter-rouge">#github-case-studies</code>, <code class="language-plaintext highlighter-rouge">#developer-entrepreneurship</code>, <code class="language-plaintext highlighter-rouge">#business-models</code>, <code class="language-plaintext highlighter-rouge">#service-based-sales</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 127 条内容，收录 8 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-15 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/15/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-15 (EN)" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/15/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/15/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 8 of 121 fetched items.</p>
 </blockquote>
 
@@ -1479,490 +1768,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-documentation</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 94 条内容，收录 9 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-11 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/11/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-11 (EN)" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/11/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/11/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 15 of 119 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">cloudflare/security-audit-skill: Automated Security Audit Skill for Coding Agents</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">KKKKhazix/khazix-skills: 40+ AI agent skills for Claude Code &amp; Codex</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">xtool-org/xtool: Cross-platform Xcode replacement for iOS builds on Linux/Windows</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-4">weave-os/router: Go Model Router for Agentic LLM Systems</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Trail of Bits discloses unpatched critical orjson vulnerabilities; switch to meteorjson fork</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Hugging Face launches petabyte-scale S3 to Buckets streaming copy</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">AllenAI trains next Olmo model on Google Cloud TPUs</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">sqlite-utils 4.3 adds CLI migration commands for repeatable schema changes</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-5">Google launches Gemini Transcribe 1 with speaker diarization and custom vocabulary</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-6">Google updates SynthID Detector with C2PA support and Verify AI API</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-7">DoorDash cuts LLM search cost 98% but native search wins on timeliness</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-8">DeepMind announces improved real-world audio transcription; access details unrevealed</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-9">AWS Lambda timeout doubled to 30 minutes after 8 years at 15 minutes</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub Repository Beginner Tutorial: Create &amp; Navigate Repos</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub Official Beginner Tutorial Compilation (55 min)</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="cloudflaresecurity-audit-skill-automated-security-audit-skill-for-coding-agents-️-7010"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill: Automated Security Audit Skill for Coding Agents</a> ⭐️ 7.0/10</h3>
-
-<p>This Cloudflare-maintained repository provides a coding-agent skill that performs multi-phase security audits and produces independently verified, machine-readable findings. It targets the code review and testing phase of development, aiming to automate security auditing with structured output. The project is written in JavaScript and has accumulated over 84,000 stars, indicating strong community interest, though its exact maturity and integration details may require further evaluation.</p>
-
-<p>github · cloudflare · Dec 11, 12:00</p>
-
-<p><strong>「Why Recommended」</strong> It enhances the code review and testing step by adding automated, multi-phase security audits with machine-readable results, which can be directly consumed by CI/CD pipelines or other tooling. The high star count (84k total) signals active community validation, making it worth considering for teams that want to integrate automated security auditing into their AI-assisted development workflow.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-audit</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="kkkkhazixkhazix-skills-40-ai-agent-skills-for-claude-code--codex-️-7010"><a href="https://github.com/KKKKhazix/khazix-skills">KKKKhazix/khazix-skills: 40+ AI agent skills for Claude Code &amp; Codex</a> ⭐️ 7.0/10</h3>
-
-<p>The repository provides a collection of over 40 ready-to-use AI agent skills (e.g., multi-model collaboration, storage analysis, code writing) for Claude Code and Codex, aiming to streamline context supply and task delegation in AI-assisted coding. Implemented primarily in Python, it has garnered 23.3k stars with recent daily growth of 175, indicating active community interest, though individual skill maturity and documentation vary.</p>
-
-<p>github · KKKKhazix · Dec 11, 12:00</p>
-
-<p><strong>「Why Recommended」</strong> It plugs into the context-provisioning and task-distribution step of AI-assisted development, letting developers drop in specialized agents instead of hand-crafting prompts, which is useful for teams already using Claude Code or Codex who want a curated, extensible skill library.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI编码助手</code>, <code class="language-plaintext highlighter-rouge">#Agent技能包</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="xtool-orgxtool-cross-platform-xcode-replacement-for-ios-builds-on-linuxwindows-️-5010"><a href="https://github.com/xtool-org/xtool">xtool-org/xtool: Cross-platform Xcode replacement for iOS builds on Linux/Windows</a> ⭐️ 5.0/10</h3>
-
-<p>xtool is a cross-platform Xcode replacement that lets developers build and deploy iOS apps using Swift Package Manager on Linux, Windows, and macOS. It removes the macOS hardware requirement for iOS build and deploy workflows. Written in Swift, the project has accumulated over 17,000 stars and shows active maintenance.</p>
-
-<p>github · xtool-org · Dec 11, 12:00</p>
-
-<p><strong>「Why Recommended」</strong> It targets the build and deploy stage for iOS developers who want to run CI/CD or local builds on non-Apple hardware, replacing the need for macOS runners. The strong star count signals community traction for teams adopting cross-platform SwiftPM workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#iOS</code>, <code class="language-plaintext highlighter-rouge">#build-tool</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#SwiftPM</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="weave-osrouter-go-model-router-for-agentic-llm-systems-️-5010"><a href="https://github.com/weave-os/router">weave-os/router: Go Model Router for Agentic LLM Systems</a> ⭐️ 5.0/10</h3>
-
-<p>weave-os/router is a Go-based model router for agentic LLM systems that claims to route prompts to the appropriate model in under 50ms and reduce costs by 40-70% via a simple endpoint change. It targets the model routing layer in AI infrastructure, but the performance and cost claims are unverified and the project lacks visible documentation, benchmarks, or integration examples. The repository has 5,850 stars with recent activity, indicating community interest but not proven production readiness.</p>
-
-<p>github · weave-os · Dec 11, 12:00</p>
-
-<p><strong>「Why Recommended」</strong> It addresses the model selection and cost optimization step in LLM-powered development workflows, potentially replacing manual model switching or static routing logic for teams building agentic systems. The star count suggests active interest, but the unverified claims and missing evidence mean it&#x27;s best suited for developers willing to evaluate early-stage routing infrastructure themselves.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-routing</code>, <code class="language-plaintext highlighter-rouge">#agentic-systems</code>, <code class="language-plaintext highlighter-rouge">#llm-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="trail-of-bits-discloses-unpatched-critical-orjson-vulnerabilities-switch-to-meteorjson-fork-️-9010"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Trail of Bits discloses unpatched critical orjson vulnerabilities; switch to meteorjson fork</a> ⭐️ 9.0/10</h3>
-
-<p>Trail of Bits disclosed critical vulnerabilities in the orjson Python/C JSON parsing library on December 10, 2026, and reported that the maintainer has not released a patched version. orjson is the 155th most popular PyPI package with 227 million monthly downloads; high-profile dependents include vLLM, AutoGPT, Streamlit, and DSPy. The researchers recommend either removing orjson entirely or switching to their new meteorjson fork (https://github.com/trailofbits/meteorjson) as immediate mitigations.</p>
-
-<p>rss · Simon Willison · Dec 11, 08:30</p>
-
-<p><strong>「Why it matters」</strong> Any project that uses orjson to parse JSON from untrusted sources is exposed to these unpatched flaws. Developers should audit their dependency trees for orjson, then either replace it with the meteorjson fork (pip install meteorjson) or remove orjson altogether to eliminate the risk.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability</code>, <code class="language-plaintext highlighter-rouge">#orjson</code>, <code class="language-plaintext highlighter-rouge">#meteorjson</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="hugging-face-launches-petabyte-scale-s3-to-buckets-streaming-copy-️-8010"><a href="https://huggingface.co/blog/hf-s3ream">Hugging Face launches petabyte-scale S3 to Buckets streaming copy</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face has announced a streaming copy solution for moving petabyte-scale datasets directly from Amazon S3 into Hugging Face Buckets. The blog post introduces this capability but the full article content is not available to verify the tool name, installation steps, usage limits, pricing, or code examples. This appears to be an official Hugging Face announcement of a new data-engineering feature.</p>
-
-<p>rss · Hugging Face Blog · Dec 11, 00:00</p>
-
-<p><strong>「Why it matters」</strong> AI practitioners managing large datasets on S3 can evaluate this native streaming path to Hugging Face Buckets as a potential replacement for custom transfer scripts or intermediate storage. First step: read the full blog post at the source URL to learn the tool name, authentication requirements, and any throughput or cost constraints before testing with a subset of data.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#data-engineering</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code>, <code class="language-plaintext highlighter-rouge">#s3</code>, <code class="language-plaintext highlighter-rouge">#large-scale-data</code>, <code class="language-plaintext highlighter-rouge">#mlops</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="allenai-trains-next-olmo-model-on-google-cloud-tpus-️-8010"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">AllenAI trains next Olmo model on Google Cloud TPUs</a> ⭐️ 8.0/10</h3>
-
-<p>AllenAI published a technical blog post on Hugging Face describing practical experience training the next Olmo open language model on Google Cloud TPUs. The post is expected to cover configuration, performance, and cost insights for large-scale TPU training, though the full article content is not available in this feed.</p>
-
-<p>rss · Hugging Face Blog · Dec 10, 15:05</p>
-
-<p><strong>「Why it matters」</strong> Practitioners planning to train or fine-tune open LLMs on TPUs can use this case study as a reference for infrastructure setup, scaling decisions, and cost estimation. The first step is to read the full blog post on Hugging Face for concrete configuration details and lessons learned.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#model-training</code>, <code class="language-plaintext highlighter-rouge">#TPU</code>, <code class="language-plaintext highlighter-rouge">#Google-Cloud</code>, <code class="language-plaintext highlighter-rouge">#Olmo</code>, <code class="language-plaintext highlighter-rouge">#open-source-LLM</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="sqlite-utils-43-adds-cli-migration-commands-for-repeatable-schema-changes-️-8010"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils 4.3 adds CLI migration commands for repeatable schema changes</a> ⭐️ 8.0/10</h3>
-
-<p>sqlite-utils 4.3 has been released with new CLI migration commands. Developers can now use `sqlite-utils create-table` and `sqlite-utils add-column` with the `–record` (or `-R`) flag to write schema changes to a `migrations.py` file instead of applying them directly. The recorded migrations can then be applied to other database copies using `sqlite-utils migrate &lt;database&gt;`. The feature is available now via pip install and documented at sqlite-utils.datasette.io.</p>
-
-<p>rss · Simon Willison · Dec 10, 23:29</p>
-
-<p><strong>「Why It Matters」</strong> Teams using SQLite in multiple environments (development, testing, production) can now version-control schema changes as Python migration files and apply them consistently across databases. First step: upgrade to sqlite-utils 4.3 (`pip install -U sqlite-utils`) and try `sqlite-utils create-table my.db table col type –record` to generate a migrations.py file.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#schema-migrations</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#database-tooling</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="google-launches-gemini-transcribe-1-with-speaker-diarization-and-custom-vocabulary-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google launches Gemini Transcribe 1 with speaker diarization and custom vocabulary</a> ⭐️ 7.0/10</h3>
-
-<p>Google has released Gemini Transcribe 1, a speech-to-text model available via AI Studio with speaker diarization for up to 8 speakers, custom vocabulary support for technical terms and proper nouns, and a live transcription mode. Pricing is approximately $0.19 per hour for Transcribe 1 and $0.38 per hour for Live 1, billed per token. The supported languages list is published at aistudio.google.com/docs/transcribe. Community discussion notes that self-hosted alternatives like Parakeet and Cohere 2 are an order of magnitude cheaper, though Cohere 2 lacks custom vocabulary support.</p>
-
-<p>hackernews · acossta · Dec 10, 17:17 · <a href="https://news.ycombinator.com/item?id=50841026">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Teams needing accurate transcription with domain-specific terminology — such as city council meetings, medical dictation, or technical presentations — can now trial Gemini Transcribe 1 directly in AI Studio to compare its word error rate and speaker diarization against cheaper self-hosted models. The custom vocabulary feature may eliminate the need for a costly LLM cleanup pass, and the live mode enables real-time use cases. First step: test the API with your own audio and vocabulary list to evaluate cost versus accuracy trade-offs.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google-ai</code>, <code class="language-plaintext highlighter-rouge">#speaker-diarization</code>, <code class="language-plaintext highlighter-rouge">#ai-studio</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="google-updates-synthid-detector-with-c2pa-support-and-verify-ai-api-️-7010"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google updates SynthID Detector with C2PA support and Verify AI API</a> ⭐️ 7.0/10</h3>
-
-<p>Google&#x27;s official AI Blog announced that SynthID Detector now checks C2PA Content Credentials and introduced the Verify AI API for AI content verification. The announcement is an official company statement, but the provided snippet does not include implementation details such as access methods, pricing, or limitations. Readers must follow the linked blog post for actionable information.</p>
-
-<p>rss · Google AI Blog · Dec 10, 17:00</p>
-
-<p><strong>「Why it matters」</strong> Platform operators, content moderators, and journalists who need to detect AI-generated media can use the updated SynthID Detector and the new Verify AI API as additional verification tools. The first step is to visit the Google AI Blog post to review the updated detector capabilities and API documentation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#SynthID</code>, <code class="language-plaintext highlighter-rouge">#C2PA</code>, <code class="language-plaintext highlighter-rouge">#AI detection</code>, <code class="language-plaintext highlighter-rouge">#Verify AI API</code>, <code class="language-plaintext highlighter-rouge">#Google</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="doordash-cuts-llm-search-cost-98-but-native-search-wins-on-timeliness-️-7010"><a href="https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article">DoorDash cuts LLM search cost 98% but native search wins on timeliness</a> ⭐️ 7.0/10</h3>
-
-<p>InfoQ reports that DoorDash reduced its large-model search costs by 98% in a production case study, though the article notes that native search still outperforms on information timeliness. Specific model names, retrieval architecture, latency figures, and fallback strategies are not provided in the available excerpt. The claim comes from an InfoQ article dated 2026-12-11; full details require reading the original piece.</p>
-
-<p>rss · InfoQ 中文 · Dec 11, 14:00</p>
-
-<p><strong>「Why It Matters」</strong> Engineers evaluating LLM-based search for cost-sensitive, real-time applications can use this case as a reference point for cost–latency trade-offs. The immediate next step is to read the full InfoQ article to extract concrete implementation details and assess applicability.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#LLM-search</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#search-architecture</code>, <code class="language-plaintext highlighter-rouge">#DoorDash</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="deepmind-announces-improved-real-world-audio-transcription-access-details-unrevealed-️-6010"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">DeepMind announces improved real-world audio transcription; access details unrevealed</a> ⭐️ 6.0/10</h3>
-
-<p>Google DeepMind published a blog post titled "Accurate, robust transcription for real-world audio" on December 10, 2026. The announcement describes research advances in speech recognition for challenging audio conditions. However, the full article content is unavailable in the supplied data, so it is unclear whether a model, API, code release, or demo is immediately accessible, and no pricing, limits, or integration details are known.</p>
-
-<p>rss · Google DeepMind Blog · Dec 10, 17:06</p>
-
-<p><strong>「Why it matters」</strong> This may interest speech-recognition researchers and developers building transcription features, but without the article text or confirmed access information, the practical next step is to read the full DeepMind blog post to learn whether a usable model or API is offered and under what terms.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#google-deepmind</code>, <code class="language-plaintext highlighter-rouge">#research-announcement</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-9"></a></p>
-<h3 id="aws-lambda-timeout-doubled-to-30-minutes-after-8-years-at-15-minutes-️-6010"><a href="https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article">AWS Lambda timeout doubled to 30 minutes after 8 years at 15 minutes</a> ⭐️ 6.0/10</h3>
-
-<p>AWS Lambda&#x27;s maximum execution timeout has been increased from 15 minutes to 30 minutes, ending an eight-year limit. The change was reported by InfoQ on December 11, 2026, but the article provides only the headline and a link; key rollout details such as effective date, regional availability, pricing impact, and quota request process are not included in the available material.</p>
-
-<p>rss · InfoQ 中文 · Dec 11, 13:00</p>
-
-<p><strong>「Why it matters」</strong> Engineers running long-running workloads on Lambda (e.g., video processing, large data transformations, ML inference) can now consider using a single function instead of chaining Step Functions or splitting work into multiple invocations. The practical first step is to check the AWS Lambda console or official documentation for the new 30-minute limit in your region and update any timeout configurations or monitoring thresholds accordingly.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AWS Lambda</code>, <code class="language-plaintext highlighter-rouge">#Serverless</code>, <code class="language-plaintext highlighter-rouge">#Cloud Computing</code>, <code class="language-plaintext highlighter-rouge">#Timeout</code>, <code class="language-plaintext highlighter-rouge">#AWS</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="github-repository-beginner-tutorial-create--navigate-repos-️-7010"><a href="https://www.youtube.com/watch?v=0IkPdwGrpCc">GitHub Repository Beginner Tutorial: Create &amp; Navigate Repos</a> ⭐️ 7.0/10</h3>
-
-<p>This official GitHub tutorial walks beginners through creating a repository, choosing public or private visibility, and navigating the file structure including README.md. The 19-minute video covers practical basics for first-time users. (Inferred from title and description; confirmed by GitHub docs.)</p>
-
-<p>youtube · GitHub · Dec 11, 12:00</p>
-
-<p><strong>「Why it&#x27;s worth watching」</strong> This 19.5-minute official GitHub tutorial has 6.6k views and walks beginners through creating a repository, choosing public vs private visibility, and navigating files like README.md — a practical, step-by-step guide for first-time users.</p>
-
-<details><summary>References</summary>
-<ul>
-<li>Quickstart for repositories - GitHub Docs</li>
-<li>Hello World - GitHub Docs</li>
-<li>Beginner’s guide to GitHub repositories: How to create your first repo - The GitHub Blog</li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#repository</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-official-beginner-tutorial-compilation-55-min-️-6010"><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">GitHub Official Beginner Tutorial Compilation (55 min)</a> ⭐️ 6.0/10</h3>
-
-<p>This 55-minute compilation from the official GitHub channel stitches together every episode of the "GitHub for beginners" series, walking newcomers through core platform skills such as creating repositories, making commits, branching, opening pull requests, and using issues. The video is structured as a step-by-step tutorial aimed at developers who are new to GitHub.</p>
-
-<p>youtube · GitHub · Dec 11, 12:00</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> With 15.5k views, the video serves as an authoritative, single-sitting introduction straight from GitHub itself, letting beginners learn the full workflow without hunting across multiple short clips. Viewers can walk away with a practical, end-to-end understanding of everyday GitHub operations they can apply immediately.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#development-tools</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 15 of 119 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-11 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/11/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-11 (ZH)" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/11/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/11/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 119 条内容，收录 15 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">cloudflare/security-audit-skill：面向编码代理的多阶段安全审计技能</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">KKKKhazix/khazix-skills：面向 Claude Code 与 Codex 的 40+ AI Agent 技能包合集</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-3">xtool-org/xtool：跨平台 Xcode 替代，支持 Linux/Windows/macOS 用 SwiftPM 构建部署 iOS 应用</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-4">weave-os/router: 面向智能体系统的 Go 模型路由器</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">orjson 存在未修复关键漏洞，建议迁移至 meteorjson</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Hugging Face 推出 S3 到 HF Buckets 的 PB 级流式复制工具</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Hugging Face 博客介绍在 Google Cloud TPU 上训练下一代 Olmo</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">sqlite-utils 4.3 新增 CLI 迁移命令，可记录并复用 Schema 变更</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-5">Google 发布 Gemini Transcribe 1：支持 8 人说话人分离与自定义词表</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-6">Google SynthID Detector 新增 C2PA 支持并推出 Verify AI API</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-7">DoorDash 大模型搜索降本 98% 但时效性不及原生搜索</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-8">DeepMind 发布真实场景音频转录研究进展，可用性未明</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-9">AWS Lambda 超时上限从 15 分钟增至 30 分钟</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub 官方新手教程：创建与使用仓库基础</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub 官方零基础入门全教程合集</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="cloudflaresecurity-audit-skill面向编码代理的多阶段安全审计技能-️-7010"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill：面向编码代理的多阶段安全审计技能</a> ⭐️ 7.0/10</h3>
-
-<p>该仓库提供一个编码代理技能，用于执行多阶段安全审计并输出经独立验证的机器可读发现结果。它针对代码审查与测试环节，旨在将安全审计自动化并产出结构化产物，便于下游工具消费。项目以 JavaScript 实现，目前已积累 8.4 万星，处于可用且社区活跃的阶段。</p>
-
-<p>github · cloudflare · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> 它直接落在代码审查/安全测试环节，替代人工逐行排查或通用 LLM 提示词，输出可被 CI/CD 与工单系统直接消费的结构化发现，适合需要在开发流水线中嵌入自动化安全审计的团队。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security-audit</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#AI-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="kkkkhazixkhazix-skills面向-claude-code-与-codex-的-40-ai-agent-技能包合集-️-7010"><a href="https://github.com/KKKKhazix/khazix-skills">KKKKhazix/khazix-skills：面向 Claude Code 与 Codex 的 40+ AI Agent 技能包合集</a> ⭐️ 7.0/10</h3>
-
-<p>该仓库汇总了 40 多个开箱即用的 AI Agent 技能包，专为 Claude Code 和 Codex 设计，覆盖多模型协作、存储分析、代码写作等编码子任务，旨在解决 AI 辅助开发中的上下文供给与任务分发问题。项目以 Python 为主语言，目前拥有 2.3 万星且日增百余星，整体处于可用阶段，但各技能的成熟度、文档完整性与安装复用性仍需逐个验证。</p>
-
-<p>github · KKKKhazix · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> 它直接增强编码流程中的上下文构建与任务分发环节，替代手工编写提示词或搭建代理的工作，适合希望快速接入多模型协作、代码分析等专用代理的 Claude Code 或 Codex 用户；2.3 万星与持续的日增星数显示社区活跃度与关注度。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI编码助手</code>, <code class="language-plaintext highlighter-rouge">#Agent技能包</code>, <code class="language-plaintext highlighter-rouge">#Claude Code</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="xtool-orgxtool跨平台-xcode-替代支持-linuxwindowsmacos-用-swiftpm-构建部署-ios-应用-️-5010"><a href="https://github.com/xtool-org/xtool">xtool-org/xtool：跨平台 Xcode 替代，支持 Linux/Windows/macOS 用 SwiftPM 构建部署 iOS 应用</a> ⭐️ 5.0/10</h3>
-
-<p>xtool 是一个用 Swift 编写的跨平台 Xcode 替代工具，让开发者能在 Linux、Windows 和 macOS 上直接用 Swift Package Manager 构建并部署 iOS 应用，解决了必须依赖 macOS 硬件才能打包 iOS 的痛点。项目已获 1.7 万星且日增 500+，处于活跃维护、可用于生产的阶段。</p>
-
-<p>github · xtool-org · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> 它落在构建/交付环节，替代了 Xcode 的独占构建链路，适合需要在 CI/CD 或非 Mac 机器上自动化打包 iOS 应用的团队；高星数与日增星数印证了社区对跨平台 iOS 构建的强烈需求。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#iOS</code>, <code class="language-plaintext highlighter-rouge">#build-tool</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#SwiftPM</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="weave-osrouter-面向智能体系统的-go-模型路由器-️-5010"><a href="https://github.com/weave-os/router">weave-os/router: 面向智能体系统的 Go 模型路由器</a> ⭐️ 5.0/10</h3>
-
-<p>weave-os/router 是一个用 Go 编写的模型路由器，面向智能体系统，声称能在 50 毫秒内将提示路由到合适模型，并通过更换端点降低 40-70% 成本。目前仅有仓库描述和星标数据，缺乏代码、文档、基准测试或维护信息，性能与成本宣称未经验证，处于早期实验阶段。</p>
-
-<p>github · weave-os · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> 它定位于 AI 辅助开发的上下文供给层，可替代人工选择模型的步骤，适合构建智能体系统、关注成本优化的开发者。5850 颗星（今日 +65）显示社区有一定关注度，但实际可用性仍需进一步验证。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-routing</code>, <code class="language-plaintext highlighter-rouge">#agentic-systems</code>, <code class="language-plaintext highlighter-rouge">#llm-infrastructure</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#go</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="orjson-存在未修复关键漏洞建议迁移至-meteorjson-️-9010"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">orjson 存在未修复关键漏洞，建议迁移至 meteorjson</a> ⭐️ 9.0/10</h3>
-
-<p>Trail of Bits 披露 Python JSON 库 orjson 存在关键漏洞，维护者未响应且未发布补丁。orjson 在 PyPI 月下载量达 2.27 亿次，排名第 155 位，vLLM、AutoGPT、Streamlit、DSPy 等知名项目均依赖该库。官方建议立即移除 orjson 或切换到 Trail of Bits 维护的 meteorjson 分支（https://github.com/trailofbits/meteorjson）。</p>
-
-<p>rss · Simon Willison · 12月11日 08:30</p>
-
-<p><strong>「影响与行动」</strong> 所有从不可信来源解析 JSON 的 Python 项目均面临风险，首要步骤是检查依赖树中是否直接或间接引用 orjson，随后在 CI 中替换为 meteorjson 或移除该依赖并运行测试验证兼容性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#vulnerability</code>, <code class="language-plaintext highlighter-rouge">#orjson</code>, <code class="language-plaintext highlighter-rouge">#meteorjson</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="hugging-face-推出-s3-到-hf-buckets-的-pb-级流式复制工具-️-8010"><a href="https://huggingface.co/blog/hf-s3ream">Hugging Face 推出 S3 到 HF Buckets 的 PB 级流式复制工具</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face 官方博客于 2026-12-11 发文，宣布推出一种从 Amazon S3 向 Hugging Face Buckets 进行 PB 级数据集流式复制的解决方案。文章标题为 "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"。目前仅有标题与发布信息，完整文章内容（工具名称、安装方式、使用限制、定价、代码示例等关键细节）未获取，无法确认该功能是否已正式可用、是否为预览版，或具体的使用前提。</p>
-
-<p>rss · Hugging Face Blog · 12月11日 00:00</p>
-
-<p><strong>「对你的意义」</strong> 如果你需要在 S3 与 Hugging Face 平台之间迁移或同步 TB/PB 级数据集，这项工具一旦可用可避免本地落盘再上传的双倍带宽与时间成本。建议先关注 Hugging Face 官方文档或后续博客更新，确认工具名称、安装命令（如 `pip install hf-s3ream` 或 CLI 入口）、权限要求与计费模式，再在测试环境对比现有 `aws s3 sync` / `rclone` 方案的吞吐与稳定性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#data-engineering</code>, <code class="language-plaintext highlighter-rouge">#hugging-face</code>, <code class="language-plaintext highlighter-rouge">#s3</code>, <code class="language-plaintext highlighter-rouge">#large-scale-data</code>, <code class="language-plaintext highlighter-rouge">#mlops</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="hugging-face-博客介绍在-google-cloud-tpu-上训练下一代-olmo-️-8010"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face 博客介绍在 Google Cloud TPU 上训练下一代 Olmo</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face 博客发布了一篇技术文章，记录 AllenAI 团队在 Google Cloud TPU 上训练下一代 Olmo 开源大语言模型的实践经验。文章标题表明内容涵盖配置、性能与成本等工程细节，但博客正文未在素材中提供，具体的模型版本、TPU 型号、训练规模、超参数、吞吐量或费用等关键可核实信息暂不可得。</p>
-
-<p>rss · Hugging Face Blog · 12月10日 15:05</p>
-
-<p><strong>「对你的意义」</strong> 若你计划在 TPU 上复现或扩展开源 LLM 训练，这篇博客可能提供可直接参考的集群拓扑、XLA 优化、数据加载管线及成本估算。第一步是打开原文链接确认细节是否覆盖你的硬件规模与框架版本，再决定是否按文中配置做小规模复现测试。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#model-training</code>, <code class="language-plaintext highlighter-rouge">#TPU</code>, <code class="language-plaintext highlighter-rouge">#Google-Cloud</code>, <code class="language-plaintext highlighter-rouge">#Olmo</code>, <code class="language-plaintext highlighter-rouge">#open-source-LLM</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="sqlite-utils-43-新增-cli-迁移命令可记录并复用-schema-变更-️-8010"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils 4.3 新增 CLI 迁移命令，可记录并复用 Schema 变更</a> ⭐️ 8.0/10</h3>
-
-<p>sqlite-utils 4.3 于 2026-12-10 发布，新增 CLI 迁移功能。开发者可用 `sqlite-utils create-table`、`add-column` 等命令加上 `-R/–record` 参数，将建表、加列等操作写入 `migrations.py`，随后用 `sqlite-utils migrate &lt;db&gt;` 在其它数据库副本上重放。该版本已在 PyPI 上线，文档与演示视频同步可用。</p>
-
-<p>rss · Simon Willison · 12月10日 23:29</p>
-
-<p><strong>「实用价值」</strong> 使用 SQLite 做本地开发、测试或嵌入式部署的团队，现在能像 PostgreSQL/MySQL 一样用版本化迁移管理 Schema，避免手写 SQL 或多库不一致。第一步：`pip install -U sqlite-utils` 后按文档尝试 `–record` 生成迁移文件。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#schema-migrations</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#database-tooling</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="google-发布-gemini-transcribe-1支持-8-人说话人分离与自定义词表-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google 发布 Gemini Transcribe 1：支持 8 人说话人分离与自定义词表</a> ⭐️ 7.0/10</h3>
-
-<p>Google 正式推出 Gemini Transcribe 1 语音转文本模型，提供说话人分离（最多 8 人）、自定义领域词表（技术术语、人名）和实时转录模式。通过 AI Studio 以按 Token 计费方式提供：Transcribe 1 约 $0.19/小时，Live 1 约 $0.38/小时。支持语言列表已在 AI Studio 文档公开。社区对比显示，自托管的 Parakeet 或 Cohere 2 成本低一个数量级，但 Cohere 2 不支持自定义词表。</p>
-
-<p>hackernews · acossta · 12月10日 17:17 · <a href="https://news.ycombinator.com/item?id=50841026">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 若你需要处理含专业术语或固定人名的会议、听证会等音频，且不想再跑二次 LLM 纠错，可直接在 AI Studio 试用 Transcribe 1 对比自托管方案；首要动作是用真实音频跑一次准确率与成本测算。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google-ai</code>, <code class="language-plaintext highlighter-rouge">#speaker-diarization</code>, <code class="language-plaintext highlighter-rouge">#ai-studio</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="google-synthid-detector-新增-c2pa-支持并推出-verify-ai-api-️-7010"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google SynthID Detector 新增 C2PA 支持并推出 Verify AI API</a> ⭐️ 7.0/10</h3>
-
-<p>Google 官方博客宣布 SynthID Detector 现已支持检测 C2PA Content Credentials，并同步推出 Verify AI API 供开发者接入 AI 内容验证。该更新已于 2026 年 12 月 10 日发布，属官方已上线功能而非预告。博文未给出 API 访问方式、定价、调用限制或部署要求等实现细节，读者需前往原文进一步确认。</p>
-
-<p>rss · Google AI Blog · 12月10日 17:00</p>
-
-<p><strong>「实用价值」</strong> 需要在产品或审核流程中识别 AI 生成内容的开发者、平台方可评估接入 Verify AI API 或使用更新后的 SynthID Detector；第一步是访问原文链接获取 API 文档、申请入口及使用条款。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SynthID</code>, <code class="language-plaintext highlighter-rouge">#C2PA</code>, <code class="language-plaintext highlighter-rouge">#AI detection</code>, <code class="language-plaintext highlighter-rouge">#Verify AI API</code>, <code class="language-plaintext highlighter-rouge">#Google</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="doordash-大模型搜索降本-98-但时效性不及原生搜索-️-7010"><a href="https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article">DoorDash 大模型搜索降本 98% 但时效性不及原生搜索</a> ⭐️ 7.0/10</h3>
-
-<p>InfoQ 于 2026-12-11 发布文章，介绍 DoorDash 在大模型搜索场景下将成本降低 98% 的实战案例，但指出在信息时效性上原生搜索仍占优势，揭示了架构层面的权衡。文章作者为 Leela Kumili，具体使用的模型、检索架构、降本技术手段、延迟指标及回退策略等细节需阅读原文确认。</p>
-
-<p>rss · InfoQ 中文 · 12月11日 14:00</p>
-
-<p><strong>「实用价值」</strong> 对于评估 LLM 搜索在生产环境中成本与时效性权衡的工程师，此案例提供实测数据参考；第一步可阅读原文获取架构细节，再决定是否尝试类似混合检索方案。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM-search</code>, <code class="language-plaintext highlighter-rouge">#cost-optimization</code>, <code class="language-plaintext highlighter-rouge">#search-architecture</code>, <code class="language-plaintext highlighter-rouge">#DoorDash</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-8"></a></p>
-<h3 id="deepmind-发布真实场景音频转录研究进展可用性未明-️-6010"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">DeepMind 发布真实场景音频转录研究进展，可用性未明</a> ⭐️ 6.0/10</h3>
-
-<p>Google DeepMind 博客于 2026-12-10 发布标题为「Accurate, robust transcription for real-world audio」的文章，宣布在真实场景音频转录方面取得进展。由于缺乏文章全文，无法确认是否已发布可用的模型、API 或代码，也无法获取版本号、获取方式、价格、限制或适用条件等关键细节。目前仅知为研究层面的公开宣告，实际可用性待进一步信息披露。</p>
-
-<p>rss · Google DeepMind Blog · 12月10日 17:06</p>
-
-<p><strong>「对你有什么用」</strong> 目前无法判断该进展是否可直接用于生产或开发。关注语音识别的工程师或研究人员可先关注 DeepMind 后续的技术报告、GitHub 仓库或 API 文档，确认是否有开放权重、推理端点或集成指南后再决定是否试用或对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-recognition</code>, <code class="language-plaintext highlighter-rouge">#transcription</code>, <code class="language-plaintext highlighter-rouge">#google-deepmind</code>, <code class="language-plaintext highlighter-rouge">#research-announcement</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-9"></a></p>
-<h3 id="aws-lambda-超时上限从-15-分钟增至-30-分钟-️-6010"><a href="https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article">AWS Lambda 超时上限从 15 分钟增至 30 分钟</a> ⭐️ 6.0/10</h3>
-
-<p>亚马逊云科技将 AWS Lambda 函数的最大超时时间从 15 分钟提升至 30 分钟，这是该限制维持八年后的首次调整。InfoQ 于 2026-12-11 报道此变更，但原文仅提供标题与链接，生效时间、区域覆盖、定价影响及配额申请流程等落地细节尚不清楚。</p>
-
-<p>rss · InfoQ 中文 · 12月11日 13:00</p>
-
-<p><strong>「实用意义」</strong> 运行长耗时任务（如视频转码、大规模数据处理、机器学习推理）的工程师可评估是否不再需要拆分函数或引入 Step Functions。建议先在 AWS 控制台或文档确认新上限是否已在目标区域生效，再在非生产环境测试 30 分钟执行的稳定性与成本。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AWS Lambda</code>, <code class="language-plaintext highlighter-rouge">#Serverless</code>, <code class="language-plaintext highlighter-rouge">#Cloud Computing</code>, <code class="language-plaintext highlighter-rouge">#Timeout</code>, <code class="language-plaintext highlighter-rouge">#AWS</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="github-官方新手教程创建与使用仓库基础-️-7010"><a href="https://www.youtube.com/watch?v=0IkPdwGrpCc">GitHub 官方新手教程：创建与使用仓库基础</a> ⭐️ 7.0/10</h3>
-
-<p>GitHub 官方频道发布的入门教程，演示如何创建仓库、选择公开或私有可见性、添加 README 以及浏览文件结构。视频时长 19.5 分钟，适合零基础用户跟着实操。</p>
-
-<p>youtube · GitHub · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> GitHub 官方频道出品的 19.5 分钟入门教程，系统讲解创建仓库、公开/私有可见性选择、README.md 与文件结构导航等核心基础操作，适合零基础开发者快速上手。视频播放量 6.5 万次，虽非爆款但官方权威性强、内容结构完整，可作为版本控制入门的标准参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li>Quickstart for repositories - GitHub Docs</li>
-<li>Hello World - GitHub Docs</li>
-<li>Beginner’s guide to GitHub repositories: How to create your first repo - The GitHub Blog</li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#repository</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-官方零基础入门全教程合集-️-6010"><a href="https://www.youtube.com/watch?v=zZuqjoLEYzo">GitHub 官方零基础入门全教程合集</a> ⭐️ 6.0/10</h3>
-
-<p>这是 GitHub 官方频道发布的零基础入门教程合集，时长约 55 分钟，汇总了「GitHub for beginners」系列的全部剧集。视频预计涵盖从创建账号、仓库管理、分支与 Pull Request、Issue 追踪到 GitHub Actions 等核心基础操作，帮助新手建立完整的 GitHub 使用认知。说明：以上内容基于标题与简介推断，未逐章验证。</p>
-
-<p>youtube · GitHub · 12月11日 12:00</p>
-
-<p><strong>「推荐理由」</strong> 官方出品权威可靠，1.5 万次播放印证了新手群体的持续需求；系统化合集省去了碎片化搜索成本，适合想一次性打通 GitHub 基础流程的开发者或非技术协作者快速上手。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#development-tools</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 119 条内容，收录 15 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 94 条内容，收录 9 条。]]></summary></entry></feed>
