@@ -1,4 +1,416 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-16T10:27:56+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-16 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-16 (EN)" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/16/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-17T03:24:06+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-17 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-17 (EN)" /><published>2026-12-17T00:00:00+00:00</published><updated>2026-12-17T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/17/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 13 of 124 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">aquasecurity/trivy: All-in-one security scanner for containers, Kubernetes, code, and cloud</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">DayuanJiang/next-ai-draw-io: AI draw.io diagram generator with MCP server</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">github/github-mcp-server: Official GitHub MCP Server for AI Context Integration</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">Zaneris/passenger – Cross-platform C#/.NET IDE with built-in MCP server for AI agents</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-5">vllm-project/vllm-ascend: vLLM plugin for Huawei Ascend NPUs</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-6">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">abjabd/codium-ai: Windows desktop app for AI test generation and PR analysis</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Google releases Gemini Live 1 and Duplex 1 voice models</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google Lyria 4 adds stem editing and 5-minute tracks via Gemini API</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-enrichments 0.7a0 adds modal UI and Agent integration</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Google DeepMind Announces Gemini Titanium for Cyber Defense</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-5">InfoQ reports Anthropic ran 43,000 agents concurrently over 8 months</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube Highlights</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub&#x27;s Official Git Beginner Tutorial (9 min)</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="aquasecuritytrivy-all-in-one-security-scanner-for-containers-kubernetes-code-and-cloud-️-9010"><a href="https://github.com/aquasecurity/trivy">aquasecurity/trivy: All-in-one security scanner for containers, Kubernetes, code, and cloud</a> ⭐️ 9.0/10</h3>
+
+<p>Trivy is a comprehensive security scanner written in Go that detects vulnerabilities, misconfigurations, secrets, and generates SBOMs across containers, Kubernetes clusters, code repositories, and cloud environments. It integrates directly into CI/CD pipelines to provide actionable security feedback during development and delivery. With over 40k stars and active maintenance by Aqua Security, it is a mature, production-ready tool widely adopted in the ecosystem.</p>
+
+<p>github · aquasecurity · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> Trivy fits the testing and delivery phase by replacing manual security checks with automated scanning in CI/CD, making it ideal for DevOps teams and developers who need continuous security visibility across their entire stack. Its broad coverage and active community (40k+ stars) reduce remediation time and improve development quality.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-scanning</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-management</code>, <code class="language-plaintext highlighter-rouge">#container-security</code>, <code class="language-plaintext highlighter-rouge">#kubernetes-security</code>, <code class="language-plaintext highlighter-rouge">#sbom</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="dayuanjiangnext-ai-draw-io-ai-drawio-diagram-generator-with-mcp-server-️-8010"><a href="https://github.com/DayuanJiang/next-ai-draw-io">DayuanJiang/next-ai-draw-io: AI draw.io diagram generator with MCP server</a> ⭐️ 8.0/10</h3>
+
+<p>DayuanJiang/next-ai-draw-io is an AI-powered draw.io diagram generator and editor that lets developers create and modify architecture diagrams and flowcharts by chatting with an AI. It provides a web app, a desktop Electron app, and an MCP server compatible with Claude Code, Cursor, Codex, and VS Code for seamless IDE integration. Built with TypeScript, the project has 37.6k stars and recent active maintenance, indicating a production-ready tool.</p>
+
+<p>github · DayuanJiang · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It fits the architecture-design and context-provision phase by replacing manual diagramming with natural-language generation and editing, and it plugs directly into popular AI coding assistants via MCP. The 37.6k stars and ongoing commits show strong community adoption, making it a practical choice for developers who want fast, AI-assisted diagram workflows inside their IDE.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#diagram-generation</code>, <code class="language-plaintext highlighter-rouge">#drawio</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#architecture-design</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="githubgithub-mcp-server-official-github-mcp-server-for-ai-context-integration-️-8010"><a href="https://github.com/github/github-mcp-server">github/github-mcp-server: Official GitHub MCP Server for AI Context Integration</a> ⭐️ 8.0/10</h3>
+
+<p>github/github-mcp-server is GitHub&#x27;s official Model Context Protocol (MCP) server that enables AI assistants to access GitHub data such as repositories, issues, and pull requests. Built in Go, it solves the context provision step in AI-assisted development by exposing GitHub resources through the standardized MCP interface. With 35k stars and active maintenance since March 2025, the project is production-ready for developers using MCP-compatible AI clients like Claude or Cursor.</p>
+
+<p>github · github · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It directly enhances the context provision phase by giving AI tools structured, real-time access to GitHub data, replacing manual copy-paste or custom API wrappers. Ideal for developers who already use MCP-enabled AI assistants and want reliable, official GitHub integration without building their own connectors.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#GitHub集成</code>, <code class="language-plaintext highlighter-rouge">#AI上下文供给</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code>, <code class="language-plaintext highlighter-rouge">#官方工具</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="zanerispassenger--cross-platform-cnet-ide-with-built-in-mcp-server-for-ai-agents-️-7010"><a href="https://github.com/Zaneris/passenger">Zaneris/passenger – Cross-platform C#/.NET IDE with built-in MCP server for AI agents</a> ⭐️ 7.0/10</h3>
+
+<p>Passenger is an open-source, cross-platform IDE for C# and .NET built with Avalonia, featuring a Roslyn-powered editor, debugger with Hot Reload, CPU/memory profiler, and XAML tooling for Avalonia and WPF. It also ships a built-in MCP server that lets AI coding agents interact directly with the development environment. The project is implemented in C# and has gained significant recent traction (1,925 stars, 523 today), though it remains an early-stage IDE rather than a production-ready AI tool.</p>
+
+<p>github · Zaneris · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It unifies the writing-code and context-supply phases by giving AI agents native MCP access to a full .NET IDE — editing, debugging, profiling, and XAML tooling — instead of relying on external editors or fragile integrations. This makes it relevant for .NET developers and agent-framework authors who want a self-contained environment where AI can drive the entire inner loop.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#IDE</code>, <code class="language-plaintext highlighter-rouge">#C\#</code>, <code class="language-plaintext highlighter-rouge">#.NET</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="vllm-projectvllm-ascend-vllm-plugin-for-huawei-ascend-npus-️-7010"><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend: vLLM plugin for Huawei Ascend NPUs</a> ⭐️ 7.0/10</h3>
+
+<p>vllm-ascend is a community-maintained hardware plugin that extends vLLM to run high-throughput LLM inference on Huawei Ascend NPUs. It solves the deployment gap for Chinese AI developers who need to serve models on domestic hardware instead of NVIDIA GPUs. The plugin is written in Python and integrates with the vLLM inference engine; with over 3,300 stars it appears actively maintained and usable for production workloads.</p>
+
+<p>github · vllm-project · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It plugs directly into the delivery stage of LLM deployment, letting teams keep their existing vLLM-based serving stack while targeting Ascend silicon — a practical alternative to rewriting inference code for CANN or MindSpore. The 3.3k-star count signals real adoption among developers deploying on Chinese cloud or on-prem Ascend clusters.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Huawei Ascend</code>, <code class="language-plaintext highlighter-rouge">#LLM Inference</code>, <code class="language-plaintext highlighter-rouge">#Hardware Plugin</code>, <code class="language-plaintext highlighter-rouge">#AI Deployment</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="nocobasenocobase-ai-powered-low-code-platform-for-business-systems-️-7010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 7.0/10</h3>
+
+<p>NocoBase is an open-source low-code platform for building and running business systems with AI agent orchestration and governance. Agents generate and execute code while developers retain decision-making control. Built with TypeScript, it targets internal tools, admin dashboards, and CRM-like applications.</p>
+
+<p>github · nocobase · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It fits the coding and delivery phases by replacing hand-written CRUD and boilerplate for internal tools, letting teams ship business systems faster. With 25k stars and active maintenance, it suits teams needing a governed AI-assisted low-code foundation.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#internal-tools</code>, <code class="language-plaintext highlighter-rouge">#admin-dashboard</code>, <code class="language-plaintext highlighter-rouge">#agent-orchestration</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="abjabdcodium-ai-windows-desktop-app-for-ai-test-generation-and-pr-analysis-️-6010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai: Windows desktop app for AI test generation and PR analysis</a> ⭐️ 6.0/10</h3>
+
+<p>This Windows desktop application wraps Codium AI to automate unit test generation and pull request analysis, targeting the testing and code review phases of development. Built primarily with HTML (likely Electron or similar), it currently shows 118 stars but zero forks or issues, suggesting early experimental stage with unclear maturity and Windows-only support.</p>
+
+<p>github · abjabd · Dec 17, 03:13</p>
+
+<p><strong>「Why Recommended」</strong> It addresses test writing and PR review by automating unit test creation and analysis, potentially replacing manual test authoring for Windows-focused teams experimenting with AI-assisted testing workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#自动化测试生成</code>, <code class="language-plaintext highlighter-rouge">#代码审查</code>, <code class="language-plaintext highlighter-rouge">#Windows桌面应用</code>, <code class="language-plaintext highlighter-rouge">#AI辅助开发</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="google-releases-gemini-live-1-and-duplex-1-voice-models-️-9010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google releases Gemini Live 1 and Duplex 1 voice models</a> ⭐️ 9.0/10</h3>
+
+<p>Google announced two production-ready voice models, gemini-live-1 and gemini-live-duplex-1, available now in Google AI Studio and via the Gemini API. The Live Interactions API supports WebRTC and WebSocket connections with async tool calling and Google Search grounding. Developer documentation, a model comparison guide, and pricing details are published. Community testers report audio lag in AI Studio after a few minutes of use, though transcripts remain current.</p>
+
+<p>hackernews · acossta · Dec 16, 20:07 · <a href="https://news.ycombinator.com/item?id=50925298">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers building real-time voice agents can immediately experiment with both models in AI Studio or integrate them via the Live Interactions API; the first step is to try the live demo at aistudio.google.com/live or review the API docs for production integration.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#voice-ai</code>, <code class="language-plaintext highlighter-rouge">#live-api</code>, <code class="language-plaintext highlighter-rouge">#google-ai-studio</code>, <code class="language-plaintext highlighter-rouge">#webrtc</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-lyria-4-adds-stem-editing-and-5-minute-tracks-via-gemini-api-️-8010"><a href="https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/">Google Lyria 4 adds stem editing and 5-minute tracks via Gemini API</a> ⭐️ 8.0/10</h3>
+
+<p>Google has released Lyria 4, a music generation model that supports stem-level, section-level, and lyric editing without regenerating entire songs, and can produce tracks up to five minutes long. The model is accessible through the Gemini API at a cost of $0.10 per request. This information comes from a MarkTechPost article dated December 16, 2026, rather than official Google documentation, and the article does not provide direct links to API reference, authentication details, or usage examples.</p>
+
+<p>rss · MarkTechPost · Dec 16, 15:27</p>
+
+<p><strong>「Why It Matters」</strong> Developers building music-creation tools can now experiment with fine-grained audio editing (stems, sections, lyrics) and longer compositions via a single API call, but they should first verify the API contract and pricing in Google&#x27;s official Gemini documentation before integrating Lyria 4 into production workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#music-generation</code>, <code class="language-plaintext highlighter-rouge">#audio-editing</code>, <code class="language-plaintext highlighter-rouge">#gemini-api</code>, <code class="language-plaintext highlighter-rouge">#google-lyria</code>, <code class="language-plaintext highlighter-rouge">#stem-separation</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-enrichments-07a0-adds-modal-ui-and-agent-integration-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">datasette-enrichments 0.7a0 adds modal UI and Agent integration</a> ⭐️ 7.0/10</h3>
+
+<p>datasette-enrichments 0.7a0 (alpha) releases a plugin upgrade that moves the enrichment interface into a modal dialog matching Datasette core&#x27;s design and adds integration with Datasette Agent. The agent can now suggest and pre-populate enrichment forms for tasks like OpenCage geocoding, letting users apply row-by-row transformations with a single click. The release is available on GitHub with a demo video showing the new workflow.</p>
+
+<p>rss · Simon Willison · Dec 16, 22:37</p>
+
+<p><strong>「Why it matters」</strong> Datasette users who need to enrich table data (geocoding, regex extraction) can install this alpha plugin to test the new modal UI and Agent-assisted enrichment workflow, starting with `pip install datasette-enrichments==0.7a0`.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#enrichment</code>, <code class="language-plaintext highlighter-rouge">#geocoding</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-deepmind-announces-gemini-titanium-for-cyber-defense-️-6010"><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind Announces Gemini Titanium for Cyber Defense</a> ⭐️ 6.0/10</h3>
+
+<p>Google DeepMind has announced Gemini Titanium, a new model aimed at advancing frontier cyber defense. The official blog post describes the initiative but does not specify whether the model is already released, how to access it, pricing, or any usage constraints. As of the announcement date, concrete availability and practical deployment details remain unclear.</p>
+
+<p>rss · Google DeepMind Blog · Dec 16, 16:00</p>
+
+<p><strong>「Why It Matters」</strong> Security teams and AI researchers tracking Google&#x27;s defensive AI capabilities should watch for follow‑up releases or access programs. The first actionable step is to monitor the DeepMind blog or Google Cloud channels for availability announcements, documentation, or early‑access sign‑ups.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI security</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#cyber defense</code>, <code class="language-plaintext highlighter-rouge">#Google DeepMind</code>, <code class="language-plaintext highlighter-rouge">#model announcement</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="infoq-reports-anthropic-ran-43000-agents-concurrently-over-8-months-️-6010"><a href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article">InfoQ reports Anthropic ran 43,000 agents concurrently over 8 months</a> ⭐️ 6.0/10</h3>
+
+<p>An InfoQ article titled "43,000 agents working simultaneously: Anthropic uses eight months of internal data to give first quantitative answer to &#x27;agent scaling&#x27;" claims Anthropic has shared quantitative results from running 43,000 agents concurrently over an eight-month period. The full article content was not provided in the source material; only the title and link are available. No details about methods, tooling, costs, limitations, or reproducibility can be verified from the supplied information.</p>
+
+<p>rss · InfoQ 中文 · Dec 17, 10:10</p>
+
+<p><strong>「Why it matters」</strong> If the article delivers the promised quantitative case study, it could give AI engineering teams concrete benchmarks for scaling agent fleets — covering infrastructure, orchestration, cost, and failure modes. However, without access to the full article, practitioners cannot yet evaluate the claims, extract actionable patterns, or decide whether to adapt any of Anthropic&#x27;s approaches. The first step is to read the full InfoQ piece (linked in the source) to assess its technical depth and relevance to your own agent-scaling challenges.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-scaling</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#quantitative-analysis</code>, <code class="language-plaintext highlighter-rouge">#AI-engineering</code>, <code class="language-plaintext highlighter-rouge">#case-study</code></p>
+
+<hr />
+
+<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="githubx27s-official-git-beginner-tutorial-9-min-️-6010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">GitHub&#x27;s Official Git Beginner Tutorial (9 min)</a> ⭐️ 6.0/10</h3>
+
+<p>This is GitHub&#x27;s official 9-minute beginner tutorial covering Git installation, configuration, and core concepts including staging, committing, and branching. The description indicates it walks through fundamentals for newcomers to version control. This summary is inferred from the title and description since no transcript or detailed content is available.</p>
+
+<p>youtube · GitHub · Dec 17, 03:13</p>
+
+<p><strong>「Why It&#x27;s Popular」</strong> With 2.67 million views, this video meets strong demand for a concise, platform-official Git introduction. Viewers can walk away with a clear mental model of the basic Git workflow — install, configure, stage, commit, branch — in under ten minutes.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 13 of 124 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-17 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/17/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-17 (ZH)" /><published>2026-12-17T00:00:00+00:00</published><updated>2026-12-17T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/17/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/17/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 124 条内容，收录 13 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">aquasecurity/trivy：全能安全扫描器，集成 CI/CD 自动检测漏洞与配置错误</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-gh-trending-2">DayuanJiang/next-ai-draw-io：AI 生成与编辑 draw.io 图表，支持 Web、桌面端与 MCP 服务器</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">github/github-mcp-server：GitHub 官方 MCP 服务器，让 AI 助手访问 GitHub 数据</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">Zaneris/passenger：跨平台 C#/.NET IDE，内置 MCP 服务器供 AI 编程代理使用</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-5">vllm-project/vllm-ascend：vLLM 华为升腾 NPU 硬件插件</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-6">nocobase/nocobase: AI 驱动的低代码业务系统平台</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">abjabd/codium-ai: Windows 桌面应用封装 Codium AI 实现自动单测生成与 PR 分析</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Google 发布 Gemini Live 1 与 Duplex 1 语音模型，已在 AI Studio 与 API 可用</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google 发布 Lyria 4：支持分轨编辑、5 分钟生成，Gemini API 按次计费</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">datasette-enrichments 0.7a0 发布：新增模态 UI 与 Agent 集成</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">Google DeepMind 发布 Gemini Titanium 推进前沿网络防御</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-5">Anthropic 据称运行 4.3 万并发 Agent 八个月，InfoQ 报道其规模化定量结果</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 官方 Git 入门 9 分钟教程</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="aquasecuritytrivy全能安全扫描器集成-cicd-自动检测漏洞与配置错误-️-9010"><a href="https://github.com/aquasecurity/trivy">aquasecurity/trivy：全能安全扫描器，集成 CI/CD 自动检测漏洞与配置错误</a> ⭐️ 9.0/10</h3>
+
+<p>Trivy 是一款用 Go 编写的全能安全扫描器，能在容器、Kubernetes、代码仓库和云环境中检测漏洞、误配置、敏感信息并生成 SBOM。它可直接集成到 CI/CD 流水线，提供可执行的安全反馈。项目拥有 4 万多星，由 Aqua Security 持续维护，文档完善，生态广泛，已达到生产就绪成熟度。</p>
+
+<p>github · aquasecurity · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> Trivy 覆盖测试与交付阶段，替代人工安全检查，自动在构建和部署环节发现风险，适合需要在流水线中嵌入安全扫描的 DevOps 团队和安全工程师。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security-scanning</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-management</code>, <code class="language-plaintext highlighter-rouge">#container-security</code>, <code class="language-plaintext highlighter-rouge">#kubernetes-security</code>, <code class="language-plaintext highlighter-rouge">#sbom</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="dayuanjiangnext-ai-draw-ioai-生成与编辑-drawio-图表支持-web桌面端与-mcp-服务器-️-8010"><a href="https://github.com/DayuanJiang/next-ai-draw-io">DayuanJiang/next-ai-draw-io：AI 生成与编辑 draw.io 图表，支持 Web、桌面端与 MCP 服务器</a> ⭐️ 8.0/10</h3>
+
+<p>该仓库提供一个 AI 驱动的 draw.io 图表生成与编辑工具，用户可通过自然语言对话创建架构图、流程图等图表。它包含 Web 应用、Electron 桌面应用以及兼容 Claude Code、Cursor、Codex 和 VS Code 的 MCP 服务器，使用 TypeScript 编写，最近一次提交在 2026-12-17，处于活跃维护且可直接投入使用的状态。</p>
+
+<p>github · DayuanJiang · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它落在架构设计与文档编写环节，用对话式生成替代手工绘图，并通过 MCP 服务器无缝嵌入主流 IDE 工作流，适合需要快速产出、维护技术图表的后端、全栈与架构师角色；3.7 万星与频繁提交表明社区活跃度高、迭代可靠。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#diagram-generation</code>, <code class="language-plaintext highlighter-rouge">#drawio</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#architecture-design</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="githubgithub-mcp-servergithub-官方-mcp-服务器让-ai-助手访问-github-数据-️-8010"><a href="https://github.com/github/github-mcp-server">github/github-mcp-server：GitHub 官方 MCP 服务器，让 AI 助手访问 GitHub 数据</a> ⭐️ 8.0/10</h3>
+
+<p>github/github-mcp-server 是 GitHub 官方发布的 Model Context Protocol (MCP) 服务器实现，用 Go 语言编写。它让兼容 MCP 的 AI 助手（如 Claude、Cursor）能直接读取仓库、Issue、Pull Request 等 GitHub 数据，解决 AI 编程时缺乏上下文的问题。项目创建于 2025 年 3 月，近期仍在活跃维护，拥有 3.5 万星标，处于可用且生产就绪阶段。</p>
+
+<p>github · github · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它填补了 AI 编程工具链中「上下文供给」的关键一环：无需手动复制粘贴，AI 即可实时获取权威的 GitHub 仓库信息。适合已接入 MCP 协议的 AI 客户端用户，尤其是需要频繁查阅 Issue、PR、代码库的开发者。3.5 万星标与官方维护身份证明了其活跃度与可信度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#GitHub集成</code>, <code class="language-plaintext highlighter-rouge">#AI上下文供给</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code>, <code class="language-plaintext highlighter-rouge">#官方工具</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="zanerispassenger跨平台-cnet-ide内置-mcp-服务器供-ai-编程代理使用-️-7010"><a href="https://github.com/Zaneris/passenger">Zaneris/passenger：跨平台 C#/.NET IDE，内置 MCP 服务器供 AI 编程代理使用</a> ⭐️ 7.0/10</h3>
+
+<p>Passenger 是一个基于 Avalonia 构建的开源 C#/.NET IDE，支持 Windows、macOS 和 Linux。它集成了 Roslyn 编辑器、自带热重载的调试器、CPU 与内存分析器、Avalonia 与 WPF 的 XAML 工具，并内置 MCP 服务器让 AI 编程代理直接访问完整开发环境。项目已有实质性实现（非封装层），目前处于可用阶段，今日新增 523 颗星，总计 1925 颗星。</p>
+
+<p>github · Zaneris · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它在「写代码」与「上下文供给」两个环节发力：把完整的 IDE 能力通过 MCP 协议暴露给 AI 代理，替代了人工在编辑器里点击、搜索、调试的繁琐步骤。适合想在 C#/.NET 项目中尝试 Agent-driven 工作流、且需要跨平台原生 IDE 的开发者。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#IDE</code>, <code class="language-plaintext highlighter-rouge">#C\#</code>, <code class="language-plaintext highlighter-rouge">#.NET</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="vllm-projectvllm-ascendvllm-华为升腾-npu-硬件插件-️-7010"><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend：vLLM 华为升腾 NPU 硬件插件</a> ⭐️ 7.0/10</h3>
+
+<p>vllm-project/vllm-ascend 是 vLLM 官方社区维护的硬件插件，让 vLLM 能在华为升腾 NPU 上运行高吞吐 LLM 推理。项目以 Python 实现，解决国产硬件部署大模型的适配难题，目前已积累 3387 颗星并持续活跃维护，处于可用阶段。</p>
+
+<p>github · vllm-project · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它填补了 vLLM 在升腾生态的空白，直接服务于模型交付与部署环节，替代原本需自行移植或降级使用 GPU 的方案，适合面向国产化算力落地 LLM 推理的工程团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Huawei Ascend</code>, <code class="language-plaintext highlighter-rouge">#LLM Inference</code>, <code class="language-plaintext highlighter-rouge">#Hardware Plugin</code>, <code class="language-plaintext highlighter-rouge">#AI Deployment</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="nocobasenocobase-ai-驱动的低代码业务系统平台-️-7010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase: AI 驱动的低代码业务系统平台</a> ⭐️ 7.0/10</h3>
+
+<p>NocoBase 是一个开源的低代码平台，用于构建、运行和演进业务系统，集成 AI Agent 编排与治理能力，让 Agent 负责生成代码并执行任务，开发者专注于决策与治理。基于 TypeScript 实现，拥有 2.5 万星且持续活跃维护，处于生产可用阶段。</p>
+
+<p>github · nocobase · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它落在「写码」与「交付」环节，替代传统手写 CRUD、后台管理和内部工具的大量样板代码，适合需要快速搭建业务系统的团队；2.5 万星证明社区活跃度高，文档完善且可复现。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#internal-tools</code>, <code class="language-plaintext highlighter-rouge">#admin-dashboard</code>, <code class="language-plaintext highlighter-rouge">#agent-orchestration</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="abjabdcodium-ai-windows-桌面应用封装-codium-ai-实现自动单测生成与-pr-分析-️-6010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai: Windows 桌面应用封装 Codium AI 实现自动单测生成与 PR 分析</a> ⭐️ 6.0/10</h3>
+
+<p>该仓库提供一个 Windows 桌面应用，封装 Codium AI 以实现自动化单元测试生成与 Pull Request 分析，旨在解决测试编写与代码审查阶段的效率问题。主语言为 HTML，推测基于 Electron 等 Web 技术栈构建，目前仅支持 Windows 平台。项目创建于 2026-11-30，最近提交于 2026-12-17，拥有 118 颗星但零 Fork 与零 Issue，成熟度处于早期实验阶段，跨平台支持与 AI 集成深度均不明确。</p>
+
+<p>github · abjabd · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 它切中测试生成与代码审查两个高频开发环节，以桌面应用形式降低 Codium AI 的接入门槛，适合在 Windows 环境下寻求 AI 辅助自动生成单测与 PR 分析的开发者；118 颗星表明已有一定关注度，但零社区贡献提示需谨慎评估生产可用性。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#自动化测试生成</code>, <code class="language-plaintext highlighter-rouge">#代码审查</code>, <code class="language-plaintext highlighter-rouge">#Windows桌面应用</code>, <code class="language-plaintext highlighter-rouge">#AI辅助开发</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="google-发布-gemini-live-1-与-duplex-1-语音模型已在-ai-studio-与-api-可用-️-9010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google 发布 Gemini Live 1 与 Duplex 1 语音模型，已在 AI Studio 与 API 可用</a> ⭐️ 9.0/10</h3>
+
+<p>Google 正式推出两款生产级语音模型：gemini-live-1 与 gemini-live-duplex-1。两者均已在 Google AI Studio 与 Gemini API 中可用，并提供基于 WebRTC/WebSocket 的 Live Interactions API。Duplex 1 支持异步工具调用与 Google Search grounding，适合实时交互原型；Live 1 面向生产语音代理部署。官方同步提供开发者文档、模型对比指南与定价。社区实测显示 Duplex 1 在 AI Studio 中几分钟后出现音频延迟（文本同步正常），Live 1 在免提扬声器下会产生回声回路。</p>
+
+<p>hackernews · acossta · 12月16日 20:07 · <a href="https://news.ycombinator.com/item?id=50925298">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想立刻把语音对话接入应用的开发者，可直接在 AI Studio 打开 aistudio.google.com/live?model=gemini-live-duplex-1 或 gemini-live-1 试用，或按文档对接 Live Interactions API（WebRTC/WebSocket）做自有客户端。Duplex 1 的工具调用与搜索 grounding 适合先做原型验证；Live 1 则可直接替换现有 TTS/ASR 管线上线。先用耳机测试以规避回声问题，再决定是否迁移。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#voice-ai</code>, <code class="language-plaintext highlighter-rouge">#live-api</code>, <code class="language-plaintext highlighter-rouge">#google-ai-studio</code>, <code class="language-plaintext highlighter-rouge">#webrtc</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-发布-lyria-4支持分轨编辑5-分钟生成gemini-api-按次计费-️-8010"><a href="https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/">Google 发布 Lyria 4：支持分轨编辑、5 分钟生成，Gemini API 按次计费</a> ⭐️ 8.0/10</h3>
+
+<p>第三方媒体 MarkTechPost 报道，Google 推出 Lyria 4 音乐生成模型，支持在不重新生成整曲的前提下对片段、分轨（stem）与歌词进行编辑，单次最长可生成 5 分钟完整曲目，现已通过 Gemini API 提供，定价为每次请求 0.10 美元。文章未给出官方文档链接、认证方式或调用示例，以上信息均来自第三方报道，非 Google 官方公告。</p>
+
+<p>rss · MarkTechPost · 12月16日 15:27</p>
+
+<p><strong>「实用价值」</strong> 想在应用中加入可精细控制的长时长音乐生成、或需要低成本试用分轨级编辑能力的开发者，可先在 Gemini API 控制台申请访问权限，用最小提示词跑通一次完整生成与编辑流程，再评估是否替换现有音频方案。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#music-generation</code>, <code class="language-plaintext highlighter-rouge">#audio-editing</code>, <code class="language-plaintext highlighter-rouge">#gemini-api</code>, <code class="language-plaintext highlighter-rouge">#google-lyria</code>, <code class="language-plaintext highlighter-rouge">#stem-separation</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-enrichments-07a0-发布新增模态-ui-与-agent-集成-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">datasette-enrichments 0.7a0 发布：新增模态 UI 与 Agent 集成</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布 datasette-enrichments 0.7a0 alpha 版本，该插件为 Datasette 提供表格数据增强平台，支持逐行转换如地理编码。此版本将增强界面迁移至模态对话框，类似 Datasette 核心的插入/更新/修改表操作，并新增与 Datasette Agent 集成，Agent 可预填增强表单供用户确认执行。可通过 GitHub Release 页面获取安装，附带演示视频。标记为 alpha 版，可能存在不稳定性。</p>
+
+<p>rss · Simon Willison · 12月16日 22:37</p>
+
+<p><strong>「实用价值」</strong> 使用 Datasette 管理数据的开发者可立即安装测试新版插件，体验模态化的地理编码等批量增强流程，并尝试让 Agent 协助配置增强任务；首要步骤是从 GitHub Release 下载 0.7a0 版并在 Datasette 环境中启用插件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#enrichment</code>, <code class="language-plaintext highlighter-rouge">#geocoding</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-deepmind-发布-gemini-titanium-推进前沿网络防御-️-6010"><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind 发布 Gemini Titanium 推进前沿网络防御</a> ⭐️ 6.0/10</h3>
+
+<p>Google DeepMind 于 2026 年 12 月 16 日在官方博客宣布推出 Gemini Titanium，旨在推进前沿网络防御。目前仅有标题与发布信息，博客正文未提供，因此无法确认模型版本、获取方式、定价、使用限制或实际可用性。这是官方公告而非第三方测试结果，具体能力与落地细节仍待后续披露。</p>
+
+<p>rss · Google DeepMind Blog · 12月16日 16:00</p>
+
+<p><strong>「对你的意义」</strong> 关注 AI 辅助网络安全的团队可先标记该公告，等待官方后续公布的技术细节、访问渠道（如 API、Vertex AI、开源权重）与评估指南，再决定是否纳入红蓝对抗、威胁狩猎或漏洞挖掘流程中对比测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI security</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#cyber defense</code>, <code class="language-plaintext highlighter-rouge">#Google DeepMind</code>, <code class="language-plaintext highlighter-rouge">#model announcement</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="anthropic-据称运行-43-万并发-agent-八个月infoq-报道其规模化定量结果-️-6010"><a href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article">Anthropic 据称运行 4.3 万并发 Agent 八个月，InfoQ 报道其规模化定量结果</a> ⭐️ 6.0/10</h3>
+
+<p>InfoQ 文章标题称 Anthropic 在八个月内部运行中同时运行了 4.3 万个 Agent，并给出了“智能体规模化”的首份定量分析结果。但目前仅能看到标题与链接，全文内容未提供，具体的方法、工具链、成本、限制条件、可复现性等关键细节均不得而知。</p>
+
+<p>rss · InfoQ 中文 · 12月17日 10:10</p>
+
+<p><strong>「对读者的意义」</strong> 若文章确实披露了大规模 Agent 并发的工程实践数据（如基础设施、调度、监控、故障率、成本曲线等），对正在或计划落地多 Agent 系统的工程团队具有直接参考价值。受限于仅有标题，建议先点击原文确认是否包含可落地的技术细节，再决定是否投入时间深读或对照现有架构做对比。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-scaling</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#quantitative-analysis</code>, <code class="language-plaintext highlighter-rouge">#AI-engineering</code>, <code class="language-plaintext highlighter-rouge">#case-study</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-官方-git-入门-9-分钟教程-️-6010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">GitHub 官方 Git 入门 9 分钟教程</a> ⭐️ 6.0/10</h3>
+
+<p>这是 GitHub 官方频道发布的 9 分钟 Git 入门教程，涵盖 Git 安装、配置以及暂存、提交、分支等核心概念。说明基于视频标题与简介推断，未观看完整内容。</p>
+
+<p>youtube · GitHub · 12月17日 03:13</p>
+
+<p><strong>「推荐理由」</strong> 视频播放量达 267 万，说明初学者对官方基础教材需求旺盛；适合零基础者快速建立 Git 基本操作心智模型，拿到安装配置到首次提交分支的完整最小闭环。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 124 条内容，收录 13 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-16 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-16 (EN)" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/16/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/16/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 8 of 127 fetched items.</p>
 </blockquote>
 
@@ -1454,318 +1866,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 82 条内容，收录 16 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-12 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/12/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-12 (EN)" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/12/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/12/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 9 of 94 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">koala73/worldmonitor: MCP server for live global intelligence data</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">BaaRai/ARTEX: AI autonomous penetration testing system</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-3">CopilotKit/OpenBot: Self-hostable AI bot framework (TypeScript)</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Cosmopolitan v5.0 adds embedded-zip execution for single-binary multi-OS apps</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">Midjourney V9 adds typography, thinking mode, 4K upscaling, live-preview web UI</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-graphql 3.2a0 adds optional Datasette Agent integration</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Kuaishou Vision Shares Multi-Agent Design System at AICon Beijing</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub Full Course by ThePrimeagen</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub Official Beginner Guide 2026 Compilation</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="koala73worldmonitor-mcp-server-for-live-global-intelligence-data-️-7010"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor: MCP server for live global intelligence data</a> ⭐️ 7.0/10</h3>
-
-<p>koala73/worldmonitor is an open-source MCP server, REST API, and dashboard that streams real-time geopolitical, conflict, shipping, market, and country-risk data to AI agents via the Model Context Protocol. Built in TypeScript, it solves the context-provision problem for developers who need structured, live global intelligence inside AI-driven applications. With 93k+ stars and recent pushes, the project is actively maintained and production-ready for its niche.</p>
-
-<p>github · koala73 · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> It plugs directly into the context-provision stage of AI development, replacing ad-hoc news scraping or static datasets with a standardized MCP endpoint that agents can query for up-to-date geopolitical and economic signals. Ideal for teams building AI analysts, risk dashboards, or autonomous agents that must reason about world events in real time.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code>, <code class="language-plaintext highlighter-rouge">#osint</code>, <code class="language-plaintext highlighter-rouge">#geopolitics</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="baaraiartex-ai-autonomous-penetration-testing-system-️-5010"><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX: AI autonomous penetration testing system</a> ⭐️ 5.0/10</h3>
-
-<p>ARTEX is an AI-driven autonomous penetration testing system that automates security testing by conducting evidence-backed vulnerability assessments. It is self-hosted and model-agnostic, allowing teams to run it on their own infrastructure with any compatible LLM. Built in Go as a community continuation of the original Autumn-27/ARTEX project under AGPL-3.0, it has gained significant traction with over 38,000 stars.</p>
-
-<p>github · BaaRai · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> For security engineers and DevSecOps teams, ARTEX replaces manual penetration testing workflows by automating reconnaissance, exploitation, and reporting within the security testing phase. Its self-hosted, model-agnostic design fits organizations that need data sovereignty and flexibility in choosing AI models for offensive security automation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#penetration-testing</code>, <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#go</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="copilotkitopenbot-self-hostable-ai-bot-framework-typescript-️-5010"><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot: Self-hostable AI bot framework (TypeScript)</a> ⭐️ 5.0/10</h3>
-
-<p>CopilotKit/OpenBot is a self-hostable, customizable AI bot framework built in TypeScript that aims to integrate with any stack, agent, model, or tool. It positions itself as an open alternative to closed AI bot platforms and claims production readiness, though the available description does not demonstrate specific developer workflow integrations such as coding assistance, code review, or testing automation. With 15.3k stars, it has notable community interest but its maturity for direct developer productivity use cases remains unclear from the provided metadata.</p>
-
-<p>github · CopilotKit · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> Consider this if you need a self-hosted, extensible AI agent foundation to build custom developer-facing bots (e.g., internal coding assistants, documentation chatbots) and want full control over models, tools, and data; it may replace proprietary bot platforms but requires you to wire it into your own dev workflow.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent-framework</code>, <code class="language-plaintext highlighter-rouge">#self-hosted-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#copilot-alternative</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="cosmopolitan-v50-adds-embedded-zip-execution-for-single-binary-multi-os-apps-️-7010"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0">Cosmopolitan v5.0 adds embedded-zip execution for single-binary multi-OS apps</a> ⭐️ 7.0/10</h3>
-
-<p>Cosmopolitan v5.0 is a released, production-ready libc and toolchain that lets developers build single binaries running on Linux, macOS, Windows, and BSDs without recompilation. The v5.0 release adds a concrete new capability: executing embedded binaries from a zip-based filesystem (via redbean) without disk extraction on Linux using memfd. The GitHub release page provides downloadable artifacts, a changelog, and migration notes. The Hacker News thread shows real-world evaluation, with ClickHouse comparing it to a patched musl for fully static builds. Adoption requires C/C++ build changes and it is a systems tool, not AI-specific.</p>
-
-<p>hackernews · rowbin · Dec 11, 23:10 · <a href="https://news.ycombinator.com/item?id=50860580">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Developers shipping CLI tools, inference engines, or databases as one file across operating systems can evaluate the v5.0 artifacts and migration notes today to integrate Cosmopolitan into their C/C++ build pipeline for true single-binary distribution.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#cosmopolitan</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#libc</code>, <code class="language-plaintext highlighter-rouge">#binary-deployment</code>, <code class="language-plaintext highlighter-rouge">#systems-programming</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="midjourney-v9-adds-typography-thinking-mode-4k-upscaling-live-preview-web-ui-️-7010"><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">Midjourney V9 adds typography, thinking mode, 4K upscaling, live-preview web UI</a> ⭐️ 7.0/10</h3>
-
-<p>Midjourney is rolling out V9 to all users, introducing an image model that handles longer prompts, generates typography and diagrams, and includes a Thinking mode for complex tasks. The update also brings a 4K upscaler, a face-consistent editing model, and a redesigned web interface with live previews. The article does not specify rollout timing, access methods (Discord or web), pricing, or usage limits.</p>
-
-<p>rss · The Decoder · Dec 11, 19:43</p>
-
-<p><strong>「Why it matters」</strong> Practitioners using AI image generation can now attempt complex prompts with typography, diagrams, and consistent face editing, plus 4K upscaling, through the new web UI. To try V9, check Midjourney&#x27;s official channels for access details once the rollout reaches your account.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI image generation</code>, <code class="language-plaintext highlighter-rouge">#Midjourney</code>, <code class="language-plaintext highlighter-rouge">#V9 update</code>, <code class="language-plaintext highlighter-rouge">#creative tools</code>, <code class="language-plaintext highlighter-rouge">#web interface</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-graphql-32a0-adds-optional-datasette-agent-integration-️-6010"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0 adds optional Datasette Agent integration</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison released datasette-graphql 3.2a0, an alpha version that adds optional integration with Datasette Agent. When both plugins are installed, Datasette Agent gains tools to help compose and test GraphQL queries. The change is documented in pull request #110 and demonstrated in Willison&#x27;s advent video.</p>
-
-<p>rss · Simon Willison · Dec 11, 21:16</p>
-
-<p><strong>「Why it matters」</strong> Developers using Datasette with GraphQL can now leverage Datasette Agent to build and validate queries interactively; the first step is to install both datasette-graphql 3.2a0 and Datasette Agent in the same environment to enable the new tooling.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="kuaishou-vision-shares-multi-agent-design-system-at-aicon-beijing-️-6010"><a href="https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&amp;utm_medium=article">Kuaishou Vision Shares Multi-Agent Design System at AICon Beijing</a> ⭐️ 6.0/10</h3>
-
-<p>Kuaishou Vision presented a case study on its multi-agent design system and human-AI collaboration practices at the AICon Beijing conference. The session covered how the company structures multiple AI agents to assist design workflows and coordinates them with human designers. The full article content was not provided, so specific tool names, implementation details, and measurable outcomes cannot be verified from this summary alone.</p>
-
-<p>rss · InfoQ 中文 · Dec 12, 15:00</p>
-
-<p><strong>「Why It Matters」</strong> Design teams and AI engineers exploring multi-agent architectures for creative workflows may find the case study relevant for understanding practical coordination patterns. To evaluate applicability, locate the full InfoQ article or conference recording for concrete implementation details, then compare the described agent roles and handoff mechanisms against your own design pipeline requirements.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#design-tools</code>, <code class="language-plaintext highlighter-rouge">#human-AI-collaboration</code>, <code class="language-plaintext highlighter-rouge">#case-study</code>, <code class="language-plaintext highlighter-rouge">#Kuaishou</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-full-course-by-theprimeagen-️-8010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub Full Course by ThePrimeagen</a> ⭐️ 8.0/10</h3>
-
-<p>This 4.3-hour full course teaches Git and GitHub from fundamentals to advanced usage, written by practitioner ThePrimeagen and hosted on the Boot.dev channel. The description indicates it covers hands-on mastery of Git for code management, though specific chapters and topics are inferred from the title since full video content is not available.</p>
-
-<p>youtube · GitHub · Dec 12, 12:18</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> This 4.3-hour comprehensive Git and GitHub course has earned 665K views, reflecting strong developer demand for a single, end-to-end tutorial. Written by ThePrimeagen — a recognized practitioner — it walks through fundamentals to advanced workflows with hands-on examples, so viewers can pick up practical version-control skills they&#x27;ll use daily.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub - Full Course - YouTube</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#ThePrimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-official-beginner-guide-2026-compilation-️-6010"><a href="https://www.youtube.com/watch?v=NUELGzIHT-I">GitHub Official Beginner Guide 2026 Compilation</a> ⭐️ 6.0/10</h3>
-
-<p>This official GitHub channel compilation covers foundational GitHub concepts for newcomers in a 50-minute tutorial format. Based on the title and description, it walks through core version-control workflows, repository basics, and essential platform features aimed at first-time users. The content is institutional guidance rather than a practitioner&#x27;s personal workflow or debugging deep-dive.</p>
-
-<p>youtube · GitHub · Dec 12, 12:18</p>
-
-<p><strong>「Why It&#x27;s Notable」</strong> With 57.8K views, this official beginner guide serves as a structured entry point for developers new to GitHub, offering a curated overview of core concepts in one sitting. Viewers can expect a clear, authoritative walkthrough of repository setup, basic commands, and platform navigation — useful as a starting reference before moving to project-specific tutorials.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-documentation</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 9 of 94 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-12 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/12/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-12 (ZH)" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/12/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/12/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 94 条内容，收录 9 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">koala73/worldmonitor：面向 AI 智能体的实时全球情报 MCP 服务器</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">BaaRai/ARTEX：AI 自主渗透测试系统，自托管且模型无关</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-3">CopilotKit/OpenBot：自托管 AI 机器人框架</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Cosmopolitan v5.0 发布：支持嵌入式 ZIP 执行的跨平台 libc</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">Midjourney V9 更新：长提示词、排版图表、思考模式、4K 放大</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-graphql 3.2a0 发布，新增 Datasette Agent 可选集成</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">快手 Vision 设计 Agent 多智能体与人机协同实践分享</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub 完整课程：从入门到进阶实战</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub 官方 2026 新手入门指南</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="koala73worldmonitor面向-ai-智能体的实时全球情报-mcp-服务器-️-7010"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor：面向 AI 智能体的实时全球情报 MCP 服务器</a> ⭐️ 7.0/10</h3>
-
-<p>worldmonitor 是一个开源的实时全球情报仪表盘、REST API 与 MCP 服务器，使用 TypeScript 编写，向 AI 智能体提供实时地缘政治、冲突、航运咽喉点、市场与国家风险数据。项目于 2026 年初创建，近期仍有提交，拥有 9.3 万星标，处于可用且活跃维护阶段。</p>
-
-<p>github · koala73 · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 它落在「上下文供给」环节，通过标准化的 Model Context Protocol 让 AI 应用直接调用结构化的实时 OSINT 数据，替代了手工抓取、清洗多源情报的繁琐流程，适合构建需感知地缘政治与经济动态的智能体应用开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code>, <code class="language-plaintext highlighter-rouge">#osint</code>, <code class="language-plaintext highlighter-rouge">#geopolitics</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="baaraiartexai-自主渗透测试系统自托管且模型无关-️-5010"><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX：AI 自主渗透测试系统，自托管且模型无关</a> ⭐️ 5.0/10</h3>
-
-<p>ARTEX 是一个 AI 驱动的自主渗透测试系统，面向安全测试阶段，支持自托管部署且不绑定特定大模型，能够产出有据可查的发现报告。项目由 Go 语言编写，作为 Autumn-27/ARTEX 的社区延续版本采用 AGPL-3.0 许可证，目前拥有 3.8 万星标，处于可用且活跃维护状态。</p>
-
-<p>github · BaaRai · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 它落在安全测试环节，以 AI Agent 替代人工渗透测试的侦察、漏洞利用与复现步骤，适合需要内网自动化红队演练或合规扫描的安全工程师与红队人员；3.8 万星标印证了社区对其自托管、模型无关架构的认可。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#penetration-testing</code>, <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#go</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="copilotkitopenbot自托管-ai-机器人框架-️-5010"><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot：自托管 AI 机器人框架</a> ⭐️ 5.0/10</h3>
-
-<p>CopilotKit/OpenBot 是一个开源、自托管的 AI 机器人框架，号称可替代封闭式 AI 机器人，支持任意智能体、模型与工具的即插即用。据描述为生产就绪且完全可定制，基于 TypeScript 实现，但目前缺乏针对开发工作流（编码、审查、测试等）的具体集成证据，成熟度有待进一步验证。</p>
-
-<p>github · CopilotKit · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 若你需要一个可自托管、高度可定制的通用 AI 智能体框架并愿意自行适配开发流程，该项目值得关注；其 1.5 万星表明社区活跃度高，适合想完全掌控数据与模型选择的团队或个人开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent-framework</code>, <code class="language-plaintext highlighter-rouge">#self-hosted-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#copilot-alternative</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="cosmopolitan-v50-发布支持嵌入式-zip-执行的跨平台-libc-️-7010"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0">Cosmopolitan v5.0 发布：支持嵌入式 ZIP 执行的跨平台 libc</a> ⭐️ 7.0/10</h3>
-
-<p>Cosmopolitan v5.0 正式发布，提供可投入生产的跨平台 C 库与工具链，支持在 Linux、macOS、Windows 及 BSD 系统上运行单一二进制文件且无需重新编译。v5.0 新增基于 redbean 的嵌入式 ZIP 文件系统执行能力，允许程序在 Linux 上通过 memfd 直接运行嵌入的二进制文件而无需落盘解压。GitHub Release 页面已提供可下载的构建产物、变更日志与迁移说明，开发者可立即评估并用于 CLI 工具、推理引擎或数据库的单文件分发。</p>
-
-<p>hackernews · rowbin · 12月11日 23:10 · <a href="https://news.ycombinator.com/item?id=50860580">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对需要跨平台分发原生二进制的 C/C++/Rust 开发者有用，首要步骤是从 GitHub Release 下载工具链并尝试将现有项目迁移到 Cosmopolitan 编译，以实现单文件多平台部署。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#cosmopolitan</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#libc</code>, <code class="language-plaintext highlighter-rouge">#binary-deployment</code>, <code class="language-plaintext highlighter-rouge">#systems-programming</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="midjourney-v9-更新长提示词排版图表思考模式4k-放大-️-7010"><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">Midjourney V9 更新：长提示词、排版图表、思考模式、4K 放大</a> ⭐️ 7.0/10</h3>
-
-<p>Midjourney 正将所有用户迁移至 V9 模型，新增对更长提示词的支持、排版与图表生成、用于复杂任务的思考模式、4K 放大器以及保持人脸一致的编辑模型。同时推出重新设计的 Web 界面，提供实时预览。文章未给出具体上线时间表、访问方式（Discord 或 Web）、定价限制或官方文档链接。</p>
-
-<p>rss · The Decoder · 12月11日 19:43</p>
-
-<p><strong>「实用价值」</strong> 从事 AI 图像生成的创作者可尝试 V9 的排版、图表、思考模式与 4K 放大功能，第一步是前往 Midjourney 官方 Discord 或网页端确认是否已获得 V9 访问权限，再对比新旧模型在实际项目中的表现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI image generation</code>, <code class="language-plaintext highlighter-rouge">#Midjourney</code>, <code class="language-plaintext highlighter-rouge">#V9 update</code>, <code class="language-plaintext highlighter-rouge">#creative tools</code>, <code class="language-plaintext highlighter-rouge">#web interface</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-graphql-32a0-发布新增-datasette-agent-可选集成-️-6010"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0 发布，新增 Datasette Agent 可选集成</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-graphql 3.2a0 alpha 版本。该版本新增了与 Datasette Agent 的可选集成：当同时安装 datasette-graphql 和 Datasette Agent 时，Agent 将获得用于编写和测试 GraphQL 查询的工具。相关变更在 PR #110 中实现，并在最新的 Advent 视频中演示。</p>
-
-<p>rss · Simon Willison · 12月11日 21:16</p>
-
-<p><strong>「实用价值」</strong> 对于已在使用 Datasette 并希望通过自然语言或辅助工具生成 GraphQL 查询的开发者，可尝试同时安装 datasette-graphql 3.2a0 与 Datasette Agent 以体验新增的查询编写与测试工具；当前为 alpha 版，建议先在测试环境验证兼容性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="快手-vision-设计-agent-多智能体与人机协同实践分享-️-6010"><a href="https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&amp;utm_medium=article">快手 Vision 设计 Agent 多智能体与人机协同实践分享</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ 发布 AICon 北京大会的会议实录，介绍快手 Vision 团队在设计 Agent 领域的多智能体架构与人机协同落地经验。文章为会议速记或整理稿，完整正文未在提供的材料中出现，因此无法核实具体的模型名称、工具链、版本号、接入方式或量化效果等细节。</p>
-
-<p>rss · InfoQ 中文 · 12月12日 15:00</p>
-
-<p><strong>「实用价值」</strong> 关注设计流程自动化、多 Agent 协作编排或人机交互范式的工程师可先阅读全文，确认是否有可复用的架构模式、提示工程技巧或评估指标，再决定是否在自有设计工具链中试点对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#design-tools</code>, <code class="language-plaintext highlighter-rouge">#human-AI-collaboration</code>, <code class="language-plaintext highlighter-rouge">#case-study</code>, <code class="language-plaintext highlighter-rouge">#Kuaishou</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-完整课程从入门到进阶实战-️-8010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub 完整课程：从入门到进阶实战</a> ⭐️ 8.0/10</h3>
-
-<p>这是一个由 ThePrimeagen 编写、发布在 Boot.dev 频道的 4.3 小时 Git 与 GitHub 全阶课程，涵盖从基础配置到高级用法的实操教学。视频标题与简介显示课程采用动手实践方式，帮助开发者系统掌握版本控制核心技能（以上内容基于标题与频道简介推断）。</p>
-
-<p>youtube · GitHub · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 这门 4.3 小时的 Git 与 GitHub 全课程由知名开发者 ThePrimeagen 编写，已获 66.6 万次播放，系统覆盖从基础命令到高级工作流的实战技能，适合想一次性建立完整版本控制知识体系的开发者。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub - Full Course - YouTube</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#ThePrimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-官方-2026-新手入门指南-️-6010"><a href="https://www.youtube.com/watch?v=NUELGzIHT-I">GitHub 官方 2026 新手入门指南</a> ⭐️ 6.0/10</h3>
-
-<p>这是 GitHub 官方频道发布的 2026 年新手入门合集视频，涵盖 GitHub 核心基础概念，时长约 50 分钟，适合零基础开发者快速上手。内容为官方整理的教学合集，非一线开发者实战经验分享。</p>
-
-<p>youtube · GitHub · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量达 5.8 万次，说明官方入门教材仍有稳定需求；观众可获得从仓库创建、分支管理到协作流程的系统性基础操作演示，适合作为入门参考。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-documentation</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 94 条内容，收录 9 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 82 条内容，收录 16 条。]]></summary></entry></feed>
