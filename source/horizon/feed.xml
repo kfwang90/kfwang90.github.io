@@ -1,4 +1,376 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-17T03:24:06+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-17 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-17 (EN)" /><published>2026-12-17T00:00:00+00:00</published><updated>2026-12-17T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/17/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-18T02:25:22+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-18 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-18 (EN)" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/18/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 12 of 134 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">DeusData/codebase-memory-mcp: Local code intelligence graph for AI agents via MCP</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-2">xerj-org/xerj: AI search engine and MCP server for code, docs, and agent memory</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">openqa-cn/codexqa: 11 local-first agent skills for AI coding assistants</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-4">kajisho5/ffmpeg-skill: Local FFmpeg MCP skill pack for coding agents</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-5">google-gemini/gemini-skills: Gemini AI agent skills framework</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Hugging Face publishes guide on fine-tuning Nemotron 3.5 Decision for agent handoff</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face blog: adding segmentation and text-free pointing to vLLM for Molmo 3</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette Paper adds collaborative markdown with live data embeds</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Mistral 5 Nano and Flash models released with strong benchmarks</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">opencode v2.6.0 drops Electron for Rune, ~15× faster startup in benchmarks</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-6">Claude Desktop Adds Quick Write for Cross-App Dictation</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-7">Tencent Hunyuan Hy Image 3.5 announced with 2K pricing and agentic features</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="deusdatacodebase-memory-mcp-local-code-intelligence-graph-for-ai-agents-via-mcp-️-8010"><a href="https://github.com/DeusData/codebase-memory-mcp">DeusData/codebase-memory-mcp: Local code intelligence graph for AI agents via MCP</a> ⭐️ 8.0/10</h3>
+
+<p>DeusData/codebase-memory-mcp builds a persistent local knowledge graph that connects code, documentation, and infrastructure for developers and AI coding assistants. It exposes the graph through MCP tools and integrations with Cursor, Claude Code, Codex, and other agents, and adds change-aware test selection to optimize test runs. The core is written in C, and the project shows high community activity with over 50k stars and recent commits.</p>
+
+<p>github · DeusData · Dec 18, 02:15</p>
+
+<p><strong>「Why Recommended」</strong> It plugs directly into the context-supply step of AI-assisted development, replacing ad-hoc code search with a queryable graph and adding automated test selection based on actual changes — useful for teams using Cursor, Claude Code, or Codex who want faster, more accurate AI suggestions and leaner test cycles.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#code-intelligence</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#graph-database</code>, <code class="language-plaintext highlighter-rouge">#test-selection</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="xerj-orgxerj-ai-search-engine-and-mcp-server-for-code-docs-and-agent-memory-️-8010"><a href="https://github.com/xerj-org/xerj">xerj-org/xerj: AI search engine and MCP server for code, docs, and agent memory</a> ⭐️ 8.0/10</h3>
+
+<p>xerj is a single Rust binary that indexes code, documentation, logs, and structured data to provide BM25 full-text, vector, and hybrid search with an Elasticsearch-compatible API. It serves as an MCP server supplying agent memory and RAG context, and includes a Corpus Hub with hundreds of pre-built reference corpora. The project is actively maintained with recent pushes and has substantial community adoption.</p>
+
+<p>github · xerj-org · Dec 18, 02:15</p>
+
+<p><strong>「Why Recommended」</strong> It replaces grep and fragmented search tooling by giving developers and AI agents a unified, local-first search layer that works across code, docs, and data — ideal for teams building RAG pipelines or wanting instant code navigation without managing Elasticsearch. The 27.6k stars and recent activity signal a healthy, production-ready tool for the context-supply stage of AI-assisted development.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#code-search</code>, <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#rag</code>, <code class="language-plaintext highlighter-rouge">#rust</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="openqa-cncodexqa-11-local-first-agent-skills-for-ai-coding-assistants-️-7010"><a href="https://github.com/openqa-cn/codexqa">openqa-cn/codexqa: 11 local-first agent skills for AI coding assistants</a> ⭐️ 7.0/10</h3>
+
+<p>codexqa provides 11 local-first agent skills that integrate with Cursor, Claude Code, Codex, and OpenClaw to automate change impact analysis, AI code review, defect scanning, test case generation, and browser replay for root cause analysis. It targets the code review, testing, and debugging phases of development using Python. The project shows early adoption signals with 323 stars and recent pushes, but limited forks (5) and open issues (6) suggest it is still in an experimental or early usable stage.</p>
+
+<p>github · openqa-cn · Dec 18, 02:15</p>
+
+<p><strong>「Why Recommended」</strong> It consolidates multiple high-value AI-assisted workflows — review, testing, impact analysis, and debugging — into a single local-first skill set that works across popular coding agents, reducing context switching for developers who already use Cursor, Claude Code, or Codex. The 323 stars indicate community interest, making it worth evaluating for teams looking to augment their review and test generation steps without sending code off-machine.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-testing</code>, <code class="language-plaintext highlighter-rouge">#change-impact-analysis</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="kajisho5ffmpeg-skill-local-ffmpeg-mcp-skill-pack-for-coding-agents-️-6010"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill: Local FFmpeg MCP skill pack for coding agents</a> ⭐️ 6.0/10</h3>
+
+<p>kajisho5/ffmpeg-skill provides 41 FFmpeg tools wrapped as an MCP server, letting coding agents like Claude Code, Cursor, and Codex perform local video editing tasks such as cutting, captioning, reframing, and loudness normalization without cloud APIs. Built in Python, it offers a machine-readable contract for agent integration and is actively maintained with over 17k stars.</p>
+
+<p>github · kajisho5 · Dec 18, 02:15</p>
+
+<p><strong>「Why Recommended」</strong> It extends AI coding agents with offline multimedia processing capabilities, filling a gap for developers who need video/audio manipulation directly in their agent workflows, and its high star count signals strong community adoption.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ffmpeg</code>, <code class="language-plaintext highlighter-rouge">#video-editing</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#coding-agent-tools</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="google-geminigemini-skills-gemini-ai-agent-skills-framework-️-5010"><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills: Gemini AI agent skills framework</a> ⭐️ 5.0/10</h3>
+
+<p>This repository provides a skills framework for the Gemini API and SDK, letting developers define custom capabilities for AI agents. It targets the context-provision and agent-tooling layer of AI-assisted development, implemented in Python. Maturity is unclear due to limited public documentation and code access, though the 6,000+ stars indicate recent community interest.</p>
+
+<p>github · google-gemini · Dec 18, 02:15</p>
+
+<p><strong>「Why Recommended」</strong> It fits the context-provision/agent-tooling phase by letting teams extend Gemini agents with domain-specific skills, potentially replacing ad-hoc prompt engineering with reusable skill modules. The star surge suggests active exploration, making it worth evaluating for teams building custom Gemini-powered workflows.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#skill-framework</code>, <code class="language-plaintext highlighter-rouge">#Google</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="hugging-face-publishes-guide-on-fine-tuning-nemotron-35-decision-for-agent-handoff-️-8010"><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face publishes guide on fine-tuning Nemotron 3.5 Decision for agent handoff</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face published a blog post on December 17, 2026, titled "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents." The post is described as a hands-on guide covering practical implementation details for fine-tuning NVIDIA&#x27;s Nemotron 3.5 Decision model to handle model handoff in agent systems. No further content from the article is available in the provided materials.</p>
+
+<p>rss · Hugging Face Blog · Dec 17, 22:51</p>
+
+<p><strong>「Why it matters」</strong> AI practitioners building agent workflows that require routing between multiple models can use this tutorial to implement handoff logic with Nemotron 3.5 Decision. The first step is to read the full blog post at the Hugging Face URL for the complete fine-tuning procedure, dataset preparation, and deployment guidance.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#fine-tuning</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#agent-handoff</code>, <code class="language-plaintext highlighter-rouge">#NVIDIA</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-blog-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3-️-8010"><a href="https://huggingface.co/blog/allenai/molmo3-vllm">Hugging Face blog: adding segmentation and text-free pointing to vLLM for Molmo 3</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face published a technical blog post explaining how to extend vLLM with segmentation and text-free pointing capabilities for the Molmo 3 multimodal model. The post covers implementation details for integrating these features into the high-throughput inference engine. Molmo 3 is a multimodal model from AllenAI, and vLLM is a popular open-source LLM serving framework.</p>
+
+<p>rss · Hugging Face Blog · Dec 17, 19:24</p>
+
+<p><strong>「Why it matters」</strong> Developers deploying Molmo 3 for multimodal tasks can now add segmentation and pointer-based interaction without leaving the vLLM stack. If you need to run Molmo 3 with these capabilities at scale, read the blog for the integration pattern and start by adapting the provided code examples to your inference pipeline.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Molmo</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#segmentation</code>, <code class="language-plaintext highlighter-rouge">#inference</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-paper-adds-collaborative-markdown-with-live-data-embeds-️-8010"><a href="https://simonwillison.net/2026/Dec/17/datasette-paper/">Datasette Paper adds collaborative markdown with live data embeds</a> ⭐️ 8.0/10</h3>
+
+<p>Datasette Paper is a new plugin for Datasette that enables real-time collaborative markdown editing with multiple simultaneous authors. It allows embedding live Datasette tables and SQL query results directly into documents via URL pasting or slash commands, and supports extensible custom widgets such as a Leaflet map view for earthquake data. The plugin is developed by Alex Garcia, demonstrated in a Datasette Advent Day 17 video, and its source code is available on GitHub at github.com/datasette/datasette-paper.</p>
+
+<p>rss · Simon Willison · Dec 17, 21:14</p>
+
+<p><strong>「Why it matters」</strong> Teams already using Datasette can install this plugin to create living data documents that combine narrative markdown with always-current query results, useful for incident runbooks, data exploration notebooks, or collaborative reporting. First step: add datasette-paper to your Datasette instance and test the collaborative editing and embed features with your own tables.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#collaborative-editing</code>, <code class="language-plaintext highlighter-rouge">#markdown</code>, <code class="language-plaintext highlighter-rouge">#data-documentation</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="mistral-5-nano-and-flash-models-released-with-strong-benchmarks-️-7010"><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash models released with strong benchmarks</a> ⭐️ 7.0/10</h3>
+
+<p>Mistral has released Mistral 5 Nano and Flash models, with community benchmarks showing Nano scoring 64 on the AA cybersecurity index (matching Kimi K3.1) and Flash achieving 41/43 on a data analytics exam (A grade), outperforming Haiku 5.5 (B), DeepSeek V4.1 Flash (A-), and Muse Ember 1.1 (B+). The models are reported as locally runnable on DGX Spark or Strix Halo hardware with 5-6 bit quantization, and Nano is available on Hugging Face as NemoChonk-Nano-95B-A7B-Prev. Full official specifications including context length, licensing, exact pricing, and API access are not yet confirmed; practitioners should verify details on mistral.ai before adoption.</p>
+
+<p>hackernews · terramex · Dec 17, 18:33 · <a href="https://news.ycombinator.com/item?id=50940325">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Security teams can evaluate Nano for always-on commit scanning given its cybersecurity benchmark parity with larger models at lower hardware cost, while data analytics workloads can test Flash as a price-class leader. First step: pull the Nano weights from Hugging Face and run local inference tests on available hardware to validate benchmark claims against your specific use cases.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Mistral</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark-results</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#cybersecurity</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="opencode-v260-drops-electron-for-rune-15-faster-startup-in-benchmarks-️-6010"><a href="https://opencode.ai/changelog/v2.6.0">opencode v2.6.0 drops Electron for Rune, ~15× faster startup in benchmarks</a> ⭐️ 6.0/10</h3>
+
+<p>The opencode project released v2.6.0, migrating its desktop app from Electron to Rune, a Rust-based native framework. A Hacker News discussion cites benchmarks from the project&#x27;s pull requests showing Windows warm-startup improvements: first paint dropped from 556 ms to 38.1 ms (14.6×) and input-ready time from 597 ms to 40.0 ms (14.9×). The discussion references the Electron PR (#50327) and the Rust migration PR as sources. The 100× speedup mentioned in the project&#x27;s changelog is not reflected in the published benchmarks, which show roughly 15× gains. This is a community discussion, not an official release note, so installation steps, API changes, and licensing details are not included here.</p>
+
+<p>hackernews · wondersky · Dec 17, 15:01 · <a href="https://news.ycombinator.com/item?id=50936753">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers evaluating Electron alternatives can use these concrete startup numbers as a reference point for Rune&#x27;s performance. If you maintain an Electron-based desktop app and care about cold-start latency or memory footprint, the opencode migration serves as a real-world case study. Next step: check the opencode repository and Rune documentation for migration guides, API compatibility, and platform support before planning a switch.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#desktop-development</code>, <code class="language-plaintext highlighter-rouge">#electron-alternative</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#performance-benchmarks</code>, <code class="language-plaintext highlighter-rouge">#rune-framework</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="claude-desktop-adds-quick-write-for-cross-app-dictation-️-6010"><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">Claude Desktop Adds Quick Write for Cross-App Dictation</a> ⭐️ 6.0/10</h3>
+
+<p>Anthropic has added a "Quick Write" feature to the Claude desktop app for Mac, Windows, and Linux. Users can dictate into almost any application via a keyboard shortcut, and the AI automatically cleans up the transcribed text. The update also brings dictation support for 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while the user keeps speaking. The article does not specify the app version, release channel (stable or beta), pricing tier, the exact keyboard shortcut, enablement steps, or system requirements.</p>
+
+<p>rss · The Decoder · Dec 17, 20:02</p>
+
+<p><strong>「Why It Matters」</strong> This feature is useful for anyone who wants hands-free text entry across multiple desktop apps with AI-powered cleanup, especially multilingual users and those who prefer voice-driven document creation. To start using it, check Anthropic&#x27;s official release notes or the Claude desktop app update channel for the current version, availability, and setup instructions.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#dictation</code>, <code class="language-plaintext highlighter-rouge">#voice-input</code>, <code class="language-plaintext highlighter-rouge">#desktop-app</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="tencent-hunyuan-hy-image-35-announced-with-2k-pricing-and-agentic-features-️-6010"><a href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article">Tencent Hunyuan Hy Image 3.5 announced with 2K pricing and agentic features</a> ⭐️ 6.0/10</h3>
+
+<p>InfoQ reports that Tencent has officially released Hunyuan Hy Image 3.5, pricing 2K-resolution images at 0.2 CNY each and positioning the model for "Agentic suite creation" rather than single-image generation. The article body was not provided, so access method (API, web UI, open weights), rate limits, licensing, and integration details remain unverified.</p>
+
+<p>rss · InfoQ 中文 · Dec 17, 11:56</p>
+
+<p><strong>「Why it matters」</strong> If the pricing and agentic workflow claims hold, teams needing high-volume 2K image generation or multi-step creative pipelines could evaluate this against existing APIs. First step: locate the official product page or API docs to confirm availability, authentication, and usage terms before any integration work.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#tencent-hunyuan</code>, <code class="language-plaintext highlighter-rouge">#api-pricing</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code>, <code class="language-plaintext highlighter-rouge">#multimodal-ai</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 12 of 134 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-18 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/18/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-18 (ZH)" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/18/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/18/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 134 条内容，收录 12 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">DeusData/codebase-memory-mcp: AI 编码助手的本地代码知识图谱</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-2">xerj-org/xerj: AI 搜索引擎与 MCP 服务器，单二进制支持代码/文档混合检索</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">openqa-cn/codexqa：11 个本地优先的 AI 编码助手技能包</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-4">kajisho5/ffmpeg-skill：为 AI 编码代理提供本地 FFmpeg 视频处理能力</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-5">google-gemini/gemini-skills：Gemini API 技能框架</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">Hugging Face 发布 Nemotron 3.5 Decision 微调指南，面向 Agent 模型切换场景</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Hugging Face 博客介绍为 Molmo 3 在 vLLM 中添加分割与无文本指向功能</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette Paper 发布：支持实时协作与数据嵌入的 Markdown 文档插件</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Mistral 5 Nano 与 Flash 发布，基准测试表现强劲且可本地部署</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">opencode v2.6.0 从 Electron 迁移到 Rune，启动速度提升约 15 倍</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-6">Claude 桌面应用新增 Quick Write 语音输入功能</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-7">腾讯混元 Hy Image 3.5 发布：2K 0.2 元/张，主打 Agentic 成套创作</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="deusdatacodebase-memory-mcp-ai-编码助手的本地代码知识图谱-️-8010"><a href="https://github.com/DeusData/codebase-memory-mcp">DeusData/codebase-memory-mcp: AI 编码助手的本地代码知识图谱</a> ⭐️ 8.0/10</h3>
+
+<p>DeusData/codebase-memory-mcp 是一个面向 AI 编码助手的本地代码知识图谱工具，通过 MCP 协议将代码、文档与基础设施连接成持久化图谱，提供 CBM Lens、MCP 工具、Agent 集成以及变更感知的测试选择功能。核心引擎使用 C 语言编写，旨在解决 AI 编程时的上下文供给不足与测试选择低效问题。项目拥有 50k+ Star 且近期仍在活跃提交，目前处于活跃开发阶段，已有可用实现并被社区广泛关注。</p>
+
+<p>github · DeusData · 12月18日 02:15</p>
+
+<p><strong>「推荐理由」</strong> 它切中 AI 编码流程中的上下文构建与测试优化环节，替代手动收集代码上下文与全量测试运行，适合使用 Cursor、Claude Code、Codex 等 AI 助手的开发者；50k+ Star 与持续提交证明其社区活跃度与实用价值。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-intelligence</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#graph-database</code>, <code class="language-plaintext highlighter-rouge">#test-selection</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="xerj-orgxerj-ai-搜索引擎与-mcp-服务器单二进制支持代码文档混合检索-️-8010"><a href="https://github.com/xerj-org/xerj">xerj-org/xerj: AI 搜索引擎与 MCP 服务器，单二进制支持代码/文档混合检索</a> ⭐️ 8.0/10</h3>
+
+<p>xerj 是一个用 Rust 编写的 AI 搜索引擎兼 MCP 服务器，打包为单一二进制文件，能对代码、文档、日志、JSONL/CSV 与 PDF 建立索引，提供 BM25 全文、向量与混合检索、代码搜索、Agent 记忆与 RAG 能力，并暴露 Elasticsearch 兼容 API。项目于 2026 年 6 月创建，近期仍有提交（2026-12-18），拥有 2.7 万星标与活跃维护，处于可用且持续演进阶段。</p>
+
+<p>github · xerj-org · 12月18日 02:15</p>
+
+<p><strong>「推荐理由」</strong> 它落在“上下文供给与代码检索”环节，替代 grep 与手工整理上下文的步骤，直接为 Claude Code、Cursor 等 AI Agent 提供可检索的知识库与长期记忆，适合需要在大型代码库或文档集中快速定位信息并喂给 AI 的开发者；2.7 万星标表明社区关注度高、试用门槛低。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-search</code>, <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#rag</code>, <code class="language-plaintext highlighter-rouge">#rust</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="openqa-cncodexqa11-个本地优先的-ai-编码助手技能包-️-7010"><a href="https://github.com/openqa-cn/codexqa">openqa-cn/codexqa：11 个本地优先的 AI 编码助手技能包</a> ⭐️ 7.0/10</h3>
+
+<p>codexqa 提供 11 个本地优先的 Agent Skills，适配 Cursor、Claude Code、Codex 与 OpenClaw，覆盖变更影响分析、AI 代码审查、缺陷扫描、测试用例生成及浏览器回放根因分析。项目使用 Python 实现，最近一次推送在 2026-12-02，拥有 323 颗星但仅 5 个 Fork 与 6 个开放 Issue，处于早期可用、文档与示例尚不完善的阶段。</p>
+
+<p>github · openqa-cn · 12月18日 02:15</p>
+
+<p><strong>「推荐理由」</strong> 它把代码审查、测试生成、缺陷扫描等高频环节封装成可直接在主流 AI 编码助手中调用的技能，适合想在本地、低成本接入自动化审查与测试流程的个人或小型团队；323 星显示社区已有初步关注。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-testing</code>, <code class="language-plaintext highlighter-rouge">#change-impact-analysis</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="kajisho5ffmpeg-skill为-ai-编码代理提供本地-ffmpeg-视频处理能力-️-6010"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill：为 AI 编码代理提供本地 FFmpeg 视频处理能力</a> ⭐️ 6.0/10</h3>
+
+<p>该仓库提供一个面向 AI 编码代理的本地视频处理技能包，包含 41 个 FFmpeg 工具和一个 MCP 服务器，让 Claude Code、Cursor、Codex 等代理能在本地完成剪辑、字幕、重构、响度归一化等多媒体任务。使用 Python 实现，无需云端 API 密钥。项目拥有 1.7 万星标且近期仍在活跃维护，处于可用状态。</p>
+
+<p>github · kajisho5 · 12月18日 02:15</p>
+
+<p><strong>「推荐理由」</strong> 它填补了 AI 编码代理在视频/音频处理环节的能力空白，替代了手写 FFmpeg 命令或调用云服务的步骤，适合需要在代理工作流中集成多媒体处理的开发者。高星标数（17486）证明了社区对该技能包的认可度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ffmpeg</code>, <code class="language-plaintext highlighter-rouge">#video-editing</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#coding-agent-tools</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="google-geminigemini-skillsgemini-api-技能框架-️-5010"><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills：Gemini API 技能框架</a> ⭐️ 5.0/10</h3>
+
+<p>google-gemini/gemini-skills 是 Google 官方发布的 Gemini API 技能框架，用于构建 AI Agent 能力并支持模型与 Agent 的交互，主语言为 Python。目前仓库累计 6017 颗星，今日新增 265 颗，处于早期关注期，文档与示例尚不完善，成熟度属于实验性阶段。</p>
+
+<p>github · google-gemini · 12月18日 02:15</p>
+
+<p><strong>「推荐理由」</strong> 该框架落在上下文供给与 Agent 工具链环节，旨在为 Gemini 模型提供可复用的技能定义，适合想在自有工作流中接入 Gemini Agent 能力的 Python 开发者尝鲜评估。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#skill-framework</code>, <code class="language-plaintext highlighter-rouge">#Google</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="hugging-face-发布-nemotron-35-decision-微调指南面向-agent-模型切换场景-️-8010"><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face 发布 Nemotron 3.5 Decision 微调指南，面向 Agent 模型切换场景</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face 博客于 2026-12-17 发布实操指南，介绍如何微调 NVIDIA Nemotron 3.5 Decision 模型以实现 Agent 系统中的模型切换。文章定位为动手教程，包含具体实现细节，但完整内容未在素材中提供，具体微调步骤、数据准备、超参数配置及评估结果需查阅原文确认。</p>
+
+<p>rss · Hugging Face Blog · 12月17日 22:51</p>
+
+<p><strong>「实用价值」</strong> 面向构建多模型 Agent 工作流的工程师：若需在同一系统中根据任务类型动态切换大小模型，可先阅读原文了解 Nemotron 3.5 Decision 的微调流程，再在自有数据上复现实验，评估切换准确率与延迟表现。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#fine-tuning</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#agent-handoff</code>, <code class="language-plaintext highlighter-rouge">#NVIDIA</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="hugging-face-博客介绍为-molmo-3-在-vllm-中添加分割与无文本指向功能-️-8010"><a href="https://huggingface.co/blog/allenai/molmo3-vllm">Hugging Face 博客介绍为 Molmo 3 在 vLLM 中添加分割与无文本指向功能</a> ⭐️ 8.0/10</h3>
+
+<p>Hugging Face 博客发布技术文章，说明如何在 vLLM 推理框架中为 Molmo 3 多模态模型扩展分割和无文本指向能力。文章属于官方技术博客，预计包含实现细节、代码示例与使用说明，但全文内容未在素材中提供，具体 API、版本要求、性能数据等关键细节暂不可核实。</p>
+
+<p>rss · Hugging Face Blog · 12月17日 19:24</p>
+
+<p><strong>「实用价值」</strong> 对需要在高吞吐推理场景下使用 Molmo 3 做实例分割或纯视觉指向任务的开发者有参考价值；第一步可前往原文链接阅读完整教程，确认所需 vLLM 版本、依赖安装步骤与示例代码，再在本地或服务器环境复现。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Molmo</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#segmentation</code>, <code class="language-plaintext highlighter-rouge">#inference</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-paper-发布支持实时协作与数据嵌入的-markdown-文档插件-️-8010"><a href="https://simonwillison.net/2026/Dec/17/datasette-paper/">Datasette Paper 发布：支持实时协作与数据嵌入的 Markdown 文档插件</a> ⭐️ 8.0/10</h3>
+
+<p>Datasette 发布协作文档插件 Datasette Paper，已在 GitHub 开源（github.com/datasette/datasette-paper）。该插件在 Datasette 内提供实时协作 Markdown 编辑，支持多作者同时编写，可通过粘贴表格 URL 或斜杠命令嵌入 Datasette 表格与自定义 SQL 查询，并提供可扩展的自定义 Widget 机制（演示包含 Leaflet 地图嵌入）。功能通过 Datasette Advent Day 17 视频演示，当前可直接安装评估。</p>
+
+<p>rss · Simon Willison · 12月17日 21:14</p>
+
+<p><strong>「实用价值」</strong> 已在用 Datasette 做数据探索或文档的团队可直接安装插件，把查询结果、仪表盘与协作笔记合并在同一界面，减少在 Notebook、BI 工具与 Wiki 间切换；第一步是克隆仓库按 README 安装，再在现有 Datasette 实例中启用纸张功能并尝试嵌入一张表格。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#collaborative-editing</code>, <code class="language-plaintext highlighter-rouge">#markdown</code>, <code class="language-plaintext highlighter-rouge">#data-documentation</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="mistral-5-nano-与-flash-发布基准测试表现强劲且可本地部署-️-7010"><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano 与 Flash 发布，基准测试表现强劲且可本地部署</a> ⭐️ 7.0/10</h3>
+
+<p>Mistral 发布了 Mistral 5 Nano 和 Flash 两款模型，据 Hacker News 讨论显示两者已可在 Hugging Face 获取并本地运行。Nano 在网络安全 AA 指数上得分 64（与 Kimi K3.1 持平），Flash 在数据分析考试中得 41/43 分（A 级），优于同价位的 Haiku 5.5、DeepSeek V4.1 Flash 和 Muse Ember 1.1。两款模型可在 DGX Spark 或 Strix Halo 上以 5-6 位量化舒适运行，但官方尚未公布完整规格（上下文长度、许可证、定价、API 访问）。</p>
+
+<p>hackernews · terramex · 12月17日 18:33 · <a href="https://news.ycombinator.com/item?id=50940325">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 安全扫描和数据分析团队可立即在本地硬件上试用 Nano 和 Flash，对比现有模型效果；首要步骤是前往 Hugging Face 下载 Nano 权重或在 mistral.ai 确认官方发布细节。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Mistral</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark-results</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#cybersecurity</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="opencode-v260-从-electron-迁移到-rune启动速度提升约-15-倍-️-6010"><a href="https://opencode.ai/changelog/v2.6.0">opencode v2.6.0 从 Electron 迁移到 Rune，启动速度提升约 15 倍</a> ⭐️ 6.0/10</h3>
+
+<p>opencode v2.6.0 宣布将桌面端从 Electron 迁移至基于 Rust 的 Rune 框架。根据社区在 Hacker News 上引用的基准测试，Windows 热启动下首帧渲染从 556 ms 降至 38.1 ms（约 14.6 倍加速），可编辑/输入就绪从 597 ms 降至 40.0 ms（约 14.9 倍加速）。相关对比 PR 分别为 Electron 版本 #50327 与 Rust 版本对应 PR。该信息来源于社区讨论而非官方完整发布说明，迁移指南、安装方式、许可证等细节仍需查阅项目文档。</p>
+
+<p>hackernews · wondersky · 12月17日 15:01 · <a href="https://news.ycombinator.com/item?id=50936753">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 关注桌面应用启动性能、内存占用或寻找 Electron 替代方案的开发者可参考该迁移案例；想实际接入 Rune 需前往 opencode 官方仓库或文档获取完整迁移步骤与 API 说明。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#desktop-development</code>, <code class="language-plaintext highlighter-rouge">#electron-alternative</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#performance-benchmarks</code>, <code class="language-plaintext highlighter-rouge">#rune-framework</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="claude-桌面应用新增-quick-write-语音输入功能-️-6010"><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">Claude 桌面应用新增 Quick Write 语音输入功能</a> ⭐️ 6.0/10</h3>
+
+<p>Anthropic 为 Claude 桌面应用（Mac/Windows/Linux）新增 Quick Write 功能，用户可通过快捷键在几乎任何应用中语音输入，AI 自动清理文本；支持 60 种语言、手机端实时翻译，以及持续语音创建文档或演示文稿。文章未给出版本号、发布渠道、定价层级、具体快捷键、启用步骤或系统要求。</p>
+
+<p>rss · The Decoder · 12月17日 20:02</p>
+
+<p><strong>「实用价值」</strong> 想尝试跨应用语音输入的用户需前往 Anthropic 官方渠道确认可用版本与启用方式，目前无法直接上手。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#dictation</code>, <code class="language-plaintext highlighter-rouge">#voice-input</code>, <code class="language-plaintext highlighter-rouge">#desktop-app</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="腾讯混元-hy-image-35-发布2k-02-元张主打-agentic-成套创作-️-6010"><a href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article">腾讯混元 Hy Image 3.5 发布：2K 0.2 元/张，主打 Agentic 成套创作</a> ⭐️ 6.0/10</h3>
+
+<p>腾讯宣布混元 Hy Image 3.5 正式发布，定价为 2K 分辨率每张 0.2 元人民币，并宣称从单张出图迈向 Agentic 成套创作。但原文链接未提供正文细节，无法核实接入方式（API、网页、开源权重）、限流、许可证或对比基准等关键信息。</p>
+
+<p>rss · InfoQ 中文 · 12月17日 11:56</p>
+
+<p><strong>「实用价值」</strong> 若定价与 Agentic 能力落地，适合需低成本批量生图并集成智能体工作流的开发者；首要步骤是前往腾讯云或混元官网确认接入文档与试用额度。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#tencent-hunyuan</code>, <code class="language-plaintext highlighter-rouge">#api-pricing</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code>, <code class="language-plaintext highlighter-rouge">#multimodal-ai</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 134 条内容，收录 12 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-17 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-17 (EN)" /><published>2026-12-17T00:00:00+00:00</published><updated>2026-12-17T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/17/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 13 of 124 fetched items.</p>
 </blockquote>
 
@@ -1347,523 +1719,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-docs</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 102 条内容，收录 11 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-13 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/13/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-13 (EN)" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/13/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/13/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 16 of 82 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">The-PR-Agent/pr-agent: Open-source AI PR reviewer with multi-model support</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">QwenLM/qwen-code: Terminal AI Coding Agent</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">coleam00/Archon: Open-source harness builder for deterministic AI coding workflows</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-4">n8n-io/n8n: Fair-code workflow automation with native AI and MCP support</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-5">google-gemini/gemini-cli: Terminal AI Agent with Gemini &amp; MCP Support</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-6">kodustech/kodus-ai: Self-hosted AI code review bot with BYOK</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-7">openqodex/openqodex: Self-hosted AI code review with pre-push and CI checks</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-8">can1357/oh-my-pi: IDE-integrated multi-provider AI coding agent</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-9">HexmosTech/git-lrc: AI micro code reviews on git commit via Gemini</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-10">stefanoginella/herdr-powertools: AI coding agent tools for Herdr desktop app</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-11">swarmcns/swarmcns: Git-native agent swarm orchestration with MCP server</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Datasette plugin adds zero-config Bluesky sign-in via AT Protocol</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Cloudflare Releases Clef 2 Open-Weight Decision Model on Workers AI</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Complete Git and GitHub Tutorial for Data Engineers (2025)</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">Official GitHub Tutorial: Essential Steps for Beginners</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-social-hot-3">Coder Coder: Git &amp; GitHub Beginner Tutorial (2026) | 124K Views</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="the-pr-agentpr-agent-open-source-ai-pr-reviewer-with-multi-model-support-️-9010"><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent: Open-source AI PR reviewer with multi-model support</a> ⭐️ 9.0/10</h3>
-
-<p>PR Agent is an open-source AI pull request reviewer written in Python that automates code review tasks such as generating PR summaries, code suggestions, and security checks. It supports multiple LLM backends including OpenAI, Anthropic, and Ollama, and can be self-hosted or integrated into CI/CD pipelines. With over 17,000 stars and recent active commits, it is a mature, production-ready tool.</p>
-
-<p>github · The-PR-Agent · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It plugs directly into the code review stage, cutting manual review effort by providing AI-generated summaries, suggestions, and security scans. Its multi-model support and self-hosting option avoid vendor lock-in, making it a good fit for teams that want an AI-assisted PR workflow they control.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#devtools</code>, <code class="language-plaintext highlighter-rouge">#pull-request-automation</code>, <code class="language-plaintext highlighter-rouge">#llm-integration</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="qwenlmqwen-code-terminal-ai-coding-agent-️-8010"><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code: Terminal AI Coding Agent</a> ⭐️ 8.0/10</h3>
-
-<p>Qwen Code is an open-source AI coding agent that runs in the terminal, letting developers get AI-assisted code generation, editing, and explanation without leaving their command-line workflow. It is written in TypeScript and distributed as an installable CLI tool. With over 31k stars and recent commits, the project is actively developed, though the high number of open issues suggests it is still maturing toward production readiness.</p>
-
-<p>github · QwenLM · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It targets the code-writing phase by embedding an AI agent directly into the terminal, replacing the need to switch to a separate IDE or web UI for AI help. The 31k+ stars indicate strong community interest and ongoing activity, making it a practical choice for developers who prefer a CLI-first coding assistant.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#terminal</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="coleam00archon-open-source-harness-builder-for-deterministic-ai-coding-workflows-️-8010"><a href="https://github.com/coleam00/Archon">coleam00/Archon: Open-source harness builder for deterministic AI coding workflows</a> ⭐️ 8.0/10</h3>
-
-<p>Archon is an open-source harness builder that makes AI-assisted coding deterministic and repeatable through a TypeScript/Bun CLI and YAML-defined workflows. It addresses the inconsistency problem in AI coding by providing structured, reproducible workflow configurations. The project is actively maintained with recent pushes and shows a working implementation, though 308 open issues suggest ongoing maturation.</p>
-
-<p>github · coleam00 · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> Archon fits into the context-supply and workflow-engine layer of the AI development loop, replacing ad-hoc prompt chains with version-controlled YAML workflows that can be shared across teams. With 24k stars and active development, it suits developers and teams who want reproducible AI coding pipelines without vendor lock-in.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#workflow-engine</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#deterministic-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript-cli</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="n8n-ion8n-fair-code-workflow-automation-with-native-ai-and-mcp-support-️-8010"><a href="https://github.com/n8n-io/n8n">n8n-io/n8n: Fair-code workflow automation with native AI and MCP support</a> ⭐️ 8.0/10</h3>
-
-<p>n8n is a mature visual workflow automation platform (created 2019, 214k+ stars) that natively supports AI capabilities and the MCP protocol. It lets developers connect LLMs to business processes and 400+ external services through a low-code interface while allowing custom TypeScript code, and can be self-hosted or used in the cloud. The project is production-ready with comprehensive documentation and active maintenance.</p>
-
-<p>github · n8n-io · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It fits the context-supply and delivery phases: developers can visually wire AI models into existing systems and data sources instead of writing glue code or building custom integration layers. The 214k stars signal strong community adoption, making it suitable for teams that need to rapidly embed AI into operational workflows across many services.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#workflow-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-integration</code>, <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="google-geminigemini-cli-terminal-ai-agent-with-gemini--mcp-support-️-8010"><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli: Terminal AI Agent with Gemini &amp; MCP Support</a> ⭐️ 8.0/10</h3>
-
-<p>google-gemini/gemini-cli is an open-source AI agent that brings Google&#x27;s Gemini model directly into the terminal via a command-line interface. It supports the Model Context Protocol (MCP) for tool integration, enabling developers to perform coding assistance, queries, and automation tasks without leaving the shell. Built in TypeScript, the project has over 109k stars and recent activity, indicating a usable, production-ready tool.</p>
-
-<p>github · google-gemini · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It plugs Gemini&#x27;s capabilities into the coding and context-supply phases of development, letting terminal-centric developers invoke AI assistance and MCP-connected tools inline. The high star count (109k) and frequent updates signal an active, reliable option for CLI-focused workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="kodustechkodus-ai-self-hosted-ai-code-review-bot-with-byok-️-8010"><a href="https://github.com/kodustech/kodus-ai">kodustech/kodus-ai: Self-hosted AI code review bot with BYOK</a> ⭐️ 8.0/10</h3>
-
-<p>kodus-ai is an open-source, self-hosted AI code review bot that lets teams bring their own LLM for pull request analysis, positioning itself as a CodeRabbit alternative. It addresses the code review phase by automating PR feedback while keeping code and data private through self-hosting. Built in TypeScript with 1.7k stars and recent activity, the project is usable but carries a high open issue count (288) that suggests ongoing development.</p>
-
-<p>github · kodustech · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It plugs directly into the PR review loop, replacing or augmenting manual reviews with configurable AI feedback that runs on your own infrastructure and API keys — ideal for teams that need privacy, cost control, or custom review policies without relying on a SaaS vendor.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#byok</code>, <code class="language-plaintext highlighter-rouge">#developer-tool</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-7"></a></p>
-<h3 id="openqodexopenqodex-self-hosted-ai-code-review-with-pre-push-and-ci-checks-️-8010"><a href="https://github.com/openqodex/openqodex">openqodex/openqodex: Self-hosted AI code review with pre-push and CI checks</a> ⭐️ 8.0/10</h3>
-
-<p>OpenQodex is an open-source AI code review tool that runs a separate reviewer on your changes before you push, integrating with Claude Code, Codex, Cursor, Cline, and Goose. It also reviews pull requests in your CI via a GitHub Action, requiring no dedicated server. Built in TypeScript under Apache 2.0, the project has 1.6k stars and recent commits, indicating active maintenance but still early with 157 open issues.</p>
-
-<p>github · openqodex · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It fits the code-review stage by adding automated AI reviews both locally pre-push and in CI, replacing manual review steps for teams using popular AI coding assistants. The 1.6k stars and frequent updates suggest a growing community, making it suitable for developers wanting self-hosted, multi-assistant review without managing a server.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#github-actions</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-8"></a></p>
-<h3 id="can1357oh-my-pi-ide-integrated-multi-provider-ai-coding-agent-️-7010"><a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi: IDE-integrated multi-provider AI coding agent</a> ⭐️ 7.0/10</h3>
-
-<p>oh-my-pi is a coding agent that integrates directly with your IDE, supporting multiple LLM providers such as OpenAI and Anthropic. It aims to streamline the coding workflow by bringing AI assistance into the development environment. The project is written primarily in TypeScript and shows high community interest with over 41k stars, though its maturity remains uncertain due to many open issues and unusual timestamp metadata.</p>
-
-<p>github · can1357 · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It targets the code-writing phase by embedding an AI agent inside the IDE, replacing manual context switching between chat interfaces and the editor. The multi-provider design lets developers choose models without vendor lock-in, making it attractive for teams experimenting with AI-assisted coding. The 41k stars indicate strong community attention, but the high issue count suggests active development or unresolved bugs.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ide-integration</code>, <code class="language-plaintext highlighter-rouge">#multi-provider</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-9"></a></p>
-<h3 id="hexmostechgit-lrc-ai-micro-code-reviews-on-git-commit-via-gemini-️-7010"><a href="https://github.com/HexmosTech/git-lrc">HexmosTech/git-lrc: AI micro code reviews on git commit via Gemini</a> ⭐️ 7.0/10</h3>
-
-<p>HexmosTech/git-lrc is a free, lightweight AI code reviewer that runs on each git commit using Google&#x27;s Gemini model to automate micro-reviews. It targets the code review phase by providing immediate, automated feedback on small changes, reducing manual review overhead. Written in Go, the project has gathered 1.5k stars and recent commits, though limited documentation means its maturity is still emerging.</p>
-
-<p>github · HexmosTech · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It slots into the commit workflow to give instant AI micro-reviews via Gemini, replacing manual nit-picking for small changes and appealing to solo developers or teams wanting a zero-config review boost; its 1.5k stars signal active community interest.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#git-hook</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-10"></a></p>
-<h3 id="stefanoginellaherdr-powertools-ai-coding-agent-tools-for-herdr-desktop-app-️-5010"><a href="https://github.com/stefanoginella/herdr-powertools">stefanoginella/herdr-powertools: AI coding agent tools for Herdr desktop app</a> ⭐️ 5.0/10</h3>
-
-<p>stefanoginella/herdr-powertools provides a toolkit for the Herdr desktop app that integrates AI coding agents such as Claude Code and Codex, aiming to let developers stay in the Herdr environment instead of constantly switching to an IDE. The project is written in JavaScript and is very new (created three weeks ago) with 12 open issues, indicating an early, experimental stage.</p>
-
-<p>github · stefanoginella · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> It targets the context‑switching pain point in AI‑assisted coding by embedding agents directly into the Herdr workflow, which could benefit developers who already use Herdr and want a tighter loop without leaving the app; the 189 stars suggest some community interest despite the low maturity.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#herdr</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#codex</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-11"></a></p>
-<h3 id="swarmcnsswarmcns-git-native-agent-swarm-orchestration-with-mcp-server-️-5010"><a href="https://github.com/swarmcns/swarmcns">swarmcns/swarmcns: Git-native agent swarm orchestration with MCP server</a> ⭐️ 5.0/10</h3>
-
-<p>SwarmCNS is an agent-swarm orchestration framework that provides Git-native memory, coordination, verification, and an MCP server for AI agents. It is implemented in Python and targets the agentic-coding workflow, positioning itself as a central nervous system for multi-agent systems. The project appears to be in an early or experimental stage with limited public evidence of maturity or production readiness.</p>
-
-<p>github · swarmcns · Dec 13, 09:59</p>
-
-<p><strong>「Why Recommended」</strong> This project addresses the agent-orchestration layer of AI-assisted development, offering Git-backed memory and coordination for swarms of coding agents — relevant for developers building or experimenting with multi-agent workflows using tools like Claude Code, Cursor, or Codex. Its 174 stars indicate early community interest, though practical utility remains unverified.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#git-native</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-plugin-adds-zero-config-bluesky-sign-in-via-at-protocol-️-8010"><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">Datasette plugin adds zero-config Bluesky sign-in via AT Protocol</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison released datasette-auth-atproto 0.1, a new Datasette plugin that enables "Sign in with Bluesky" or any AT Protocol identity. Unlike GitHub or Google OAuth, this plugin requires no third-party dashboard configuration — install it and it works immediately. The release includes a video walkthrough and full documentation on Datasette&#x27;s authentication and permissions system.</p>
-
-<p>rss · Simon Willison · Dec 12, 23:54</p>
-
-<p><strong>「Why it matters」</strong> Datasette operators can now add Bluesky/AT Protocol login to their instances in minutes without OAuth app registration. First step: install datasette-auth-atproto from GitHub and follow the authentication docs to enable it.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#authentication</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#atproto</code>, <code class="language-plaintext highlighter-rouge">#plugin</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="cloudflare-releases-clef-2-open-weight-decision-model-on-workers-ai-️-7010"><a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/">Cloudflare Releases Clef 2 Open-Weight Decision Model on Workers AI</a> ⭐️ 7.0/10</h3>
-
-<p>Cloudflare released Clef 2, an Apache 2.0–licensed open-weight decision model built on a Qwen4 mixture-of-experts backbone, available on Workers AI. The model accepts text, JSON, and up to 32 images as input and returns probability scores instead of generated text, priced at $0.24 per million input tokens. The announcement comes from a third-party summary (MarkTechPost) dated 2026-12-12, not from Cloudflare&#x27;s official documentation, and no API docs, model card, or usage examples are linked in the source.</p>
-
-<p>rss · MarkTechPost · Dec 13, 02:41</p>
-
-<p><strong>「Why It Matters」</strong> Developers building edge-based classification, routing, or decision-making features can evaluate Clef 2 as a low-cost, multimodal probability model on Workers AI. The first step is to verify availability and details in Cloudflare&#x27;s official Workers AI documentation or API reference before integrating.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Workers AI</code>, <code class="language-plaintext highlighter-rouge">#decision model</code>, <code class="language-plaintext highlighter-rouge">#open-weight</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="complete-git-and-github-tutorial-for-data-engineers-2025-️-8010"><a href="https://www.youtube.com/watch?v=Kr8l7rQGwNs">Complete Git and GitHub Tutorial for Data Engineers (2025)</a> ⭐️ 8.0/10</h3>
-
-<p>This 4+ hour tutorial by Ansh Lamba teaches Git and GitHub fundamentals tailored for data engineers, covering version-control workflows, commands, and best practices. The description promises a comprehensive guide to mastering Git for data engineering tasks. (Inferred from title and description; full video not viewed.)</p>
-
-<p>youtube · GitHub · Dec 13, 09:59</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> This 4+ hour tutorial from practitioner Ansh Lamba has garnered 123k views, offering hands-on Git/GitHub workflows, commands, and best practices tailored for data engineers.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Data Engineering</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="official-github-tutorial-essential-steps-for-beginners-️-6010"><a href="https://www.youtube.com/watch?v=pJYOG6klqj8">Official GitHub Tutorial: Essential Steps for Beginners</a> ⭐️ 6.0/10</h3>
-
-<p>This 46-minute tutorial from the Corbin channel walks through essential GitHub workflows — creating repositories, managing branches, making commits, and merging changes — aimed at beginners who want a single end-to-end guide. The description points to a companion blog post at boostmyagent.com for additional reference. (This summary is inferred from the title, description, and public metadata; no transcript was available.)</p>
-
-<p>youtube · GitHub · Dec 13, 09:59</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> This 46-minute official GitHub tutorial has attracted 638k views, offering beginners a comprehensive walkthrough of essential GitHub workflows from repository creation to collaboration. Viewers can follow along to master core version-control practices without prior experience.</p>
-
-<details><summary>References</summary>
-<ul>
-<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
-<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#workflow</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="coder-coder-git--github-beginner-tutorial-2026--124k-views-️-6010"><a href="https://www.youtube.com/watch?v=h2a3Kw-I_Ec">Coder Coder: Git &amp; GitHub Beginner Tutorial (2026) | 124K Views</a> ⭐️ 6.0/10</h3>
-
-<p>This 56-minute tutorial from Coder Coder walks absolute beginners through Git version control fundamentals and GitHub collaboration workflows. Based on the title and description, it covers installing Git, basic commands (init, add, commit, push, pull), branching, merging, and working with remote repositories on GitHub. The video appears structured as a complete end-to-end introduction for developers new to version control.</p>
-
-<p>youtube · GitHub · Dec 13, 09:59</p>
-
-<p><strong>「Why It&#x27;s Hot」</strong> With 124K views, this tutorial has proven demand from beginners seeking a single, coherent walkthrough rather than fragmented docs. Viewers can walk away with a working mental model of the Git → GitHub loop, ready to contribute to projects or manage their own code history.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 16 of 82 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-13 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/13/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-13 (ZH)" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/13/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/13/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 82 条内容，收录 16 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">The-PR-Agent/pr-agent：开源 AI PR 审查助手，多模型自托管</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">QwenLM/qwen-code：终端原生 AI 编码代理</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">coleam00/Archon：AI 编码的开源工作流引擎，让生成更可复现</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-4">n8n-io/n8n: 可视化工作流自动化平台，原生支持 AI 与 MCP</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-5">google-gemini/gemini-cli：把 Gemini 能力带入终端的开源 AI Agent</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-6">kodustech/kodus-ai: 自托管 AI 代码审查机器人，支持自带 LLM</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-7">openqodex/openqodex：自托管 AI 代码审查工具，支持多助手与 CI 集成</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-8">can1357/oh-my-pi: IDE 集成的多提供商 AI 编码代理</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-9">HexmosTech/git-lrc: 基于 Gemini 的 Git 提交 AI 微代码审查工具</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-10">stefanoginella/herdr-powertools: Herdr 桌面应用的 AI 编码代理工具集</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-11">swarmcns/swarmcns：面向 AI 智能体群的 Git 原生编排框架</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Datasette 推出零配置 Bluesky 登录插件 datasette-auth-atproto 0.1</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Cloudflare 发布 Clef 2 开放权重决策模型</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">数据工程师 Git 与 GitHub 完整教程 2025</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub 核心功能全流程教程 63.8 万播放</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-social-hot-3">Git 与 GitHub 入门完整教程（2026）</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="the-pr-agentpr-agent开源-ai-pr-审查助手多模型自托管-️-9010"><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent：开源 AI PR 审查助手，多模型自托管</a> ⭐️ 9.0/10</h3>
-
-<p>PR Agent 是一个开箱即用的开源 AI 代码审查工具，自动生成 PR 摘要、代码改进建议与安全检查，解决人工审查耗时且易漏检的问题。基于 Python 实现，支持 OpenAI、Anthropic、Ollama 等多模型后端，可自托管并集成进 CI/CD 流水线。项目自 2023 年发布以来持续活跃，拥有 1.7 万星标与频繁提交，已在生产环境被大量团队验证，处于生产就绪阶段。</p>
-
-<p>github · The-PR-Agent · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它直接切中 PR 审查环节，替代人工逐行阅读与撰写反馈的繁琐步骤，适合追求审查效率与一致性的工程团队；1.7 万星标与持续更新证明了真实采用度与维护活跃度。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#devtools</code>, <code class="language-plaintext highlighter-rouge">#pull-request-automation</code>, <code class="language-plaintext highlighter-rouge">#llm-integration</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="qwenlmqwen-code终端原生-ai-编码代理-️-8010"><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code：终端原生 AI 编码代理</a> ⭐️ 8.0/10</h3>
-
-<p>QwenLM/qwen-code 是一个基于 TypeScript 的开源终端 AI 编码代理，旨在让开发者不离开命令行即可获得 AI 编程辅助。它解决了在编写代码阶段需要频繁切换上下文的问题，直接在 CLI 中提供代码生成、重构和解释等能力。项目创建于 2025 年中，拥有 3.1 万星标和持续提交，处于活跃开发期，但 2.6 千个开放议题提示仍在快速迭代中。</p>
-
-<p>github · QwenLM · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它切中写码环节，替代了在 IDE 与聊天窗口间来回切换的步骤，适合偏好终端工作流的全栈或后端工程师；3.1 万星标显示社区关注度高，便于获取插件与最佳实践。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#terminal</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="coleam00archonai-编码的开源工作流引擎让生成更可复现-️-8010"><a href="https://github.com/coleam00/Archon">coleam00/Archon：AI 编码的开源工作流引擎，让生成更可复现</a> ⭐️ 8.0/10</h3>
-
-<p>Archon 是一个开源的 AI 编码工作流引擎，通过 TypeScript/Bun CLI 与 YAML 配置，把非确定性的 AI 生成过程封装成可复现、可版本化的工作流。它定位于开发环节中的上下文供给与任务编排层，解决 AI 辅助编程难以复现、难以纳入 CI/CD 的问题。项目使用 TypeScript 实现，基于 Bun 运行时，目前拥有 2.4 万星、308 个开放 Issue，处于活跃开发且可用于生产试点的阶段。</p>
-
-<p>github · coleam00 · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它把 AI 编码从“一次性聊天”变成可落盘、可审查、可回滚的工作流，适合需要在团队层面规范 AI 使用、或想把 AI 任务纳入自动化流水线的工程师；2.4 万星与近期频繁提交说明社区活跃、迭代快。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#workflow-engine</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#deterministic-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript-cli</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="n8n-ion8n-可视化工作流自动化平台原生支持-ai-与-mcp-️-8010"><a href="https://github.com/n8n-io/n8n">n8n-io/n8n: 可视化工作流自动化平台，原生支持 AI 与 MCP</a> ⭐️ 8.0/10</h3>
-
-<p>n8n 是一个成熟的可视化工作流自动化平台（2019 年创建，21.4 万+ Stars），使用 TypeScript 构建，提供 400+ 现成集成并支持自托管或云端部署。它原生集成 AI 能力与 MCP 协议，让开发者以低代码方式将大模型接入业务流程、连接外部工具与数据源，解决 AI 与现有系统集成的胶水代码问题。项目文档完善、维护活跃，已达到生产就绪成熟度。</p>
-
-<p>github · n8n-io · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它落在「上下文供给」与「交付」环节：开发者可用可视化编排替代手写集成代码，快速把大模型能力嵌入现有业务流、连接 400+ 服务，适合需快速落地 AI 自动化的团队。21.4 万 Stars 证明社区活跃度与长期可靠性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#workflow-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-integration</code>, <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="google-geminigemini-cli把-gemini-能力带入终端的开源-ai-agent-️-8010"><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli：把 Gemini 能力带入终端的开源 AI Agent</a> ⭐️ 8.0/10</h3>
-
-<p>google-gemini/gemini-cli 是一个开源的命令行 AI Agent，将 Google Gemini 模型的能力直接接入终端，支持 MCP 协议，适用于编码辅助、查询与自动化任务。项目使用 TypeScript 编写，可直接安装运行，拥有 10.9 万星标且近期仍在活跃更新，处于可用、生产就绪阶段。</p>
-
-<p>github · google-gemini · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它落在开发流程的编码与上下文供给环节，替代了在浏览器或 IDE 插件中切换窗口查询模型的步骤，让终端重度用户、CLI 自动化编写者以及需要在无图形界面环境下调用 Gemini 的开发者能在原地完成问答、生成代码与脚本编排。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#cli-tool</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="kodustechkodus-ai-自托管-ai-代码审查机器人支持自带-llm-️-8010"><a href="https://github.com/kodustech/kodus-ai">kodustech/kodus-ai: 自托管 AI 代码审查机器人，支持自带 LLM</a> ⭐️ 8.0/10</h3>
-
-<p>kodus-ai 是一个开源、自托管的 AI 代码审查工具，允许开发者自带大语言模型（BYOK）对 Pull Request 进行自动化分析，旨在替代或增强人工代码审查流程。项目使用 TypeScript 编写，目前拥有 1.7k 星标，最近一次推送在 2026-12-13，处于活跃开发阶段，但开放问题数较多（288 个），可能反映社区活跃度或仍在快速迭代。</p>
-
-<p>github · kodustech · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它直接切入代码审查环节，提供私有化、可控的 AI 审查能力，适合希望在不泄露代码的前提下引入 AI 辅助审查的团队，尤其适合已有自建 LLM 基础设施或重视数据隐私的开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#byok</code>, <code class="language-plaintext highlighter-rouge">#developer-tool</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-7"></a></p>
-<h3 id="openqodexopenqodex自托管-ai-代码审查工具支持多助手与-ci-集成-️-8010"><a href="https://github.com/openqodex/openqodex">openqodex/openqodex：自托管 AI 代码审查工具，支持多助手与 CI 集成</a> ⭐️ 8.0/10</h3>
-
-<p>OpenQodex 是一个开源的 AI 代码审查工具，在本地预推送阶段和 CI 流水线中分别通过独立审查器检查代码变更。它集成 Claude Code、Codex、Cursor、Cline、Goose 等主流 AI 编码助手，采用 TypeScript 实现，支持自托管且无需额外服务器，基于 Apache 2.0 许可发布。项目已获 1.6k+ Star 并保持近期活跃提交，处于可用阶段。</p>
-
-<p>github · openqodex · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它切中「代码审查」环节，在开发者推送前和 PR 合并前自动引入 AI 审查，替代人工逐行检查或付费 SaaS 服务，适合希望在自有基础设施上落地 AI 审查、且已使用主流 AI 编码助手的团队。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#github-actions</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-8"></a></p>
-<h3 id="can1357oh-my-pi-ide-集成的多提供商-ai-编码代理-️-7010"><a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi: IDE 集成的多提供商 AI 编码代理</a> ⭐️ 7.0/10</h3>
-
-<p>oh-my-pi 是一个集成 IDE 的 AI 编码代理，支持 OpenAI、Anthropic 等多模型提供商，使用 TypeScript、Bun 与 Rust 构建。项目拥有 4.1 万星，但创建与最近推送日期出现未来时间，开放 issue 达 1439 个，实际可用性与维护状态仍需进一步验证，目前处于实验性阶段。</p>
-
-<p>github · can1357 · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它直接切入写码环节，在 IDE 内提供多提供商的 AI 编码辅助，可替代或增强现有的代码补全与重构步骤，适合希望在熟悉的编辑器中尝试 AI 代理的开发者；高星数显示社区关注度高，值得跟踪。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ide-integration</code>, <code class="language-plaintext highlighter-rouge">#multi-provider</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-9"></a></p>
-<h3 id="hexmostechgit-lrc-基于-gemini-的-git-提交-ai-微代码审查工具-️-7010"><a href="https://github.com/HexmosTech/git-lrc">HexmosTech/git-lrc: 基于 Gemini 的 Git 提交 AI 微代码审查工具</a> ⭐️ 7.0/10</h3>
-
-<p>HexmosTech/git-lrc 是一个免费轻量的 AI 代码审查工具，在 Git 提交时通过 Gemini 自动执行微型代码审查，解决开发流程中人工微审查耗时的问题。该工具使用 Go 语言编写，目前处于活跃开发阶段，已获 1496 颗星标。</p>
-
-<p>github · HexmosTech · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它落在代码审查环节，替代人工进行的微型审查步骤，适合希望在提交时自动获得代码质量反馈的个人或团队开发者；1496 颗星标表明社区关注度较高。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#git-hook</code>, <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-10"></a></p>
-<h3 id="stefanoginellaherdr-powertools-herdr-桌面应用的-ai-编码代理工具集-️-5010"><a href="https://github.com/stefanoginella/herdr-powertools">stefanoginella/herdr-powertools: Herdr 桌面应用的 AI 编码代理工具集</a> ⭐️ 5.0/10</h3>
-
-<p>该仓库为 Herdr 桌面应用提供工具集，集成 Claude Code、Codex 等 AI 编码代理，旨在减少开发者在 IDE 间切换的上下文切换痛点。使用 JavaScript 实现，项目创建于 3 周前，目前处于早期实验阶段，依赖特定 Herdr 生态，文档与可复现用法尚不完善。</p>
-
-<p>github · stefanoginella · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 适合已使用 Herdr 桌面应用并希望在统一界面内调用 AI 编码代理的开发者，可替代频繁切换 VS Code 等 IDE 的步骤；189 颗星显示社区初步关注，但生态锁定强、成熟度低，建议作为了解方向而非优先试用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#coding-agents</code>, <code class="language-plaintext highlighter-rouge">#herdr</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#codex</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-11"></a></p>
-<h3 id="swarmcnsswarmcns面向-ai-智能体群的-git-原生编排框架-️-5010"><a href="https://github.com/swarmcns/swarmcns">swarmcns/swarmcns：面向 AI 智能体群的 Git 原生编排框架</a> ⭐️ 5.0/10</h3>
-
-<p>swarmcns/swarmcns 定位为 AI 智能体与智能体群的“中央神经系统”，提供 Git 原生的记忆存储、协调调度、验证机制以及 MCP 服务器，旨在解决多智能体协作中的上下文共享与状态一致性问题。项目以 Python 实现，主打 agentic-coding 与 agent-orchestration 场景，目前仅有 174 颗星、21 个分支且创建于 2026-11-24，最近一次推送为 2026-12-13，公开代码与文档极少，处于早期实验阶段，成熟度尚难评估。</p>
-
-<p>github · swarmcns · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 它切中智能体编排流程中的上下文供给与协调环节，试图以 Git 为单一事实来源替代临时文件或数据库，适合关注多智能体协作基础设施、愿意尝鲜并能自行补全文档的开发者；174 颗星说明已有一定社区关注，但缺乏可复现的使用示例，生产可用性仍待验证。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#git-native</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="datasette-推出零配置-bluesky-登录插件-datasette-auth-atproto-01-️-8010"><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">Datasette 推出零配置 Bluesky 登录插件 datasette-auth-atproto 0.1</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-auth-atproto 0.1 插件，让 Datasette 实例支持“使用 Bluesky 登录”或任意 AT Protocol 身份认证。与 GitHub OAuth 插件不同，该插件无需在第三方平台配置 OAuth 应用，安装即可直接使用。插件已在 GitHub 发布（github.com/datasette/datasette-auth-atproto），配套文档见 Datasette 官方认证页面。</p>
-
-<p>rss · Simon Willison · 12月12日 23:54</p>
-
-<p><strong>「实用价值」</strong> 运营 Datasette 实例的开发者可立即为用户添加 Bluesky/AT Protocol 登录，无需繁琐的 OAuth 注册流程；第一步是运行 `pip install datasette-auth-atproto` 并重启实例。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#authentication</code>, <code class="language-plaintext highlighter-rouge">#bluesky</code>, <code class="language-plaintext highlighter-rouge">#atproto</code>, <code class="language-plaintext highlighter-rouge">#plugin</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="cloudflare-发布-clef-2-开放权重决策模型-️-7010"><a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/">Cloudflare 发布 Clef 2 开放权重决策模型</a> ⭐️ 7.0/10</h3>
-
-<p>第三方媒体 MarkTechPost 报道 Cloudflare 在 Workers AI 上发布 Clef 2，这是一个基于 Qwen4 MoE 架构的 Apache 2.0 开放权重决策模型。该模型接受文本、JSON 及最多 32 张图片作为输入，输出概率而非文本，定价为每百万输入 token 0.24 美元。文章发布日期显示为 2026-12-12，且来源为第三方总结而非 Cloudflare 官方文档，缺少 API 文档、模型卡片或使用示例链接，实际可用性需进一步核实。</p>
-
-<p>rss · MarkTechPost · 12月13日 02:41</p>
-
-<p><strong>「实用价值」</strong> 需要在边缘部署低成本、多模态决策/分类任务的开发者可关注；第一步应前往 Cloudflare 官方 Workers AI 文档或开发者控制台确认模型是否已上线、获取调用方式并对比现有方案。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Cloudflare</code>, <code class="language-plaintext highlighter-rouge">#Workers AI</code>, <code class="language-plaintext highlighter-rouge">#decision model</code>, <code class="language-plaintext highlighter-rouge">#open-weight</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="数据工程师-git-与-github-完整教程-2025-️-8010"><a href="https://www.youtube.com/watch?v=Kr8l7rQGwNs">数据工程师 Git 与 GitHub 完整教程 2025</a> ⭐️ 8.0/10</h3>
-
-<p>这是一个时长 4 小时以上的 Git 与 GitHub 完整教程，面向数据工程师，涵盖版本控制核心命令、分支策略、协作流程及实战最佳实践。视频由 Ansh Lamba 制作，已获 12.3 万次播放，适合想系统掌握 Git 技能的数据从业者。</p>
-
-<p>youtube · GitHub · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 该教程时长超过 4 小时、播放量达 12.3 万，由实践者 Ansh Lamba 面向数据工程师系统讲解 Git 与 GitHub 的实用工作流、常用命令及最佳实践，适合想要从零掌握版本控制核心技能的观众完整学习。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.linkedin.com/posts/ansh-lamba-793681184_git-github-activity-7352682224334344192-COaS">Learn Git &amp; GitHub Masterclass 2025 - FREE | Ansh Lamba posted...</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Data Engineering</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-核心功能全流程教程-638-万播放-️-6010"><a href="https://www.youtube.com/watch?v=pJYOG6klqj8">GitHub 核心功能全流程教程 63.8 万播放</a> ⭐️ 6.0/10</h3>
-
-<p>这是一条约 46 分钟的 GitHub 入门教学视频，标题为《The Only GitHub Guide You&#x27;ll Ever Need》，由频道 Corbin 发布。根据搜索结果，视频涵盖创建仓库、分支管理、提交与合并等 GitHub 核心基础操作，定位为面向初学者的系统性入门指南。</p>
-
-<p>youtube · GitHub · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量 63.8 万、时长 46 分钟，系统演示从建仓库、分支管理、Pull Request 到 GitHub Actions 自动化的完整协作流程，新手可照着建立标准化工作习惯，资深开发者也能复查最佳实践。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
-<li>The Only GitHub Guide You’ll Ever Need - YouTube</li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#workflow</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-3"></a></p>
-<h3 id="git-与-github-入门完整教程2026-️-6010"><a href="https://www.youtube.com/watch?v=h2a3Kw-I_Ec">Git 与 GitHub 入门完整教程（2026）</a> ⭐️ 6.0/10</h3>
-
-<p>这是一个时长约 56 分钟的完整入门教程，由频道 Coder Coder 发布，系统讲解 Git 版本控制基础与 GitHub 协作平台的核心用法。视频涵盖从安装配置、本地仓库操作、分支管理到远程推送、Pull Request 等完整工作流，适合零基础开发者快速上手。</p>
-
-<p>youtube · GitHub · 12月13日 09:59</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量已达 12.4 万次，说明该教程在初学者群体中被广泛参考。观众可直接获得一套可落地的 Git/GitHub 标准操作流程，避免碎片化学习带来的知识断层。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 82 条内容，收录 16 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 102 条内容，收录 11 条。]]></summary></entry></feed>
