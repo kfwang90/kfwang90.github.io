@@ -85,66 +85,6 @@
    "last_seen": "2026-12-18",
    "title": "openqa-cn/codexqa"
   },
-  "rss:simonwillison.net_atom_everything_:fb3cbca66bd377f5": {
-   "last_seen": "2026-12-11",
-   "title": "Unpatched critical vulnerabilities in orjson"
-  },
-  "rss:huggingface.co_blog_feed.xml:5232e4b68b587092": {
-   "last_seen": "2026-12-11",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-  },
-  "rss:huggingface.co_blog_feed.xml:33270ab39ee3c0db": {
-   "last_seen": "2026-12-11",
-   "title": "Training the next Olmo with Google Cloud TPUs"
-  },
-  "rss:simonwillison.net_atom_everything_:97b2f7d623d70c5d": {
-   "last_seen": "2026-12-11",
-   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
-  },
-  "hackernews:story:50841026": {
-   "last_seen": "2026-12-11",
-   "title": "Gemini Transcribe 1"
-  },
-  "rss:blog.google_technology_ai_rss_:7ece8811cec0e5df": {
-   "last_seen": "2026-12-11",
-   "title": "New updates to SynthID Detector"
-  },
-  "rss:www.infoq.cn_feed:236e95a53b423d89": {
-   "last_seen": "2026-12-11",
-   "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了"
-  },
-  "github:trending:cloudflare/security-audit-skill": {
-   "last_seen": "2026-12-11",
-   "title": "cloudflare/security-audit-skill"
-  },
-  "github:trending:KKKKhazix/khazix-skills": {
-   "last_seen": "2026-12-11",
-   "title": "KKKKhazix/khazix-skills"
-  },
-  "youtube:video:0IkPdwGrpCc": {
-   "last_seen": "2026-12-11",
-   "title": "How To Use GitHub Repositories For Beginners"
-  },
-  "rss:deepmind.google_blog_rss.xml:6aa30f785d4a7dc8": {
-   "last_seen": "2026-12-11",
-   "title": "Accurate, robust transcription for real-world audio"
-  },
-  "rss:www.infoq.cn_feed:70557bf7d8d8197d": {
-   "last_seen": "2026-12-11",
-   "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟"
-  },
-  "youtube:video:zZuqjoLEYzo": {
-   "last_seen": "2026-12-11",
-   "title": "A complete beginner's guide to mastering GitHub"
-  },
-  "github:trending:xtool-org/xtool": {
-   "last_seen": "2026-12-11",
-   "title": "xtool-org/xtool"
-  },
-  "github:trending:weave-os/router": {
-   "last_seen": "2026-12-11",
-   "title": "weave-os/router"
-  },
   "github:search:koala73/worldmonitor": {
    "last_seen": "2026-12-12",
    "title": "koala73/worldmonitor"
@@ -368,6 +308,54 @@
   "github:trending:google-gemini/gemini-skills": {
    "last_seen": "2026-12-18",
    "title": "google-gemini/gemini-skills"
+  },
+  "rss:simonwillison.net_atom_everything_:d93f4de4d095be2d": {
+   "last_seen": "2026-12-19",
+   "title": "ijson-pyodide 3.6.0.post1"
+  },
+  "hackernews:story:50952346": {
+   "last_seen": "2026-12-19",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators"
+  },
+  "rss:simonwillison.net_atom_everything_:33c5e0af4795b598": {
+   "last_seen": "2026-12-19",
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+  },
+  "hackernews:story:50953587": {
+   "last_seen": "2026-12-19",
+   "title": "Gemini Helium"
+  },
+  "rss:huggingface.co_blog_feed.xml:bfb1dfb3f52ab1a9": {
+   "last_seen": "2026-12-19",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+  },
+  "rss:simonwillison.net_atom_everything_:a1d5156aea52d709": {
+   "last_seen": "2026-12-19",
+   "title": "datasette-unsafe-root-for-all 0.1a0"
+  },
+  "rss:simonwillison.net_atom_everything_:b08a8c21b977119f": {
+   "last_seen": "2026-12-19",
+   "title": "llm-openai-via-codex 0.1a1"
+  },
+  "hackernews:story:50957517": {
+   "last_seen": "2026-12-19",
+   "title": "Muse Glimmer 1.5"
+  },
+  "hackernews:story:50956530": {
+   "last_seen": "2026-12-19",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
+  },
+  "hackernews:story:50954980": {
+   "last_seen": "2026-12-19",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline"
+  },
+  "hackernews:story:50953208": {
+   "last_seen": "2026-12-19",
+   "title": "GPT‑Live‑1.2 with full-duplex video"
+  },
+  "github:trending:NVIDIA/physicsnemo": {
+   "last_seen": "2026-12-19",
+   "title": "NVIDIA/physicsnemo"
   }
  }
 }

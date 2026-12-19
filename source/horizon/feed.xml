@@ -1,4 +1,376 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-18T02:25:22+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-18 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-18 (EN)" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/18/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://www.01040610.xyz/horizon/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.01040610.xyz/horizon/" rel="alternate" type="text/html" /><updated>2026-12-19T02:12:03+00:00</updated><id>https://www.01040610.xyz/horizon/feed.xml</id><title type="html">Horizon 每日速递</title><subtitle>由 AI 自动筛选的 GitHub 热点项目、AI 新闻与 X / YouTube 热门内容</subtitle><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-19 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/19/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-19 (EN)" /><published>2026-12-19T00:00:00+00:00</published><updated>2026-12-19T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/19/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/19/summary-en.html"><![CDATA[<blockquote>
+  <p>Showing 12 of 104 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">NVIDIA/physicsnemo: Physics-AI framework for scientific computing</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">ijson-pyodide 3.6.0.post1: Stop-gap Pyodide wheel for streaming JSON parser</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google releases LiteRT accelerators for faster Gemma 4 on desktop</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Two new Datasette plugins for searching Socrata portals and importing data from URLs</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Google launches Gemini Helium model with strong multi-agent benchmark results</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">NVIDIA Nemotron 3.5 Transcribe: Arabic ASR Prompt Language Impact</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Simon Willison releases datasette-unsafe-root-for-all 0.1a0 alpha plugin for local root testing</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">llm-openai-via-codex 0.1a1 alpha routes OpenAI calls via Codex session</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">Meta releases Muse Glimmer 1.5 30B dense model on Hugging Face</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">chonk.cpp claims 108 tok/s on RTX 3090 with 95B MoE model</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">Swarmholler: Offline Search for Anna&#x27;s Archive Catalogs via SQLite Indexes</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">OpenAI announces GPT-Live-1.2 with full-duplex video</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="nvidiaphysicsnemo-physics-ai-framework-for-scientific-computing-️-5010"><a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo: Physics-AI framework for scientific computing</a> ⭐️ 5.0/10</h3>
+
+<p>PhysicsNeMo is NVIDIA&#x27;s open-source framework for researching, training, and deploying physics-informed neural networks in scientific computing. It targets computational physics and engineering simulation workflows rather than general software development. The Python-based framework has accumulated 3,839 stars, indicating active maintenance and community interest in the physics-AI domain.</p>
+
+<p>github · NVIDIA · Dec 19, 02:05</p>
+
+<p><strong>「Why Recommended」</strong> This framework fits the model-training phase for developers building physics-AI models in computational fluid dynamics, structural mechanics, or climate modeling. It replaces custom PyTorch/TensorFlow boilerplate with domain-specific architectures, data pipelines, and deployment tools tailored for PDE-constrained optimization. Suitable for computational scientists and ML engineers working on scientific simulations.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#physics-ai</code>, <code class="language-plaintext highlighter-rouge">#scientific-computing</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code>, <code class="language-plaintext highlighter-rouge">#domain-specific-framework</code>, <code class="language-plaintext highlighter-rouge">#model-training</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ijson-pyodide-360post1-stop-gap-pyodide-wheel-for-streaming-json-parser-️-9010"><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">ijson-pyodide 3.6.0.post1: Stop-gap Pyodide wheel for streaming JSON parser</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison has published a stop-gap Pyodide wheel for ijson 3.6.0.post1, a Python streaming JSON parser that lacks an official WebAssembly build on PyPI. The wheel is available from the GitHub release at github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1 and can be used via conditional dependencies in pyproject.toml, selecting ijson-pyodide only when sys_platform == &#x27;emscripten&#x27;. This is a temporary measure until the upstream ICRAR/ijson project provides its own Pyodide wheel.</p>
+
+<p>rss · Simon Willison · Dec 18, 17:30</p>
+
+<p><strong>「Why It Matters」</strong> Developers building Datasette Lite plugins or other Pyodide/WebAssembly Python projects that need streaming JSON parsing can immediately adopt this wheel by adding the conditional dependency snippet to their pyproject.toml, avoiding the need to wait for upstream support.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#ijson</code>, <code class="language-plaintext highlighter-rouge">#python-packaging</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-releases-litert-accelerators-for-faster-gemma-4-on-desktop-️-8010"><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Google releases LiteRT accelerators for faster Gemma 4 on desktop</a> ⭐️ 8.0/10</h3>
+
+<p>Google announced new LiteRT accelerators to run Gemma 4 models faster on desktop hardware. A community benchmark reports that a portable Gemma 4 E2B model running document summarization on the Apple Neural Engine (MacBook Pro M4 Pro) completed the task 1.5× faster while using 13.2× less energy compared to LiteRT&#x27;s GPU path. The test summarized 16k tokens down to 128 tokens, a workload that exercises prefill heavily. The announcement is an official Google Developers Blog post; the performance figures come from a Hacker News comment and have not been independently verified.</p>
+
+<p>hackernews · xnx · Dec 18, 14:57 · <a href="https://news.ycombinator.com/item?id=50952346">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers targeting local LLM deployment on Apple Silicon can now test Gemma 4 E2B with LiteRT&#x27;s Neural Engine backend for potentially large energy savings on summarization and other prefill-heavy tasks. First step: pull the latest LiteRT release and try the Gemma 4 E2B model on an M-series Mac to measure actual speed and power draw for your workload.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#LiteRT</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#Apple-Neural-Engine</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="two-new-datasette-plugins-for-searching-socrata-portals-and-importing-data-from-urls-️-8010"><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Two new Datasette plugins for searching Socrata portals and importing data from URLs</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison announced two new Datasette plugins as part of Datasette Advent Day 18. The datasette-import-from-url plugin adds a UI for pasting URLs to CSV, TSV, or JSON data and importing them directly into a Datasette table. The datasette-open-data-search plugin searches Socrata government open data portals for dataset URLs and pre-populates the import-from-url form to start those imports. Both plugins are available on GitHub and can be tried immediately in Datasette Lite in the browser.</p>
+
+<p>rss · Simon Willison · Dec 18, 21:31</p>
+
+<p><strong>「Why it matters」</strong> Data practitioners who work with open government data can now search Socrata portals and import datasets into Datasette without leaving the browser, using the Datasette Lite demo link. The first step is to open the provided Datasette Lite URL to test the workflow, then install the plugins via pip for local or deployed Datasette instances.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#open-data</code>, <code class="language-plaintext highlighter-rouge">#data-import</code>, <code class="language-plaintext highlighter-rouge">#plugins</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-launches-gemini-helium-model-with-strong-multi-agent-benchmark-results-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google launches Gemini Helium model with strong multi-agent benchmark results</a> ⭐️ 7.0/10</h3>
+
+<p>Google announced Gemini Helium via its official blog. A third-party benchmark (KradleBench, a Minecraft-based multi-agent long-horizon test) shows Helium as the best-performing Google model for latency-sensitive, multi-agent workloads, noting its mix of speed and intelligence. The blog post likely includes access details via Vertex AI, AI Studio, and API, though pricing and exact availability were not confirmed in the provided material. Community comments highlight ongoing confusion around Google&#x27;s Gemini model naming scheme.</p>
+
+<p>hackernews · _hmj · Dec 18, 16:33 · <a href="https://news.ycombinator.com/item?id=50953587">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Google Cloud AI practitioners running multi-agent or long-horizon tasks should evaluate Helium on KradleBench or their own workloads via Vertex AI or AI Studio to see if its speed-intelligence balance improves latency-sensitive pipelines. First step: test the model through Google&#x27;s AI Studio or Vertex AI endpoints once access is confirmed.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="nvidia-nemotron-35-transcribe-arabic-asr-prompt-language-impact-️-7010"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">NVIDIA Nemotron 3.5 Transcribe: Arabic ASR Prompt Language Impact</a> ⭐️ 7.0/10</h3>
+
+<p>The Hugging Face blog tests NVIDIA Nemotron 3.5 Transcribe for Arabic automatic speech recognition, analyzing how the language used in prompts affects transcription quality. The article provides reproducible prompt engineering details, model invocation methods, and comparative results, including code snippets and inference parameter settings. It is a practical technical share aimed at ASR practitioners, though deployment costs, VRAM usage, and streaming inference details are not confirmed.</p>
+
+<p>rss · Hugging Face Blog · Dec 18, 05:00</p>
+
+<p><strong>「Why It Matters」</strong> ASR engineers working on Arabic can directly test the prompt language techniques shown, starting by trying the provided code snippets and model card links to compare prompt variations on their own audio data.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ASR</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#Arabic-NLP</code>, <code class="language-plaintext highlighter-rouge">#Prompt-Engineering</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="simon-willison-releases-datasette-unsafe-root-for-all-01a0-alpha-plugin-for-local-root-testing-️-7010"><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Simon Willison releases datasette-unsafe-root-for-all 0.1a0 alpha plugin for local root testing</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released datasette-unsafe-root-for-all 0.1a0, a minimal Datasette plugin that makes every request act as the root user. The entire implementation is a few lines using the actor_from_request hook to return {"id": "root"}. It installs via uvx with the command `uvx –with datasette-unsafe-root-for-all datasette`. The package is marked alpha (0.1a0) and intended for local development servers when testing new plugins.</p>
+
+<p>rss · Simon Willison · Dec 18, 15:33</p>
+
+<p><strong>「Why it matters」</strong> Datasette plugin developers can immediately use this to get a root session for all requests during local testing, avoiding authentication setup. Install with the provided uvx command and run Datasette normally; the plugin activates automatically. Since it&#x27;s alpha, expect potential changes and avoid production use.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#development-tool</code>, <code class="language-plaintext highlighter-rouge">#testing</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="llm-openai-via-codex-01a1-alpha-routes-openai-calls-via-codex-session-️-7010"><a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">llm-openai-via-codex 0.1a1 alpha routes OpenAI calls via Codex session</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released llm-openai-via-codex version 0.1a1, an alpha plugin for his LLM command-line tool. The plugin routes OpenAI model requests through a user&#x27;s existing Codex or ChatGPT session so usage is billed to that subscription. It has been updated for compatibility with the latest LLM releases and is available on GitHub.</p>
+
+<p>rss · Simon Willison · Dec 18, 07:10</p>
+
+<p><strong>「Why it matters」</strong> Developers who already pay for an OpenAI Codex or ChatGPT plan can now use those models via the LLM CLI without a separate API key or billing account. The first step is to install the plugin from the GitHub release and authenticate with the existing session.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#codex</code>, <code class="language-plaintext highlighter-rouge">#simon-willison</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="meta-releases-muse-glimmer-15-30b-dense-model-on-hugging-face-️-6010"><a href="https://dev.meta.ai/models/muse-glimmer">Meta releases Muse Glimmer 1.5 30B dense model on Hugging Face</a> ⭐️ 6.0/10</h3>
+
+<p>Meta has released Muse Glimmer 1.5, a 30B dense open-weights model, on Hugging Face (meta-models/Muse-Glimmer-1.5-30B). Community testing shows it fits in 48 GB RAM and benchmarks near Mistral 5 Nano (a 95B MoE), with notable gains in reasoning and vision over v1.0. However, an independent image-to-HTML evaluation rates it "barely usable" for that task. License terms, quantization options, and full benchmark results are not in the release snippet; practitioners should check the model card before committing compute.</p>
+
+<p>hackernews · giancarlostoro · Dec 18, 21:24 · <a href="https://news.ycombinator.com/item?id=50957517">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If you run local LLMs on 48 GB RAM and need a dense model with stronger vision and code reasoning than Glimmer 1.0, this is a candidate to test against Mistral 5 Nano or Qwen 4 35B. First step: visit the Hugging Face model card to confirm license, available quantizations, and hardware requirements before downloading.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weights-model</code>, <code class="language-plaintext highlighter-rouge">#meta-ai</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#vision-language</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="chonkcpp-claims-108-toks-on-rtx-3090-with-95b-moe-model-️-6010"><a href="https://github.com/V3sr/chonk.cpp">chonk.cpp claims 108 tok/s on RTX 3090 with 95B MoE model</a> ⭐️ 6.0/10</h3>
+
+<p>Developer V3sr released chonk.cpp, a custom inference engine claiming 107.9 tokens/second decode throughput on a single RTX 3090 running Mistral 5 Nano, a 95B parameter MoE model quantized to Q8_0 and Q6_K with MTP-2 multi-token prediction. The GitHub repository is public, and one community member reproduced ~70 tok/s on an RTX 4090. However, the Mistral 5 Nano model weights are not confirmed as publicly available; comments note confusion over whether the model originates from Mistral or NVIDIA sponsorship, and no official release channel is cited. Version 1.1 further reports prefill speeds of 1,625 tok/s and decode of 79 tok/s at 32K context using Q8_0.</p>
+
+<p>hackernews · V3sr · Dec 18, 19:57 · <a href="https://news.ycombinator.com/item?id=50956530">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If the model becomes accessible, chonk.cpp could let practitioners run a 95B MoE at interactive speeds on a single 24 GB consumer GPU, but today the engine cannot be fully evaluated without the weights. First step: watch the GitHub repo for model distribution updates or community conversions, and test the engine on available MoE models to gauge real-world throughput.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#inference-optimization</code>, <code class="language-plaintext highlighter-rouge">#custom-inference-engine</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#consumer-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="swarmholler-offline-search-for-annax27s-archive-catalogs-via-sqlite-indexes-️-6010"><a href="https://github.com/emberian/swarmholler">Swarmholler: Offline Search for Anna&#x27;s Archive Catalogs via SQLite Indexes</a> ⭐️ 6.0/10</h3>
+
+<p>Swarmholler is an open-source local search engine that builds SQLite indexes from Anna&#x27;s Archive database dumps and other book/paper catalogs. It enables offline searching through a browser interface or terminal. When a file is selected, the tool can locate the relevant torrent, fetch only the needed pieces, and verify the result against the catalog hash. For papers with a DOI, it can also query OpenAlex to find open-access PDFs. The project is available on GitHub and operates in a legal gray area due to its reliance on shadow library metadata.</p>
+
+<p>hackernews · rendx · Dec 18, 18:04 · <a href="https://news.ycombinator.com/item?id=50954980">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Researchers and dataset builders who need offline access to large book and paper catalogs can use Swarmholler to search and retrieve files without an internet connection, with built-in torrent fetching and hash verification. The first step is to visit the GitHub repository, download the Anna&#x27;s Archive database dumps, and build the local SQLite index to start searching.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#dataset-tools</code>, <code class="language-plaintext highlighter-rouge">#offline-search</code>, <code class="language-plaintext highlighter-rouge">#academic-papers</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#shadow-libraries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="openai-announces-gpt-live-12-with-full-duplex-video-️-6010"><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI announces GPT-Live-1.2 with full-duplex video</a> ⭐️ 6.0/10</h3>
+
+<p>OpenAI published a blog post announcing GPT-Live-1.2, which adds full-duplex video to ChatGPT and the OpenAI API so the model can see a shared video stream while listening and responding in real time. A Hacker News commenter reports having integrated the model into a gaming companion that consumes an H.264 stream and can take control, confirming at least one practical real-time video-plus-control use case. However, the discussion does not include general availability, API access method, pricing, rate limits, model specifications, or documentation links. The announcement is official, but the developer integration is a single third-party test; broader access details remain unknown.</p>
+
+<p>hackernews · OpenAI News · Dec 18, 16:04 · <a href="https://news.ycombinator.com/item?id=50953208">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers building real-time multimodal assistants (e.g., gaming companions, live troubleshooting tools) now have a signal that OpenAI supports full-duplex video, but they cannot adopt it until OpenAI publishes API access, pricing, and documentation. The immediate next step is to watch the OpenAI API reference and changelog for the GPT-Live-1.2 rollout details.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gpt-live</code>, <code class="language-plaintext highlighter-rouge">#full-duplex-video</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#real-time-api</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 12 of 104 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-19 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/19/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-19 (ZH)" /><published>2026-12-19T00:00:00+00:00</published><updated>2026-12-19T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/19/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/19/summary-zh.html"><![CDATA[<blockquote>
+  <p>今日抓取 104 条内容，收录 12 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">NVIDIA/physicsnemo：面向科学计算的物理信息 AI 训练部署框架</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">ijson-pyodide 3.6.0.post1 发布：为 Pyodide 提供流式 JSON 解析器轮子</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google 发布 LiteRT 加速器，Gemma 4 桌面端推理提速</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette 发布两款插件：搜索 Socrata 开放数据并直接导入</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Google 发布 Gemini Helium，多智能体长时程任务表现最强</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Hugging Face 实测 Nemotron 3.5 Transcribe 阿拉伯语 ASR：提示词语言影响效果</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Simon Willison 发布 datasette-unsafe-root-for-all 0.1a0 插件，让所有请求以 root 身份运行以便本地测试</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">llm-openai-via-codex 0.1a1 发布：通过 Codex 会话调用 OpenAI 模型</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">Meta 发布 Muse Glimmer 1.5（30B 稠密模型），已上线 Hugging Face</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">chonk.cpp 在 RTX 3090 上跑 95B MoE 达 108 tok/s，但模型权重获取不明</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">Swarmholler：离线检索 Anna&#x27;s Archive 与 LibGen 目录</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">OpenAI 发布 GPT-Live-1.2，支持全双工视频实时交互</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="nvidiaphysicsnemo面向科学计算的物理信息-ai-训练部署框架-️-5010"><a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo：面向科学计算的物理信息 AI 训练部署框架</a> ⭐️ 5.0/10</h3>
+
+<p>PhysicsNeMo 是 NVIDIA 开源的物理信息神经网络（Physics-AI）训练与部署框架，用 Python 实现，面向计算物理、流体动力学等科学计算领域的模型研发。项目已积累 3839 颗星并持续维护，处于可用于科研与工程原型的成熟度阶段。</p>
+
+<p>github · NVIDIA · 12月19日 02:05</p>
+
+<p><strong>「推荐理由」</strong> 它解决的是科学计算建模环节的问题：把物理方程、边界条件与深度学习结合，替代传统数值求解器的部分流程，适合从事物理仿真、工程设计或跨学科 AI 研究的开发者；对通用软件工程的编码、测试、交付链路不直接适用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#physics-ai</code>, <code class="language-plaintext highlighter-rouge">#scientific-computing</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code>, <code class="language-plaintext highlighter-rouge">#domain-specific-framework</code>, <code class="language-plaintext highlighter-rouge">#model-training</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ijson-pyodide-360post1-发布为-pyodide-提供流式-json-解析器轮子-️-9010"><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">ijson-pyodide 3.6.0.post1 发布：为 Pyodide 提供流式 JSON 解析器轮子</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison 发布了 ijson 3.6.0.post1 的临时 Pyodide 轮子，填补了该流式 JSON 解析库在 WebAssembly 环境下缺乏官方轮子的空白。该轮子托管在 GitHub Releases，可通过在 pyproject.toml 中按 sys_platform 条件依赖引入：非 emscripten 平台用 ijson，emscripten 平台用 ijson-pyodide。这是权宜之计，待上游提供官方 Pyodide 轮子后可替换。</p>
+
+<p>rss · Simon Willison · 12月18日 17:30</p>
+
+<p><strong>「实用价值」</strong> 为在 Datasette Lite 或其他 Pyodide 项目中需要流式 JSON 解析的开发者提供了可立即使用的依赖方案，第一步是按示例在 pyproject.toml 配置条件依赖并测试构建。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#ijson</code>, <code class="language-plaintext highlighter-rouge">#python-packaging</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-发布-litert-加速器gemma-4-桌面端推理提速-️-8010"><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Google 发布 LiteRT 加速器，Gemma 4 桌面端推理提速</a> ⭐️ 8.0/10</h3>
+
+<p>Google Developers Blog 宣布推出新的 LiteRT 加速器，用于在桌面端更快运行 Gemma 4 模型。社区实测显示，在搭载 M4 Pro 的 MacBook Pro 上，使用 Apple Neural Engine 运行 Gemma 4 E2B 模型进行文档摘要任务，比 LiteRT GPU 后端快 1.5 倍，能耗降低 13.2 倍。该加速器面向消费级硬件上的本地 LLM 部署。</p>
+
+<p>hackernews · xnx · 12月18日 14:57 · <a href="https://news.ycombinator.com/item?id=50952346">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想在 Apple Silicon Mac 上本地跑 Gemma 4 的开发者可直接尝试新版 LiteRT，首选 Apple Neural Engine 后端以获得显著的能效比提升；适合文档摘要等预填密集型任务，解码阶段仍可考虑 GPU 混合策略。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#LiteRT</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#Apple-Neural-Engine</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-发布两款插件搜索-socrata-开放数据并直接导入-️-8010"><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Datasette 发布两款插件：搜索 Socrata 开放数据并直接导入</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布两款 Datasette 插件：datasette-import-from-url 允许在界面粘贴 CSV、TSV、JSON 链接直接建表；datasette-open-data-search 可搜索 Socrata 政府开放数据门户并自动填充导入表单。两款插件已开源并在 GitHub 可用，现可在 Datasette Lite 网页版即时体验，无需本地安装。</p>
+
+<p>rss · Simon Willison · 12月18日 21:31</p>
+
+<p><strong>「实用价值」</strong> 数据分析师、记者和研究人员可直接在浏览器中检索 Socrata 门户数据并秒级导入 Datasette 探索，首要步骤是打开 Datasette Lite 试用链接验证工作流是否符合需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#open-data</code>, <code class="language-plaintext highlighter-rouge">#data-import</code>, <code class="language-plaintext highlighter-rouge">#plugins</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-发布-gemini-helium多智能体长时程任务表现最强-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google 发布 Gemini Helium，多智能体长时程任务表现最强</a> ⭐️ 7.0/10</h3>
+
+<p>Google 通过官方博客发布新模型 Gemini Helium。第三方基准测试 KradleBench 显示，Helium 是目前在多智能体、长时程、对延迟敏感的工作负载上表现最好的 Google 模型，兼具速度与智能。博客预计会提供 Vertex AI、AI Studio 和 API 的访问细节及定价，但提供的材料中未给出具体上线时间、价格或限制条件。</p>
+
+<p>hackernews · _hmj · 12月18日 16:33 · <a href="https://news.ycombinator.com/item?id=50953587">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对于在 Google Cloud 上构建多智能体或长时程应用的开发者，Helium 可作为新的候选模型进行评估；第一步是前往 Vertex AI、AI Studio 或 Gemini API 控制台确认是否已可用，并对比现有模型在自有任务上的表现。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="hugging-face-实测-nemotron-35-transcribe-阿拉伯语-asr提示词语言影响效果-️-7010"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face 实测 Nemotron 3.5 Transcribe 阿拉伯语 ASR：提示词语言影响效果</a> ⭐️ 7.0/10</h3>
+
+<p>Hugging Face 官方博客于 2026-12-18 发文，实测 NVIDIA Nemotron 3.5 Transcribe 在阿拉伯语语音识别（ASR）上的表现，重点分析提示词语言对识别效果的影响。文章面向 ASR 实践者，提供可复现的提示词工程细节、模型调用方式及对比结果。具体的模型版本、推理参数、代码片段、模型卡链接等工程细节需查阅原文确认。</p>
+
+<p>rss · Hugging Face Blog · 12月18日 05:00</p>
+
+<p><strong>「实用价值」</strong> 做阿拉伯语语音识别的工程师可直接参考文中的提示词语言对比结论，优化 Nemotron 3.5 Transcribe 的推理配置；第一步是打开博客链接获取可复现的代码与参数设置，在自有数据上跑通对比实验。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ASR</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#Arabic-NLP</code>, <code class="language-plaintext highlighter-rouge">#Prompt-Engineering</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="simon-willison-发布-datasette-unsafe-root-for-all-01a0-插件让所有请求以-root-身份运行以便本地测试-️-7010"><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Simon Willison 发布 datasette-unsafe-root-for-all 0.1a0 插件，让所有请求以 root 身份运行以便本地测试</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布了 Datasette 插件 datasette-unsafe-root-for-all 0.1a0（alpha 版），该插件仅几行代码，通过 hookimpl 让每个请求的 actor 返回 {"id": "root"}，使所有请求均以 root 用户身份执行。插件已发布至 GitHub，可通过 `uvx –with datasette-unsafe-root-for-all datasette` 直接在本地开发环境中运行，适用于插件开发时的快速权限测试。</p>
+
+<p>rss · Simon Willison · 12月18日 15:33</p>
+
+<p><strong>「实用价值」</strong> 面向 Datasette 插件开发者：在本地开发或编写新插件时，可立即获得无需登录的 root 会话，跳过鉴权配置直接验证功能。第一步：在装有 uv 的环境中运行 `uvx –with datasette-unsafe-root-for-all datasette` 启动实例即可体验。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#development-tool</code>, <code class="language-plaintext highlighter-rouge">#testing</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="llm-openai-via-codex-01a1-发布通过-codex-会话调用-openai-模型-️-7010"><a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">llm-openai-via-codex 0.1a1 发布：通过 Codex 会话调用 OpenAI 模型</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布了 llm-openai-via-codex 0.1a1 alpha 版插件，该插件让开发者在使用其 LLM 命令行工具时，可复用已有的 OpenAI Codex 或 ChatGPT 登录会话来调用模型，费用计入现有订阅。插件已在 GitHub 发布，标签为 0.1a1，属于早期可用版本，需自行安装配置。</p>
+
+<p>rss · Simon Willison · 12月18日 07:10</p>
+
+<p><strong>「实用价值」</strong> 已有 Codex/ChatGPT 订阅且使用 Simon Willison LLM 工具的开发者可直接安装此插件，无需额外 API Key 即可在终端或脚本中调用模型，首要步骤是从 GitHub Release 页面下载并按说明安装。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#codex</code>, <code class="language-plaintext highlighter-rouge">#simon-willison</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="meta-发布-muse-glimmer-1530b-稠密模型已上线-hugging-face-️-6010"><a href="https://dev.meta.ai/models/muse-glimmer">Meta 发布 Muse Glimmer 1.5（30B 稠密模型），已上线 Hugging Face</a> ⭐️ 6.0/10</h3>
+
+<p>Meta 在 Hugging Face 发布开放权重模型 Muse Glimmer 1.5（30B 稠密参数），社区实测可在 48 GB 内存上运行，基准测试接近 Mistral 5 Nano（95B MoE、激活 7B）。早期反馈显示推理与视觉能力较 1.0 版大幅提升，但编码任务表现不一：有用户称其在 Swift 客户端开发中表现优于 Qwen 4 35B，也有评测将图生 HTML 定性为「勉强可用」。许可证、量化选项与完整基准套件需查看模型卡片确认。</p>
+
+<p>hackernews · giancarlostoro · 12月18日 21:24 · <a href="https://news.ycombinator.com/item?id=50957517">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想在本地跑 30B 级视觉语言模型且内存 ≤48 GB 的开发者可先下载尝试；首要步骤是查看模型卡片确认许可证与量化支持，再按需对比 Mistral 5 Nano 或 Qwen 4 35B 的速度与效果。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weights-model</code>, <code class="language-plaintext highlighter-rouge">#meta-ai</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#vision-language</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="chonkcpp-在-rtx-3090-上跑-95b-moe-达-108-toks但模型权重获取不明-️-6010"><a href="https://github.com/V3sr/chonk.cpp">chonk.cpp 在 RTX 3090 上跑 95B MoE 达 108 tok/s，但模型权重获取不明</a> ⭐️ 6.0/10</h3>
+
+<p>开发者 V3sr 发布自研推理引擎 chonk.cpp，声称在单张 RTX 3090 上以 Q8_0 / Q6_K 量化并启用 MTP-2（多 token 预测）运行 Mistral 5 Nano（95B MoE）时，解码吞吐达到 107.9 tok/s。v1.1 版本进一步将 32K 上下文的 prefill 从 412 提升至 1,625 tok/s，decode 从 67.6 提升至 79.3 tok/s。有社区成员在 RTX 4090 上复现得到 70 tok/s。关键依赖——Mistral 5 Nano 模型权重——是否公开可获取尚不确定，评论区对该模型由 NVIDIA 还是 Mistral 赞助也存在困惑。</p>
+
+<p>hackernews · V3sr · 12月18日 19:57 · <a href="https://news.ycombinator.com/item?id=50956530">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 若模型权重后续开放，chonk.cpp 可让 24 GB 显存单卡跑 95B MoE 并保持百 token 级吞吐，适合想在消费级硬件上部署大模型的开发者先行关注；目前第一步是监控 GitHub 仓库与作者动态，确认模型获取途径后再决定是否投入移植或对比测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#inference-optimization</code>, <code class="language-plaintext highlighter-rouge">#custom-inference-engine</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#consumer-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="swarmholler离线检索-annax27s-archive-与-libgen-目录-️-6010"><a href="https://github.com/emberian/swarmholler">Swarmholler：离线检索 Anna&#x27;s Archive 与 LibGen 目录</a> ⭐️ 6.0/10</h3>
+
+<p>Swarmholler 是一个开源的本地搜索引擎，可从 Anna&#x27;s Archive 数据库转储及其他目录构建 SQLite 索引，支持在浏览器或终端中离线检索书籍与论文。选中文件后，它能定位包含该文件的种子、下载所需分片并按目录哈希校验；对带 DOI 的论文，还可通过 OpenAlex 查找开放获取 PDF。项目已在 GitHub 发布，可直接克隆安装使用，但涉及影子图书馆元数据，处于法律灰色地带，且非面向 AI 原生工作流的工具。</p>
+
+<p>hackernews · rendx · 12月18日 18:04 · <a href="https://news.ycombinator.com/item?id=50954980">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 面向需要构建训练数据集或做文献调研的 AI 从业者，提供一个可落地的离线检索与获取工具链；第一步是克隆 GitHub 仓库（github.com/emberian/swarmholler）并按 README 配置运行。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#dataset-tools</code>, <code class="language-plaintext highlighter-rouge">#offline-search</code>, <code class="language-plaintext highlighter-rouge">#academic-papers</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#shadow-libraries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="openai-发布-gpt-live-12支持全双工视频实时交互-️-6010"><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI 发布 GPT-Live-1.2，支持全双工视频实时交互</a> ⭐️ 6.0/10</h3>
+
+<p>OpenAI 官方宣布推出 GPT-Live-1.2，号称在 ChatGPT 与 OpenAI API 中提供全双工视频能力，能在实时监看视频流的同时听取并回应用户。Hacker News 讨论中，开发者 mpeg 已将其接入自建的游戏助手，实测可消费 H.264 视频流并实现控制操作。但官方公告与讨论均未披露通用可用性、API 调用方式、定价、速率限制、模型规格或文档链接，目前无法判断普通开发者能否立即使用。</p>
+
+<p>hackernews · OpenAI News · 12月18日 16:04 · <a href="https://news.ycombinator.com/item?id=50953208">社区讨论</a></p>
+
+<p><strong>「实用意义」</strong> 对需要实时视频理解与控制的开发者（如游戏助手、远程协作、机器人遥操作）有参考价值；第一步是关注 OpenAI 官方文档更新或申请 API 访问权限，以确认是否已对外开放及调用细节。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gpt-live</code>, <code class="language-plaintext highlighter-rouge">#full-duplex-video</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#real-time-api</code></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 104 条内容，收录 12 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-18 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-18 (EN)" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/18/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/18/summary-en.html"><![CDATA[<blockquote>
   <p>Showing 12 of 134 fetched items.</p>
 </blockquote>
 
@@ -1331,392 +1703,4 @@
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#production-case-study</code>, <code class="language-plaintext highlighter-rouge">#architecture</code>, <code class="language-plaintext highlighter-rouge">#huolala</code>, <code class="language-plaintext highlighter-rouge">#ai-conference</code></p>
 
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 121 条内容，收录 8 条。]]></summary></entry><entry xml:lang="en"><title type="html">Horizon Summary: 2026-12-14 (EN)</title><link href="https://www.01040610.xyz/horizon/2026/12/14/summary-en.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-14 (EN)" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/14/summary-en</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/14/summary-en.html"><![CDATA[<blockquote>
-  <p>Showing 11 of 102 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">codewhale-hq/Codewhale: Rust coding agent for terminal, web, desktop</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">openinterpreter/openinterpreter: Local coding agent for open LLMs</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">ccch1mneyyy/dsh-Go: Flutter Android app for local DeepSeek Harness and remote coding control</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">AlexsJones/llmfit: Local LLM hardware compatibility finder</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-5">MervinPraison/PraisonAI: Offline Python AI Agent Framework for Regulated Teams</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-6">KeygraphHQ/shannon: AI pentester for web apps and APIs</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Gravity Linux Adds M4 Mac Support with Vulkan 1.4</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">shot-scraper adds video command for AI-agent browser recordings</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">GitHub Migrates from CSS-in-JS to CSS Modules, Boosts SSR 55%</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">16 Cool GitHub Repos You&#x27;ll Use</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub Beginner Tutorial: Core Workflows in 10 Minutes</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="codewhale-hqcodewhale-rust-coding-agent-for-terminal-web-desktop-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: Rust coding agent for terminal, web, desktop</a> ⭐️ 9.0/10</h3>
-
-<p>Codewhale is an open-source Rust coding agent that runs in terminal, web, and desktop environments. It supports any LLM model, multi-agent orchestration, MCP and plugin extensibility, OS-level sandboxing, and session receipts for auditability. The project has 41k+ stars and active recent development, indicating production-ready maturity.</p>
-
-<p>github · codewhale-hq · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits the coding and context-supply stages by replacing manual code writing, search, and refactoring with a multi-agent fleet that can use any model and tools via MCP. The 41k stars and ongoing Rust development make it suitable for developers wanting a high-performance, auditable AI coding assistant across multiple interfaces.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="openinterpreteropeninterpreter-local-coding-agent-for-open-llms-️-8010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: Local coding agent for open LLMs</a> ⭐️ 8.0/10</h3>
-
-<p>OpenInterpreter is a locally-running coding agent that lets open models such as Kimi, GLM, Qwen, and DeepSeek execute code directly in the user&#x27;s environment. It targets the code-writing phase by giving LLMs a sandboxed execution layer, implemented primarily in Rust with Python bindings. The project has been active since 2023, shows ongoing maintenance, and is mature enough for developers to try today.</p>
-
-<p>github · openinterpreter · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits developers who want an open-model alternative to closed coding agents and need the model to run, test, and iterate code locally without sending data to external APIs. With 69k stars and recent activity, it replaces the manual copy-paste-execute loop by letting the LLM drive the terminal directly.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-model</code>, <code class="language-plaintext highlighter-rouge">#code-execution</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="ccch1mneyyydsh-go-flutter-android-app-for-local-deepseek-harness-and-remote-coding-control-️-7010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go: Flutter Android app for local DeepSeek Harness and remote coding control</a> ⭐️ 7.0/10</h3>
-
-<p>dsh-Go is a Flutter Android application that runs DeepSeek Harness locally on the device and can remote-control a computer for AI-assisted coding. It addresses the need for mobile, on-device AI coding agent execution and remote development machine control. The project is implemented in Dart using the Flutter framework and shows high community interest (52k stars) but a large number of open issues (1.5k), suggesting it is still in an experimental or early adoption phase.</p>
-
-<p>github · ccch1mneyyy · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> This tool fits the context-supply and coding steps by providing a mobile client for DeepSeek Harness, letting developers run an AI coding agent on their phone and remotely steer a desktop environment. It is suited for developers who want portable, on-device AI coding assistance and are comfortable with early-stage tooling; the 52k stars signal strong community engagement.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mobile-ai-coding</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#deepseek-harness</code>, <code class="language-plaintext highlighter-rouge">#android</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="alexsjonesllmfit-local-llm-hardware-compatibility-finder-️-6010"><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit: Local LLM hardware compatibility finder</a> ⭐️ 6.0/10</h3>
-
-<p>llmfit is a command-line tool that scans hundreds of LLM models and providers to tell you which ones can run on your local hardware. It solves the model-selection pain point for developers who want to run LLMs on their own machines. Written in Rust, the project has attracted over 40,000 stars, indicating strong community interest and a usable state.</p>
-
-<p>github · AlexsJones · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits into the model-discovery and hardware-compatibility phase of AI development, replacing manual trial-and-error with a single command. Developers who need to pick a model that actually runs on their GPU or CPU will save time, and the high star count suggests the tool is actively used and maintained.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#model-discovery</code>, <code class="language-plaintext highlighter-rouge">#hardware-compatibility</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="mervinpraisonpraisonai-offline-python-ai-agent-framework-for-regulated-teams-️-6010"><a href="https://github.com/MervinPraison/PraisonAI">MervinPraison/PraisonAI: Offline Python AI Agent Framework for Regulated Teams</a> ⭐️ 6.0/10</h3>
-
-<p>PraisonAI is an open-source Python framework that enables fully offline AI agents, targeting highly regulated teams and users who need AI on their own machines. It addresses the compliance pain point of keeping data local while providing agent capabilities for development assistance. The project is in early stages with 10.5k stars but requires hands-on validation of code completeness, documentation, and real offline inference performance.</p>
-
-<p>github · MervinPraison · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits the context-supply and coding-assistance stage of development by offering a local-first agent framework that replaces cloud-dependent AI tools, making it suitable for privacy-sensitive teams and developers who need offline AI workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#离线/本地推理</code>, <code class="language-plaintext highlighter-rouge">#Python框架</code>, <code class="language-plaintext highlighter-rouge">#隐私合规</code>, <code class="language-plaintext highlighter-rouge">#开发辅助</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="keygraphhqshannon-ai-pentester-for-web-apps-and-apis-️-5010"><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon: AI pentester for web apps and APIs</a> ⭐️ 5.0/10</h3>
-
-<p>Shannon is described as an AI-driven security pentesting tool that analyzes source code for web applications and APIs, identifies attack vectors, and executes real exploits to prove vulnerabilities before production deployment. It is implemented in TypeScript and targets the security-testing and DevSecOps stages of the development workflow. Maturity is unclear from the available information; the project has accumulated a high star count but lacks public documentation, installation guides, or verified usage reports to assess readiness.</p>
-
-<p>github · KeygraphHQ · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It addresses the pre-production security testing phase by automating vulnerability discovery and proof-of-exploit generation, potentially reducing reliance on manual pentesting or generic scanners. Teams that want AI-assisted, code-aware vulnerability validation integrated into their CI/CD pipeline may find it worth evaluating once more evidence of usability and integration patterns becomes available.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-pentesting</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-detection</code>, <code class="language-plaintext highlighter-rouge">#devsecops</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="gravity-linux-adds-m4-mac-support-with-vulkan-14-️-7010"><a href="https://gravitylinux.org/blog/m4-release/">Gravity Linux Adds M4 Mac Support with Vulkan 1.4</a> ⭐️ 7.0/10</h3>
-
-<p>Gravity Linux has released support for Apple M4 Macs with Vulkan 1.4, providing a new FOSS Linux option for Apple Silicon. The release includes an inline DSP audio system (beatdropd) that processes output samples and monitors sense data, differing from Asahi Linux&#x27;s speakersafetyd monitor-only approach. The distribution is available now via the project&#x27;s blog with installation details and a hardware support matrix.</p>
-
-<p>hackernews · ADevWithAnIdea · Dec 13, 19:39 · <a href="https://news.ycombinator.com/item?id=50880229">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Developers wanting a fully FOSS Linux on Apple M4 hardware can now test Gravity Linux as an alternative to Asahi, especially if they need Vulkan 1.4 or prefer the beatdropd audio architecture. First step: read the release blog for installation instructions, known limitations, and the hardware support matrix to assess compatibility with your specific M4 Mac model.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#linux-on-arm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#vulkan</code>, <code class="language-plaintext highlighter-rouge">#gravity-linux</code>, <code class="language-plaintext highlighter-rouge">#m4-macs</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="shot-scraper-adds-video-command-for-ai-agent-browser-recordings-️-7010"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">shot-scraper adds video command for AI-agent browser recordings</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison announced a new `shot-scraper video` command for his shot-scraper CLI tool that records scripted browser sessions as video using a YAML action format. The feature is designed so AI agents can write the YAML after reading the `–help` output. Documentation is available at shot-scraper.datasette.io/en/stable/video.html and a YouTube demo shows the command in action. The announcement does not include installation steps, version number, concrete YAML examples, or licensing details.</p>
-
-<p>rss · Simon Willison · Dec 13, 23:45</p>
-
-<p><strong>「Why it matters」</strong> Developers building AI agents that need to demonstrate or debug web interactions can use this command to produce shareable video recordings from simple YAML scripts. The first step is to read the video documentation or watch the demo to learn the YAML syntax, then install shot-scraper and run `shot-scraper video –help` to start scripting sessions.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#shot-scraper</code>, <code class="language-plaintext highlighter-rouge">#CLI-tools</code>, <code class="language-plaintext highlighter-rouge">#web-automation</code>, <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#video-recording</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="github-migrates-from-css-in-js-to-css-modules-boosts-ssr-55-️-6010"><a href="https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&amp;utm_medium=article">GitHub Migrates from CSS-in-JS to CSS Modules, Boosts SSR 55%</a> ⭐️ 6.0/10</h3>
-
-<p>GitHub completed a three-year migration from CSS-in-JS to CSS Modules, reporting a 55% improvement in server-side rendering (SSR) speed, according to an InfoQ article. The piece shares GitHub&#x27;s engineering experience but the provided excerpt only includes the title and link; full migration strategy, tooling changes, and trade-offs require reading the original article.</p>
-
-<p>rss · InfoQ 中文 · Dec 14, 13:00</p>
-
-<p><strong>「Why It Matters」</strong> Frontend teams evaluating CSS architecture changes can use this case study as a reference for potential SSR performance gains; the immediate next step is to read the full InfoQ article for concrete migration details and implementation patterns.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#前端工程</code>, <code class="language-plaintext highlighter-rouge">#CSS架构</code>, <code class="language-plaintext highlighter-rouge">#SSR优化</code>, <code class="language-plaintext highlighter-rouge">#迁移案例</code>, <code class="language-plaintext highlighter-rouge">#GitHub实践</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="16-cool-github-repos-youx27ll-use-️-7010"><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">16 Cool GitHub Repos You&#x27;ll Use</a> ⭐️ 7.0/10</h3>
-
-<p>This video from The Coding Sloth presents a practitioner-curated showcase of 16 GitHub repositories spanning algorithm implementations, free programming books, project tutorials, system design resources, and open-source alternatives. The 9-minute walkthrough aims to give developers practical tooling references they can immediately explore or adopt.</p>
-
-<p>youtube · GitHub · Dec 14, 10:42</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> This video showcases 16 practical GitHub repositories for developer productivity, curated by a practitioner channel. With 652k views, it offers a high-signal list of tools you can try immediately.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">16 Cool GitHub Repos You WILL Use (no pressure) - YouTube 16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev to download - YouTube Best The Coding Sloth posts of 2025 | daily.dev GitHub - Lumacodes/must-know-github-repos: Handpicked ... 16 Cool GitHub Repos You WILL Use (no pressure) | daily.dev 16 Cool GitHub Repos You WILL Use (no pressure) — Summary ...</a></li>
-<li><a href="https://daily.dev/posts/16-cool-github-repos-you-will-use-no-pressure--jluoahwm4">16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-beginner-tutorial-core-workflows-in-10-minutes-️-6010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub Beginner Tutorial: Core Workflows in 10 Minutes</a> ⭐️ 6.0/10</h3>
-
-<p>This 10-minute video from the GitHub channel provides a beginner-oriented introduction to using GitHub, likely covering core concepts such as repositories, basic workflow, and getting started with version control. Given the short duration and official source, it serves as a high-level starting point rather than a deep hands-on guide; specific topics and depth are inferred from the title and metadata since the video&#x27;s detailed outline is not available in the supplied data.</p>
-
-<p>youtube · GitHub · Dec 14, 10:42</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> This 10-minute official GitHub tutorial has drawn 2.15 million views, signaling strong demand for a concise, authoritative entry point. Beginners can walk away with a reproducible mental model for creating repositories, making commits, opening branches, and submitting pull requests — the core loop used in daily development.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">How To Use GitHub For Beginners - YouTube GitHub for Beginners - YouTube Git and GitHub learning resources Getting started with Git - GitHub Docs Git &amp; GitHub Crash Course for Beginners - freeCodeCamp.org Full Git and GitHub tutorial for beginners - TheServerSide GitHub for Beginners: Your roadmap to mastering the GitHub ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-docs</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Showing 11 of 102 fetched items.]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-14 (ZH)</title><link href="https://www.01040610.xyz/horizon/2026/12/14/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-14 (ZH)" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://www.01040610.xyz/horizon/2026/12/14/summary-zh</id><content type="html" xml:base="https://www.01040610.xyz/horizon/2026/12/14/summary-zh.html"><![CDATA[<blockquote>
-  <p>今日抓取 102 条内容，收录 11 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">codewhale-hq/Codewhale：全端 Rust 编码代理，支持多模型、多智能体、MCP 与沙箱</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">openinterpreter/openinterpreter：面向开源模型的本地编码代理</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">ccch1mneyyy/dsh-Go：把 DeepSeek Harness 装进手机，本地跑 AI 编程 Agent 并远程控制电脑</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">AlexsJones/llmfit：本地 LLM 硬件兼容性快速查找工具</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-5">MervinPraison/PraisonAI: 离线 AI Agent Python 框架</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-6">KeygraphHQ/shannon: AI 驱动的 Web 应用与 API 渗透测试工具</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Gravity Linux 发布 M4 Mac 支持，含 Vulkan 1.4</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">shot-scraper 新增 video 命令，支持 YAML 脚本录制浏览器视频</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">GitHub 迁移至 CSS Modules 使 SSR 提速 55%</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">The Coding Sloth 推荐 16 个实用 GitHub 仓库</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub 官方新手教程：215 万次播放的入门指南</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="codewhale-hqcodewhale全端-rust-编码代理支持多模型多智能体mcp-与沙箱-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale：全端 Rust 编码代理，支持多模型、多智能体、MCP 与沙箱</a> ⭐️ 9.0/10</h3>
-
-<p>Codewhale 是一个面向终端、Web 和桌面的开源 Rust 编码代理，支持任意模型、多智能体编排、MCP 与插件系统、操作系统级沙箱隔离以及会话回执审计。它旨在解决开发者在编写、搜索、重构代码时的上下文供给与自动化问题，直接提升编码效率与质量。项目已积累 41k+ Star，持续更新至 2026 年 12 月，处于可用且维护活跃的成熟阶段。</p>
-
-<p>github · codewhale-hq · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它落在「写码」与「上下文供给」环节，替代了人工编写、搜索、重构代码的大量步骤，适合需要全栈 AI 编码助手、重视隐私与可审计性的个人开发者或团队；41k+ Star 与近期持续提交证明其社区活跃度高、生产可用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="openinterpreteropeninterpreter面向开源模型的本地编码代理-️-8010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter：面向开源模型的本地编码代理</a> ⭐️ 8.0/10</h3>
-
-<p>OpenInterpreter 是一个在本地运行的编码代理，支持 Kimi、GLM、Qwen、DeepSeek 等开源大模型，能直接在开发者环境中执行代码。项目以 Rust 为主语言并配合 Python 实现，解决了开源模型缺乏原生代码执行能力的问题，让开发者无需依赖闭源 API 即可获得代码生成与运行的完整闭环。仓库自 2023 年创建以来持续维护，拥有 6.9 万星标与 35 个开放 Issue，处于可用且活跃开发的成熟度阶段。</p>
-
-<p>github · openinterpreter · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它落在「写码」环节，替代了原本需要手工复制粘贴或调用云端 API 的代码执行步骤，适合想在本地完全掌控数据、使用开源模型做自动化编程的开发者；6.9 万星标与持续提交证明社区活跃度高，可作为本地 AI 编码助手的首选尝试。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-model</code>, <code class="language-plaintext highlighter-rouge">#code-execution</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="ccch1mneyyydsh-go把-deepseek-harness-装进手机本地跑-ai-编程-agent-并远程控制电脑-️-7010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go：把 DeepSeek Harness 装进手机，本地跑 AI 编程 Agent 并远程控制电脑</a> ⭐️ 7.0/10</h3>
-
-<p>dsh-Go 是一个 Flutter 编写的 Android 应用，将 DeepSeek Harness 移植到手机端本地运行，同时支持通过手机远程控制电脑进行 AI 辅助编程。项目使用 Dart 语言，目前拥有 5.2 万星但有 1.5 千个开放 Issue，处于活跃开发但成熟度有待验证的阶段。</p>
-
-<p>github · ccch1mneyyy · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它把 AI 编程 Agent 下沉到移动端本地执行，解决了随时随地发起编码任务、不依赖云端算力的问题，适合需要移动场景下发起代码生成、重构或调试的开发者；高星数说明社区对移动端 AI 编程工作流有强烈需求。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mobile-ai-coding</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#deepseek-harness</code>, <code class="language-plaintext highlighter-rouge">#android</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="alexsjonesllmfit本地-llm-硬件兼容性快速查找工具-️-6010"><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit：本地 LLM 硬件兼容性快速查找工具</a> ⭐️ 6.0/10</h3>
-
-<p>llmfit 是一个用 Rust 编写的命令行工具，汇集数百个模型与提供商，让开发者通过一条命令即可查找哪些 LLM 能在当前硬件上运行，解决本地模型选型与硬件兼容性评估的痛点。项目已获 4 万+ Star，处于活跃开发阶段，社区认可度较高。</p>
-
-<p>github · AlexsJones · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它切中模型落地前的选型环节，替代人工试跑、查阅文档的繁琐步骤，适合想在自有设备部署 LLM 的开发者快速评估可行性；4 万+ Star 证明其在本地 LLM 生态中已被广泛关注。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#model-discovery</code>, <code class="language-plaintext highlighter-rouge">#hardware-compatibility</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="mervinpraisonpraisonai-离线-ai-agent-python-框架-️-6010"><a href="https://github.com/MervinPraison/PraisonAI">MervinPraison/PraisonAI: 离线 AI Agent Python 框架</a> ⭐️ 6.0/10</h3>
-
-<p>PraisonAI 是一个开源的 Python AI Agent 框架，主打完全离线运行，面向高合规团队及希望在本地电脑运行 AI 的用户。它解决了数据不出本地的隐私合规痛点，提供上下文供给与代码辅助能力。目前拥有 1 万余颗星，但成熟度与可复现用法仍需实地验证。</p>
-
-<p>github · MervinPraison · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它切中开发流程中的上下文供给与写码辅助环节，替代云端模型调用，适合受监管行业或追求数据主权的开发者；1 万星表明社区关注度较高，可作为本地化 Agent 方案的参考选型。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#离线/本地推理</code>, <code class="language-plaintext highlighter-rouge">#Python框架</code>, <code class="language-plaintext highlighter-rouge">#隐私合规</code>, <code class="language-plaintext highlighter-rouge">#开发辅助</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="keygraphhqshannon-ai-驱动的-web-应用与-api-渗透测试工具-️-5010"><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon: AI 驱动的 Web 应用与 API 渗透测试工具</a> ⭐️ 5.0/10</h3>
-
-<p>Shannon 定位为面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源代码识别攻击向量并执行真实漏洞利用以验证风险。项目使用 TypeScript 编写，属于 DevSecOps 与安全测试领域。目前公开信息仅限于简短描述与星标数，缺乏代码、文档、安装指引或经验证的使用报告，成熟度难以评估，处于早期或实验阶段。</p>
-
-<p>github · KeygraphHQ · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 它切入开发流程中的安全测试环节，尝试用 AI 自动化代码分析与真实漏洞利用验证，替代或增强人工渗透测试与静态分析的部分工作，适合关注上线前漏洞发现的安全工程师、DevSecOps 团队及希望前置安全检查的开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-pentesting</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-detection</code>, <code class="language-plaintext highlighter-rouge">#devsecops</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="gravity-linux-发布-m4-mac-支持含-vulkan-14-️-7010"><a href="https://gravitylinux.org/blog/m4-release/">Gravity Linux 发布 M4 Mac 支持，含 Vulkan 1.4</a> ⭐️ 7.0/10</h3>
-
-<p>Gravity Linux 官方博客宣布为 Apple M4 Mac 发布支持，包含 Vulkan 1.4 实现，提供一个新的全开源 Apple Silicon Linux 选项。该版本在音频栈上采用 beatdropd 内联 DSP 方案，区别于 Asahi Linux 的 speakersafetyd 监控式设计。博客提及 M5 支持即将推出，但未给出具体时间表。安装步骤、已知限制及硬件支持矩阵需查阅原文。</p>
-
-<p>hackernews · ADevWithAnIdea · 12月13日 19:39 · <a href="https://news.ycombinator.com/item?id=50880229">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 想在 M4 Mac 上跑原生 Linux 且需要 Vulkan 1.4 的开发者可先试装 Gravity Linux，对比 Asahi Linux 的音频表现与上游合并进度；首要步骤是阅读官方安装指南并确认目标机型是否在支持列表内。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#linux-on-arm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#vulkan</code>, <code class="language-plaintext highlighter-rouge">#gravity-linux</code>, <code class="language-plaintext highlighter-rouge">#m4-macs</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="shot-scraper-新增-video-命令支持-yaml-脚本录制浏览器视频-️-7010"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">shot-scraper 新增 video 命令，支持 YAML 脚本录制浏览器视频</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison 发布 shot-scraper CLI 工具的新 `shot-scraper video` 命令，允许通过 YAML 格式描述浏览器操作序列并录制视频，设计面向 AI 智能体编写。官方文档已上线（shot-scraper.datasette.io/en/stable/video.html），并提供 YouTube 演示视频。帖子未包含安装步骤、版本号、具体 YAML 示例或许可/定价信息，需前往文档进一步了解。</p>
-
-<p>rss · Simon Willison · 12月13日 23:45</p>
-
-<p><strong>「实用价值」</strong> 适合需要自动化录制网页交互流程的开发者或 AI 智能体构建者，首要步骤是阅读官方文档学习 YAML 语法并尝试运行 `shot-scraper video –help`。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#shot-scraper</code>, <code class="language-plaintext highlighter-rouge">#CLI-tools</code>, <code class="language-plaintext highlighter-rouge">#web-automation</code>, <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#video-recording</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="github-迁移至-css-modules-使-ssr-提速-55-️-6010"><a href="https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&amp;utm_medium=article">GitHub 迁移至 CSS Modules 使 SSR 提速 55%</a> ⭐️ 6.0/10</h3>
-
-<p>GitHub 在 InfoQ 文章中披露，历时三年将前端样式方案从 CSS-in-JS 迁移至 CSS Modules，迁移完成后服务器端渲染（SSR）速度提升了 55%。该结论基于 GitHub 团队自身的工程实践分享，具体迁移策略、工具链变更及权衡细节尚需阅读原文进一步核实。</p>
-
-<p>rss · InfoQ 中文 · 12月14日 13:00</p>
-
-<p><strong>「实用价值」</strong> 前端架构师和工程师可将此案例作为评估 CSS 方案对 SSR 性能影响的实测参考；若团队正在考虑从 CSS-in-JS 迁移，建议先完整阅读原文了解迁移路径与潜在坑点，再结合自身代码库做小范围对比验证。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#前端工程</code>, <code class="language-plaintext highlighter-rouge">#CSS架构</code>, <code class="language-plaintext highlighter-rouge">#SSR优化</code>, <code class="language-plaintext highlighter-rouge">#迁移案例</code>, <code class="language-plaintext highlighter-rouge">#GitHub实践</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="the-coding-sloth-推荐-16-个实用-github-仓库-️-7010"><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">The Coding Sloth 推荐 16 个实用 GitHub 仓库</a> ⭐️ 7.0/10</h3>
-
-<p>该视频由 The Coding Sloth 制作，精选了 16 个实用的 GitHub 仓库，涵盖算法实现、免费编程书籍、项目教程、系统设计资源及开源替代方案等主题。作者逐一介绍每个仓库的用途与亮点，旨在帮助开发者提升生产力与学习效率（基于标题与搜索结果摘要推断，具体仓库名单与演示深度未完全核实）。</p>
-
-<p>youtube · GitHub · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> 该视频播放量达 65.2 万，由实践者频道 The Coding Sloth 精选 16 个 GitHub 仓库，涵盖开发者生产力工具，观众可直接获取可落地的工具清单与使用思路。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">16 Cool GitHub Repos You WILL Use (no pressure) - YouTube 16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev to download - YouTube Best The Coding Sloth posts of 2025 | daily.dev GitHub - Lumacodes/must-know-github-repos: Handpicked ... 16 Cool GitHub Repos You WILL Use (no pressure) | daily.dev 16 Cool GitHub Repos You WILL Use (no pressure) — Summary ...</a></li>
-<li><a href="https://daily.dev/posts/16-cool-github-repos-you-will-use-no-pressure--jluoahwm4">16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-官方新手教程215-万次播放的入门指南-️-6010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub 官方新手教程：215 万次播放的入门指南</a> ⭐️ 6.0/10</h3>
-
-<p>这是 GitHub 官方频道发布的入门教学视频，标题为《How To Use GitHub For Beginners》，时长约 10 分钟，播放量超过 215 万。根据标题推断，视频面向零基础观众，预计会演示 GitHub 的核心基础操作，如创建仓库、提交代码、分支与合并请求等常见流程。由于缺乏视频逐章说明或字幕，具体涵盖的功能点（如 GitHub Desktop、Actions、Codespaces 等）无法确认，建议观看前先查看视频简介或章节标记。</p>
-
-<p>youtube · GitHub · 12月14日 10:42</p>
-
-<p><strong>「推荐理由」</strong> GitHub 官方频道发布的新手教程，播放量达 215 万，说明广泛被初学者参考；视频涵盖建仓、分支、拉取请求等基础操作，适合零基础快速上手并获得可复现的实操步骤。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">How To Use GitHub For Beginners - YouTube GitHub for Beginners - YouTube Git and GitHub learning resources Getting started with Git - GitHub Docs Git &amp; GitHub Crash Course for Beginners - freeCodeCamp.org Full Git and GitHub tutorial for beginners - TheServerSide GitHub for Beginners: Your roadmap to mastering the GitHub ...</a></li>
-<li><a href="https://www.youtube.com/playlist?list=PL0lo9MOBetEFcp4SCWinBdpml9B2U25-f">GitHub for Beginners - YouTube</a></li>
-<li><a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources">Git and GitHub learning resources</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-docs</code></p>
-
-<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 102 条内容，收录 11 条。]]></summary></entry></feed>
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[今日抓取 121 条内容，收录 8 条。]]></summary></entry></feed>

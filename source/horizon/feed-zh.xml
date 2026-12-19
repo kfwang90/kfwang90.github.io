@@ -3,9 +3,204 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-18T02:25:22+00:00</updated>
+  <updated>2026-12-19T02:12:03+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-19 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/19/summary-zh.html"/>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/19/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 104 条内容，收录 12 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">NVIDIA/physicsnemo：面向科学计算的物理信息 AI 训练部署框架</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">ijson-pyodide 3.6.0.post1 发布：为 Pyodide 提供流式 JSON 解析器轮子</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google 发布 LiteRT 加速器，Gemma 4 桌面端推理提速</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette 发布两款插件：搜索 Socrata 开放数据并直接导入</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Google 发布 Gemini Helium，多智能体长时程任务表现最强</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">Hugging Face 实测 Nemotron 3.5 Transcribe 阿拉伯语 ASR：提示词语言影响效果</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Simon Willison 发布 datasette-unsafe-root-for-all 0.1a0 插件，让所有请求以 root 身份运行以便本地测试</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">llm-openai-via-codex 0.1a1 发布：通过 Codex 会话调用 OpenAI 模型</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">Meta 发布 Muse Glimmer 1.5（30B 稠密模型），已上线 Hugging Face</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">chonk.cpp 在 RTX 3090 上跑 95B MoE 达 108 tok/s，但模型权重获取不明</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">Swarmholler：离线检索 Anna&#x27;s Archive 与 LibGen 目录</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">OpenAI 发布 GPT-Live-1.2，支持全双工视频实时交互</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="nvidiaphysicsnemo面向科学计算的物理信息-ai-训练部署框架-️-5010"><a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo：面向科学计算的物理信息 AI 训练部署框架</a> ⭐️ 5.0/10</h3>
+
+<p>PhysicsNeMo 是 NVIDIA 开源的物理信息神经网络（Physics-AI）训练与部署框架，用 Python 实现，面向计算物理、流体动力学等科学计算领域的模型研发。项目已积累 3839 颗星并持续维护，处于可用于科研与工程原型的成熟度阶段。</p>
+
+<p>github · NVIDIA · 12月19日 02:05</p>
+
+<p><strong>「推荐理由」</strong> 它解决的是科学计算建模环节的问题：把物理方程、边界条件与深度学习结合，替代传统数值求解器的部分流程，适合从事物理仿真、工程设计或跨学科 AI 研究的开发者；对通用软件工程的编码、测试、交付链路不直接适用。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#physics-ai</code>, <code class="language-plaintext highlighter-rouge">#scientific-computing</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code>, <code class="language-plaintext highlighter-rouge">#domain-specific-framework</code>, <code class="language-plaintext highlighter-rouge">#model-training</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ijson-pyodide-360post1-发布为-pyodide-提供流式-json-解析器轮子-️-9010"><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">ijson-pyodide 3.6.0.post1 发布：为 Pyodide 提供流式 JSON 解析器轮子</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison 发布了 ijson 3.6.0.post1 的临时 Pyodide 轮子，填补了该流式 JSON 解析库在 WebAssembly 环境下缺乏官方轮子的空白。该轮子托管在 GitHub Releases，可通过在 pyproject.toml 中按 sys_platform 条件依赖引入：非 emscripten 平台用 ijson，emscripten 平台用 ijson-pyodide。这是权宜之计，待上游提供官方 Pyodide 轮子后可替换。</p>
+
+<p>rss · Simon Willison · 12月18日 17:30</p>
+
+<p><strong>「实用价值」</strong> 为在 Datasette Lite 或其他 Pyodide 项目中需要流式 JSON 解析的开发者提供了可立即使用的依赖方案，第一步是按示例在 pyproject.toml 配置条件依赖并测试构建。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#ijson</code>, <code class="language-plaintext highlighter-rouge">#python-packaging</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-发布-litert-加速器gemma-4-桌面端推理提速-️-8010"><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Google 发布 LiteRT 加速器，Gemma 4 桌面端推理提速</a> ⭐️ 8.0/10</h3>
+
+<p>Google Developers Blog 宣布推出新的 LiteRT 加速器，用于在桌面端更快运行 Gemma 4 模型。社区实测显示，在搭载 M4 Pro 的 MacBook Pro 上，使用 Apple Neural Engine 运行 Gemma 4 E2B 模型进行文档摘要任务，比 LiteRT GPU 后端快 1.5 倍，能耗降低 13.2 倍。该加速器面向消费级硬件上的本地 LLM 部署。</p>
+
+<p>hackernews · xnx · 12月18日 14:57 · <a href="https://news.ycombinator.com/item?id=50952346">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想在 Apple Silicon Mac 上本地跑 Gemma 4 的开发者可直接尝试新版 LiteRT，首选 Apple Neural Engine 后端以获得显著的能效比提升；适合文档摘要等预填密集型任务，解码阶段仍可考虑 GPU 混合策略。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#LiteRT</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#Apple-Neural-Engine</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-发布两款插件搜索-socrata-开放数据并直接导入-️-8010"><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Datasette 发布两款插件：搜索 Socrata 开放数据并直接导入</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布两款 Datasette 插件：datasette-import-from-url 允许在界面粘贴 CSV、TSV、JSON 链接直接建表；datasette-open-data-search 可搜索 Socrata 政府开放数据门户并自动填充导入表单。两款插件已开源并在 GitHub 可用，现可在 Datasette Lite 网页版即时体验，无需本地安装。</p>
+
+<p>rss · Simon Willison · 12月18日 21:31</p>
+
+<p><strong>「实用价值」</strong> 数据分析师、记者和研究人员可直接在浏览器中检索 Socrata 门户数据并秒级导入 Datasette 探索，首要步骤是打开 Datasette Lite 试用链接验证工作流是否符合需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#open-data</code>, <code class="language-plaintext highlighter-rouge">#data-import</code>, <code class="language-plaintext highlighter-rouge">#plugins</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-发布-gemini-helium多智能体长时程任务表现最强-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google 发布 Gemini Helium，多智能体长时程任务表现最强</a> ⭐️ 7.0/10</h3>
+
+<p>Google 通过官方博客发布新模型 Gemini Helium。第三方基准测试 KradleBench 显示，Helium 是目前在多智能体、长时程、对延迟敏感的工作负载上表现最好的 Google 模型，兼具速度与智能。博客预计会提供 Vertex AI、AI Studio 和 API 的访问细节及定价，但提供的材料中未给出具体上线时间、价格或限制条件。</p>
+
+<p>hackernews · _hmj · 12月18日 16:33 · <a href="https://news.ycombinator.com/item?id=50953587">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对于在 Google Cloud 上构建多智能体或长时程应用的开发者，Helium 可作为新的候选模型进行评估；第一步是前往 Vertex AI、AI Studio 或 Gemini API 控制台确认是否已可用，并对比现有模型在自有任务上的表现。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="hugging-face-实测-nemotron-35-transcribe-阿拉伯语-asr提示词语言影响效果-️-7010"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face 实测 Nemotron 3.5 Transcribe 阿拉伯语 ASR：提示词语言影响效果</a> ⭐️ 7.0/10</h3>
+
+<p>Hugging Face 官方博客于 2026-12-18 发文，实测 NVIDIA Nemotron 3.5 Transcribe 在阿拉伯语语音识别（ASR）上的表现，重点分析提示词语言对识别效果的影响。文章面向 ASR 实践者，提供可复现的提示词工程细节、模型调用方式及对比结果。具体的模型版本、推理参数、代码片段、模型卡链接等工程细节需查阅原文确认。</p>
+
+<p>rss · Hugging Face Blog · 12月18日 05:00</p>
+
+<p><strong>「实用价值」</strong> 做阿拉伯语语音识别的工程师可直接参考文中的提示词语言对比结论，优化 Nemotron 3.5 Transcribe 的推理配置；第一步是打开博客链接获取可复现的代码与参数设置，在自有数据上跑通对比实验。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ASR</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#Arabic-NLP</code>, <code class="language-plaintext highlighter-rouge">#Prompt-Engineering</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="simon-willison-发布-datasette-unsafe-root-for-all-01a0-插件让所有请求以-root-身份运行以便本地测试-️-7010"><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Simon Willison 发布 datasette-unsafe-root-for-all 0.1a0 插件，让所有请求以 root 身份运行以便本地测试</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布了 Datasette 插件 datasette-unsafe-root-for-all 0.1a0（alpha 版），该插件仅几行代码，通过 hookimpl 让每个请求的 actor 返回 {"id": "root"}，使所有请求均以 root 用户身份执行。插件已发布至 GitHub，可通过 `uvx –with datasette-unsafe-root-for-all datasette` 直接在本地开发环境中运行，适用于插件开发时的快速权限测试。</p>
+
+<p>rss · Simon Willison · 12月18日 15:33</p>
+
+<p><strong>「实用价值」</strong> 面向 Datasette 插件开发者：在本地开发或编写新插件时，可立即获得无需登录的 root 会话，跳过鉴权配置直接验证功能。第一步：在装有 uv 的环境中运行 `uvx –with datasette-unsafe-root-for-all datasette` 启动实例即可体验。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#development-tool</code>, <code class="language-plaintext highlighter-rouge">#testing</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="llm-openai-via-codex-01a1-发布通过-codex-会话调用-openai-模型-️-7010"><a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">llm-openai-via-codex 0.1a1 发布：通过 Codex 会话调用 OpenAI 模型</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布了 llm-openai-via-codex 0.1a1 alpha 版插件，该插件让开发者在使用其 LLM 命令行工具时，可复用已有的 OpenAI Codex 或 ChatGPT 登录会话来调用模型，费用计入现有订阅。插件已在 GitHub 发布，标签为 0.1a1，属于早期可用版本，需自行安装配置。</p>
+
+<p>rss · Simon Willison · 12月18日 07:10</p>
+
+<p><strong>「实用价值」</strong> 已有 Codex/ChatGPT 订阅且使用 Simon Willison LLM 工具的开发者可直接安装此插件，无需额外 API Key 即可在终端或脚本中调用模型，首要步骤是从 GitHub Release 页面下载并按说明安装。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#codex</code>, <code class="language-plaintext highlighter-rouge">#simon-willison</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="meta-发布-muse-glimmer-1530b-稠密模型已上线-hugging-face-️-6010"><a href="https://dev.meta.ai/models/muse-glimmer">Meta 发布 Muse Glimmer 1.5（30B 稠密模型），已上线 Hugging Face</a> ⭐️ 6.0/10</h3>
+
+<p>Meta 在 Hugging Face 发布开放权重模型 Muse Glimmer 1.5（30B 稠密参数），社区实测可在 48 GB 内存上运行，基准测试接近 Mistral 5 Nano（95B MoE、激活 7B）。早期反馈显示推理与视觉能力较 1.0 版大幅提升，但编码任务表现不一：有用户称其在 Swift 客户端开发中表现优于 Qwen 4 35B，也有评测将图生 HTML 定性为「勉强可用」。许可证、量化选项与完整基准套件需查看模型卡片确认。</p>
+
+<p>hackernews · giancarlostoro · 12月18日 21:24 · <a href="https://news.ycombinator.com/item?id=50957517">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想在本地跑 30B 级视觉语言模型且内存 ≤48 GB 的开发者可先下载尝试；首要步骤是查看模型卡片确认许可证与量化支持，再按需对比 Mistral 5 Nano 或 Qwen 4 35B 的速度与效果。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-weights-model</code>, <code class="language-plaintext highlighter-rouge">#meta-ai</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#vision-language</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="chonkcpp-在-rtx-3090-上跑-95b-moe-达-108-toks但模型权重获取不明-️-6010"><a href="https://github.com/V3sr/chonk.cpp">chonk.cpp 在 RTX 3090 上跑 95B MoE 达 108 tok/s，但模型权重获取不明</a> ⭐️ 6.0/10</h3>
+
+<p>开发者 V3sr 发布自研推理引擎 chonk.cpp，声称在单张 RTX 3090 上以 Q8_0 / Q6_K 量化并启用 MTP-2（多 token 预测）运行 Mistral 5 Nano（95B MoE）时，解码吞吐达到 107.9 tok/s。v1.1 版本进一步将 32K 上下文的 prefill 从 412 提升至 1,625 tok/s，decode 从 67.6 提升至 79.3 tok/s。有社区成员在 RTX 4090 上复现得到 70 tok/s。关键依赖——Mistral 5 Nano 模型权重——是否公开可获取尚不确定，评论区对该模型由 NVIDIA 还是 Mistral 赞助也存在困惑。</p>
+
+<p>hackernews · V3sr · 12月18日 19:57 · <a href="https://news.ycombinator.com/item?id=50956530">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 若模型权重后续开放，chonk.cpp 可让 24 GB 显存单卡跑 95B MoE 并保持百 token 级吞吐，适合想在消费级硬件上部署大模型的开发者先行关注；目前第一步是监控 GitHub 仓库与作者动态，确认模型获取途径后再决定是否投入移植或对比测试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#inference-optimization</code>, <code class="language-plaintext highlighter-rouge">#custom-inference-engine</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#consumer-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="swarmholler离线检索-annax27s-archive-与-libgen-目录-️-6010"><a href="https://github.com/emberian/swarmholler">Swarmholler：离线检索 Anna&#x27;s Archive 与 LibGen 目录</a> ⭐️ 6.0/10</h3>
+
+<p>Swarmholler 是一个开源的本地搜索引擎，可从 Anna&#x27;s Archive 数据库转储及其他目录构建 SQLite 索引，支持在浏览器或终端中离线检索书籍与论文。选中文件后，它能定位包含该文件的种子、下载所需分片并按目录哈希校验；对带 DOI 的论文，还可通过 OpenAlex 查找开放获取 PDF。项目已在 GitHub 发布，可直接克隆安装使用，但涉及影子图书馆元数据，处于法律灰色地带，且非面向 AI 原生工作流的工具。</p>
+
+<p>hackernews · rendx · 12月18日 18:04 · <a href="https://news.ycombinator.com/item?id=50954980">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 面向需要构建训练数据集或做文献调研的 AI 从业者，提供一个可落地的离线检索与获取工具链；第一步是克隆 GitHub 仓库（github.com/emberian/swarmholler）并按 README 配置运行。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#dataset-tools</code>, <code class="language-plaintext highlighter-rouge">#offline-search</code>, <code class="language-plaintext highlighter-rouge">#academic-papers</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#shadow-libraries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="openai-发布-gpt-live-12支持全双工视频实时交互-️-6010"><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI 发布 GPT-Live-1.2，支持全双工视频实时交互</a> ⭐️ 6.0/10</h3>
+
+<p>OpenAI 官方宣布推出 GPT-Live-1.2，号称在 ChatGPT 与 OpenAI API 中提供全双工视频能力，能在实时监看视频流的同时听取并回应用户。Hacker News 讨论中，开发者 mpeg 已将其接入自建的游戏助手，实测可消费 H.264 视频流并实现控制操作。但官方公告与讨论均未披露通用可用性、API 调用方式、定价、速率限制、模型规格或文档链接，目前无法判断普通开发者能否立即使用。</p>
+
+<p>hackernews · OpenAI News · 12月18日 16:04 · <a href="https://news.ycombinator.com/item?id=50953208">社区讨论</a></p>
+
+<p><strong>「实用意义」</strong> 对需要实时视频理解与控制的开发者（如游戏助手、远程协作、机器人遥操作）有参考价值；第一步是关注 OpenAI 官方文档更新或申请 API 访问权限，以确认是否已对外开放及调用细节。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gpt-live</code>, <code class="language-plaintext highlighter-rouge">#full-duplex-video</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#real-time-api</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-18 (ZH)</title>
@@ -1180,172 +1375,6 @@
 <p><strong>「推荐理由」</strong> 视频播放量已达 12.4 万次，说明该教程在初学者群体中被广泛参考。观众可直接获得一套可落地的 Git/GitHub 标准操作流程，避免碎片化学习带来的知识断层。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-12 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/12/summary-zh.html"/>
-    <updated>2026-12-12T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/12/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 94 条内容，收录 9 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">koala73/worldmonitor：面向 AI 智能体的实时全球情报 MCP 服务器</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">BaaRai/ARTEX：AI 自主渗透测试系统，自托管且模型无关</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-3">CopilotKit/OpenBot：自托管 AI 机器人框架</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Cosmopolitan v5.0 发布：支持嵌入式 ZIP 执行的跨平台 libc</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">Midjourney V9 更新：长提示词、排版图表、思考模式、4K 放大</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-graphql 3.2a0 发布，新增 Datasette Agent 可选集成</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">快手 Vision 设计 Agent 多智能体与人机协同实践分享</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub 完整课程：从入门到进阶实战</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub 官方 2026 新手入门指南</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="koala73worldmonitor面向-ai-智能体的实时全球情报-mcp-服务器-️-7010"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor：面向 AI 智能体的实时全球情报 MCP 服务器</a> ⭐️ 7.0/10</h3>
-
-<p>worldmonitor 是一个开源的实时全球情报仪表盘、REST API 与 MCP 服务器，使用 TypeScript 编写，向 AI 智能体提供实时地缘政治、冲突、航运咽喉点、市场与国家风险数据。项目于 2026 年初创建，近期仍有提交，拥有 9.3 万星标，处于可用且活跃维护阶段。</p>
-
-<p>github · koala73 · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 它落在「上下文供给」环节，通过标准化的 Model Context Protocol 让 AI 应用直接调用结构化的实时 OSINT 数据，替代了手工抓取、清洗多源情报的繁琐流程，适合构建需感知地缘政治与经济动态的智能体应用开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code>, <code class="language-plaintext highlighter-rouge">#osint</code>, <code class="language-plaintext highlighter-rouge">#geopolitics</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="baaraiartexai-自主渗透测试系统自托管且模型无关-️-5010"><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX：AI 自主渗透测试系统，自托管且模型无关</a> ⭐️ 5.0/10</h3>
-
-<p>ARTEX 是一个 AI 驱动的自主渗透测试系统，面向安全测试阶段，支持自托管部署且不绑定特定大模型，能够产出有据可查的发现报告。项目由 Go 语言编写，作为 Autumn-27/ARTEX 的社区延续版本采用 AGPL-3.0 许可证，目前拥有 3.8 万星标，处于可用且活跃维护状态。</p>
-
-<p>github · BaaRai · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 它落在安全测试环节，以 AI Agent 替代人工渗透测试的侦察、漏洞利用与复现步骤，适合需要内网自动化红队演练或合规扫描的安全工程师与红队人员；3.8 万星标印证了社区对其自托管、模型无关架构的认可。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#penetration-testing</code>, <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#go</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="copilotkitopenbot自托管-ai-机器人框架-️-5010"><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot：自托管 AI 机器人框架</a> ⭐️ 5.0/10</h3>
-
-<p>CopilotKit/OpenBot 是一个开源、自托管的 AI 机器人框架，号称可替代封闭式 AI 机器人，支持任意智能体、模型与工具的即插即用。据描述为生产就绪且完全可定制，基于 TypeScript 实现，但目前缺乏针对开发工作流（编码、审查、测试等）的具体集成证据，成熟度有待进一步验证。</p>
-
-<p>github · CopilotKit · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 若你需要一个可自托管、高度可定制的通用 AI 智能体框架并愿意自行适配开发流程，该项目值得关注；其 1.5 万星表明社区活跃度高，适合想完全掌控数据与模型选择的团队或个人开发者。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent-framework</code>, <code class="language-plaintext highlighter-rouge">#self-hosted-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#copilot-alternative</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="cosmopolitan-v50-发布支持嵌入式-zip-执行的跨平台-libc-️-7010"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0">Cosmopolitan v5.0 发布：支持嵌入式 ZIP 执行的跨平台 libc</a> ⭐️ 7.0/10</h3>
-
-<p>Cosmopolitan v5.0 正式发布，提供可投入生产的跨平台 C 库与工具链，支持在 Linux、macOS、Windows 及 BSD 系统上运行单一二进制文件且无需重新编译。v5.0 新增基于 redbean 的嵌入式 ZIP 文件系统执行能力，允许程序在 Linux 上通过 memfd 直接运行嵌入的二进制文件而无需落盘解压。GitHub Release 页面已提供可下载的构建产物、变更日志与迁移说明，开发者可立即评估并用于 CLI 工具、推理引擎或数据库的单文件分发。</p>
-
-<p>hackernews · rowbin · 12月11日 23:10 · <a href="https://news.ycombinator.com/item?id=50860580">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对需要跨平台分发原生二进制的 C/C++/Rust 开发者有用，首要步骤是从 GitHub Release 下载工具链并尝试将现有项目迁移到 Cosmopolitan 编译，以实现单文件多平台部署。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#cosmopolitan</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#libc</code>, <code class="language-plaintext highlighter-rouge">#binary-deployment</code>, <code class="language-plaintext highlighter-rouge">#systems-programming</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="midjourney-v9-更新长提示词排版图表思考模式4k-放大-️-7010"><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">Midjourney V9 更新：长提示词、排版图表、思考模式、4K 放大</a> ⭐️ 7.0/10</h3>
-
-<p>Midjourney 正将所有用户迁移至 V9 模型，新增对更长提示词的支持、排版与图表生成、用于复杂任务的思考模式、4K 放大器以及保持人脸一致的编辑模型。同时推出重新设计的 Web 界面，提供实时预览。文章未给出具体上线时间表、访问方式（Discord 或 Web）、定价限制或官方文档链接。</p>
-
-<p>rss · The Decoder · 12月11日 19:43</p>
-
-<p><strong>「实用价值」</strong> 从事 AI 图像生成的创作者可尝试 V9 的排版、图表、思考模式与 4K 放大功能，第一步是前往 Midjourney 官方 Discord 或网页端确认是否已获得 V9 访问权限，再对比新旧模型在实际项目中的表现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI image generation</code>, <code class="language-plaintext highlighter-rouge">#Midjourney</code>, <code class="language-plaintext highlighter-rouge">#V9 update</code>, <code class="language-plaintext highlighter-rouge">#creative tools</code>, <code class="language-plaintext highlighter-rouge">#web interface</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-graphql-32a0-发布新增-datasette-agent-可选集成-️-6010"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0 发布，新增 Datasette Agent 可选集成</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-graphql 3.2a0 alpha 版本。该版本新增了与 Datasette Agent 的可选集成：当同时安装 datasette-graphql 和 Datasette Agent 时，Agent 将获得用于编写和测试 GraphQL 查询的工具。相关变更在 PR #110 中实现，并在最新的 Advent 视频中演示。</p>
-
-<p>rss · Simon Willison · 12月11日 21:16</p>
-
-<p><strong>「实用价值」</strong> 对于已在使用 Datasette 并希望通过自然语言或辅助工具生成 GraphQL 查询的开发者，可尝试同时安装 datasette-graphql 3.2a0 与 Datasette Agent 以体验新增的查询编写与测试工具；当前为 alpha 版，建议先在测试环境验证兼容性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="快手-vision-设计-agent-多智能体与人机协同实践分享-️-6010"><a href="https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&amp;utm_medium=article">快手 Vision 设计 Agent 多智能体与人机协同实践分享</a> ⭐️ 6.0/10</h3>
-
-<p>InfoQ 发布 AICon 北京大会的会议实录，介绍快手 Vision 团队在设计 Agent 领域的多智能体架构与人机协同落地经验。文章为会议速记或整理稿，完整正文未在提供的材料中出现，因此无法核实具体的模型名称、工具链、版本号、接入方式或量化效果等细节。</p>
-
-<p>rss · InfoQ 中文 · 12月12日 15:00</p>
-
-<p><strong>「实用价值」</strong> 关注设计流程自动化、多 Agent 协作编排或人机交互范式的工程师可先阅读全文，确认是否有可复用的架构模式、提示工程技巧或评估指标，再决定是否在自有设计工具链中试点对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#design-tools</code>, <code class="language-plaintext highlighter-rouge">#human-AI-collaboration</code>, <code class="language-plaintext highlighter-rouge">#case-study</code>, <code class="language-plaintext highlighter-rouge">#Kuaishou</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-完整课程从入门到进阶实战-️-8010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub 完整课程：从入门到进阶实战</a> ⭐️ 8.0/10</h3>
-
-<p>这是一个由 ThePrimeagen 编写、发布在 Boot.dev 频道的 4.3 小时 Git 与 GitHub 全阶课程，涵盖从基础配置到高级用法的实操教学。视频标题与简介显示课程采用动手实践方式，帮助开发者系统掌握版本控制核心技能（以上内容基于标题与频道简介推断）。</p>
-
-<p>youtube · GitHub · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 这门 4.3 小时的 Git 与 GitHub 全课程由知名开发者 ThePrimeagen 编写，已获 66.6 万次播放，系统覆盖从基础命令到高级工作流的实战技能，适合想一次性建立完整版本控制知识体系的开发者。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub - Full Course - YouTube</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#ThePrimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-官方-2026-新手入门指南-️-6010"><a href="https://www.youtube.com/watch?v=NUELGzIHT-I">GitHub 官方 2026 新手入门指南</a> ⭐️ 6.0/10</h3>
-
-<p>这是 GitHub 官方频道发布的 2026 年新手入门合集视频，涵盖 GitHub 核心基础概念，时长约 50 分钟，适合零基础开发者快速上手。内容为官方整理的教学合集，非一线开发者实战经验分享。</p>
-
-<p>youtube · GitHub · 12月12日 12:18</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量达 5.8 万次，说明官方入门教材仍有稳定需求；观众可获得从仓库创建、分支管理到协作流程的系统性基础操作演示，适合作为入门参考。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-documentation</code></p>
 
 <hr />
  ]]></content>

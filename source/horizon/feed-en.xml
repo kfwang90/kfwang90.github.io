@@ -3,9 +3,204 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-18T02:25:22+00:00</updated>
+  <updated>2026-12-19T02:12:03+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-19 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/19/summary-en.html"/>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/19/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Showing 12 of 104 fetched items.</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Dev Tools</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">NVIDIA/physicsnemo: Physics-AI framework for scientific computing</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI News</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">ijson-pyodide 3.6.0.post1: Stop-gap Pyodide wheel for streaming JSON parser</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-ai-news-2">Google releases LiteRT accelerators for faster Gemma 4 on desktop</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-3">Two new Datasette plugins for searching Socrata portals and importing data from URLs</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-4">Google launches Gemini Helium model with strong multi-agent benchmark results</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">NVIDIA Nemotron 3.5 Transcribe: Arabic ASR Prompt Language Impact</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-6">Simon Willison releases datasette-unsafe-root-for-all 0.1a0 alpha plugin for local root testing</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-7">llm-openai-via-codex 0.1a1 alpha routes OpenAI calls via Codex session</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-8">Meta releases Muse Glimmer 1.5 30B dense model on Hugging Face</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-9">chonk.cpp claims 108 tok/s on RTX 3090 with 95B MoE model</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-10">Swarmholler: Offline Search for Anna&#x27;s Archive Catalogs via SQLite Indexes</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-ai-news-11">OpenAI announces GPT-Live-1.2 with full-duplex video</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-dev-tools">AI Dev Tools</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="nvidiaphysicsnemo-physics-ai-framework-for-scientific-computing-️-5010"><a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo: Physics-AI framework for scientific computing</a> ⭐️ 5.0/10</h3>
+
+<p>PhysicsNeMo is NVIDIA&#x27;s open-source framework for researching, training, and deploying physics-informed neural networks in scientific computing. It targets computational physics and engineering simulation workflows rather than general software development. The Python-based framework has accumulated 3,839 stars, indicating active maintenance and community interest in the physics-AI domain.</p>
+
+<p>github · NVIDIA · Dec 19, 02:05</p>
+
+<p><strong>「Why Recommended」</strong> This framework fits the model-training phase for developers building physics-AI models in computational fluid dynamics, structural mechanics, or climate modeling. It replaces custom PyTorch/TensorFlow boilerplate with domain-specific architectures, data pipelines, and deployment tools tailored for PDE-constrained optimization. Suitable for computational scientists and ML engineers working on scientific simulations.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#physics-ai</code>, <code class="language-plaintext highlighter-rouge">#scientific-computing</code>, <code class="language-plaintext highlighter-rouge">#nvidia</code>, <code class="language-plaintext highlighter-rouge">#domain-specific-framework</code>, <code class="language-plaintext highlighter-rouge">#model-training</code></p>
+
+<hr />
+
+<h2 id="ai-news">AI News</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="ijson-pyodide-360post1-stop-gap-pyodide-wheel-for-streaming-json-parser-️-9010"><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">ijson-pyodide 3.6.0.post1: Stop-gap Pyodide wheel for streaming JSON parser</a> ⭐️ 9.0/10</h3>
+
+<p>Simon Willison has published a stop-gap Pyodide wheel for ijson 3.6.0.post1, a Python streaming JSON parser that lacks an official WebAssembly build on PyPI. The wheel is available from the GitHub release at github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1 and can be used via conditional dependencies in pyproject.toml, selecting ijson-pyodide only when sys_platform == &#x27;emscripten&#x27;. This is a temporary measure until the upstream ICRAR/ijson project provides its own Pyodide wheel.</p>
+
+<p>rss · Simon Willison · Dec 18, 17:30</p>
+
+<p><strong>「Why It Matters」</strong> Developers building Datasette Lite plugins or other Pyodide/WebAssembly Python projects that need streaming JSON parsing can immediately adopt this wheel by adding the conditional dependency snippet to their pyproject.toml, avoiding the need to wait for upstream support.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#ijson</code>, <code class="language-plaintext highlighter-rouge">#python-packaging</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="google-releases-litert-accelerators-for-faster-gemma-4-on-desktop-️-8010"><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Google releases LiteRT accelerators for faster Gemma 4 on desktop</a> ⭐️ 8.0/10</h3>
+
+<p>Google announced new LiteRT accelerators to run Gemma 4 models faster on desktop hardware. A community benchmark reports that a portable Gemma 4 E2B model running document summarization on the Apple Neural Engine (MacBook Pro M4 Pro) completed the task 1.5× faster while using 13.2× less energy compared to LiteRT&#x27;s GPU path. The test summarized 16k tokens down to 128 tokens, a workload that exercises prefill heavily. The announcement is an official Google Developers Blog post; the performance figures come from a Hacker News comment and have not been independently verified.</p>
+
+<p>hackernews · xnx · Dec 18, 14:57 · <a href="https://news.ycombinator.com/item?id=50952346">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers targeting local LLM deployment on Apple Silicon can now test Gemma 4 E2B with LiteRT&#x27;s Neural Engine backend for potentially large energy savings on summarization and other prefill-heavy tasks. First step: pull the latest LiteRT release and try the Gemma 4 E2B model on an M-series Mac to measure actual speed and power draw for your workload.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Gemma</code>, <code class="language-plaintext highlighter-rouge">#LiteRT</code>, <code class="language-plaintext highlighter-rouge">#local-LLM</code>, <code class="language-plaintext highlighter-rouge">#Apple-Neural-Engine</code>, <code class="language-plaintext highlighter-rouge">#model-optimization</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="two-new-datasette-plugins-for-searching-socrata-portals-and-importing-data-from-urls-️-8010"><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Two new Datasette plugins for searching Socrata portals and importing data from URLs</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison announced two new Datasette plugins as part of Datasette Advent Day 18. The datasette-import-from-url plugin adds a UI for pasting URLs to CSV, TSV, or JSON data and importing them directly into a Datasette table. The datasette-open-data-search plugin searches Socrata government open data portals for dataset URLs and pre-populates the import-from-url form to start those imports. Both plugins are available on GitHub and can be tried immediately in Datasette Lite in the browser.</p>
+
+<p>rss · Simon Willison · Dec 18, 21:31</p>
+
+<p><strong>「Why it matters」</strong> Data practitioners who work with open government data can now search Socrata portals and import datasets into Datasette without leaving the browser, using the Datasette Lite demo link. The first step is to open the provided Datasette Lite URL to test the workflow, then install the plugins via pip for local or deployed Datasette instances.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#open-data</code>, <code class="language-plaintext highlighter-rouge">#data-import</code>, <code class="language-plaintext highlighter-rouge">#plugins</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="google-launches-gemini-helium-model-with-strong-multi-agent-benchmark-results-️-7010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google launches Gemini Helium model with strong multi-agent benchmark results</a> ⭐️ 7.0/10</h3>
+
+<p>Google announced Gemini Helium via its official blog. A third-party benchmark (KradleBench, a Minecraft-based multi-agent long-horizon test) shows Helium as the best-performing Google model for latency-sensitive, multi-agent workloads, noting its mix of speed and intelligence. The blog post likely includes access details via Vertex AI, AI Studio, and API, though pricing and exact availability were not confirmed in the provided material. Community comments highlight ongoing confusion around Google&#x27;s Gemini model naming scheme.</p>
+
+<p>hackernews · _hmj · Dec 18, 16:33 · <a href="https://news.ycombinator.com/item?id=50953587">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Google Cloud AI practitioners running multi-agent or long-horizon tasks should evaluate Helium on KradleBench or their own workloads via Vertex AI or AI Studio to see if its speed-intelligence balance improves latency-sensitive pipelines. First step: test the model through Google&#x27;s AI Studio or Vertex AI endpoints once access is confirmed.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#google</code>, <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#model-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="nvidia-nemotron-35-transcribe-arabic-asr-prompt-language-impact-️-7010"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">NVIDIA Nemotron 3.5 Transcribe: Arabic ASR Prompt Language Impact</a> ⭐️ 7.0/10</h3>
+
+<p>The Hugging Face blog tests NVIDIA Nemotron 3.5 Transcribe for Arabic automatic speech recognition, analyzing how the language used in prompts affects transcription quality. The article provides reproducible prompt engineering details, model invocation methods, and comparative results, including code snippets and inference parameter settings. It is a practical technical share aimed at ASR practitioners, though deployment costs, VRAM usage, and streaming inference details are not confirmed.</p>
+
+<p>rss · Hugging Face Blog · Dec 18, 05:00</p>
+
+<p><strong>「Why It Matters」</strong> ASR engineers working on Arabic can directly test the prompt language techniques shown, starting by trying the provided code snippets and model card links to compare prompt variations on their own audio data.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ASR</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#Arabic-NLP</code>, <code class="language-plaintext highlighter-rouge">#Prompt-Engineering</code>, <code class="language-plaintext highlighter-rouge">#HuggingFace</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-6"></a></p>
+<h3 id="simon-willison-releases-datasette-unsafe-root-for-all-01a0-alpha-plugin-for-local-root-testing-️-7010"><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Simon Willison releases datasette-unsafe-root-for-all 0.1a0 alpha plugin for local root testing</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released datasette-unsafe-root-for-all 0.1a0, a minimal Datasette plugin that makes every request act as the root user. The entire implementation is a few lines using the actor_from_request hook to return {"id": "root"}. It installs via uvx with the command `uvx –with datasette-unsafe-root-for-all datasette`. The package is marked alpha (0.1a0) and intended for local development servers when testing new plugins.</p>
+
+<p>rss · Simon Willison · Dec 18, 15:33</p>
+
+<p><strong>「Why it matters」</strong> Datasette plugin developers can immediately use this to get a root session for all requests during local testing, avoiding authentication setup. Install with the provided uvx command and run Datasette normally; the plugin activates automatically. Since it&#x27;s alpha, expect potential changes and avoid production use.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#development-tool</code>, <code class="language-plaintext highlighter-rouge">#testing</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-7"></a></p>
+<h3 id="llm-openai-via-codex-01a1-alpha-routes-openai-calls-via-codex-session-️-7010"><a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">llm-openai-via-codex 0.1a1 alpha routes OpenAI calls via Codex session</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison released llm-openai-via-codex version 0.1a1, an alpha plugin for his LLM command-line tool. The plugin routes OpenAI model requests through a user&#x27;s existing Codex or ChatGPT session so usage is billed to that subscription. It has been updated for compatibility with the latest LLM releases and is available on GitHub.</p>
+
+<p>rss · Simon Willison · Dec 18, 07:10</p>
+
+<p><strong>「Why it matters」</strong> Developers who already pay for an OpenAI Codex or ChatGPT plan can now use those models via the LLM CLI without a separate API key or billing account. The first step is to install the plugin from the GitHub release and authenticate with the existing session.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#llm</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#codex</code>, <code class="language-plaintext highlighter-rouge">#simon-willison</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-8"></a></p>
+<h3 id="meta-releases-muse-glimmer-15-30b-dense-model-on-hugging-face-️-6010"><a href="https://dev.meta.ai/models/muse-glimmer">Meta releases Muse Glimmer 1.5 30B dense model on Hugging Face</a> ⭐️ 6.0/10</h3>
+
+<p>Meta has released Muse Glimmer 1.5, a 30B dense open-weights model, on Hugging Face (meta-models/Muse-Glimmer-1.5-30B). Community testing shows it fits in 48 GB RAM and benchmarks near Mistral 5 Nano (a 95B MoE), with notable gains in reasoning and vision over v1.0. However, an independent image-to-HTML evaluation rates it "barely usable" for that task. License terms, quantization options, and full benchmark results are not in the release snippet; practitioners should check the model card before committing compute.</p>
+
+<p>hackernews · giancarlostoro · Dec 18, 21:24 · <a href="https://news.ycombinator.com/item?id=50957517">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If you run local LLMs on 48 GB RAM and need a dense model with stronger vision and code reasoning than Glimmer 1.0, this is a candidate to test against Mistral 5 Nano or Qwen 4 35B. First step: visit the Hugging Face model card to confirm license, available quantizations, and hardware requirements before downloading.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#open-weights-model</code>, <code class="language-plaintext highlighter-rouge">#meta-ai</code>, <code class="language-plaintext highlighter-rouge">#code-generation</code>, <code class="language-plaintext highlighter-rouge">#vision-language</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-9"></a></p>
+<h3 id="chonkcpp-claims-108-toks-on-rtx-3090-with-95b-moe-model-️-6010"><a href="https://github.com/V3sr/chonk.cpp">chonk.cpp claims 108 tok/s on RTX 3090 with 95B MoE model</a> ⭐️ 6.0/10</h3>
+
+<p>Developer V3sr released chonk.cpp, a custom inference engine claiming 107.9 tokens/second decode throughput on a single RTX 3090 running Mistral 5 Nano, a 95B parameter MoE model quantized to Q8_0 and Q6_K with MTP-2 multi-token prediction. The GitHub repository is public, and one community member reproduced ~70 tok/s on an RTX 4090. However, the Mistral 5 Nano model weights are not confirmed as publicly available; comments note confusion over whether the model originates from Mistral or NVIDIA sponsorship, and no official release channel is cited. Version 1.1 further reports prefill speeds of 1,625 tok/s and decode of 79 tok/s at 32K context using Q8_0.</p>
+
+<p>hackernews · V3sr · Dec 18, 19:57 · <a href="https://news.ycombinator.com/item?id=50956530">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> If the model becomes accessible, chonk.cpp could let practitioners run a 95B MoE at interactive speeds on a single 24 GB consumer GPU, but today the engine cannot be fully evaluated without the weights. First step: watch the GitHub repo for model distribution updates or community conversions, and test the engine on available MoE models to gauge real-world throughput.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#inference-optimization</code>, <code class="language-plaintext highlighter-rouge">#custom-inference-engine</code>, <code class="language-plaintext highlighter-rouge">#MoE</code>, <code class="language-plaintext highlighter-rouge">#quantization</code>, <code class="language-plaintext highlighter-rouge">#consumer-hardware</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-10"></a></p>
+<h3 id="swarmholler-offline-search-for-annax27s-archive-catalogs-via-sqlite-indexes-️-6010"><a href="https://github.com/emberian/swarmholler">Swarmholler: Offline Search for Anna&#x27;s Archive Catalogs via SQLite Indexes</a> ⭐️ 6.0/10</h3>
+
+<p>Swarmholler is an open-source local search engine that builds SQLite indexes from Anna&#x27;s Archive database dumps and other book/paper catalogs. It enables offline searching through a browser interface or terminal. When a file is selected, the tool can locate the relevant torrent, fetch only the needed pieces, and verify the result against the catalog hash. For papers with a DOI, it can also query OpenAlex to find open-access PDFs. The project is available on GitHub and operates in a legal gray area due to its reliance on shadow library metadata.</p>
+
+<p>hackernews · rendx · Dec 18, 18:04 · <a href="https://news.ycombinator.com/item?id=50954980">Discussion</a></p>
+
+<p><strong>「Why It Matters」</strong> Researchers and dataset builders who need offline access to large book and paper catalogs can use Swarmholler to search and retrieve files without an internet connection, with built-in torrent fetching and hash verification. The first step is to visit the GitHub repository, download the Anna&#x27;s Archive database dumps, and build the local SQLite index to start searching.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#dataset-tools</code>, <code class="language-plaintext highlighter-rouge">#offline-search</code>, <code class="language-plaintext highlighter-rouge">#academic-papers</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#shadow-libraries</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-11"></a></p>
+<h3 id="openai-announces-gpt-live-12-with-full-duplex-video-️-6010"><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI announces GPT-Live-1.2 with full-duplex video</a> ⭐️ 6.0/10</h3>
+
+<p>OpenAI published a blog post announcing GPT-Live-1.2, which adds full-duplex video to ChatGPT and the OpenAI API so the model can see a shared video stream while listening and responding in real time. A Hacker News commenter reports having integrated the model into a gaming companion that consumes an H.264 stream and can take control, confirming at least one practical real-time video-plus-control use case. However, the discussion does not include general availability, API access method, pricing, rate limits, model specifications, or documentation links. The announcement is official, but the developer integration is a single third-party test; broader access details remain unknown.</p>
+
+<p>hackernews · OpenAI News · Dec 18, 16:04 · <a href="https://news.ycombinator.com/item?id=50953208">Discussion</a></p>
+
+<p><strong>「Why it matters」</strong> Developers building real-time multimodal assistants (e.g., gaming companions, live troubleshooting tools) now have a signal that OpenAI supports full-duplex video, but they cannot adopt it until OpenAI publishes API access, pricing, and documentation. The immediate next step is to watch the OpenAI API reference and changelog for the GPT-Live-1.2 rollout details.</p>
+
+<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gpt-live</code>, <code class="language-plaintext highlighter-rouge">#full-duplex-video</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#real-time-api</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-18 (EN)</title>
@@ -1172,172 +1367,6 @@
 <p><strong>「Why It&#x27;s Hot」</strong> With 124K views, this tutorial has proven demand from beginners seeking a single, coherent walkthrough rather than fragmented docs. Viewers can walk away with a working mental model of the Git → GitHub loop, ready to contribute to projects or manage their own code history.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-12 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/12/summary-en.html"/>
-    <updated>2026-12-12T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/12/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 9 of 94 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">koala73/worldmonitor: MCP server for live global intelligence data</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-2">BaaRai/ARTEX: AI autonomous penetration testing system</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-3">CopilotKit/OpenBot: Self-hostable AI bot framework (TypeScript)</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Cosmopolitan v5.0 adds embedded-zip execution for single-binary multi-OS apps</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">Midjourney V9 adds typography, thinking mode, 4K upscaling, live-preview web UI</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-graphql 3.2a0 adds optional Datasette Agent integration</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-4">Kuaishou Vision Shares Multi-Agent Design System at AICon Beijing</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git and GitHub Full Course by ThePrimeagen</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub Official Beginner Guide 2026 Compilation</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="koala73worldmonitor-mcp-server-for-live-global-intelligence-data-️-7010"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor: MCP server for live global intelligence data</a> ⭐️ 7.0/10</h3>
-
-<p>koala73/worldmonitor is an open-source MCP server, REST API, and dashboard that streams real-time geopolitical, conflict, shipping, market, and country-risk data to AI agents via the Model Context Protocol. Built in TypeScript, it solves the context-provision problem for developers who need structured, live global intelligence inside AI-driven applications. With 93k+ stars and recent pushes, the project is actively maintained and production-ready for its niche.</p>
-
-<p>github · koala73 · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> It plugs directly into the context-provision stage of AI development, replacing ad-hoc news scraping or static datasets with a standardized MCP endpoint that agents can query for up-to-date geopolitical and economic signals. Ideal for teams building AI analysts, risk dashboards, or autonomous agents that must reason about world events in real time.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#real-time-data</code>, <code class="language-plaintext highlighter-rouge">#osint</code>, <code class="language-plaintext highlighter-rouge">#geopolitics</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="baaraiartex-ai-autonomous-penetration-testing-system-️-5010"><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX: AI autonomous penetration testing system</a> ⭐️ 5.0/10</h3>
-
-<p>ARTEX is an AI-driven autonomous penetration testing system that automates security testing by conducting evidence-backed vulnerability assessments. It is self-hosted and model-agnostic, allowing teams to run it on their own infrastructure with any compatible LLM. Built in Go as a community continuation of the original Autumn-27/ARTEX project under AGPL-3.0, it has gained significant traction with over 38,000 stars.</p>
-
-<p>github · BaaRai · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> For security engineers and DevSecOps teams, ARTEX replaces manual penetration testing workflows by automating reconnaissance, exploitation, and reporting within the security testing phase. Its self-hosted, model-agnostic design fits organizations that need data sovereignty and flexibility in choosing AI models for offensive security automation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#penetration-testing</code>, <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#go</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="copilotkitopenbot-self-hostable-ai-bot-framework-typescript-️-5010"><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot: Self-hostable AI bot framework (TypeScript)</a> ⭐️ 5.0/10</h3>
-
-<p>CopilotKit/OpenBot is a self-hostable, customizable AI bot framework built in TypeScript that aims to integrate with any stack, agent, model, or tool. It positions itself as an open alternative to closed AI bot platforms and claims production readiness, though the available description does not demonstrate specific developer workflow integrations such as coding assistance, code review, or testing automation. With 15.3k stars, it has notable community interest but its maturity for direct developer productivity use cases remains unclear from the provided metadata.</p>
-
-<p>github · CopilotKit · Dec 12, 12:18</p>
-
-<p><strong>「Why Recommended」</strong> Consider this if you need a self-hosted, extensible AI agent foundation to build custom developer-facing bots (e.g., internal coding assistants, documentation chatbots) and want full control over models, tools, and data; it may replace proprietary bot platforms but requires you to wire it into your own dev workflow.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent-framework</code>, <code class="language-plaintext highlighter-rouge">#self-hosted-ai</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#copilot-alternative</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="cosmopolitan-v50-adds-embedded-zip-execution-for-single-binary-multi-os-apps-️-7010"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0">Cosmopolitan v5.0 adds embedded-zip execution for single-binary multi-OS apps</a> ⭐️ 7.0/10</h3>
-
-<p>Cosmopolitan v5.0 is a released, production-ready libc and toolchain that lets developers build single binaries running on Linux, macOS, Windows, and BSDs without recompilation. The v5.0 release adds a concrete new capability: executing embedded binaries from a zip-based filesystem (via redbean) without disk extraction on Linux using memfd. The GitHub release page provides downloadable artifacts, a changelog, and migration notes. The Hacker News thread shows real-world evaluation, with ClickHouse comparing it to a patched musl for fully static builds. Adoption requires C/C++ build changes and it is a systems tool, not AI-specific.</p>
-
-<p>hackernews · rowbin · Dec 11, 23:10 · <a href="https://news.ycombinator.com/item?id=50860580">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Developers shipping CLI tools, inference engines, or databases as one file across operating systems can evaluate the v5.0 artifacts and migration notes today to integrate Cosmopolitan into their C/C++ build pipeline for true single-binary distribution.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#cosmopolitan</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code>, <code class="language-plaintext highlighter-rouge">#libc</code>, <code class="language-plaintext highlighter-rouge">#binary-deployment</code>, <code class="language-plaintext highlighter-rouge">#systems-programming</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="midjourney-v9-adds-typography-thinking-mode-4k-upscaling-live-preview-web-ui-️-7010"><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">Midjourney V9 adds typography, thinking mode, 4K upscaling, live-preview web UI</a> ⭐️ 7.0/10</h3>
-
-<p>Midjourney is rolling out V9 to all users, introducing an image model that handles longer prompts, generates typography and diagrams, and includes a Thinking mode for complex tasks. The update also brings a 4K upscaler, a face-consistent editing model, and a redesigned web interface with live previews. The article does not specify rollout timing, access methods (Discord or web), pricing, or usage limits.</p>
-
-<p>rss · The Decoder · Dec 11, 19:43</p>
-
-<p><strong>「Why it matters」</strong> Practitioners using AI image generation can now attempt complex prompts with typography, diagrams, and consistent face editing, plus 4K upscaling, through the new web UI. To try V9, check Midjourney&#x27;s official channels for access details once the rollout reaches your account.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI image generation</code>, <code class="language-plaintext highlighter-rouge">#Midjourney</code>, <code class="language-plaintext highlighter-rouge">#V9 update</code>, <code class="language-plaintext highlighter-rouge">#creative tools</code>, <code class="language-plaintext highlighter-rouge">#web interface</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-graphql-32a0-adds-optional-datasette-agent-integration-️-6010"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0 adds optional Datasette Agent integration</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison released datasette-graphql 3.2a0, an alpha version that adds optional integration with Datasette Agent. When both plugins are installed, Datasette Agent gains tools to help compose and test GraphQL queries. The change is documented in pull request #110 and demonstrated in Willison&#x27;s advent video.</p>
-
-<p>rss · Simon Willison · Dec 11, 21:16</p>
-
-<p><strong>「Why it matters」</strong> Developers using Datasette with GraphQL can now leverage Datasette Agent to build and validate queries interactively; the first step is to install both datasette-graphql 3.2a0 and Datasette Agent in the same environment to enable the new tooling.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="kuaishou-vision-shares-multi-agent-design-system-at-aicon-beijing-️-6010"><a href="https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&amp;utm_medium=article">Kuaishou Vision Shares Multi-Agent Design System at AICon Beijing</a> ⭐️ 6.0/10</h3>
-
-<p>Kuaishou Vision presented a case study on its multi-agent design system and human-AI collaboration practices at the AICon Beijing conference. The session covered how the company structures multiple AI agents to assist design workflows and coordinates them with human designers. The full article content was not provided, so specific tool names, implementation details, and measurable outcomes cannot be verified from this summary alone.</p>
-
-<p>rss · InfoQ 中文 · Dec 12, 15:00</p>
-
-<p><strong>「Why It Matters」</strong> Design teams and AI engineers exploring multi-agent architectures for creative workflows may find the case study relevant for understanding practical coordination patterns. To evaluate applicability, locate the full InfoQ article or conference recording for concrete implementation details, then compare the described agent roles and handoff mechanisms against your own design pipeline requirements.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#design-tools</code>, <code class="language-plaintext highlighter-rouge">#human-AI-collaboration</code>, <code class="language-plaintext highlighter-rouge">#case-study</code>, <code class="language-plaintext highlighter-rouge">#Kuaishou</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-and-github-full-course-by-theprimeagen-️-8010"><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub Full Course by ThePrimeagen</a> ⭐️ 8.0/10</h3>
-
-<p>This 4.3-hour full course teaches Git and GitHub from fundamentals to advanced usage, written by practitioner ThePrimeagen and hosted on the Boot.dev channel. The description indicates it covers hands-on mastery of Git for code management, though specific chapters and topics are inferred from the title since full video content is not available.</p>
-
-<p>youtube · GitHub · Dec 12, 12:18</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> This 4.3-hour comprehensive Git and GitHub course has earned 665K views, reflecting strong developer demand for a single, end-to-end tutorial. Written by ThePrimeagen — a recognized practitioner — it walks through fundamentals to advanced workflows with hands-on examples, so viewers can pick up practical version-control skills they&#x27;ll use daily.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=rH3zE7VlIMs">Git and GitHub - Full Course - YouTube</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#ThePrimeagen</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-official-beginner-guide-2026-compilation-️-6010"><a href="https://www.youtube.com/watch?v=NUELGzIHT-I">GitHub Official Beginner Guide 2026 Compilation</a> ⭐️ 6.0/10</h3>
-
-<p>This official GitHub channel compilation covers foundational GitHub concepts for newcomers in a 50-minute tutorial format. Based on the title and description, it walks through core version-control workflows, repository basics, and essential platform features aimed at first-time users. The content is institutional guidance rather than a practitioner&#x27;s personal workflow or debugging deep-dive.</p>
-
-<p>youtube · GitHub · Dec 12, 12:18</p>
-
-<p><strong>「Why It&#x27;s Notable」</strong> With 57.8K views, this official beginner guide serves as a structured entry point for developers new to GitHub, offering a curated overview of core concepts in one sitting. Viewers can expect a clear, authoritative walkthrough of repository setup, basic commands, and platform navigation — useful as a starting reference before moving to project-specific tutorials.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-guide</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-documentation</code></p>
 
 <hr />
  ]]></content>
