@@ -3,9 +3,34 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-20T01:54:41+00:00</updated>
+  <updated>2026-12-21T02:02:38+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-21 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/21/summary-en.html"/>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/21/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Analyzed 91 items, but none met the importance threshold.</p>
+</blockquote>
+
+<p>No significant developments today. This might indicate:</p>
+<ul>
+  <li>A quiet day in your tracked sources</li>
+  <li>The AI score threshold is too high</li>
+  <li>Your information sources need expansion</li>
+</ul>
+
+<p>Consider:</p>
+<ol>
+  <li>Lowering the configured profile threshold</li>
+  <li>Adding more diverse information sources</li>
+  <li>Checking if the AI model is working correctly</li>
+</ol>
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-20 (EN)</title>
@@ -925,208 +950,6 @@
 <p><strong>「Why It Matters」</strong> Without access to the article content, the practical value for practitioners cannot be assessed. If the article delivers on its promised depth — detailing the six memory tiers, specific architecture decisions, production metrics, and lessons learned — it could serve as a reference for teams designing agent memory systems. The first step would be to read the full article at the provided InfoQ link to verify the level of technical detail and applicability to your use case.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#production-case-study</code>, <code class="language-plaintext highlighter-rouge">#architecture</code>, <code class="language-plaintext highlighter-rouge">#huolala</code>, <code class="language-plaintext highlighter-rouge">#ai-conference</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-14 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/14/summary-en.html"/>
-    <updated>2026-12-14T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/14/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 11 of 102 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">codewhale-hq/Codewhale: Rust coding agent for terminal, web, desktop</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">openinterpreter/openinterpreter: Local coding agent for open LLMs</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">ccch1mneyyy/dsh-Go: Flutter Android app for local DeepSeek Harness and remote coding control</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">AlexsJones/llmfit: Local LLM hardware compatibility finder</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-5">MervinPraison/PraisonAI: Offline Python AI Agent Framework for Regulated Teams</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-6">KeygraphHQ/shannon: AI pentester for web apps and APIs</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Gravity Linux Adds M4 Mac Support with Vulkan 1.4</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">shot-scraper adds video command for AI-agent browser recordings</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">GitHub Migrates from CSS-in-JS to CSS Modules, Boosts SSR 55%</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">16 Cool GitHub Repos You&#x27;ll Use</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-social-hot-2">GitHub Beginner Tutorial: Core Workflows in 10 Minutes</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="codewhale-hqcodewhale-rust-coding-agent-for-terminal-web-desktop-️-9010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: Rust coding agent for terminal, web, desktop</a> ⭐️ 9.0/10</h3>
-
-<p>Codewhale is an open-source Rust coding agent that runs in terminal, web, and desktop environments. It supports any LLM model, multi-agent orchestration, MCP and plugin extensibility, OS-level sandboxing, and session receipts for auditability. The project has 41k+ stars and active recent development, indicating production-ready maturity.</p>
-
-<p>github · codewhale-hq · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits the coding and context-supply stages by replacing manual code writing, search, and refactoring with a multi-agent fleet that can use any model and tools via MCP. The 41k stars and ongoing Rust development make it suitable for developers wanting a high-performance, auditable AI coding assistant across multiple interfaces.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="openinterpreteropeninterpreter-local-coding-agent-for-open-llms-️-8010"><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter: Local coding agent for open LLMs</a> ⭐️ 8.0/10</h3>
-
-<p>OpenInterpreter is a locally-running coding agent that lets open models such as Kimi, GLM, Qwen, and DeepSeek execute code directly in the user&#x27;s environment. It targets the code-writing phase by giving LLMs a sandboxed execution layer, implemented primarily in Rust with Python bindings. The project has been active since 2023, shows ongoing maintenance, and is mature enough for developers to try today.</p>
-
-<p>github · openinterpreter · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits developers who want an open-model alternative to closed coding agents and need the model to run, test, and iterate code locally without sending data to external APIs. With 69k stars and recent activity, it replaces the manual copy-paste-execute loop by letting the LLM drive the terminal directly.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#open-model</code>, <code class="language-plaintext highlighter-rouge">#code-execution</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="ccch1mneyyydsh-go-flutter-android-app-for-local-deepseek-harness-and-remote-coding-control-️-7010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go: Flutter Android app for local DeepSeek Harness and remote coding control</a> ⭐️ 7.0/10</h3>
-
-<p>dsh-Go is a Flutter Android application that runs DeepSeek Harness locally on the device and can remote-control a computer for AI-assisted coding. It addresses the need for mobile, on-device AI coding agent execution and remote development machine control. The project is implemented in Dart using the Flutter framework and shows high community interest (52k stars) but a large number of open issues (1.5k), suggesting it is still in an experimental or early adoption phase.</p>
-
-<p>github · ccch1mneyyy · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> This tool fits the context-supply and coding steps by providing a mobile client for DeepSeek Harness, letting developers run an AI coding agent on their phone and remotely steer a desktop environment. It is suited for developers who want portable, on-device AI coding assistance and are comfortable with early-stage tooling; the 52k stars signal strong community engagement.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#mobile-ai-coding</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#deepseek-harness</code>, <code class="language-plaintext highlighter-rouge">#android</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="alexsjonesllmfit-local-llm-hardware-compatibility-finder-️-6010"><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit: Local LLM hardware compatibility finder</a> ⭐️ 6.0/10</h3>
-
-<p>llmfit is a command-line tool that scans hundreds of LLM models and providers to tell you which ones can run on your local hardware. It solves the model-selection pain point for developers who want to run LLMs on their own machines. Written in Rust, the project has attracted over 40,000 stars, indicating strong community interest and a usable state.</p>
-
-<p>github · AlexsJones · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits into the model-discovery and hardware-compatibility phase of AI development, replacing manual trial-and-error with a single command. Developers who need to pick a model that actually runs on their GPU or CPU will save time, and the high star count suggests the tool is actively used and maintained.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#model-discovery</code>, <code class="language-plaintext highlighter-rouge">#hardware-compatibility</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="mervinpraisonpraisonai-offline-python-ai-agent-framework-for-regulated-teams-️-6010"><a href="https://github.com/MervinPraison/PraisonAI">MervinPraison/PraisonAI: Offline Python AI Agent Framework for Regulated Teams</a> ⭐️ 6.0/10</h3>
-
-<p>PraisonAI is an open-source Python framework that enables fully offline AI agents, targeting highly regulated teams and users who need AI on their own machines. It addresses the compliance pain point of keeping data local while providing agent capabilities for development assistance. The project is in early stages with 10.5k stars but requires hands-on validation of code completeness, documentation, and real offline inference performance.</p>
-
-<p>github · MervinPraison · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It fits the context-supply and coding-assistance stage of development by offering a local-first agent framework that replaces cloud-dependent AI tools, making it suitable for privacy-sensitive teams and developers who need offline AI workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#离线/本地推理</code>, <code class="language-plaintext highlighter-rouge">#Python框架</code>, <code class="language-plaintext highlighter-rouge">#隐私合规</code>, <code class="language-plaintext highlighter-rouge">#开发辅助</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="keygraphhqshannon-ai-pentester-for-web-apps-and-apis-️-5010"><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon: AI pentester for web apps and APIs</a> ⭐️ 5.0/10</h3>
-
-<p>Shannon is described as an AI-driven security pentesting tool that analyzes source code for web applications and APIs, identifies attack vectors, and executes real exploits to prove vulnerabilities before production deployment. It is implemented in TypeScript and targets the security-testing and DevSecOps stages of the development workflow. Maturity is unclear from the available information; the project has accumulated a high star count but lacks public documentation, installation guides, or verified usage reports to assess readiness.</p>
-
-<p>github · KeygraphHQ · Dec 14, 10:42</p>
-
-<p><strong>「Why Recommended」</strong> It addresses the pre-production security testing phase by automating vulnerability discovery and proof-of-exploit generation, potentially reducing reliance on manual pentesting or generic scanners. Teams that want AI-assisted, code-aware vulnerability validation integrated into their CI/CD pipeline may find it worth evaluating once more evidence of usability and integration patterns becomes available.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-testing</code>, <code class="language-plaintext highlighter-rouge">#ai-pentesting</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-detection</code>, <code class="language-plaintext highlighter-rouge">#devsecops</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="gravity-linux-adds-m4-mac-support-with-vulkan-14-️-7010"><a href="https://gravitylinux.org/blog/m4-release/">Gravity Linux Adds M4 Mac Support with Vulkan 1.4</a> ⭐️ 7.0/10</h3>
-
-<p>Gravity Linux has released support for Apple M4 Macs with Vulkan 1.4, providing a new FOSS Linux option for Apple Silicon. The release includes an inline DSP audio system (beatdropd) that processes output samples and monitors sense data, differing from Asahi Linux&#x27;s speakersafetyd monitor-only approach. The distribution is available now via the project&#x27;s blog with installation details and a hardware support matrix.</p>
-
-<p>hackernews · ADevWithAnIdea · Dec 13, 19:39 · <a href="https://news.ycombinator.com/item?id=50880229">Discussion</a></p>
-
-<p><strong>「Why It Matters」</strong> Developers wanting a fully FOSS Linux on Apple M4 hardware can now test Gravity Linux as an alternative to Asahi, especially if they need Vulkan 1.4 or prefer the beatdropd audio architecture. First step: read the release blog for installation instructions, known limitations, and the hardware support matrix to assess compatibility with your specific M4 Mac model.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#linux-on-arm</code>, <code class="language-plaintext highlighter-rouge">#apple-silicon</code>, <code class="language-plaintext highlighter-rouge">#vulkan</code>, <code class="language-plaintext highlighter-rouge">#gravity-linux</code>, <code class="language-plaintext highlighter-rouge">#m4-macs</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="shot-scraper-adds-video-command-for-ai-agent-browser-recordings-️-7010"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">shot-scraper adds video command for AI-agent browser recordings</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison announced a new `shot-scraper video` command for his shot-scraper CLI tool that records scripted browser sessions as video using a YAML action format. The feature is designed so AI agents can write the YAML after reading the `–help` output. Documentation is available at shot-scraper.datasette.io/en/stable/video.html and a YouTube demo shows the command in action. The announcement does not include installation steps, version number, concrete YAML examples, or licensing details.</p>
-
-<p>rss · Simon Willison · Dec 13, 23:45</p>
-
-<p><strong>「Why it matters」</strong> Developers building AI agents that need to demonstrate or debug web interactions can use this command to produce shareable video recordings from simple YAML scripts. The first step is to read the video documentation or watch the demo to learn the YAML syntax, then install shot-scraper and run `shot-scraper video –help` to start scripting sessions.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#shot-scraper</code>, <code class="language-plaintext highlighter-rouge">#CLI-tools</code>, <code class="language-plaintext highlighter-rouge">#web-automation</code>, <code class="language-plaintext highlighter-rouge">#AI-agents</code>, <code class="language-plaintext highlighter-rouge">#video-recording</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="github-migrates-from-css-in-js-to-css-modules-boosts-ssr-55-️-6010"><a href="https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&amp;utm_medium=article">GitHub Migrates from CSS-in-JS to CSS Modules, Boosts SSR 55%</a> ⭐️ 6.0/10</h3>
-
-<p>GitHub completed a three-year migration from CSS-in-JS to CSS Modules, reporting a 55% improvement in server-side rendering (SSR) speed, according to an InfoQ article. The piece shares GitHub&#x27;s engineering experience but the provided excerpt only includes the title and link; full migration strategy, tooling changes, and trade-offs require reading the original article.</p>
-
-<p>rss · InfoQ 中文 · Dec 14, 13:00</p>
-
-<p><strong>「Why It Matters」</strong> Frontend teams evaluating CSS architecture changes can use this case study as a reference for potential SSR performance gains; the immediate next step is to read the full InfoQ article for concrete migration details and implementation patterns.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#前端工程</code>, <code class="language-plaintext highlighter-rouge">#CSS架构</code>, <code class="language-plaintext highlighter-rouge">#SSR优化</code>, <code class="language-plaintext highlighter-rouge">#迁移案例</code>, <code class="language-plaintext highlighter-rouge">#GitHub实践</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="16-cool-github-repos-youx27ll-use-️-7010"><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">16 Cool GitHub Repos You&#x27;ll Use</a> ⭐️ 7.0/10</h3>
-
-<p>This video from The Coding Sloth presents a practitioner-curated showcase of 16 GitHub repositories spanning algorithm implementations, free programming books, project tutorials, system design resources, and open-source alternatives. The 9-minute walkthrough aims to give developers practical tooling references they can immediately explore or adopt.</p>
-
-<p>youtube · GitHub · Dec 14, 10:42</p>
-
-<p><strong>「Why it&#x27;s hot」</strong> This video showcases 16 practical GitHub repositories for developer productivity, curated by a practitioner channel. With 652k views, it offers a high-signal list of tools you can try immediately.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=cgOPg5cCr2g">16 Cool GitHub Repos You WILL Use (no pressure) - YouTube 16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev to download - YouTube Best The Coding Sloth posts of 2025 | daily.dev GitHub - Lumacodes/must-know-github-repos: Handpicked ... 16 Cool GitHub Repos You WILL Use (no pressure) | daily.dev 16 Cool GitHub Repos You WILL Use (no pressure) — Summary ...</a></li>
-<li><a href="https://daily.dev/posts/16-cool-github-repos-you-will-use-no-pressure--jluoahwm4">16 Cool GitHub Repos You WILL Use (no pressure) - daily.dev</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#repositories</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="github-beginner-tutorial-core-workflows-in-10-minutes-️-6010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub Beginner Tutorial: Core Workflows in 10 Minutes</a> ⭐️ 6.0/10</h3>
-
-<p>This 10-minute video from the GitHub channel provides a beginner-oriented introduction to using GitHub, likely covering core concepts such as repositories, basic workflow, and getting started with version control. Given the short duration and official source, it serves as a high-level starting point rather than a deep hands-on guide; specific topics and depth are inferred from the title and metadata since the video&#x27;s detailed outline is not available in the supplied data.</p>
-
-<p>youtube · GitHub · Dec 14, 10:42</p>
-
-<p><strong>「Why It&#x27;s Worth Watching」</strong> This 10-minute official GitHub tutorial has drawn 2.15 million views, signaling strong demand for a concise, authoritative entry point. Beginners can walk away with a reproducible mental model for creating repositories, making commits, opening branches, and submitting pull requests — the core loop used in daily development.</p>
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">How To Use GitHub For Beginners - YouTube GitHub for Beginners - YouTube Git and GitHub learning resources Getting started with Git - GitHub Docs Git &amp; GitHub Crash Course for Beginners - freeCodeCamp.org Full Git and GitHub tutorial for beginners - TheServerSide GitHub for Beginners: Your roadmap to mastering the GitHub ...</a></li>
-
-</ul>
-</details>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#official-docs</code></p>
 
 <hr />
  ]]></content>
