@@ -1,22 +1,6 @@
 {
  "version": 1,
  "items": {
-  "youtube:video:a9u2yZvsqHA": {
-   "last_seen": "2026-12-14",
-   "title": "How To Use GitHub For Beginners"
-  },
-  "github:search:openinterpreter/openinterpreter": {
-   "last_seen": "2026-12-14",
-   "title": "openinterpreter/openinterpreter"
-  },
-  "github:search:codewhale-hq/Codewhale": {
-   "last_seen": "2026-12-14",
-   "title": "codewhale-hq/Codewhale"
-  },
-  "github:search:ccch1mneyyy/dsh-Go": {
-   "last_seen": "2026-12-14",
-   "title": "ccch1mneyyy/dsh-Go"
-  },
   "youtube:video:mAFoROnOfHs": {
    "last_seen": "2026-12-16",
    "title": "Git & GitHub Crash Course for Beginners [2026]"
@@ -32,34 +16,6 @@
   "github:search:openqa-cn/codexqa": {
    "last_seen": "2026-12-18",
    "title": "openqa-cn/codexqa"
-  },
-  "hackernews:story:50880229": {
-   "last_seen": "2026-12-14",
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
-  },
-  "rss:simonwillison.net_atom_everything_:c7705fb4ece042b3": {
-   "last_seen": "2026-12-14",
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
-  },
-  "youtube:video:cgOPg5cCr2g": {
-   "last_seen": "2026-12-14",
-   "title": "16 Cool GitHub Repos You WILL Use (no pressure)"
-  },
-  "github:trending:AlexsJones/llmfit": {
-   "last_seen": "2026-12-14",
-   "title": "AlexsJones/llmfit"
-  },
-  "github:trending:MervinPraison/PraisonAI": {
-   "last_seen": "2026-12-14",
-   "title": "MervinPraison/PraisonAI"
-  },
-  "rss:www.infoq.cn_feed:a6c7d64c2ba15a8c": {
-   "last_seen": "2026-12-14",
-   "title": "GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%"
-  },
-  "github:trending:KeygraphHQ/shannon": {
-   "last_seen": "2026-12-14",
-   "title": "KeygraphHQ/shannon"
   },
   "rss:huggingface.co_blog_feed.xml:b8d15c129b8995d5": {
    "last_seen": "2026-12-15",
@@ -256,6 +212,94 @@
   "github:trending:NVIDIA/physicsnemo": {
    "last_seen": "2026-12-19",
    "title": "NVIDIA/physicsnemo"
+  },
+  "github:search:mksglu/context-mode": {
+   "last_seen": "2026-12-22",
+   "title": "mksglu/context-mode"
+  },
+  "github:search:QwenLM/qwen-code": {
+   "last_seen": "2026-12-22",
+   "title": "QwenLM/qwen-code"
+  },
+  "github:search:The-PR-Agent/pr-agent": {
+   "last_seen": "2026-12-22",
+   "title": "The-PR-Agent/pr-agent"
+  },
+  "github:search:kodustech/kodus-ai": {
+   "last_seen": "2026-12-22",
+   "title": "kodustech/kodus-ai"
+  },
+  "github:search:openqodex/openqodex": {
+   "last_seen": "2026-12-22",
+   "title": "openqodex/openqodex"
+  },
+  "rss:huggingface.co_blog_feed.xml:67626c11204e8ab4": {
+   "last_seen": "2026-12-22",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+  },
+  "rss:huggingface.co_blog_feed.xml:52890464b930b8e6": {
+   "last_seen": "2026-12-22",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+  },
+  "github:trending:NVIDIA/garak": {
+   "last_seen": "2026-12-22",
+   "title": "NVIDIA/garak"
+  },
+  "github:search:1jehuang/jcode": {
+   "last_seen": "2026-12-22",
+   "title": "1jehuang/jcode"
+  },
+  "github:search:CodebuffAI/freebuff": {
+   "last_seen": "2026-12-22",
+   "title": "CodebuffAI/freebuff"
+  },
+  "github:search:coleam00/Archon": {
+   "last_seen": "2026-12-22",
+   "title": "coleam00/Archon"
+  },
+  "github:search:HexmosTech/git-lrc": {
+   "last_seen": "2026-12-22",
+   "title": "HexmosTech/git-lrc"
+  },
+  "hackernews:story:50995718": {
+   "last_seen": "2026-12-22",
+   "title": "Opus 5.6 and Sonnet 5.6"
+  },
+  "rss:simonwillison.net_atom_everything_:3dfe39ce7564497d": {
+   "last_seen": "2026-12-22",
+   "title": "Datasette Files (Datasette Advent Day 21)"
+  },
+  "youtube:video:pJYOG6klqj8": {
+   "last_seen": "2026-12-22",
+   "title": "The Only GitHub Guide You’ll Ever Need"
+  },
+  "github:trending:sickn33/agentic-awesome-skills": {
+   "last_seen": "2026-12-22",
+   "title": "sickn33/agentic-awesome-skills"
+  },
+  "github:search:n8n-io/n8n": {
+   "last_seen": "2026-12-22",
+   "title": "n8n-io/n8n"
+  },
+  "hackernews:story:50994007": {
+   "last_seen": "2026-12-22",
+   "title": "Google Antigravity on Android and iOS"
+  },
+  "youtube:video:cxwfrohYCcc": {
+   "last_seen": "2026-12-22",
+   "title": "How To Use GitHub With AI For Beginners"
+  },
+  "youtube:video:KZW4Z11MnuM": {
+   "last_seen": "2026-12-22",
+   "title": "Anthropic Rattle in 6 Minutes"
+  },
+  "github:trending:deepseek-ai/3FS": {
+   "last_seen": "2026-12-22",
+   "title": "deepseek-ai/3FS"
+  },
+  "github:search:can1357/oh-my-pi": {
+   "last_seen": "2026-12-22",
+   "title": "can1357/oh-my-pi"
   }
  }
 }
