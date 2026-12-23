@@ -3,9 +3,324 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-22T03:59:02+00:00</updated>
+  <updated>2026-12-23T03:25:21+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-23 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/23/summary-zh.html"/>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/23/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>今日抓取 129 条内容，收录 19 条。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>GitHub AI 开发工具</strong></p>
+<ol>
+  <li><a href="#item-gh-trending-1">alibaba/open-code-review：混合架构代码审查工具（确定性流水线 + LLM）</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-2">codewhale-hq/Codewhale：开源 Rust 多代理编码助手</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">kalil0321/reverse-api-engineer: 将网站逆向为类型化 API 客户端的 Python 工具</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-4">hyhmrright/brooks-lint：六大 AI 代码审查技能集，含 Lean 4 形式化证明</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-5">1jehuang/jcode：Rust 编写的多智能体编码代理框架</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-6">earendil-works/pi: AI agent toolkit with coding agent CLI and unified LLM API</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-7">MengTo/Skills：面向 AI 编程代理的技能提示词合集</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-8">google-research/harness2：Google Research Python 仓库，细节未公开</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-9">Jakubantalik/transitions.dev：43+ 现成 UI 过渡动画库</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-10">ccch1mneyyy/dsh-Go：Flutter 移动端 AI 编码代理客户端</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>AI 热门新闻</strong></p>
+<ol>
+  <li><a href="#item-ai-news-1">llm-anthropic 0.32 新增 claude-opus-5.6 与 claude-sonnet-5.6 支持</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-ai-news-2">Aurora Linux Beta 支持 M1-M5 Mac 运行 Linux</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-3">Datasette 新增 OpenTelemetry 插件演示修复 700 万行慢 SQL</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-4">asgi-gzip 0.4 发布：大响应线程压缩与 Pyodide 支持</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-5">OpenRouter 推出 Verified ZDR 零数据保留层级</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>X / YouTube 热门</strong></p>
+<ol>
+  <li><a href="#item-social-hot-1">GitHub 新手教程：基础操作与工具推荐</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-2">Git 与 GitHub 10 分钟动画入门教程</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-3">Git 与 GitHub 入门完整教程（56 分钟）</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-social-hot-4">Claude Opus 5.6 实测：最令人困惑的 AI 体验</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
+
+<p><a id="item-gh-trending-1"></a></p>
+<h3 id="alibabaopen-code-review混合架构代码审查工具确定性流水线--llm-️-8010"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review：混合架构代码审查工具（确定性流水线 + LLM）</a> ⭐️ 8.0/10</h3>
+
+<p>alibaba/open-code-review 是阿里巴巴开源的混合架构代码审查工具，结合确定性静态分析流水线与 LLM Agent，提供精准的行级评论。内置多语言安全规则集（空指针、线程安全、XSS、SQL 注入等），兼容 OpenAI 与 Anthropic API，采用 Go 编写，已在阿里巴巴大规模生产环境验证，当前累计 6 万星，处于可用且活跃维护阶段。</p>
+
+<p>github · alibaba · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它落在代码审查环节，用确定性规则覆盖常见安全缺陷，再用 LLM 补全上下文相关的复杂问题，替代人工逐行阅读的大部分工作量；适合需要在 CI/CD 中集成自动化安全审查、且希望保留自定义 LLM 能力的中大型研发团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#LLM-agent</code>, <code class="language-plaintext highlighter-rouge">#static-analysis</code>, <code class="language-plaintext highlighter-rouge">#Go</code>, <code class="language-plaintext highlighter-rouge">#security</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-2"></a></p>
+<h3 id="codewhale-hqcodewhale开源-rust-多代理编码助手-️-8010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale：开源 Rust 多代理编码助手</a> ⭐️ 8.0/10</h3>
+
+<p>Codewhale 是一个开源的 Rust 编码代理，支持终端、Web 和桌面界面，提供多代理编排、MCP 插件扩展、操作系统级沙箱隔离以及会话审计记录。它旨在解决开发流程中代码编写、审查、测试等环节的自动化与协作问题，采用 Rust 实现，目前拥有 41k+ Star 并保持近期提交活跃，处于活跃开发阶段。</p>
+
+<p>github · codewhale-hq · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它直接切入编码工作流的写码、审查、测试环节，通过多代理舰队和 MCP 生态替代或增强现有的手工编码与代理工具，适合需要跨界面、可审计、可扩展的 AI 编程助手的开发者与团队。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-3"></a></p>
+<h3 id="kalil0321reverse-api-engineer-将网站逆向为类型化-api-客户端的-python-工具-️-7010"><a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer: 将网站逆向为类型化 API 客户端的 Python 工具</a> ⭐️ 7.0/10</h3>
+
+<p>该仓库提供一个 Python 工具，能将任意网站逆向工程为带类型定义的 API 客户端，解决前后端对接或第三方接口缺乏文档时需手写调用代码的问题。它已适配 Claude Code、Cursor、Codex 等主流 AI 编码助手，可直接融入 AI 辅助开发流程。项目累计获得 8000 余颗星，日增 324 颗，处于可用且持续受关注的早期阶段。</p>
+
+<p>github · kalil0321 · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它落在「上下文供给与代码生成」环节，替代手写 HTTP 客户端和类型定义的繁琐步骤，适合需要快速对接无文档 API 的前端、全栈开发者以及依赖 AI 编码助手的团队。高星标增长表明社区对其自动化逆向能力有真实需求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#api-client-generation</code>, <code class="language-plaintext highlighter-rouge">#reverse-engineering</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-tools</code>, <code class="language-plaintext highlighter-rouge">#developer-productivity</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-4"></a></p>
+<h3 id="hyhmrrightbrooks-lint六大-ai-代码审查技能集含-lean-4-形式化证明-️-7010"><a href="https://github.com/hyhmrright/brooks-lint">hyhmrright/brooks-lint：六大 AI 代码审查技能集，含 Lean 4 形式化证明</a> ⭐️ 7.0/10</h3>
+
+<p>该仓库提供六个面向 AI 代理的技能模块，覆盖代码审查、架构分析、技术债识别、测试质量评估与项目健康度检查，并附带 Lean 4 形式化证明与反例。基于 14 本工程经典书籍构建，支持 Claude Code、Cursor 与 Codex CLI 等编辑器插件，主语言为 JavaScript。仓库标注的创建与推送时间均为 2026 年（未来日期），元数据存在异常，实际成熟度难以确证，目前处于可尝试阶段。</p>
+
+<p>github · hyhmrright · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它将代码审查、架构把关、技术债治理等环节封装为可复用的 Agent Skill，替代人工逐行审查与零散 Prompt，适合希望在 IDE 内直接接入结构化 AI 审查流程的团队或个人开发者。1.6k Star 与零开放 Issue 显示社区关注度较高，但需自行验证实际可用性。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#architecture-review</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#technical-debt</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-5"></a></p>
+<h3 id="1jehuangjcoderust-编写的多智能体编码代理框架-️-6010"><a href="https://github.com/1jehuang/jcode">1jehuang/jcode：Rust 编写的多智能体编码代理框架</a> ⭐️ 6.0/10</h3>
+
+<p>1jehuang/jcode 是一个用 Rust 编写的高性能编码代理框架，旨在支撑繁重的多智能体开发工作流。它定位于 AI 辅助编码与多智能体编排环节，试图为并行代理协作提供底层抽象。目前仅有简短描述与星标数据，缺乏代码、文档或使用示例，处于早期实验阶段，成熟度尚不可知。</p>
+
+<p>github · 1jehuang · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 该项目切中多智能体协同写代码的新兴需求，若后续落地可替代手工拼接多个 AI 代理的胶水层，适合关注 AI 编程工作流自动化的开发者；2.3 万星标显示社区关注度高，值得持续跟踪。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#multi-agent</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#dev-tools</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-6"></a></p>
+<h3 id="earendil-workspi-ai-agent-toolkit-with-coding-agent-cli-and-unified-llm-api-️-6010"><a href="https://github.com/earendil-works/pi">earendil-works/pi: AI agent toolkit with coding agent CLI and unified LLM API</a> ⭐️ 6.0/10</h3>
+
+<p>这是一个 AI agent 工具包，提供统一 LLM API、agent 循环、TUI 界面和编码 agent CLI，使用 TypeScript 实现。它面向代码编写和上下文供给两个开发环节，旨在把大模型调用、智能体编排和命令行交互整合在一起。尽管拥有 12.8 万星，但公开文档与维护信息有限，成熟度处于实验到早期可用阶段，实际生产可用性仍待验证。</p>
+
+<p>github · earendil-works · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它把 LLM 统一接入、agent 循环编排和编码 CLI 集成在同一工具包里，可替代零散的自制脚本，适合想自建或定制 AI 编程助手的开发者尝试。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#LLM-toolkit</code>, <code class="language-plaintext highlighter-rouge">#CLI</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-7"></a></p>
+<h3 id="mengtoskills面向-ai-编程代理的技能提示词合集-️-5010"><a href="https://github.com/MengTo/Skills">MengTo/Skills：面向 AI 编程代理的技能提示词合集</a> ⭐️ 5.0/10</h3>
+
+<p>MengTo/Skills 是一个面向设计师和构建者的 AI 编程代理技能/提示词合集，提供 Codex、Claude、Cursor 等工具的现成技能定义，帮助开发者快速获取上下文供给资源。项目以静态 HTML 文档形式呈现，需手动复制到对应 AI 客户端使用，属于参考型资源而非可执行工具，目前处于可用但依赖持续维护的阶段。</p>
+
+<p>github · MengTo · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它填补了开发流程中上下文供给环节的空白，为使用主流 AI 编程助手的设计工程师提供即拿即用的提示词模板，适合希望快速上手 AI 辅助开发的设计师和构建者；今日新增 920 颗星、累计 13224 颗星显示社区关注度较高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI编程助手</code>, <code class="language-plaintext highlighter-rouge">#提示词工程</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code>, <code class="language-plaintext highlighter-rouge">#设计工程</code>, <code class="language-plaintext highlighter-rouge">#资源合集</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-8"></a></p>
+<h3 id="google-researchharness2google-research-python-仓库细节未公开-️-5010"><a href="https://github.com/google-research/harness2">google-research/harness2：Google Research Python 仓库，细节未公开</a> ⭐️ 5.0/10</h3>
+
+<p>google-research/harness2 是一个由 Google Research 维护的 Python 项目，目前累计 32.5k 星、今日新增 510 星。由于未提供 README、代码或文档内容，无法确定其具体功能、解决的开发问题、适用阶段或成熟度。</p>
+
+<p>github · google-research · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 现有信息不足以判断该仓库在编码、审查、测试、上下文供给或交付等哪个环节有实用价值，也无法给出适用人群建议。仅凭星数无法作为推荐依据，建议在获取更多项目细节后再评估。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#google-research</code>, <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#insufficient-data</code>, <code class="language-plaintext highlighter-rouge">#evaluation-needed</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-9"></a></p>
+<h3 id="jakubantaliktransitionsdev43-现成-ui-过渡动画库-️-5010"><a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev：43+ 现成 UI 过渡动画库</a> ⭐️ 5.0/10</h3>
+
+<p>该仓库提供 43 个以上精心制作的 UI 过渡动画，帮助前端开发者快速实现动效，无需从头编写 CSS/JS 动画代码。基于 HTML/CSS/JS 技术栈，目前拥有 7.5k+ Star，处于可用阶段。</p>
+
+<p>github · Jakubantalik · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它填补了开发流程中手写过渡动画的繁琐环节，提供即拿即用的动效组件，适合需要快速落地动效的前端工程师；7.5k Star 表明社区活跃度较高。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#UI-transitions</code>, <code class="language-plaintext highlighter-rouge">#frontend</code>, <code class="language-plaintext highlighter-rouge">#animation-library</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#productivity</code></p>
+
+<hr />
+
+<p><a id="item-gh-trending-10"></a></p>
+<h3 id="ccch1mneyyydsh-goflutter-移动端-ai-编码代理客户端-️-5010"><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go：Flutter 移动端 AI 编码代理客户端</a> ⭐️ 5.0/10</h3>
+
+<p>该仓库提供一个基于 Flutter/Dart 的移动应用，旨在让手机本地运行或远程控制 DeepSeek、Claude Code、Codex 等 AI 编码代理，并支持遥控电脑。项目标注 7 万余星，但创建与推送日期均落在 2026 年（未来时间），且开放 Issue 数（1991）与星标数比例异常，且未提供源码或文档佐证功能，成熟度难以判断，处于实验性或元数据可疑阶段。</p>
+
+<p>github · ccch1mneyyy · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 它切中「移动端随时随地调度 AI 编码代理」这一细分场景，若后续验证属实，可作为外出时补充桌面端工作流的轻量入口，适合关注 AI 辅助编程移动化的开发者跟进观察。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#mobile-app</code>, <code class="language-plaintext highlighter-rouge">#flutter</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#remote-control</code></p>
+
+<hr />
+
+<h2 id="ai-热门新闻">AI 热门新闻</h2>
+
+<p><a id="item-ai-news-1"></a></p>
+<h3 id="llm-anthropic-032-新增-claude-opus-56-与-claude-sonnet-56-支持-️-8010"><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">llm-anthropic 0.32 新增 claude-opus-5.6 与 claude-sonnet-5.6 支持</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 发布 llm-anthropic 插件 0.32 版本，新增对 Anthropic 最新模型 claude-opus-5.6 与 claude-sonnet-5.6 的支持。该插件用于 LLM CLI 工具，用户可通过 GitHub Release 页面获取更新。目前公告仅列出模型名称，未披露模型能力、定价或上下文窗口等细节。</p>
+
+<p>rss · Simon Willison · 12月22日 23:53</p>
+
+<p><strong>「实用价值」</strong> 使用 LLM CLI 的开发者可立即升级插件（`llm install -U llm-anthropic`）并在命令行直接调用这两个新模型，适合需要快速在本地或脚本中测试最新 Claude 模型的场景。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#llm-cli</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code>, <code class="language-plaintext highlighter-rouge">#claude</code>, <code class="language-plaintext highlighter-rouge">#plugin-release</code>, <code class="language-plaintext highlighter-rouge">#simon-willison</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-2"></a></p>
+<h3 id="aurora-linux-beta-支持-m1-m5-mac-运行-linux-️-7010"><a href="https://aurorasilicon.org/">Aurora Linux Beta 支持 M1-M5 Mac 运行 Linux</a> ⭐️ 7.0/10</h3>
+
+<p>Aurora Linux 发布 Beta 版，可在 Apple Silicon M1 至 M5 系列 Mac 上安装运行 Linux。社区用户反馈已可作为日常主力系统：深度睡眠、续航、性能均正常工作。该发行版基于 Omarchy 构建，M3 机型游戏优化尚未完成。官方安装指南见 aurorasilicon.org。</p>
+
+<p>hackernews · jgoyvaerts · 12月22日 13:38 · <a href="https://news.ycombinator.com/item?id=51006486">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 想在 Mac 硬件上跑原生 Linux 的开发者可直接下载安装；首要步骤是按官方文档备份数据并制作启动介质。已有 M1/M4/M5 用户确认可日常驾驶，但介意 Omarchy 基础或需 M3 游戏性能者建议再观望。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Linux</code>, <code class="language-plaintext highlighter-rouge">#Apple Silicon</code>, <code class="language-plaintext highlighter-rouge">#Operating System</code>, <code class="language-plaintext highlighter-rouge">#Development Environment</code>, <code class="language-plaintext highlighter-rouge">#Asahi Linux</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-3"></a></p>
+<h3 id="datasette-新增-opentelemetry-插件演示修复-700-万行慢-sql-️-7010"><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Datasette 新增 OpenTelemetry 插件演示修复 700 万行慢 SQL</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 在 Datasette Advent Day 22 发布视频，演示 Alex Garcia 新增的三个 OpenTelemetry 插件：datasette-otel-viewer（本地调试追踪）、datasette-otel-otlp-exporter（导出到 OTLP 端点）、datasette-otel-file-exporter（导出 JSON/Parquet 到本地或 S3）。视频实战展示如何在 700 万航班数据仪表盘中定位并通过索引修复慢 SQL 查询。插件已开源在 GitHub，D 官方文档已收录 OpenTelemetry 支持说明。</p>
+
+<p>rss · Simon Willison · 12月22日 23:58</p>
+
+<p><strong>「实用价值」</strong> 对维护 Datasette 实例、需排查 SQL 性能的开发者可直接安装上述插件并参考视频复现调试流程；首要步骤是安装 datasette-otel-viewer 在本地复现追踪，再按需接入 OTLP 或文件导出器。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#opentelemetry</code>, <code class="language-plaintext highlighter-rouge">#sql-performance</code>, <code class="language-plaintext highlighter-rouge">#debugging</code>, <code class="language-plaintext highlighter-rouge">#plugins</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-4"></a></p>
+<h3 id="asgi-gzip-04-发布大响应线程压缩与-pyodide-支持-️-7010"><a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/">asgi-gzip 0.4 发布：大响应线程压缩与 Pyodide 支持</a> ⭐️ 7.0/10</h3>
+
+<p>asgi-gzip 0.4 已发布，同步了 Starlette 最新的 gzip 实现。新增对大响应使用线程压缩，但在 Pyodide 环境下因不支持多线程而回退。该库通过抓取技术跟踪 Starlette 变更，现已在 GitHub 发布。</p>
+
+<p>rss · Simon Willison · 12月22日 23:49</p>
+
+<p><strong>「实用价值」</strong> 使用 Starlette 或 ASGI 框架的开发者可升级以获得大响应压缩性能提升，Pyodide 用户也能正常使用。首步：从 GitHub Release 或 PyPI 安装 0.4 版本并替换现有中间件。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#asgi</code>, <code class="language-plaintext highlighter-rouge">#gzip</code>, <code class="language-plaintext highlighter-rouge">#starlette</code>, <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#python</code></p>
+
+<hr />
+
+<p><a id="item-ai-news-5"></a></p>
+<h3 id="openrouter-推出-verified-zdr-零数据保留层级-️-6010"><a href="https://openrouter.ai/blog/announcements/verified-zdr/">OpenRouter 推出 Verified ZDR 零数据保留层级</a> ⭐️ 6.0/10</h3>
+
+<p>OpenRouter 发布 "Verified ZDR"（经验证零数据保留）层级，旨在为通过其网关路由的 LLM 请求提供更强的数据不留存承诺。官方博客尚未公开完整技术细节，包括哪些提供商已通过验证、确切的保留语义、启用方式以及是否有额外费用或延迟影响。社区指出两大限制：自动 CSAM 筛查机制可能导致误判，从而破坏真正的零保留；请求的地理路由路径仍不透明。此外，有用户反馈难以验证 API 端点是否降低了模型性能。</p>
+
+<p>hackernews · Seattle3503 · 12月22日 20:33 · <a href="https://news.ycombinator.com/item?id=51012951">社区讨论</a></p>
+
+<p><strong>「实用价值」</strong> 对通过网关调用模型且需满足合规或隐私要求的开发者有参考价值，但目前信息不足以直接用于生产决策。建议先在 OpenRouter 官网查阅完整公告与提供商列表，再在测试环境对比启用 Verified ZDR 前后的延迟与输出质量，确认是否满足零保留与性能双重要求。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#OpenRouter</code>, <code class="language-plaintext highlighter-rouge">#Zero Data Retention</code>, <code class="language-plaintext highlighter-rouge">#LLM Gateway</code>, <code class="language-plaintext highlighter-rouge">#API Privacy</code>, <code class="language-plaintext highlighter-rouge">#Data Governance</code></p>
+
+<hr />
+
+<h2 id="x--youtube-热门">X / YouTube 热门</h2>
+
+<p><a id="item-social-hot-1"></a></p>
+<h3 id="github-新手教程基础操作与工具推荐-️-6010"><a href="https://www.youtube.com/watch?v=a9u2yZvsqHA">GitHub 新手教程：基础操作与工具推荐</a> ⭐️ 6.0/10</h3>
+
+<p>这是 GitHub 官方发布的 10 分钟入门教程，面向初学者介绍 GitHub 基础用法。视频时长约 10 分钟，播放量 220 万，内容涵盖 GitHub 核心工作流，并推荐了一个名为 codekagu.com 的入门辅助工具。以上信息基于标题、频道、时长、播放量及简介推断，未观看完整视频。</p>
+
+<p>youtube · GitHub · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 该视频播放量达 219 万次，是一条时长约 10 分钟的 GitHub 入门教程，涵盖基础工作流并推荐了新手工具 codekagu.com，适合零基础快速上手版本控制。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#codekagu</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="git-与-github-10-分钟动画入门教程-️-6010"><a href="https://www.youtube.com/watch?v=5Jd1kXCuU9I">Git 与 GitHub 10 分钟动画入门教程</a> ⭐️ 6.0/10</h3>
+
+<p>这是 CynoHub 频道发布的动画教程，用真实场景类比在约 15 分钟内讲解 Git 与 GitHub 入门：版本控制概念、仓库创建、暂存区、核心命令（init、add、commit、push、log）、分支与 Pull Request 基础用法。视频播放量 45.7 万，说明该可视化入门路径受到大量初学者关注。</p>
+
+<p>youtube · GitHub · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 这条 45.7 万播放的动画教程用 15 分钟把版本控制核心概念、常用 Git 命令、GitHub 基础操作讲透，适合零基础快速建立完整认知框架，动画演示降低理解门槛，适合新人入门或团队内部分享。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=5Jd1kXCuU9I">Git and GitHub Explained in 10 Minutes ( With Animations ) - YouTube</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Beginner</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="git-与-github-入门完整教程56-分钟-️-6010"><a href="https://www.youtube.com/watch?v=h2a3Kw-I_Ec">Git 与 GitHub 入门完整教程（56 分钟）</a> ⭐️ 6.0/10</h3>
+
+<p>这是一个由编程教育频道 Coder Coder 发布的 56 分钟完整教程，面向初学者系统讲解 Git 版本控制工具与 GitHub 协作平台的基础用法。视频涵盖从安装配置、常用命令到远程仓库操作的核心流程，适合零基础开发者快速上手。标题标注 "(2026)" 但发布时间为 2026 年 12 月，元数据显示作者为 GitHub 而实际频道为 Coder Coder，存在不一致之处。</p>
+
+<p>youtube · GitHub · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 这是一个 56 分钟的 Git 与 GitHub 零基础完整教程，由编程教育频道 Coder Coder 制作，已获 13.1 万次播放。视频涵盖 Git 版本控制核心命令、GitHub 协作平台实操，适合想系统掌握代码管理与团队协作流程的初学者跟练。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-4"></a></p>
+<h3 id="claude-opus-56-实测最令人困惑的-ai-体验-️-6010"><a href="https://www.youtube.com/watch?v=8uLH3ik23T0">Claude Opus 5.6 实测：最令人困惑的 AI 体验</a> ⭐️ 6.0/10</h3>
+
+<p>Matthew Berman 实测 Claude Opus 5.6，展示其仅用三个提示词即可生成可玩的 3v3 竞技场游戏，并在其 AI 视频编辑器项目 Scarlet 上进行实战测试。搜索结果显示该模型被评价为「测试过最强的编码模型」，但同时因频繁请求权限、自我修正和输出漂移而成为「最令人沮丧」的模型；作者还将其与 GPT-6.3 Astra 等竞品对比，给出了褒贬不一的结论。以上内容基于标题及搜索结果综合推断，非逐字逐句复述。</p>
+
+<p>youtube · @matthew_berman · 12月23日 03:18</p>
+
+<p><strong>「推荐理由」</strong> 该视频由知名 AI 工具评测者 Matthew Berman 发布，播放量达 34.1 万，属于 Claude Opus 5.6 的首发实测内容。视频以“最令人困惑”为切入点，展示了模型在实际使用中的反直觉表现与困惑点，适合想快速了解该模型真实体验、避坑或对比选型的开发者参考。</p>
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=8uLH3ik23T0">Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used Claude Opus 5.6 Is the Most Confusing AI I&#x27;ve Ever Used Matthew Berman: Claude Opus 5.6 Is the Most Confusing AI He&#x27;s ... Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used Matthew Berman on X: &quot;Everyone talking about Opus 5.6 are ...</a></li>
+<li><a href="https://moderncreator.app/2026-12-21-matthew-berman-claude-opus-5-6-is-the-most-confusing-ai-i-ve-ever-used">Claude Opus 5.6 Is the Most Confusing AI I&#x27;ve Ever Used</a></li>
+<li><a href="https://kblip.com/social/matthew-berman-claude-opus-5-6-is-the-most-confusing-ai-he-pe4l1QE">Matthew Berman: Claude Opus 5.6 Is the Most Confusing AI He&#x27;s ...</a></li>
+
+</ul>
+</details>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI model review</code>, <code class="language-plaintext highlighter-rouge">#Claude Opus</code>, <code class="language-plaintext highlighter-rouge">#hands-on testing</code>, <code class="language-plaintext highlighter-rouge">#developer tools</code>, <code class="language-plaintext highlighter-rouge">#AI evaluation</code></p>
+
+<hr />
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-22 (ZH)</title>
@@ -1015,159 +1330,6 @@
 <p><strong>「推荐理由」</strong> 视频播放量达 267 万，说明初学者对官方基础教材需求旺盛；适合零基础者快速建立 Git 基本操作心智模型，拿到安装配置到首次提交分支的完整最小闭环。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-16 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/16/summary-zh.html"/>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/16/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 127 条内容，收录 8 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">ichikuruma22-star/agent-hub：统一管理多 AI 编码助手的桌面应用</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Fly Sprites 2.0 发布，Simon Willison 推出 Datasette Agent 沙箱插件</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">comma.ai 发布 OpenPilot 1.0 开源驾驶辅助系统</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-3">IBM Research 发布表格基础模型方法论博文</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">Datasette 1.0a49 Alpha 发布：列提取、API 探索器与权限调试增强</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">datasette-secrets 0.3a1 发布：加密存储 API 密钥并改进 UI</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>X / YouTube 热门</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">Git 与 GitHub 入门速成课程 [2026]</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-social-hot-2">Corey Ganim 调研 43 个盈利开源仓库并提供变现指南</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="ichikuruma22-staragent-hub统一管理多-ai-编码助手的桌面应用-️-7010"><a href="https://github.com/ichikuruma22-star/agent-hub">ichikuruma22-star/agent-hub：统一管理多 AI 编码助手的桌面应用</a> ⭐️ 7.0/10</h3>
-
-<p>agent-hub 是一个基于 Tauri v2 构建的本地优先桌面应用，将 35 余款 AI 编码助手（如 Claude Code、Cursor、Gemini CLI）与 29 个 MCP 工具聚合在同一界面，提供一键配置与自动唤醒 @mentions 功能。它旨在解决开发者在多 AI 助手间频繁切换上下文的痛点，采用 Rust 与 JavaScript 实现，目前处于刚发布、可运行二进制分发的早期阶段。</p>
-
-<p>github · ichikuruma22-star · 12月16日 10:11</p>
-
-<p><strong>「推荐理由」</strong> 它落在「写码/上下文供给」环节，替代了手动启动、配置多个 CLI 与 MCP 服务的繁琐步骤，适合日常并行使用多款 AI 编码工具、希望在单一私有界面统一调度的开发者；241 颗星与零开放 Issue 显示社区初步关注度尚可。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#mcp-integration</code>, <code class="language-plaintext highlighter-rouge">#tauri-app</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="fly-sprites-20-发布simon-willison-推出-datasette-agent-沙箱插件-️-8010"><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Fly Sprites 2.0 发布，Simon Willison 推出 Datasette Agent 沙箱插件</a> ⭐️ 8.0/10</h3>
-
-<p>Fly.io 于 2026-12-15 发布 Sprites 2.0 沙箱产品。Simon Willison 同步推出 datasette-agent-sandbox-sprites 0.1a0 插件，将 Sprites 2.0 作为 Datasette Agent 的代码执行后端，插件已开源至 GitHub 并提供视频演示。该插件是计划中的通用 datasette-agent-sandbox 抽象层的首个后端实现，旨在让 Agent 会话在沙箱中运行 Python 代码，支持无法用 SQL 表达的数据导入与清洗操作。</p>
-
-<p>rss · Simon Willison · 12月15日 23:54</p>
-
-<p><strong>「实用价值」</strong> 需要给 Datasette Agent 或类似 AI Agent 增加安全代码执行能力的开发者，可直接安装 datasette-agent-sandbox-sprites 0.1a0 并配合 Fly.io 账号使用 Sprites 2.0 沙箱；第一步是观看演示视频了解集成方式，再从 GitHub 仓库获取插件代码进行试用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sandboxed-code-execution</code>, <code class="language-plaintext highlighter-rouge">#fly-io-sprites</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-agent-tooling</code>, <code class="language-plaintext highlighter-rouge">#plugin-development</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="commaai-发布-openpilot-10-开源驾驶辅助系统-️-7010"><a href="https://blog.comma.ai/openpilot1.0/">comma.ai 发布 OpenPilot 1.0 开源驾驶辅助系统</a> ⭐️ 7.0/10</h3>
-
-<p>comma.ai 正式发布 OpenPilot 1.0，这是一个开源的驾驶辅助系统，采用端到端学习，基于 1000 万分钟人类驾驶数据训练。Hacker News 讨论中，多年用户反馈在支持车型上显著提升通勤体验，已迭代三代硬件；但也有用户引用 NHTSA 调查文件指出该系统涉及至少 2 起事故和 3 起死亡案例，安全记录存疑。官方博客未在提供的材料中给出完整支持车型列表、安装步骤或详细功能清单。</p>
-
-<p>hackernews · aghuang · 12月15日 19:14 · <a href="https://news.ycombinator.com/item?id=50909348">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 对想在自有车辆上尝试开源 L2+ 辅助驾驶的工程师或极客，可先确认车型是否在支持列表中，再评估硬件成本与安全风险；若仅作驾驶辅助参考（如预警行人），社区建议可作为「驾驶教练」用途先行体验。第一步：访问 comma.ai 官网查支持车型与硬件购买渠道。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#openpilot</code>, <code class="language-plaintext highlighter-rouge">#comma.ai</code>, <code class="language-plaintext highlighter-rouge">#autonomous-driving</code>, <code class="language-plaintext highlighter-rouge">#open-source</code>, <code class="language-plaintext highlighter-rouge">#driver-assistance</code>, <code class="language-plaintext highlighter-rouge">#end-to-end-learning</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="ibm-research-发布表格基础模型方法论博文-️-7010"><a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM Research 发布表格基础模型方法论博文</a> ⭐️ 7.0/10</h3>
-
-<p>IBM Research 在 Hugging Face 官方博客发文，分享构建鲁棒、领域自适应表格基础模型的方法论。博文标题为 "Building Robust and Domain-Adapted Tabular Foundation Models"，由 Hugging Face Blog 于 2026-12-15 发布。目前仅有标题与元数据，完整技术细节、模型链接、代码可用性及局限性说明均未在可用材料中出现。</p>
-
-<p>rss · Hugging Face Blog · 12月15日 15:13</p>
-
-<p><strong>「对你的意义」</strong> 若你关注表格数据上的基础模型应用或领域自适应技术，这篇官方博文可作为了解 IBM Research 相关方法论的入口。第一步是阅读全文（链接：https://huggingface.co/blog/ibm-research/rad-tfm），确认是否提供可复现的代码、模型权重或基准结果，再决定是否纳入技术选型或实验对比。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#tabular-data</code>, <code class="language-plaintext highlighter-rouge">#foundation-models</code>, <code class="language-plaintext highlighter-rouge">#domain-adaptation</code>, <code class="language-plaintext highlighter-rouge">#IBM-Research</code>, <code class="language-plaintext highlighter-rouge">#Hugging-Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="datasette-10a49-alpha-发布列提取api-探索器与权限调试增强-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette/">Datasette 1.0a49 Alpha 发布：列提取、API 探索器与权限调试增强</a> ⭐️ 7.0/10</h3>
-
-<p>Datasette 1.0a49 Alpha 版本发布，新增列提取功能，可将表中一列或多列移至新表并建立外键关联；提供在线可试用的 API 探索器（latest.datasette.io/-/api）；改进权限调试机制，记录最近 200 次权限检查，并新增 request_permission_checks() 插件钩子，供插件对请求中实际使用的权限检查采取自定义动作。该版本为 Alpha 阶段，非生产就绪。</p>
-
-<p>rss · Simon Willison · 12月16日 05:30</p>
-
-<p><strong>「实用价值」</strong> 想评估 Datasette 新功能的开发者可直接在线体验 API 探索器，或在测试环境安装 1.0a49 尝试列提取重构表结构；维护复杂权限策略的团队可利用改进的调试视图与插件钩子排查权限问题。首要动作：访问演示地址或从 GitHub Release 拉取 Alpha 版进行试用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code>, <code class="language-plaintext highlighter-rouge">#column-extraction</code>, <code class="language-plaintext highlighter-rouge">#api-explorer</code>, <code class="language-plaintext highlighter-rouge">#permission-debugging</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="datasette-secrets-03a1-发布加密存储-api-密钥并改进-ui-️-7010"><a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/">datasette-secrets 0.3a1 发布：加密存储 API 密钥并改进 UI</a> ⭐️ 7.0/10</h3>
-
-<p>Simon Willison 发布了 datasette-secrets 0.3a1，这是一个 Datasette 插件，用于在 Datasette 实例中直接管理加密存储于 internal.db 的 API 密钥等机密信息。此版本修复了一个小错误并升级了用户界面，截图显示可通过 UI 添加 SPRITES_API_KEY 和 OPENAI_API_KEY 等密钥。当前为 alpha 预发布版本（0.3a1），详细安装与配置说明需参考 GitHub 发布页。</p>
-
-<p>rss · Simon Willison · 12月15日 22:27</p>
-
-<p><strong>「实用价值」</strong> 适用于需要在 Datasette 实例内安全管理 API 密钥的开发者；首要步骤是访问 GitHub 发布页面确认安装方法、兼容性要求并评估是否替换现有密钥管理方案。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#secrets-management</code>, <code class="language-plaintext highlighter-rouge">#release</code>, <code class="language-plaintext highlighter-rouge">#open-source</code></p>
-
-<hr />
-
-<h2 id="x--youtube-热门">X / YouTube 热门</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="git-与-github-入门速成课程-2026-️-8010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git 与 GitHub 入门速成课程 [2026]</a> ⭐️ 8.0/10</h3>
-
-<p>该视频是一门面向初学者的 Git 与 GitHub 速成课程，涵盖核心工作流、分支、合并、暂存、变基及拉取请求等实战内容。由 freeCodeCamp.org 与 logicBase Labs 联合制作，时长约 81 分钟，采用清晰示例讲解从零开始的版本控制技能。</p>
-
-<p>youtube · GitHub · 12月16日 10:11</p>
-
-<p><strong>「推荐理由」</strong> 视频播放量已超过 105 万次，显示社区广泛认可；观众可系统掌握从基础命令到团队协作的完整 Git/GitHub 技能，适合零基础入门或开发者复习。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version-control</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner-friendly</code></p>
-
-<hr />
-
-<p><a id="item-social-hot-2"></a></p>
-<h3 id="corey-ganim-调研-43-个盈利开源仓库并提供变现指南-️-6010"><a href="https://www.youtube.com/watch?v=Vp_4em-d7SE">Corey Ganim 调研 43 个盈利开源仓库并提供变现指南</a> ⭐️ 6.0/10</h3>
-
-<p>Corey Ganim 调研了 43 个能够产生收入的开源 GitHub 仓库，并整理出一份将这些项目打包为服务出售的实操手册，包含买家画像、定价区间与获客线索等细节。视频展示了如何把开源代码转化为可交付的服务产品，并给出了具体的商业化路径与案例拆解。</p>
-
-<p>youtube · GitHub · 12月16日 10:11</p>
-
-<p><strong>「为何值得看」</strong> 视频播放量 12.3 万，Corey Ganim 实地调研 43 个能赚钱的开源 GitHub 仓库，并附赠完整变现指南，包含买家画像、定价区间与获客线索，适合想把开源项目做成服务业务的开发者参考。</p>
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.ai.joaoqueiros.com/blog/corey-ganim-43-github-repos-client-service-offers">43 GitHub Repositories You Can Turn Into Client Services</a></li>
-<li><a href="https://www.ai.joaoqueiros.com/blog/eight-github-repos-productized-services-corey-ganim">8 GitHub Repos to Turn Into Services: Corey Ganim&#x27;s Playbook</a></li>
-
-</ul>
-</details>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#open-source-monetization</code>, <code class="language-plaintext highlighter-rouge">#github-case-studies</code>, <code class="language-plaintext highlighter-rouge">#developer-entrepreneurship</code>, <code class="language-plaintext highlighter-rouge">#business-models</code>, <code class="language-plaintext highlighter-rouge">#service-based-sales</code></p>
 
 <hr />
  ]]></content>
