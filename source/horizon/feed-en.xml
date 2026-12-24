@@ -3,9 +3,34 @@
   <title>Horizon 每日速递 - English Digest</title>
   <link href="https://www.01040610.xyz/horizon/feed-en.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-23T03:25:21+00:00</updated>
+  <updated>2026-12-24T03:15:55+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-24 (EN)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/24/summary-en.html"/>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/24/summary-en.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>Analyzed 107 items, but none met the importance threshold.</p>
+</blockquote>
+
+<p>No significant developments today. This might indicate:</p>
+<ul>
+  <li>A quiet day in your tracked sources</li>
+  <li>The AI score threshold is too high</li>
+  <li>Your information sources need expansion</li>
+</ul>
+
+<p>Consider:</p>
+<ol>
+  <li>Lowering the configured profile threshold</li>
+  <li>Adding more diverse information sources</li>
+  <li>Checking if the AI model is working correctly</li>
+</ol>
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-23 (EN)</title>
@@ -1115,221 +1140,6 @@
 <p><strong>「Why it matters」</strong> If the pricing and agentic workflow claims hold, teams needing high-volume 2K image generation or multi-step creative pipelines could evaluate this against existing APIs. First step: locate the official product page or API docs to confirm availability, authentication, and usage terms before any integration work.</p>
 
 <p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#tencent-hunyuan</code>, <code class="language-plaintext highlighter-rouge">#api-pricing</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code>, <code class="language-plaintext highlighter-rouge">#multimodal-ai</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-17 (EN)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/17/summary-en.html"/>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/17/summary-en.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>Showing 13 of 124 fetched items.</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Dev Tools</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">aquasecurity/trivy: All-in-one security scanner for containers, Kubernetes, code, and cloud</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">DayuanJiang/next-ai-draw-io: AI draw.io diagram generator with MCP server</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">github/github-mcp-server: Official GitHub MCP Server for AI Context Integration</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-4">Zaneris/passenger – Cross-platform C#/.NET IDE with built-in MCP server for AI agents</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-5">vllm-project/vllm-ascend: vLLM plugin for Huawei Ascend NPUs</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-6">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-7">abjabd/codium-ai: Windows desktop app for AI test generation and PR analysis</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>AI News</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Google releases Gemini Live 1 and Duplex 1 voice models</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-ai-news-2">Google Lyria 4 adds stem editing and 5-minute tracks via Gemini API</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">datasette-enrichments 0.7a0 adds modal UI and Agent integration</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-4">Google DeepMind Announces Gemini Titanium for Cyber Defense</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-5">InfoQ reports Anthropic ran 43,000 agents concurrently over 8 months</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>X / YouTube Highlights</strong></p>
-<ol>
-  <li><a href="#item-social-hot-1">GitHub&#x27;s Official Git Beginner Tutorial (9 min)</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-dev-tools">AI Dev Tools</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="aquasecuritytrivy-all-in-one-security-scanner-for-containers-kubernetes-code-and-cloud-️-9010"><a href="https://github.com/aquasecurity/trivy">aquasecurity/trivy: All-in-one security scanner for containers, Kubernetes, code, and cloud</a> ⭐️ 9.0/10</h3>
-
-<p>Trivy is a comprehensive security scanner written in Go that detects vulnerabilities, misconfigurations, secrets, and generates SBOMs across containers, Kubernetes clusters, code repositories, and cloud environments. It integrates directly into CI/CD pipelines to provide actionable security feedback during development and delivery. With over 40k stars and active maintenance by Aqua Security, it is a mature, production-ready tool widely adopted in the ecosystem.</p>
-
-<p>github · aquasecurity · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> Trivy fits the testing and delivery phase by replacing manual security checks with automated scanning in CI/CD, making it ideal for DevOps teams and developers who need continuous security visibility across their entire stack. Its broad coverage and active community (40k+ stars) reduce remediation time and improve development quality.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#security-scanning</code>, <code class="language-plaintext highlighter-rouge">#vulnerability-management</code>, <code class="language-plaintext highlighter-rouge">#container-security</code>, <code class="language-plaintext highlighter-rouge">#kubernetes-security</code>, <code class="language-plaintext highlighter-rouge">#sbom</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="dayuanjiangnext-ai-draw-io-ai-drawio-diagram-generator-with-mcp-server-️-8010"><a href="https://github.com/DayuanJiang/next-ai-draw-io">DayuanJiang/next-ai-draw-io: AI draw.io diagram generator with MCP server</a> ⭐️ 8.0/10</h3>
-
-<p>DayuanJiang/next-ai-draw-io is an AI-powered draw.io diagram generator and editor that lets developers create and modify architecture diagrams and flowcharts by chatting with an AI. It provides a web app, a desktop Electron app, and an MCP server compatible with Claude Code, Cursor, Codex, and VS Code for seamless IDE integration. Built with TypeScript, the project has 37.6k stars and recent active maintenance, indicating a production-ready tool.</p>
-
-<p>github · DayuanJiang · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It fits the architecture-design and context-provision phase by replacing manual diagramming with natural-language generation and editing, and it plugs directly into popular AI coding assistants via MCP. The 37.6k stars and ongoing commits show strong community adoption, making it a practical choice for developers who want fast, AI-assisted diagram workflows inside their IDE.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#diagram-generation</code>, <code class="language-plaintext highlighter-rouge">#drawio</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#architecture-design</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="githubgithub-mcp-server-official-github-mcp-server-for-ai-context-integration-️-8010"><a href="https://github.com/github/github-mcp-server">github/github-mcp-server: Official GitHub MCP Server for AI Context Integration</a> ⭐️ 8.0/10</h3>
-
-<p>github/github-mcp-server is GitHub&#x27;s official Model Context Protocol (MCP) server that enables AI assistants to access GitHub data such as repositories, issues, and pull requests. Built in Go, it solves the context provision step in AI-assisted development by exposing GitHub resources through the standardized MCP interface. With 35k stars and active maintenance since March 2025, the project is production-ready for developers using MCP-compatible AI clients like Claude or Cursor.</p>
-
-<p>github · github · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It directly enhances the context provision phase by giving AI tools structured, real-time access to GitHub data, replacing manual copy-paste or custom API wrappers. Ideal for developers who already use MCP-enabled AI assistants and want reliable, official GitHub integration without building their own connectors.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#GitHub集成</code>, <code class="language-plaintext highlighter-rouge">#AI上下文供给</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code>, <code class="language-plaintext highlighter-rouge">#官方工具</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="zanerispassenger--cross-platform-cnet-ide-with-built-in-mcp-server-for-ai-agents-️-7010"><a href="https://github.com/Zaneris/passenger">Zaneris/passenger – Cross-platform C#/.NET IDE with built-in MCP server for AI agents</a> ⭐️ 7.0/10</h3>
-
-<p>Passenger is an open-source, cross-platform IDE for C# and .NET built with Avalonia, featuring a Roslyn-powered editor, debugger with Hot Reload, CPU/memory profiler, and XAML tooling for Avalonia and WPF. It also ships a built-in MCP server that lets AI coding agents interact directly with the development environment. The project is implemented in C# and has gained significant recent traction (1,925 stars, 523 today), though it remains an early-stage IDE rather than a production-ready AI tool.</p>
-
-<p>github · Zaneris · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It unifies the writing-code and context-supply phases by giving AI agents native MCP access to a full .NET IDE — editing, debugging, profiling, and XAML tooling — instead of relying on external editors or fragile integrations. This makes it relevant for .NET developers and agent-framework authors who want a self-contained environment where AI can drive the entire inner loop.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#IDE</code>, <code class="language-plaintext highlighter-rouge">#C\#</code>, <code class="language-plaintext highlighter-rouge">#.NET</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#cross-platform</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="vllm-projectvllm-ascend-vllm-plugin-for-huawei-ascend-npus-️-7010"><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend: vLLM plugin for Huawei Ascend NPUs</a> ⭐️ 7.0/10</h3>
-
-<p>vllm-ascend is a community-maintained hardware plugin that extends vLLM to run high-throughput LLM inference on Huawei Ascend NPUs. It solves the deployment gap for Chinese AI developers who need to serve models on domestic hardware instead of NVIDIA GPUs. The plugin is written in Python and integrates with the vLLM inference engine; with over 3,300 stars it appears actively maintained and usable for production workloads.</p>
-
-<p>github · vllm-project · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It plugs directly into the delivery stage of LLM deployment, letting teams keep their existing vLLM-based serving stack while targeting Ascend silicon — a practical alternative to rewriting inference code for CANN or MindSpore. The 3.3k-star count signals real adoption among developers deploying on Chinese cloud or on-prem Ascend clusters.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Huawei Ascend</code>, <code class="language-plaintext highlighter-rouge">#LLM Inference</code>, <code class="language-plaintext highlighter-rouge">#Hardware Plugin</code>, <code class="language-plaintext highlighter-rouge">#AI Deployment</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-6"></a></p>
-<h3 id="nocobasenocobase-ai-powered-low-code-platform-for-business-systems-️-7010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase: AI-powered low-code platform for business systems</a> ⭐️ 7.0/10</h3>
-
-<p>NocoBase is an open-source low-code platform for building and running business systems with AI agent orchestration and governance. Agents generate and execute code while developers retain decision-making control. Built with TypeScript, it targets internal tools, admin dashboards, and CRM-like applications.</p>
-
-<p>github · nocobase · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It fits the coding and delivery phases by replacing hand-written CRUD and boilerplate for internal tools, letting teams ship business systems faster. With 25k stars and active maintenance, it suits teams needing a governed AI-assisted low-code foundation.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#internal-tools</code>, <code class="language-plaintext highlighter-rouge">#admin-dashboard</code>, <code class="language-plaintext highlighter-rouge">#agent-orchestration</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-7"></a></p>
-<h3 id="abjabdcodium-ai-windows-desktop-app-for-ai-test-generation-and-pr-analysis-️-6010"><a href="https://github.com/abjabd/codium-ai">abjabd/codium-ai: Windows desktop app for AI test generation and PR analysis</a> ⭐️ 6.0/10</h3>
-
-<p>This Windows desktop application wraps Codium AI to automate unit test generation and pull request analysis, targeting the testing and code review phases of development. Built primarily with HTML (likely Electron or similar), it currently shows 118 stars but zero forks or issues, suggesting early experimental stage with unclear maturity and Windows-only support.</p>
-
-<p>github · abjabd · Dec 17, 03:13</p>
-
-<p><strong>「Why Recommended」</strong> It addresses test writing and PR review by automating unit test creation and analysis, potentially replacing manual test authoring for Windows-focused teams experimenting with AI-assisted testing workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#自动化测试生成</code>, <code class="language-plaintext highlighter-rouge">#代码审查</code>, <code class="language-plaintext highlighter-rouge">#Windows桌面应用</code>, <code class="language-plaintext highlighter-rouge">#AI辅助开发</code>, <code class="language-plaintext highlighter-rouge">#开发效能工具</code></p>
-
-<hr />
-
-<h2 id="ai-news">AI News</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="google-releases-gemini-live-1-and-duplex-1-voice-models-️-9010"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google releases Gemini Live 1 and Duplex 1 voice models</a> ⭐️ 9.0/10</h3>
-
-<p>Google announced two production-ready voice models, gemini-live-1 and gemini-live-duplex-1, available now in Google AI Studio and via the Gemini API. The Live Interactions API supports WebRTC and WebSocket connections with async tool calling and Google Search grounding. Developer documentation, a model comparison guide, and pricing details are published. Community testers report audio lag in AI Studio after a few minutes of use, though transcripts remain current.</p>
-
-<p>hackernews · acossta · Dec 16, 20:07 · <a href="https://news.ycombinator.com/item?id=50925298">Discussion</a></p>
-
-<p><strong>「Why it matters」</strong> Developers building real-time voice agents can immediately experiment with both models in AI Studio or integrate them via the Live Interactions API; the first step is to try the live demo at aistudio.google.com/live or review the API docs for production integration.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#gemini</code>, <code class="language-plaintext highlighter-rouge">#voice-ai</code>, <code class="language-plaintext highlighter-rouge">#live-api</code>, <code class="language-plaintext highlighter-rouge">#google-ai-studio</code>, <code class="language-plaintext highlighter-rouge">#webrtc</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="google-lyria-4-adds-stem-editing-and-5-minute-tracks-via-gemini-api-️-8010"><a href="https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/">Google Lyria 4 adds stem editing and 5-minute tracks via Gemini API</a> ⭐️ 8.0/10</h3>
-
-<p>Google has released Lyria 4, a music generation model that supports stem-level, section-level, and lyric editing without regenerating entire songs, and can produce tracks up to five minutes long. The model is accessible through the Gemini API at a cost of $0.10 per request. This information comes from a MarkTechPost article dated December 16, 2026, rather than official Google documentation, and the article does not provide direct links to API reference, authentication details, or usage examples.</p>
-
-<p>rss · MarkTechPost · Dec 16, 15:27</p>
-
-<p><strong>「Why It Matters」</strong> Developers building music-creation tools can now experiment with fine-grained audio editing (stems, sections, lyrics) and longer compositions via a single API call, but they should first verify the API contract and pricing in Google&#x27;s official Gemini documentation before integrating Lyria 4 into production workflows.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#music-generation</code>, <code class="language-plaintext highlighter-rouge">#audio-editing</code>, <code class="language-plaintext highlighter-rouge">#gemini-api</code>, <code class="language-plaintext highlighter-rouge">#google-lyria</code>, <code class="language-plaintext highlighter-rouge">#stem-separation</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-enrichments-07a0-adds-modal-ui-and-agent-integration-️-7010"><a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">datasette-enrichments 0.7a0 adds modal UI and Agent integration</a> ⭐️ 7.0/10</h3>
-
-<p>datasette-enrichments 0.7a0 (alpha) releases a plugin upgrade that moves the enrichment interface into a modal dialog matching Datasette core&#x27;s design and adds integration with Datasette Agent. The agent can now suggest and pre-populate enrichment forms for tasks like OpenCage geocoding, letting users apply row-by-row transformations with a single click. The release is available on GitHub with a demo video showing the new workflow.</p>
-
-<p>rss · Simon Willison · Dec 16, 22:37</p>
-
-<p><strong>「Why it matters」</strong> Datasette users who need to enrich table data (geocoding, regex extraction) can install this alpha plugin to test the new modal UI and Agent-assisted enrichment workflow, starting with `pip install datasette-enrichments==0.7a0`.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#enrichment</code>, <code class="language-plaintext highlighter-rouge">#geocoding</code>, <code class="language-plaintext highlighter-rouge">#alpha-release</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="google-deepmind-announces-gemini-titanium-for-cyber-defense-️-6010"><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind Announces Gemini Titanium for Cyber Defense</a> ⭐️ 6.0/10</h3>
-
-<p>Google DeepMind has announced Gemini Titanium, a new model aimed at advancing frontier cyber defense. The official blog post describes the initiative but does not specify whether the model is already released, how to access it, pricing, or any usage constraints. As of the announcement date, concrete availability and practical deployment details remain unclear.</p>
-
-<p>rss · Google DeepMind Blog · Dec 16, 16:00</p>
-
-<p><strong>「Why It Matters」</strong> Security teams and AI researchers tracking Google&#x27;s defensive AI capabilities should watch for follow‑up releases or access programs. The first actionable step is to monitor the DeepMind blog or Google Cloud channels for availability announcements, documentation, or early‑access sign‑ups.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#AI security</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#cyber defense</code>, <code class="language-plaintext highlighter-rouge">#Google DeepMind</code>, <code class="language-plaintext highlighter-rouge">#model announcement</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="infoq-reports-anthropic-ran-43000-agents-concurrently-over-8-months-️-6010"><a href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article">InfoQ reports Anthropic ran 43,000 agents concurrently over 8 months</a> ⭐️ 6.0/10</h3>
-
-<p>An InfoQ article titled "43,000 agents working simultaneously: Anthropic uses eight months of internal data to give first quantitative answer to &#x27;agent scaling&#x27;" claims Anthropic has shared quantitative results from running 43,000 agents concurrently over an eight-month period. The full article content was not provided in the source material; only the title and link are available. No details about methods, tooling, costs, limitations, or reproducibility can be verified from the supplied information.</p>
-
-<p>rss · InfoQ 中文 · Dec 17, 10:10</p>
-
-<p><strong>「Why it matters」</strong> If the article delivers the promised quantitative case study, it could give AI engineering teams concrete benchmarks for scaling agent fleets — covering infrastructure, orchestration, cost, and failure modes. However, without access to the full article, practitioners cannot yet evaluate the claims, extract actionable patterns, or decide whether to adapt any of Anthropic&#x27;s approaches. The first step is to read the full InfoQ piece (linked in the source) to assess its technical depth and relevance to your own agent-scaling challenges.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#agent-scaling</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#quantitative-analysis</code>, <code class="language-plaintext highlighter-rouge">#AI-engineering</code>, <code class="language-plaintext highlighter-rouge">#case-study</code></p>
-
-<hr />
-
-<h2 id="x--youtube-highlights">X / YouTube Highlights</h2>
-
-<p><a id="item-social-hot-1"></a></p>
-<h3 id="githubx27s-official-git-beginner-tutorial-9-min-️-6010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">GitHub&#x27;s Official Git Beginner Tutorial (9 min)</a> ⭐️ 6.0/10</h3>
-
-<p>This is GitHub&#x27;s official 9-minute beginner tutorial covering Git installation, configuration, and core concepts including staging, committing, and branching. The description indicates it walks through fundamentals for newcomers to version control. This summary is inferred from the title and description since no transcript or detailed content is available.</p>
-
-<p>youtube · GitHub · Dec 17, 03:13</p>
-
-<p><strong>「Why It&#x27;s Popular」</strong> With 2.67 million views, this video meets strong demand for a concise, platform-official Git introduction. Viewers can walk away with a clear mental model of the basic Git workflow — install, configure, stage, commit, branch — in under ten minutes.</p>
-
-<p><strong>Tags</strong>: <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#beginner</code>, <code class="language-plaintext highlighter-rouge">#github</code>, <code class="language-plaintext highlighter-rouge">#version-control</code></p>
 
 <hr />
  ]]></content>
