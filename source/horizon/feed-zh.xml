@@ -3,9 +3,34 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-24T03:15:55+00:00</updated>
+  <updated>2026-12-25T03:05:52+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-25 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/25/summary-zh.html"/>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/25/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>已分析 114 条内容，但没有达到重要性阈值的条目。</p>
+</blockquote>
+
+<p>今日暂无重要动态，可能原因：</p>
+<ul>
+  <li>今天关注的信息源较平静</li>
+  <li>AI 评分阈值设置过高</li>
+  <li>信息源种类有待扩充</li>
+</ul>
+
+<p>建议：</p>
+<ol>
+  <li>降低当前 Profile 的过滤阈值</li>
+  <li>添加更多多样化的信息源</li>
+  <li>检查 AI 模型是否正常工作</li>
+</ol>
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-24 (ZH)</title>
@@ -945,201 +970,6 @@
 <p><strong>「实用意义」</strong> 对需要实时视频理解与控制的开发者（如游戏助手、远程协作、机器人遥操作）有参考价值；第一步是关注 OpenAI 官方文档更新或申请 API 访问权限，以确认是否已对外开放及调用细节。</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#gpt-live</code>, <code class="language-plaintext highlighter-rouge">#full-duplex-video</code>, <code class="language-plaintext highlighter-rouge">#openai</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#real-time-api</code></p>
-
-<hr />
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-18 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/18/summary-zh.html"/>
-    <updated>2026-12-18T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/18/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 134 条内容，收录 12 条。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>GitHub AI 开发工具</strong></p>
-<ol>
-  <li><a href="#item-gh-trending-1">DeusData/codebase-memory-mcp: AI 编码助手的本地代码知识图谱</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-2">xerj-org/xerj: AI 搜索引擎与 MCP 服务器，单二进制支持代码/文档混合检索</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">openqa-cn/codexqa：11 个本地优先的 AI 编码助手技能包</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-4">kajisho5/ffmpeg-skill：为 AI 编码代理提供本地 FFmpeg 视频处理能力</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-5">google-gemini/gemini-skills：Gemini API 技能框架</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>AI 热门新闻</strong></p>
-<ol>
-  <li><a href="#item-ai-news-1">Hugging Face 发布 Nemotron 3.5 Decision 微调指南，面向 Agent 模型切换场景</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-2">Hugging Face 博客介绍为 Molmo 3 在 vLLM 中添加分割与无文本指向功能</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-3">Datasette Paper 发布：支持实时协作与数据嵌入的 Markdown 文档插件</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-ai-news-4">Mistral 5 Nano 与 Flash 发布，基准测试表现强劲且可本地部署</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-5">opencode v2.6.0 从 Electron 迁移到 Rune，启动速度提升约 15 倍</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-6">Claude 桌面应用新增 Quick Write 语音输入功能</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-ai-news-7">腾讯混元 Hy Image 3.5 发布：2K 0.2 元/张，主打 Agentic 成套创作</a> ⭐️ 6.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
-
-<p><a id="item-gh-trending-1"></a></p>
-<h3 id="deusdatacodebase-memory-mcp-ai-编码助手的本地代码知识图谱-️-8010"><a href="https://github.com/DeusData/codebase-memory-mcp">DeusData/codebase-memory-mcp: AI 编码助手的本地代码知识图谱</a> ⭐️ 8.0/10</h3>
-
-<p>DeusData/codebase-memory-mcp 是一个面向 AI 编码助手的本地代码知识图谱工具，通过 MCP 协议将代码、文档与基础设施连接成持久化图谱，提供 CBM Lens、MCP 工具、Agent 集成以及变更感知的测试选择功能。核心引擎使用 C 语言编写，旨在解决 AI 编程时的上下文供给不足与测试选择低效问题。项目拥有 50k+ Star 且近期仍在活跃提交，目前处于活跃开发阶段，已有可用实现并被社区广泛关注。</p>
-
-<p>github · DeusData · 12月18日 02:15</p>
-
-<p><strong>「推荐理由」</strong> 它切中 AI 编码流程中的上下文构建与测试优化环节，替代手动收集代码上下文与全量测试运行，适合使用 Cursor、Claude Code、Codex 等 AI 助手的开发者；50k+ Star 与持续提交证明其社区活跃度与实用价值。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-intelligence</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#ai-coding-assistant</code>, <code class="language-plaintext highlighter-rouge">#graph-database</code>, <code class="language-plaintext highlighter-rouge">#test-selection</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-2"></a></p>
-<h3 id="xerj-orgxerj-ai-搜索引擎与-mcp-服务器单二进制支持代码文档混合检索-️-8010"><a href="https://github.com/xerj-org/xerj">xerj-org/xerj: AI 搜索引擎与 MCP 服务器，单二进制支持代码/文档混合检索</a> ⭐️ 8.0/10</h3>
-
-<p>xerj 是一个用 Rust 编写的 AI 搜索引擎兼 MCP 服务器，打包为单一二进制文件，能对代码、文档、日志、JSONL/CSV 与 PDF 建立索引，提供 BM25 全文、向量与混合检索、代码搜索、Agent 记忆与 RAG 能力，并暴露 Elasticsearch 兼容 API。项目于 2026 年 6 月创建，近期仍有提交（2026-12-18），拥有 2.7 万星标与活跃维护，处于可用且持续演进阶段。</p>
-
-<p>github · xerj-org · 12月18日 02:15</p>
-
-<p><strong>「推荐理由」</strong> 它落在“上下文供给与代码检索”环节，替代 grep 与手工整理上下文的步骤，直接为 Claude Code、Cursor 等 AI Agent 提供可检索的知识库与长期记忆，适合需要在大型代码库或文档集中快速定位信息并喂给 AI 的开发者；2.7 万星标表明社区关注度高、试用门槛低。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-search</code>, <code class="language-plaintext highlighter-rouge">#agent-memory</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#rag</code>, <code class="language-plaintext highlighter-rouge">#rust</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-3"></a></p>
-<h3 id="openqa-cncodexqa11-个本地优先的-ai-编码助手技能包-️-7010"><a href="https://github.com/openqa-cn/codexqa">openqa-cn/codexqa：11 个本地优先的 AI 编码助手技能包</a> ⭐️ 7.0/10</h3>
-
-<p>codexqa 提供 11 个本地优先的 Agent Skills，适配 Cursor、Claude Code、Codex 与 OpenClaw，覆盖变更影响分析、AI 代码审查、缺陷扫描、测试用例生成及浏览器回放根因分析。项目使用 Python 实现，最近一次推送在 2026-12-02，拥有 323 颗星但仅 5 个 Fork 与 6 个开放 Issue，处于早期可用、文档与示例尚不完善的阶段。</p>
-
-<p>github · openqa-cn · 12月18日 02:15</p>
-
-<p><strong>「推荐理由」</strong> 它把代码审查、测试生成、缺陷扫描等高频环节封装成可直接在主流 AI 编码助手中调用的技能，适合想在本地、低成本接入自动化审查与测试流程的个人或小型团队；323 星显示社区已有初步关注。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#ai-testing</code>, <code class="language-plaintext highlighter-rouge">#change-impact-analysis</code>, <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-4"></a></p>
-<h3 id="kajisho5ffmpeg-skill为-ai-编码代理提供本地-ffmpeg-视频处理能力-️-6010"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill：为 AI 编码代理提供本地 FFmpeg 视频处理能力</a> ⭐️ 6.0/10</h3>
-
-<p>该仓库提供一个面向 AI 编码代理的本地视频处理技能包，包含 41 个 FFmpeg 工具和一个 MCP 服务器，让 Claude Code、Cursor、Codex 等代理能在本地完成剪辑、字幕、重构、响度归一化等多媒体任务。使用 Python 实现，无需云端 API 密钥。项目拥有 1.7 万星标且近期仍在活跃维护，处于可用状态。</p>
-
-<p>github · kajisho5 · 12月18日 02:15</p>
-
-<p><strong>「推荐理由」</strong> 它填补了 AI 编码代理在视频/音频处理环节的能力空白，替代了手写 FFmpeg 命令或调用云服务的步骤，适合需要在代理工作流中集成多媒体处理的开发者。高星标数（17486）证明了社区对该技能包的认可度。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ffmpeg</code>, <code class="language-plaintext highlighter-rouge">#video-editing</code>, <code class="language-plaintext highlighter-rouge">#mcp-server</code>, <code class="language-plaintext highlighter-rouge">#coding-agent-tools</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-5"></a></p>
-<h3 id="google-geminigemini-skillsgemini-api-技能框架-️-5010"><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills：Gemini API 技能框架</a> ⭐️ 5.0/10</h3>
-
-<p>google-gemini/gemini-skills 是 Google 官方发布的 Gemini API 技能框架，用于构建 AI Agent 能力并支持模型与 Agent 的交互，主语言为 Python。目前仓库累计 6017 颗星，今日新增 265 颗，处于早期关注期，文档与示例尚不完善，成熟度属于实验性阶段。</p>
-
-<p>github · google-gemini · 12月18日 02:15</p>
-
-<p><strong>「推荐理由」</strong> 该框架落在上下文供给与 Agent 工具链环节，旨在为 Gemini 模型提供可复用的技能定义，适合想在自有工作流中接入 Gemini Agent 能力的 Python 开发者尝鲜评估。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-agent</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#skill-framework</code>, <code class="language-plaintext highlighter-rouge">#Google</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
-
-<hr />
-
-<h2 id="ai-热门新闻">AI 热门新闻</h2>
-
-<p><a id="item-ai-news-1"></a></p>
-<h3 id="hugging-face-发布-nemotron-35-decision-微调指南面向-agent-模型切换场景-️-8010"><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face 发布 Nemotron 3.5 Decision 微调指南，面向 Agent 模型切换场景</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face 博客于 2026-12-17 发布实操指南，介绍如何微调 NVIDIA Nemotron 3.5 Decision 模型以实现 Agent 系统中的模型切换。文章定位为动手教程，包含具体实现细节，但完整内容未在素材中提供，具体微调步骤、数据准备、超参数配置及评估结果需查阅原文确认。</p>
-
-<p>rss · Hugging Face Blog · 12月17日 22:51</p>
-
-<p><strong>「实用价值」</strong> 面向构建多模型 Agent 工作流的工程师：若需在同一系统中根据任务类型动态切换大小模型，可先阅读原文了解 Nemotron 3.5 Decision 的微调流程，再在自有数据上复现实验，评估切换准确率与延迟表现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#fine-tuning</code>, <code class="language-plaintext highlighter-rouge">#Nemotron</code>, <code class="language-plaintext highlighter-rouge">#agent-handoff</code>, <code class="language-plaintext highlighter-rouge">#NVIDIA</code>, <code class="language-plaintext highlighter-rouge">#Hugging Face</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="hugging-face-博客介绍为-molmo-3-在-vllm-中添加分割与无文本指向功能-️-8010"><a href="https://huggingface.co/blog/allenai/molmo3-vllm">Hugging Face 博客介绍为 Molmo 3 在 vLLM 中添加分割与无文本指向功能</a> ⭐️ 8.0/10</h3>
-
-<p>Hugging Face 博客发布技术文章，说明如何在 vLLM 推理框架中为 Molmo 3 多模态模型扩展分割和无文本指向能力。文章属于官方技术博客，预计包含实现细节、代码示例与使用说明，但全文内容未在素材中提供，具体 API、版本要求、性能数据等关键细节暂不可核实。</p>
-
-<p>rss · Hugging Face Blog · 12月17日 19:24</p>
-
-<p><strong>「实用价值」</strong> 对需要在高吞吐推理场景下使用 Molmo 3 做实例分割或纯视觉指向任务的开发者有参考价值；第一步可前往原文链接阅读完整教程，确认所需 vLLM 版本、依赖安装步骤与示例代码，再在本地或服务器环境复现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#vLLM</code>, <code class="language-plaintext highlighter-rouge">#Molmo</code>, <code class="language-plaintext highlighter-rouge">#multimodal</code>, <code class="language-plaintext highlighter-rouge">#segmentation</code>, <code class="language-plaintext highlighter-rouge">#inference</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-3"></a></p>
-<h3 id="datasette-paper-发布支持实时协作与数据嵌入的-markdown-文档插件-️-8010"><a href="https://simonwillison.net/2026/Dec/17/datasette-paper/">Datasette Paper 发布：支持实时协作与数据嵌入的 Markdown 文档插件</a> ⭐️ 8.0/10</h3>
-
-<p>Datasette 发布协作文档插件 Datasette Paper，已在 GitHub 开源（github.com/datasette/datasette-paper）。该插件在 Datasette 内提供实时协作 Markdown 编辑，支持多作者同时编写，可通过粘贴表格 URL 或斜杠命令嵌入 Datasette 表格与自定义 SQL 查询，并提供可扩展的自定义 Widget 机制（演示包含 Leaflet 地图嵌入）。功能通过 Datasette Advent Day 17 视频演示，当前可直接安装评估。</p>
-
-<p>rss · Simon Willison · 12月17日 21:14</p>
-
-<p><strong>「实用价值」</strong> 已在用 Datasette 做数据探索或文档的团队可直接安装插件，把查询结果、仪表盘与协作笔记合并在同一界面，减少在 Notebook、BI 工具与 Wiki 间切换；第一步是克隆仓库按 README 安装，再在现有 Datasette 实例中启用纸张功能并尝试嵌入一张表格。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#collaborative-editing</code>, <code class="language-plaintext highlighter-rouge">#markdown</code>, <code class="language-plaintext highlighter-rouge">#data-documentation</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-4"></a></p>
-<h3 id="mistral-5-nano-与-flash-发布基准测试表现强劲且可本地部署-️-7010"><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano 与 Flash 发布，基准测试表现强劲且可本地部署</a> ⭐️ 7.0/10</h3>
-
-<p>Mistral 发布了 Mistral 5 Nano 和 Flash 两款模型，据 Hacker News 讨论显示两者已可在 Hugging Face 获取并本地运行。Nano 在网络安全 AA 指数上得分 64（与 Kimi K3.1 持平），Flash 在数据分析考试中得 41/43 分（A 级），优于同价位的 Haiku 5.5、DeepSeek V4.1 Flash 和 Muse Ember 1.1。两款模型可在 DGX Spark 或 Strix Halo 上以 5-6 位量化舒适运行，但官方尚未公布完整规格（上下文长度、许可证、定价、API 访问）。</p>
-
-<p>hackernews · terramex · 12月17日 18:33 · <a href="https://news.ycombinator.com/item?id=50940325">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 安全扫描和数据分析团队可立即在本地硬件上试用 Nano 和 Flash，对比现有模型效果；首要步骤是前往 Hugging Face 下载 Nano 权重或在 mistral.ai 确认官方发布细节。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Mistral</code>, <code class="language-plaintext highlighter-rouge">#LLM-release</code>, <code class="language-plaintext highlighter-rouge">#benchmark-results</code>, <code class="language-plaintext highlighter-rouge">#local-inference</code>, <code class="language-plaintext highlighter-rouge">#cybersecurity</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-5"></a></p>
-<h3 id="opencode-v260-从-electron-迁移到-rune启动速度提升约-15-倍-️-6010"><a href="https://opencode.ai/changelog/v2.6.0">opencode v2.6.0 从 Electron 迁移到 Rune，启动速度提升约 15 倍</a> ⭐️ 6.0/10</h3>
-
-<p>opencode v2.6.0 宣布将桌面端从 Electron 迁移至基于 Rust 的 Rune 框架。根据社区在 Hacker News 上引用的基准测试，Windows 热启动下首帧渲染从 556 ms 降至 38.1 ms（约 14.6 倍加速），可编辑/输入就绪从 597 ms 降至 40.0 ms（约 14.9 倍加速）。相关对比 PR 分别为 Electron 版本 #50327 与 Rust 版本对应 PR。该信息来源于社区讨论而非官方完整发布说明，迁移指南、安装方式、许可证等细节仍需查阅项目文档。</p>
-
-<p>hackernews · wondersky · 12月17日 15:01 · <a href="https://news.ycombinator.com/item?id=50936753">社区讨论</a></p>
-
-<p><strong>「实用价值」</strong> 关注桌面应用启动性能、内存占用或寻找 Electron 替代方案的开发者可参考该迁移案例；想实际接入 Rune 需前往 opencode 官方仓库或文档获取完整迁移步骤与 API 说明。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#desktop-development</code>, <code class="language-plaintext highlighter-rouge">#electron-alternative</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#performance-benchmarks</code>, <code class="language-plaintext highlighter-rouge">#rune-framework</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-6"></a></p>
-<h3 id="claude-桌面应用新增-quick-write-语音输入功能-️-6010"><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">Claude 桌面应用新增 Quick Write 语音输入功能</a> ⭐️ 6.0/10</h3>
-
-<p>Anthropic 为 Claude 桌面应用（Mac/Windows/Linux）新增 Quick Write 功能，用户可通过快捷键在几乎任何应用中语音输入，AI 自动清理文本；支持 60 种语言、手机端实时翻译，以及持续语音创建文档或演示文稿。文章未给出版本号、发布渠道、定价层级、具体快捷键、启用步骤或系统要求。</p>
-
-<p>rss · The Decoder · 12月17日 20:02</p>
-
-<p><strong>「实用价值」</strong> 想尝试跨应用语音输入的用户需前往 Anthropic 官方渠道确认可用版本与启用方式，目前无法直接上手。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Claude</code>, <code class="language-plaintext highlighter-rouge">#Anthropic</code>, <code class="language-plaintext highlighter-rouge">#dictation</code>, <code class="language-plaintext highlighter-rouge">#voice-input</code>, <code class="language-plaintext highlighter-rouge">#desktop-app</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-7"></a></p>
-<h3 id="腾讯混元-hy-image-35-发布2k-02-元张主打-agentic-成套创作-️-6010"><a href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article">腾讯混元 Hy Image 3.5 发布：2K 0.2 元/张，主打 Agentic 成套创作</a> ⭐️ 6.0/10</h3>
-
-<p>腾讯宣布混元 Hy Image 3.5 正式发布，定价为 2K 分辨率每张 0.2 元人民币，并宣称从单张出图迈向 Agentic 成套创作。但原文链接未提供正文细节，无法核实接入方式（API、网页、开源权重）、限流、许可证或对比基准等关键信息。</p>
-
-<p>rss · InfoQ 中文 · 12月17日 11:56</p>
-
-<p><strong>「实用价值」</strong> 若定价与 Agentic 能力落地，适合需低成本批量生图并集成智能体工作流的开发者；首要步骤是前往腾讯云或混元官网确认接入文档与试用额度。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#image-generation</code>, <code class="language-plaintext highlighter-rouge">#tencent-hunyuan</code>, <code class="language-plaintext highlighter-rouge">#api-pricing</code>, <code class="language-plaintext highlighter-rouge">#agentic-workflow</code>, <code class="language-plaintext highlighter-rouge">#multimodal-ai</code></p>
 
 <hr />
  ]]></content>
