@@ -3,57 +3,55 @@
   <title>Horizon 每日速递 - 中文摘要</title>
   <link href="https://www.01040610.xyz/horizon/feed-zh.xml" rel="self"/>
   <link href="https://www.01040610.xyz/horizon/"/>
-  <updated>2026-12-30T03:47:24+00:00</updated>
+  <updated>2026-12-31T04:00:38+00:00</updated>
   <id>https://www.01040610.xyz/horizon/</id>
   
   
   <entry>
-    <title>Horizon Summary: 2026-12-30 (ZH)</title>
-    <link href="https://www.01040610.xyz/horizon/2026/12/30/summary-zh.html"/>
-    <updated>2026-12-30T00:00:00+00:00</updated>
-    <id>https://www.01040610.xyz/horizon/2026/12/30/summary-zh.html</id>
+    <title>Horizon Summary: 2026-12-31 (ZH)</title>
+    <link href="https://www.01040610.xyz/horizon/2026/12/31/summary-zh.html"/>
+    <updated>2026-12-31T00:00:00+00:00</updated>
+    <id>https://www.01040610.xyz/horizon/2026/12/31/summary-zh.html</id>
     <content type="html"><![CDATA[ <blockquote>
-  <p>今日抓取 107 条内容，收录 26 条。</p>
+  <p>今日抓取 111 条内容，收录 24 条。</p>
 </blockquote>
 
 <hr />
 
 <p><strong>GitHub AI 开发工具</strong></p>
 <ol>
-  <li><a href="#item-gh-trending-1">google-gemini/gemini-cli：把 Gemini 带入终端的开源 AI Agent</a> ⭐️ 9.0/10</li>
-  <li><a href="#item-gh-trending-2">Codewhale (codewhale-hq/Codewhale): Rust AI coding agent</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-3">QwenLM/qwen-code：多平台多模型 AI 编码代理</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-4">nocobase/nocobase：开源 AI 业务软件基础平台</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-5">The-PR-Agent/pr-agent：开源 AI PR 评审代理</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-6">claude-code-ultimate-guide – FlorianBruniaux</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-7">kodustech/kodus-ai: 自托管 TypeScript AI 代码审查工具</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-gh-trending-8">Panniantong/Agent-Reach: 零费用跨平台 AI 上下文工具</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-9">Thysrael/Horizon：用 AI 过滤噪音的个人新闻雷达</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-10">mattpocock/skills：来自 .agents 目录的 Shell 技能脚本</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-11">can1357/oh-my-pi：集成 IDE 的多模型编码代理 CLI</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-12">openqodex/openqodex：开源 AI 代码审查替代品</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-13">HexmosTech/git-lrc：提交时触发的轻量 AI 代码审查</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-gh-trending-14">pbakaus/impeccable：AI 编码代理的设计词汇与审查工具包</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-15">open-gsd/gsd-browser：面向 AI 代理的浏览器自动化 CLI</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-16">LeoBernazzoli/co-op: 预防 AI 编码代理生成的合并冲突的 JavaScript 插件</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-gh-trending-17">BitterSecurity/Decepticon: 自主红队攻击代理</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-18">infiniflow/ragflow: 面向 RAG 应用的上下文供给与知识检索引擎</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-19">coleam00/Archon：基于 YAML 的 TypeScript/Bun AI 编码 CLI</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-20">n8n-io/n8n：可视化工作流自动化平台，原生支持 AI 与 MCP</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-21">hyhmrright/brooks-lint：AI 代码审查与工程质量多 Agent 技能集</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-22">georgwinter89-cloud/wave-factory：Claude Code 插件，用并行 AI Agent 波次构建 Rust 项目并交叉检查</a> ⭐️ 5.0/10</li>
-  <li><a href="#item-gh-trending-23">leo-kling/herdr-director：用工单与 worktree 编排多 AI 编码代理的 Herdr 模组</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-1">The-PR-Agent/pr-agent：开源 AI PR 审查工具</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-2">google-gemini/gemini-cli：终端里的 Gemini AI 代理</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-3">kodustech/kodus-ai: 自托管 TypeScript AI 代码审查工具</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-4">hyhmrright/brooks-lint：AI 代理六技能代码质量库</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-gh-trending-5">yushui2022/Moltskin-Browser：面向 AI Agent 的反指纹浏览器</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-6">opendatalab/MinerU：PDF/Office 转 LLM 格式转换工具</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-7">QwenLM/qwen-code</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-8">nocobase/nocobase：开源 AI 就绪低代码平台</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-9">kajisho5/ffmpeg-skill：本地 FFmpeg 视频编辑技能</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-10">coleam00/Archon: TypeScript AI 编码 harness 构建器</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-11">sourcery-ai/sourcery – AI 代码审查工具</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-12">openqodex/openqodex：开源 AI 代码审查工具</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-13">LeoBernazzoli/co-op: 检测 AI 编码代理前的合并冲突</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-gh-trending-14">cursor/plugins：Cursor 官方插件规范与集合</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-15">codewhale-hq/Codewhale: 多界面 AI 编码代理，支持本地 LLM 与 MCP</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-gh-trending-16">firecrawl/firecrawl：面向 AI Agent 的网页知识基础设施</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-17">coreyhaines31/marketingskills：面向 Claude Code 的营销技能</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-18">koala73/worldmonitor：实时全球情报看板与 MCP 服务器</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-19">open-gsd/gsd-browser: Rust CLI for AI agent browser automation</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-gh-trending-20">georgwinter89-cloud/wave-factory：Rust 并行 AI 代理构建 Claude Code 插件</a> ⭐️ 5.0/10</li>
 </ol>
 
 <p><strong>AI 热门新闻</strong></p>
 <ol>
-  <li><a href="#item-ai-news-1">最短信息密集书籍推荐</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-ai-news-2">OpenAI Codex Cloud 实时预览 iPhone/iPad 应用</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-ai-news-1">Ladybird 发布 Windows alpha 版，可下载试用</a> ⭐️ 6.0/10</li>
 </ol>
 
 <p><strong>X / YouTube 热门</strong></p>
 <ol>
-  <li><a href="#item-social-hot-1">Git &amp; GitHub Crash Course for Beginners [2026]</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-social-hot-1">Git 与 GitHub 入门速成课（2026）</a> ⭐️ 9.0/10</li>
+  <li><a href="#item-social-hot-2">Git 入门基础教程</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-social-hot-3">Git 和 GitHub 初学者教程（2026）</a> ⭐️ 7.0/10</li>
 </ol>
 
 <hr />
@@ -64,8 +62,8 @@
 
 <ol>
   <li><a href="https://github.com/codecrafters-io/build-your-own-x">codecrafters-io/build-your-own-x</a> · ⭐ 572k</li>
-  <li><a href="https://github.com/sindresorhus/awesome">sindresorhus/awesome</a> · ⭐ 561k</li>
-  <li><a href="https://github.com/morluto/rea">morluto/rea</a> · ⭐ 516k</li>
+  <li><a href="https://github.com/sindresorhus/awesome">sindresorhus/awesome</a> · ⭐ 562k</li>
+  <li><a href="https://github.com/morluto/rea">morluto/rea</a> · ⭐ 517k</li>
   <li><a href="https://github.com/public-apis/public-apis">public-apis/public-apis</a> · ⭐ 507k</li>
   <li><a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> · ⭐ 461k</li>
   <li><a href="https://github.com/EbookFoundation/free-programming-books">EbookFoundation/free-programming-books</a> · ⭐ 405k</li>
@@ -73,11 +71,12 @@
   <li><a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> · ⭐ 382k</li>
   <li><a href="https://github.com/nilbuild/developer-roadmap">nilbuild/developer-roadmap</a> · ⭐ 375k</li>
   <li><a href="https://github.com/jwasham/coding-interview-university">jwasham/coding-interview-university</a> · ⭐ 366k</li>
-  <li><a href="https://github.com/awesome-selfhosted/awesome-selfhosted">awesome-selfhosted/awesome-selfhosted</a> · ⭐ 351k</li>
+  <li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · ⭐ 363k</li>
+  <li><a href="https://github.com/awesome-selfhosted/awesome-selfhosted">awesome-selfhosted/awesome-selfhosted</a> · ⭐ 352k</li>
   <li><a href="https://github.com/obra/superpowers">obra/superpowers</a> · ⭐ 346k</li>
-  <li><a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> · ⭐ 343k</li>
+  <li><a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> · ⭐ 344k</li>
   <li><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> · ⭐ 332k</li>
-  <li><a href="https://github.com/deepseek-ai/deepseek-harness">deepseek-ai/deepseek-harness</a> · ⭐ 302k</li>
+  <li><a href="https://github.com/deepseek-ai/deepseek-harness">deepseek-ai/deepseek-harness</a> · ⭐ 303k</li>
   <li><a href="https://github.com/practical-tutorials/project-based-learning">practical-tutorials/project-based-learning</a> · ⭐ 293k</li>
   <li><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · ⭐ 278k</li>
   <li><a href="https://github.com/996icu/996.ICU">996icu/996.ICU</a> · ⭐ 277k</li>
@@ -87,19 +86,19 @@
   <li><a href="https://github.com/multica-ai/andrej-karpathy-skills">multica-ai/andrej-karpathy-skills</a> · ⭐ 244k</li>
   <li><a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a> · ⭐ 238k</li>
   <li><a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> · ⭐ 227k</li>
-  <li><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · ⭐ 226k</li>
-  <li><a href="https://github.com/stablyai/orca">stablyai/orca</a> · ⭐ 224k</li>
-  <li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> · ⭐ 222k</li>
-  <li><a href="https://github.com/yt-dlp/yt-dlp">yt-dlp/yt-dlp</a> · ⭐ 219k</li>
+  <li><a href="https://github.com/stablyai/orca">stablyai/orca</a> · ⭐ 226k</li>
+  <li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> · ⭐ 223k</li>
+  <li><a href="https://github.com/yt-dlp/yt-dlp">yt-dlp/yt-dlp</a> · ⭐ 220k</li>
+  <li><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a> · ⭐ 216k</li>
   <li><a href="https://github.com/ossu/computer-science">ossu/computer-science</a> · ⭐ 214k</li>
   <li><a href="https://github.com/anthropics/skills">anthropics/skills</a> · ⭐ 214k</li>
   <li><a href="https://github.com/DigitalPlatDev/FreeDomain">DigitalPlatDev/FreeDomain</a> · ⭐ 213k</li>
   <li><a href="https://github.com/vuejs/vue">vuejs/vue</a> · ⭐ 210k</li>
-  <li><a href="https://github.com/microsoft/markitdown">microsoft/markitdown</a> · ⭐ 205k</li>
+  <li><a href="https://github.com/microsoft/markitdown">microsoft/markitdown</a> · ⭐ 206k</li>
   <li><a href="https://github.com/massgravel/Microsoft-Activation-Scripts">massgravel/Microsoft-Activation-Scripts</a> · ⭐ 205k</li>
   <li><a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> · ⭐ 203k</li>
   <li><a href="https://github.com/tensorflow/tensorflow">tensorflow/tensorflow</a> · ⭐ 200k</li>
-  <li><a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub</a> · ⭐ 199k</li>
+  <li><a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub</a> · ⭐ 200k</li>
   <li><a href="https://github.com/trekhleb/javascript-algorithms">trekhleb/javascript-algorithms</a> · ⭐ 197k</li>
   <li><a href="https://github.com/microsoft/vscode">microsoft/vscode</a> · ⭐ 195k</li>
   <li><a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> · ⭐ 194k</li>
@@ -112,117 +111,116 @@
   <li><a href="https://github.com/flutter/flutter">flutter/flutter</a> · ⭐ 182k</li>
   <li><a href="https://github.com/f/prompts.chat">f/prompts.chat</a> · ⭐ 182k</li>
   <li><a href="https://github.com/msitarzewski/agency-agents">msitarzewski/agency-agents</a> · ⭐ 179k</li>
-  <li><a href="https://github.com/github/gitignore">github/gitignore</a> · ⭐ 177k</li>
 </ol>
 
 <h3 id="x-点赞最多">X 点赞最多</h3>
 
 <ol>
-  <li><a href="https://x.com/sama/status/2135841878721589325">@sama: This is an urgent moment for AI. Models are now sm…</a> · ❤️ 54.4k · 🔁 7.1k</li>
   <li><a href="https://x.com/Teknium/status/2136746020113731966">@Teknium: I definitely don’t want the future to look like yo…</a> · ❤️ 24.2k · 🔁 2.9k</li>
-  <li><a href="https://x.com/OpenAI/status/2135793003688288338">@OpenAI: What you are about to see was created collaborativ…</a> · ❤️ 20.0k · 🔁 1.6k</li>
-  <li><a href="https://x.com/thsottiaux/status/2135894450614550969">@thsottiaux: Sound on. You can now generate sound for all your …</a> · ❤️ 14.4k · 🔁 681</li>
-  <li><a href="https://x.com/thinkymachines/status/2135855372342808915">@thinkymachines: During training, we observed some model checkpoint…</a> · ❤️ 8.6k · 🔁 613</li>
-  <li><a href="https://x.com/sama/status/2136163636779642958">@sama: Whoa</a> · ❤️ 8.4k · 🔁 374</li>
-  <li><a href="https://x.com/ZixuanLi_/status/2135739729090117838">@ZixuanLi_: GLM-5.4 is now open-source. Time to explore the Lo…</a> · ❤️ 5.4k · 🔁 583</li>
-  <li><a href="https://x.com/AnthropicAI/status/2135847190467641383">@AnthropicAI: Mathematician David Jordan has been working with u…</a> · ❤️ 3.9k · 🔁 434</li>
+  <li><a href="https://x.com/durov/status/2137949554876313742">@durov: Telegram’s TinyASR is now the #1 model on Hugging …</a> · ❤️ 22.8k · 🔁 1.8k</li>
+  <li><a href="https://x.com/sama/status/2136163636779642958">@sama: Whoa</a> · ❤️ 8.5k · 🔁 380</li>
+  <li><a href="https://x.com/simonw/status/2138085313545457866">@simonw: Using OpenAI&#x27;s Skydive to voice control Bambu Stud…</a> · ❤️ 3.5k · 🔁 141</li>
   <li><a href="https://x.com/github/status/2136161304981176604">@github: No better time to sit by the (ASCII) fire 🪵</a> · ❤️ 3.4k · 🔁 312</li>
-  <li><a href="https://x.com/rasbt/status/2137203059608416596">@rasbt: What a year! 102 open-weight LLM releases in 2026….</a> · ❤️ 2.7k · 🔁 356</li>
-  <li><a href="https://x.com/ClementDelangue/status/2137962226292031755">@ClementDelangue: another reason why concentrating capabilities in a…</a> · ❤️ 2.5k · 🔁 338</li>
-  <li><a href="https://x.com/OpenAI/status/2135793038618436025">@OpenAI: There’s a surprising amount of physics behind a si…</a> · ❤️ 2.3k · 🔁 113</li>
-  <li><a href="https://x.com/ClementDelangue/status/2137911574006477098">@ClementDelangue: loved my time at IIMB! fun fact: my cofounder @jul…</a> · ❤️ 2.2k · 🔁 97</li>
-  <li><a href="https://x.com/GoogleDeepMind/status/2135813347052536029">@GoogleDeepMind: In 2026, we made @Antigravity more useful for ever…</a> · ❤️ 2.1k · 🔁 183</li>
-  <li><a href="https://x.com/GoogleDeepMind/status/2135754506176516497">@GoogleDeepMind: Gemini Helium analyzed basketball footage to log s…</a> · ❤️ 1.7k · 🔁 110</li>
+  <li><a href="https://x.com/ClementDelangue/status/2137962226292031755">@ClementDelangue: another reason why concentrating capabilities in a…</a> · ❤️ 3.1k · 🔁 426</li>
+  <li><a href="https://x.com/rasbt/status/2137203059608416596">@rasbt: What a year! 102 open-weight LLM releases in 2026….</a> · ❤️ 2.7k · 🔁 357</li>
+  <li><a href="https://x.com/ClementDelangue/status/2137911574006477098">@ClementDelangue: loved my time at IIMB! fun fact: my cofounder @jul…</a> · ❤️ 2.6k · 🔁 119</li>
+  <li><a href="https://x.com/ylecun/status/2137671223941444053">@ylecun: Okay then, will you promise that, from now on, you…</a> · ❤️ 1.8k · 🔁 59</li>
   <li><a href="https://x.com/rasbt/status/2136103602318148023">@rasbt: Merry Christmas! There&#x27;s lots to be grateful for t…</a> · ❤️ 1.6k · 🔁 197</li>
-  <li><a href="https://x.com/ylecun/status/2137820742699934125">@ylecun: Aucune des choses que vous mentionnez n&#x27;est basée …</a> · ❤️ 1.5k · 🔁 106</li>
-  <li><a href="https://x.com/GoogleDeepMind/status/2136144985380864079">@GoogleDeepMind: Gemini Helium choreographed a live holiday dance w…</a> · ❤️ 1.3k · 🔁 107</li>
-  <li><a href="https://x.com/ClementDelangue/status/2137645527151907287">@ClementDelangue: Great to see @telegram number two trending on HF. …</a> · ❤️ 1.3k · 🔁 45</li>
-  <li><a href="https://x.com/rasbt/status/2137562319932498005">@rasbt: Analyzing all the open-weight LLM releases, GQA is…</a> · ❤️ 1.2k · 🔁 141</li>
-  <li><a href="https://x.com/ClementDelangue/status/2137596389567946766">@ClementDelangue: This is cool https://github.com/huggingface/msgboa…</a> · ❤️ 1.2k · 🔁 72</li>
-  <li><a href="https://x.com/ylecun/status/2137671223941444053">@ylecun: Okay then, will you promise that, from now on, you…</a> · ❤️ 1.1k · 🔁 35</li>
-  <li><a href="https://x.com/0xWekna/status/2137587476042518847">@0xWekna: This is f*cking insane. Harvard cognitive scientis…</a> · ❤️ 1.1k · 🔁 200</li>
-  <li><a href="https://x.com/thesephist/status/2137510282142654912">@thesephist: As engineering becomes more automated, how should …</a> · ❤️ 976 · 🔁 73</li>
-  <li><a href="https://x.com/ClementDelangue/status/2137605148650152190">@ClementDelangue: What do you want more of from @huggingface in 2027…</a> · ❤️ 934 · 🔁 41</li>
-  <li><a href="https://x.com/github/status/2135891963798765935">@github: Protect your repo in two minutes. ⚡️ gh secure ena…</a> · ❤️ 909 · 🔁 92</li>
-  <li><a href="https://x.com/ashleyrgold/status/2135763751572025513">@ashleyrgold: Open-source AI backers are organizing for a Washin…</a> · ❤️ 746 · 🔁 130</li>
-  <li><a href="https://x.com/OpenAI/status/2135793213541896601">@OpenAI: GPT-Ada helps artists build scenes using professio…</a> · ❤️ 712 · 🔁 29</li>
-  <li><a href="https://x.com/simonw/status/2138085313545457866">@simonw: Using OpenAI&#x27;s Skydive to voice control Bambu Stud…</a> · ❤️ 710 · 🔁 21</li>
-  <li><a href="https://x.com/OpenAI/status/2135793251282260248">@OpenAI: There may be a few seconds of your film you’d happ…</a> · ❤️ 686 · 🔁 28</li>
-  <li><a href="https://x.com/ylecun/status/2137673002540003332">@ylecun: You are just exposing your complete ignorance of h…</a> · ❤️ 605 · 🔁 38</li>
-  <li><a href="https://x.com/github/status/2136927535631900793">@github: The GitHub Security Bug Bounty program turns 12, a…</a> · ❤️ 593 · 🔁 53</li>
-  <li><a href="https://x.com/ylecun/status/2137822421038014858">@ylecun: Please do not hesitate to give me constructive cri…</a> · ❤️ 556 · 🔁 12</li>
-  <li><a href="https://x.com/SergioPaniego/status/2137571273253195975">@SergioPaniego: The Training Agents Course by @huggingface is comp…</a> · ❤️ 547 · 🔁 71</li>
-  <li><a href="https://x.com/ylecun/status/2137930110845976996">@ylecun: @DhruvNagill @grm_off Because I use these people a…</a> · ❤️ 537 · 🔁 11</li>
-  <li><a href="https://x.com/ylecun/status/2137986045236969584">@ylecun: Research involves exploration. You need those 99% …</a> · ❤️ 465 · 🔁 45</li>
-  <li><a href="https://x.com/perrymetzger/status/2137645619258741038">@perrymetzger: I have been trying to explain to people for years …</a> · ❤️ 457 · 🔁 57</li>
-  <li><a href="https://x.com/rasbt/status/2137965478236827950">@rasbt: Turns out my best protection against Umber Finch w…</a> · ❤️ 436 · 🔁 16</li>
-  <li><a href="https://x.com/ml_perception/status/2137205301606842704">@ml_perception: Reasons some who understand scaling laws develop o…</a> · ❤️ 432 · 🔁 56</li>
-  <li><a href="https://x.com/swyx/status/2135818653023256763">@swyx: i may be the last person in the world to find out …</a> · ❤️ 430 · 🔁 8</li>
-  <li><a href="https://x.com/NielsRogge/status/2137122103123972319">@NielsRogge: New updates to the Local LLM Leaderboard 🌙 🔹 Muse …</a> · ❤️ 417 · 🔁 35</li>
-  <li><a href="https://x.com/whoiskatrin/status/2137938091771883886">@whoiskatrin: i come back to this a few times a year. it’s remar…</a> · ❤️ 410 · 🔁 23</li>
-  <li><a href="https://x.com/swyx/status/2137692204474978510">@swyx: anthropic 2025 vs 2026 vibe shift must be added to…</a> · ❤️ 406 · 🔁 16</li>
-  <li><a href="https://x.com/julien_c/status/2137845058342687036">@julien_c: Holiday project: Skydive, but it runs locally 🤯 Te…</a> · ❤️ 397 · 🔁 47</li>
+  <li><a href="https://x.com/ClementDelangue/status/2137645527151907287">@ClementDelangue: Great to see @telegram number two trending on HF. …</a> · ❤️ 1.3k · 🔁 47</li>
+  <li><a href="https://x.com/GoogleDeepMind/status/2136144985380864079">@GoogleDeepMind: Gemini Helium choreographed a live holiday dance w…</a> · ❤️ 1.3k · 🔁 111</li>
+  <li><a href="https://x.com/ylecun/status/2138270972406841504">@ylecun: I object to barriers between research and engineer…</a> · ❤️ 1.3k · 🔁 70</li>
+  <li><a href="https://x.com/rasbt/status/2137562319932498005">@rasbt: Analyzing all the open-weight LLM releases, GQA is…</a> · ❤️ 1.2k · 🔁 142</li>
+  <li><a href="https://x.com/ClementDelangue/status/2138335640353976756">@ClementDelangue: 2026 was busy! All of it with the most incredible …</a> · ❤️ 1.2k · 🔁 96</li>
+  <li><a href="https://x.com/swyx/status/2138150729554829402">@swyx: imagine successfully hacking into google to exfil …</a> · ❤️ 1.2k · 🔁 16</li>
+  <li><a href="https://x.com/leo114119/status/2138216560171118731">@leo114119: 杨立昆在巴黎直接点名开喷 Anthropic 和 Dario 了！ 他说 Anthropic 天天拿…</a> · ❤️ 1.2k · 🔁 165</li>
+  <li><a href="https://x.com/ClementDelangue/status/2137596389567946766">@ClementDelangue: This is cool https://github.com/huggingface/msgboa…</a> · ❤️ 1.2k · 🔁 76</li>
+  <li><a href="https://x.com/thesephist/status/2137510282142654912">@thesephist: As engineering becomes more automated, how should …</a> · ❤️ 1.0k · 🔁 74</li>
+  <li><a href="https://x.com/ClementDelangue/status/2137605148650152190">@ClementDelangue: What do you want more of from @huggingface in 2027…</a> · ❤️ 949 · 🔁 42</li>
+  <li><a href="https://x.com/ylecun/status/2137986045236969584">@ylecun: Research involves exploration. You need those 99% …</a> · ❤️ 791 · 🔁 64</li>
+  <li><a href="https://x.com/ylecun/status/2137930110845976996">@ylecun: @DhruvNagill @grm_off Because I use these people a…</a> · ❤️ 684 · 🔁 13</li>
+  <li><a href="https://x.com/rasbt/status/2137965478236827950">@rasbt: Turns out my best protection against Umber Finch w…</a> · ❤️ 612 · 🔁 23</li>
+  <li><a href="https://x.com/alpsencerozturk/status/2138313263465071057">@alpsencerozturk: we built the most accurate English speech recognit…</a> · ❤️ 599 · 🔁 36</li>
+  <li><a href="https://x.com/github/status/2136927535631900793">@github: The GitHub Security Bug Bounty program turns 12, a…</a> · ❤️ 592 · 🔁 53</li>
+  <li><a href="https://x.com/SergioPaniego/status/2137571273253195975">@SergioPaniego: The Training Agents Course by @huggingface is comp…</a> · ❤️ 560 · 🔁 75</li>
+  <li><a href="https://x.com/whoiskatrin/status/2137938091771883886">@whoiskatrin: i come back to this a few times a year. it’s remar…</a> · ❤️ 541 · 🔁 27</li>
+  <li><a href="https://x.com/NielsRogge/status/2137122103123972319">@NielsRogge: New updates to the Local LLM Leaderboard 🌙 🔹 Muse …</a> · ❤️ 475 · 🔁 39</li>
+  <li><a href="https://x.com/julien_c/status/2137845058342687036">@julien_c: Holiday project: Skydive, but it runs locally 🤯 Te…</a> · ❤️ 462 · 🔁 55</li>
+  <li><a href="https://x.com/ml_perception/status/2137205301606842704">@ml_perception: Reasons some who understand scaling laws develop o…</a> · ❤️ 441 · 🔁 58</li>
+  <li><a href="https://x.com/swyx/status/2137692204474978510">@swyx: anthropic 2025 vs 2026 vibe shift must be added to…</a> · ❤️ 412 · 🔁 17</li>
+  <li><a href="https://x.com/rohanpaul_ai/status/2138260458490716171">@rohanpaul_ai: Chain of thought is "a hack," because real thinkin…</a> · ❤️ 407 · 🔁 59</li>
+  <li><a href="https://x.com/ylecun/status/2138275396915204372">@ylecun: I&#x27;m totally hinged 😎 I just feel that I need to ex…</a> · ❤️ 402 · 🔁 27</li>
+  <li><a href="https://x.com/tyay2015/status/2137883510648217679">@tyay2015: 太狠了！杨立昆跑到巴黎伯纳丁学院跟天主教神父聊 AI 伦理，全程火力全开、一点情面没留：当众点名炮轰…</a> · ❤️ 398 · 🔁 119</li>
   <li><a href="https://x.com/simonw/status/2136402992245182583">@simonw: Hah, First time I&#x27;ve been in a post-credit scene</a> · ❤️ 331 · 🔁 8</li>
-  <li><a href="https://x.com/ylecun/status/2137932112699203676">@ylecun: @guillten @noahatwhere Ma recherche est littéralem…</a> · ❤️ 288 · 🔁 27</li>
+  <li><a href="https://x.com/ClementDelangue/status/2138001037445476409">@ClementDelangue: Two weeks ago with @Kantrowitz about the risk of A…</a> · ❤️ 316 · 🔁 49</li>
   <li><a href="https://x.com/swyx/status/2137315027711643712">@swyx: HN&#x27;s single box architecture is completely unchang…</a> · ❤️ 279 · 🔁 12</li>
+  <li><a href="https://x.com/swyx/status/2138169464818458839">@swyx: i think the driving thesis of all "new media" outl…</a> · ❤️ 274 · 🔁 3</li>
+  <li><a href="https://x.com/GergelyOrosz/status/2138308471506219212">@GergelyOrosz: Can you engineer luck in tech? Years ago, @swyx ha…</a> · ❤️ 272 · 🔁 22</li>
+  <li><a href="https://x.com/ylecun/status/2137925136351101134">@ylecun: Mes réponses sont rarement destinées aux auteurs. …</a> · ❤️ 272 · 🔁 21</li>
   <li><a href="https://x.com/hwchase17/status/2136196729888559206">@hwchase17: Some fun reading on persistent agents</a> · ❤️ 270 · 🔁 24</li>
-  <li><a href="https://x.com/ylecun/status/2137929339903545795">@ylecun: Since Shannon (in the 1950s), the very definition …</a> · ❤️ 251 · 🔁 18</li>
-  <li><a href="https://x.com/yb2698/status/2137504881154121785">@yb2698: Releasing Qwen4-35B-A3B-dsh-adapted ! A LoRA adapt…</a> · ❤️ 244 · 🔁 36</li>
+  <li><a href="https://x.com/yb2698/status/2137504881154121785">@yb2698: Releasing Qwen4-35B-A3B-dsh-adapted ! A LoRA adapt…</a> · ❤️ 249 · 🔁 37</li>
+  <li><a href="https://x.com/Dan_Jeffries1/status/2138218023886426515">@Dan_Jeffries1: Professor Hinton is putting us on the path to a "v…</a> · ❤️ 239 · 🔁 22</li>
+  <li><a href="https://x.com/swyx/status/2136772170483482774">@swyx: elon confirmed link in top post is not deboosted f…</a> · ❤️ 231 · 🔁 7</li>
+  <li><a href="https://x.com/github/status/2138073840215371882">@github: How can Copilot help with your work? Get ideas fro…</a> · ❤️ 227 · 🔁 21</li>
+  <li><a href="https://x.com/GergelyOrosz/status/2137901673624518874">@GergelyOrosz: Tomorrow: I will be on the Latent Space Podcast OR…</a> · ❤️ 223 · 🔁 2</li>
+  <li><a href="https://x.com/Xudong07452910/status/2137705406696685960">@Xudong07452910: 之前推荐过的 Hugging Face 这门 Training Agents 课程终于更新完了。 尤…</a> · ❤️ 221 · 🔁 31</li>
+  <li><a href="https://x.com/simonw/status/2136490269990396083">@simonw: Merry Christmas! I had Claude make this 3D animate…</a> · ❤️ 208 · 🔁 6</li>
+  <li><a href="https://x.com/hwchase17/status/2137708657597112398">@hwchase17: 2027 is the year of agent governance</a> · ❤️ 207 · 🔁 24</li>
+  <li><a href="https://x.com/mervenoyann/status/2137214090418507921">@mervenoyann: anthropic uses all the tricks coming from open res…</a> · ❤️ 204 · 🔁 3</li>
 </ol>
 
 <h3 id="热门新闻">热门新闻</h3>
 
 <ol>
-  <li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a> · ▲ 1.6k · 💬 789</li>
-  <li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a> · ▲ 1.1k · 💬 762</li>
-  <li><a href="https://github.com/fournarin/claymation">Claymation with Three.js</a> · ▲ 952 · 💬 158</li>
-  <li><a href="https://twitter.com/dennisivy11/status/2137618379943084101">I&#x27;m starting to feel like I need a lawyer present when talking to Claude</a> · ▲ 917 · 💬 411</li>
-  <li><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">The Mind of a DeepSeek Engineer</a> · ▲ 873 · 💬 415</li>
-  <li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a> · ▲ 837 · 💬 334</li>
-  <li><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Sony updates PlayStation privacy policy with AI rules users can&#x27;t opt out of</a> · ▲ 700 · 💬 403</li>
-  <li><a href="https://openuncensored.com">OpenRouter for Uncensored Models</a> · ▲ 700 · 💬 241</li>
-  <li><a href="https://osano.ai/words/anthropic-is-evil">Why Anthropic is a bad company</a> · ▲ 651 · 💬 292</li>
-  <li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic removes Claude feature that silently scanned your devices</a> · ▲ 632 · 💬 254</li>
-  <li><a href="https://380kv.eu/">Europe&#x27;s Electricity, Live</a> · ▲ 619 · 💬 251</li>
-  <li><a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/">What will enter the public domain in 2027?</a> · ▲ 592 · 💬 232</li>
-  <li><a href="https://github.com/simeronAI/marlin">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a> · ▲ 471 · 💬 121</li>
-  <li><a href="https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html">1700 rave tapes uploaded to the Internet Archive</a> · ▲ 397 · 💬 129</li>
-  <li><a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">Why is everyone making the same game?</a> · ▲ 371 · 💬 251</li>
-  <li><a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">Times the US military tried to shoot down the planet Venus</a> · ▲ 329 · 💬 70</li>
-  <li><a href="https://github.com/constantterm/gln">Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis</a> · ▲ 303 · 💬 207</li>
-  <li><a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">Small, quirky, needy: building language models from scratch [video]</a> · ▲ 246 · 💬 27</li>
-  <li><a href="https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/">Gratitude in the Time of Private Equity</a> · ▲ 227 · 💬 117</li>
-  <li><a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">Lockfree Programming: A Mental Model</a> · ▲ 219 · 💬 76</li>
-  <li><a href="https://kantiai.com/">Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</a> · ▲ 215 · 💬 78</li>
-  <li><a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c">Japan engineer behind QR code drew inspiration from Go board games with father</a> · ▲ 210 · 💬 26</li>
-  <li><a href="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/">What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?</a> · ▲ 191 · 💬 27</li>
-  <li><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">ConfusedTCP: Linux remote kernel memory corruption on default configuration</a> · ▲ 176 · 💬 30</li>
-  <li><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Happy 17th Birthday to Krebsonsecurity.com</a> · ▲ 175 · 💬 13</li>
-  <li><a href="https://yespress.io/netbsd">NetBSD: The operating system that refuses to retire</a> · ▲ 170 · 💬 113</li>
-  <li><a href="https://en.wikipedia.org/wiki/Terry_A._Davis">Terry A. Davis</a> · ▲ 170 · 💬 62</li>
-  <li><a href="https://johncodes.com/archive/2026/12-29-im-angry/">The great de-skilling of tech workers</a> · ▲ 169 · 💬 194</li>
-  <li><a href="https://thinkingmachines.ai/blog/taming-reward-seeking/">Taming Reward Seeking in Inkling 2 Small and Mini</a> · ▲ 166 · 💬 22</li>
-  <li><a href="https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal">We have forgotten that privacy is a means, not a goal [video]</a> · ▲ 165 · 💬 82</li>
-  <li><a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">The next wave of software innovation will come from removing layers</a> · ▲ 149 · 💬 70</li>
-  <li><a href="https://codeberg.org/ezemtsov/ewm">EWM – Emacs Wayland Manager</a> · ▲ 146 · 💬 13</li>
-  <li><a href="https://github.com/kpdyer/dualcoll">The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</a> · ▲ 145 · 💬 19</li>
-  <li><a href="https://sbcl.org/news.html#2.7.0">SBCL 2.7</a> · ▲ 144 · 💬 34</li>
-  <li><a href="https://iamtechartist.com/medical-imaging/">Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work</a> · ▲ 139 · 💬 55</li>
-  <li><a href="https://pentester.ca/blog/troomi">Troomi: “Military-grade security” for kids, zero-grade security in practice</a> · ▲ 129 · 💬 48</li>
-  <li><a href="https://github.com/ReBIOS-Project/ReBIOS">ReBIOS: Get legacy BIOS back on UEFI-only systems</a> · ▲ 116 · 💬 71</li>
-  <li><a href="https://github.com/kklemon/gpucc">Show HN: gpucc – An experimental fully GPU-based C compiler</a> · ▲ 114 · 💬 64</li>
-  <li><a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html">ChatGPT is not your friend</a> · ▲ 107 · 💬 115</li>
-  <li><a href="https://boppreh.com/strings">String operations are evil</a> · ▲ 102 · 💬 54</li>
-  <li><a href="https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/">A £6 radar motion sensor that detects people through a closed door</a> · ▲ 101 · 💬 14</li>
-  <li><a href="https://john-leitch.github.io/win31.html">Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM</a> · ▲ 99 · 💬 49</li>
-  <li><a href="https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/">A rare look inside the shuttered San Francisco Centre mall</a> · ▲ 98 · 💬 91</li>
-  <li><a href="https://github.com/JacksonDam/32Silicon">32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta</a> · ▲ 98 · 💬 28</li>
-  <li><a href="https://melb.now/">Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</a> · ▲ 96 · 💬 41</li>
-  <li><a href="https://twitter.com/LH/status/2137695738570449094">I have been working on P vs. NP for 35 years</a> · ▲ 92 · 💬 75</li>
-  <li><a href="https://tech.marksblogg.com/american-solar-farms-v3.html">5.4M Solar Panels</a> · ▲ 89 · 💬 37</li>
-  <li><a href="https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/">ESPC386: An ESP32-Powered PC Emulator</a> · ▲ 89 · 💬 19</li>
-  <li><a href="https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/">F/OSS Comics #18: The Birth of 386BSD</a> · ▲ 82 · 💬 14</li>
-  <li><a href="https://blog.magnolia-ca.eu/signer/">Using Merkle trees as a final line of defense and a challenge</a> · ▲ 82 · 💬 5</li>
+  <li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a> · ▲ 1.8k · 💬 871</li>
+  <li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a> · ▲ 1.4k · 💬 635</li>
+  <li><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a> · ▲ 1.4k · 💬 587</li>
+  <li><a href="https://news.ycombinator.com/item?id=51090202">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a> · ▲ 1.1k · 💬 741</li>
+  <li><a href="https://380kv.eu/">Europe&#x27;s Electricity, Live</a> · ▲ 895 · 💬 420</li>
+  <li><a href="https://news.ycombinator.com/item?id=51109767">Ask HN: Best short but information dense books?</a> · ▲ 828 · 💬 539</li>
+  <li><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a> · ▲ 827 · 💬 177</li>
+  <li><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">&#x27;I&#x27;d like to speak to a human.&#x27; In California, that will soon be a right</a> · ▲ 541 · 💬 289</li>
+  <li><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">SpaceX used Anthropic AI to train Grok</a> · ▲ 473 · 💬 393</li>
+  <li><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a> · ▲ 443 · 💬 143</li>
+  <li><a href="https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to">1700 rave tapes from 1988-1995 uploaded to Internet Archive</a> · ▲ 400 · 💬 251</li>
+  <li><a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c">Japan engineer behind QR code drew inspiration from Go board games with father</a> · ▲ 396 · 💬 67</li>
+  <li><a href="https://csrc.nist.gov/projects/crypto-transitions">NIST – Cryptographic Algorithm Transitions</a> · ▲ 390 · 💬 221</li>
+  <li><a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">A list of websites that are closed for the holidays</a> · ▲ 380 · 💬 231</li>
+  <li><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Happy 17th Birthday to Krebsonsecurity.com</a> · ▲ 377 · 💬 32</li>
+  <li><a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">RSS is the modern web at a more sensible pace</a> · ▲ 353 · 💬 136</li>
+  <li><a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">Times the US military tried to shoot down the planet Venus</a> · ▲ 353 · 💬 83</li>
+  <li><a href="https://chuck.is/usb-c/">Down the USB-C rabbit hole</a> · ▲ 352 · 💬 215</li>
+  <li><a href="https://trinkle23897.github.io/beating-neural-nets/">Beating Neural Nets with Code</a> · ▲ 317 · 💬 97</li>
+  <li><a href="https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline">IBM ends U.S. visa sponsorship for most positions in its consulting division</a> · ▲ 278 · 💬 230</li>
+  <li><a href="https://support.withings.com/hc/en-us/community/posts/54581480694033">Withings&#x27; reverses banning GrapheneOS after pressure</a> · ▲ 240 · 💬 64</li>
+  <li><a href="https://en.wikipedia.org/wiki/Terry_A._Davis">Terry A. Davis</a> · ▲ 237 · 💬 104</li>
+  <li><a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html">Vegetables are now half as nutritious than 60 years ago</a> · ▲ 227 · 💬 96</li>
+  <li><a href="https://arxiv.org/abs/2612.42643">A fast, formally verified, and trustworthy Wasm compiler</a> · ▲ 200 · 💬 68</li>
+  <li><a href="https://github.com/colombo-77/trapman">Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</a> · ▲ 191 · 💬 52</li>
+  <li><a href="https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color">Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</a> · ▲ 183 · 💬 53</li>
+  <li><a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/">Anthropic replaced the spyware Umber Finch with another: Glistening Summit</a> · ▲ 182 · 💬 42</li>
+  <li><a href="https://fractalfir.github.io/generated_html/jazelle.html">ARMing Java: digging into an obscure hardware JVM</a> · ▲ 176 · 💬 57</li>
+  <li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">USG Follow-Up Joint Statement on Post Quantum Cryptography</a> · ▲ 171 · 💬 60</li>
+  <li><a href="https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html">A rare portrait of the newsroom on the night the Titanic sank</a> · ▲ 167 · 💬 117</li>
+  <li><a href="https://iamtechartist.com/medical-imaging/">Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work</a> · ▲ 160 · 💬 57</li>
+  <li><a href="https://tech.marksblogg.com/american-solar-farms-v3.html">5.4M Solar Panels</a> · ▲ 157 · 💬 97</li>
+  <li><a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">Cryptography&#x27;s Main-Character-Syndrome Problem</a> · ▲ 156 · 💬 99</li>
+  <li><a href="https://ttf.wtf/">Ttf.wtf – Lying with Ligatures</a> · ▲ 137 · 💬 52</li>
+  <li><a href="https://theblazehen.github.io/texfont/">TexFont: A font that typesets LaTeX</a> · ▲ 135 · 💬 17</li>
+  <li><a href="https://github.com/kklemon/gpucc">Show HN: gpucc – An experimental fully GPU-based C compiler</a> · ▲ 133 · 💬 68</li>
+  <li><a href="https://www.tgk.dev/">Terminal Graphics Kit</a> · ▲ 130 · 💬 64</li>
+  <li><a href="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html">BBB(3, 3) &gt; 10 ↑↑↑ 3</a> · ▲ 125 · 💬 40</li>
+  <li><a href="https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/">Hollowing out the entirety of society and economy</a> · ▲ 122 · 💬 71</li>
+  <li><a href="https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/">A rare look inside the shuttered San Francisco Centre mall</a> · ▲ 120 · 💬 118</li>
+  <li><a href="https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/">Beating Super Mario Bros. In Under 1 Minute</a> · ▲ 116 · 💬 61</li>
+  <li><a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">Surging electricity investment is transforming life in the global south</a> · ▲ 113 · 💬 159</li>
+  <li><a href="https://arxiv.org/abs/2612.40127">When models prefer what humans strongly reject: Revision in open-ended domains</a> · ▲ 113 · 💬 37</li>
+  <li><a href="https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/">Debunking the cats vs. snakes response time myth</a> · ▲ 110 · 💬 80</li>
+  <li><a href="https://github.com/xorvoid/sectorc">SectorC: A C Compiler that fits in the 512 byte boot sector</a> · ▲ 100 · 💬 8</li>
+  <li><a href="https://massr.net/maths/two-synthetic-rh/">Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean</a> · ▲ 98 · 💬 59</li>
+  <li><a href="https://www.ias.edu/ideas/usefulness-useless-knowledge">The Usefulness of Useless Knowledge (1939)</a> · ▲ 90 · 💬 19</li>
+  <li><a href="https://github.com/jjba23/anansi">Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp</a> · ▲ 88 · 💬 13</li>
+  <li><a href="https://dreamstation.systems/personal/win83names.html">Why you can&#x27;t have more than 2,322,868 similarly‐named files in a Windows dir</a> · ▲ 86 · 💬 25</li>
+  <li><a href="https://www.gq.com/story/artificial-movie-the-social-network">&#x27;Artificial&#x27; Is the True, Terrifying Sequel to &#x27;The Social Network&#x27;</a> · ▲ 84 · 💬 45</li>
 </ol>
 
 <hr />
@@ -230,344 +228,318 @@
 <h2 id="github-ai-开发工具">GitHub AI 开发工具</h2>
 
 <p><a id="item-gh-trending-1"></a></p>
-<h3 id="google-geminigemini-cli把-gemini-带入终端的开源-ai-agent-️-9010"><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli：把 Gemini 带入终端的开源 AI Agent</a> ⭐️ 9.0/10</h3>
+<h3 id="the-pr-agentpr-agent开源-ai-pr-审查工具-️-8010"><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent：开源 AI PR 审查工具</a> ⭐️ 8.0/10</h3>
 
-<p>Gemini CLI 是一个开源 AI Agent，将 Gemini 的能力直接集成到终端中，支持 MCP 客户端与服务端模式，使用 TypeScript 编写。仓库拥有 11 万星标、1.5 万分叉且近期仍有频繁推送，处于活跃维护的可用状态。</p>
+<p>The-PR-Agent/pr-agent 是一个用 Python 实现的开源 AI Pull Request 审查工具，项目自述为“最初的”开源 PR Reviewer，并明确不是 Qodo 免费版。它作用于代码评审环节，目标是在 PR 提交后辅助审查。仓库创建于 2023 年，已有 17374 个 star、2353 个 fork 和 211 个 open issues，最近一次推送在 2026 年 12 月，从元数据看属于成熟且仍在维护的项目。</p>
 
-<p>github · google-gemini · 12月30日 03:29</p>
+<p>github · The-PR-Agent · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它落在编码工作流的“写码、命令执行、上下文获取”环节，可替代或增强终端内的 AI 辅助，适合希望在命令行直接调用 Gemini 并利用 MCP 生态的开发者；高星标与持续更新证明社区活跃度。</p>
+<p><strong>「推荐理由」</strong> 它直接落在 Pull Request 审查环节，可替代或增强人工逐条检查 PR 的流程，适合关注代码评审自动化的开发者和团队试用。较大的 star 规模和近期更新说明社区活跃度较高，但所给材料没有展示安装、集成和实际审查效果，建议先小范围验证再决定是否采用。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI 编码代理</code>, <code class="language-plaintext highlighter-rouge">#终端 CLI</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#开发效能</code>, <code class="language-plaintext highlighter-rouge">#开源工具</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI代码评审</code>, <code class="language-plaintext highlighter-rouge">#Pull Request自动化</code>, <code class="language-plaintext highlighter-rouge">#开发工具</code>, <code class="language-plaintext highlighter-rouge">#LLM Agent</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-2"></a></p>
-<h3 id="codewhale-codewhale-hqcodewhale-rust-ai-coding-agent-️-8010"><a href="https://github.com/codewhale-hq/Codewhale">Codewhale (codewhale-hq/Codewhale): Rust AI coding agent</a> ⭐️ 8.0/10</h3>
+<h3 id="google-geminigemini-cli终端里的-gemini-ai-代理-️-8010"><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli：终端里的 Gemini AI 代理</a> ⭐️ 8.0/10</h3>
 
-<p>Codewhale 是开源的 AI 编码助手，基于 Rust，支持终端、网页和桌面环境。它利用本地大语言模型（LLM）帮助开发者自动化代码生成与调试，提升写码效率。刚发布并持续维护，已获得超过 41k 星，处于可用/生产就绪状态。</p>
+<p>google-gemini/gemini-cli 是 Google 官方开源的 AI 代理，把 Gemini 的能力直接带进终端，用于在命令行内辅助编码与提供上下文。仓库以 TypeScript 为主要语言，主题标签包含 mcp-client 与 mcp-server，说明它涉及 MCP 的客户端与服务器两端。元数据显示创建于 2025-04-17、最后推送为 2026-12-31，但仅凭这些信息无法确认文档完整度与实际使用情况，因此成熟度暂不宜判定为生产就绪。</p>
 
-<p>github · codewhale-hq · 12月30日 03:29</p>
+<p>github · google-gemini · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 该工具在写码、审查和上下文供给环节提供 AI 增强的工作流，替代手动生成代码的步骤，并支持跨平台自动化。采用 Rust 的高性能特性，适合追求快速迭代的开发者和团队。</p>
+<p><strong>「推荐理由」</strong> 它落在写码与上下文供给环节，用官方维护的终端代理替代或补充在编辑器之外临时调用模型的做法，适合习惯命令行工作流的开发者。仓库有 110460 个 star、15275 个 fork，可作为社区活跃度的参考，但采用前仍建议自行核对文档与版本状态。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#cli</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI 编程助手</code>, <code class="language-plaintext highlighter-rouge">#CLI 工具</code>, <code class="language-plaintext highlighter-rouge">#Gemini</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#终端开发</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-3"></a></p>
-<h3 id="qwenlmqwen-code多平台多模型-ai-编码代理-️-8010"><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code：多平台多模型 AI 编码代理</a> ⭐️ 8.0/10</h3>
+<h3 id="kodustechkodus-ai-自托管-typescript-ai-代码审查工具-️-8010"><a href="https://github.com/kodustech/kodus-ai">kodustech/kodus-ai: 自托管 TypeScript AI 代码审查工具</a> ⭐️ 8.0/10</h3>
 
-<p>根据仓库描述，QwenLM/qwen-code 是一个用 TypeScript 实现的开源 AI 编码代理，可在终端、IDE、桌面、浏览器和聊天界面中使用，并支持 MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）以及 SDK。它面向开发流程中需要统一编码代理入口的问题，通过多端接入和可扩展能力提升编码效率。按仓库元数据，该项目已有约 3.2 万 stars、最后一次推送在 2026-12-30，处于快速发展阶段，但 2600 个开放 issue 表明迭代较快或存在积累。</p>
+<p>kodustech/kodus-ai 是一个自托管的 AI 代码审查服务，使用用户提供的大语言模型对 TypeScript 项目进行代码审查，旨在提升审查效率并保护隐私。该项目使用 TypeScript 实现，已有 1782 星标，最近一次提交显示活跃维护，处于可用状态。</p>
 
-<p>github · QwenLM · 12月30日 03:29</p>
+<p>github · kodustech · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 该项目将编码代理的入口统一到终端、IDE、桌面、浏览器和聊天等多端，并通过 MCP、子代理、技能和 SDK 扩展能力，替代了开发者需要在多个工具间切换的做法。它适合同时使用多种模型和界面的开发者，且约 3.2 万 stars 和近期有推送记录显示社区活跃度。</p>
+<p><strong>「推荐理由」</strong> 它在代码审查环节提供自主、可定制的 AI 审查能力，替代或增强传统审阅工具，特别适合注重隐私和自托管的 TypeScript 开发团队。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#terminal</code>, <code class="language-plaintext highlighter-rouge">#ide</code>, <code class="language-plaintext highlighter-rouge">#multi-model</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code>, <code class="language-plaintext highlighter-rouge">#LLM</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-4"></a></p>
-<h3 id="nocobasenocobase开源-ai-业务软件基础平台-️-8010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase：开源 AI 业务软件基础平台</a> ⭐️ 8.0/10</h3>
+<h3 id="hyhmrrightbrooks-lintai-代理六技能代码质量库-️-8010"><a href="https://github.com/hyhmrright/brooks-lint">hyhmrright/brooks-lint：AI 代理六技能代码质量库</a> ⭐️ 8.0/10</h3>
 
-<p>NocoBase 是一个用于构建业务软件的开源 AI 基础平台，内置 30 多项企业能力，包括身份认证、权限、组织管理和审批，旨在帮助编码代理更快、更可靠地交付。项目主要使用 TypeScript 开发，涉及低代码、代理编排和 AI 治理等领域。仓库创建于 2020 年，最近仍有代码推送，具体生产就绪程度建议自行评估。</p>
+<p>该仓库是一个 JavaScript 库，为 AI 代理提供六项技能，涵盖代码审查、架构、技术债务、测试质量与项目健康状况，旨在通过 AI 辅助提升代码质量。基于 14 本工程书构建并已与 Codex 测试，目前处于可用阶段，近期保持活跃维护。</p>
 
-<p>github · nocobase · 12月30日 03:29</p>
+<p>github · hyhmrright · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 适合在代码生成、代理编排或内部工具交付环节引入 AI 能力的开发团队，可替代或增强现有的低代码平台与手动权限、审批开发工作。25458 颗星表明社区关注度较高，适合希望加速业务软件构建的开发者尝试。</p>
+<p><strong>「推荐理由」</strong> 它主要增强代码审查与架构评审环节，帮助开发者通过 AI 自动化质量检查，适合希望在开发流程中引入 AI 辅助的团队。1635 Star 与近期活跃的维护表明其具备实际落地价值。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#agent-harness</code>, <code class="language-plaintext highlighter-rouge">#ai-governance</code>, <code class="language-plaintext highlighter-rouge">#low-code</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#code-review</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-5"></a></p>
-<h3 id="the-pr-agentpr-agent开源-ai-pr-评审代理-️-8010"><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent：开源 AI PR 评审代理</a> ⭐️ 8.0/10</h3>
+<h3 id="yushui2022moltskin-browser面向-ai-agent-的反指纹浏览器-️-7010"><a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser：面向 AI Agent 的反指纹浏览器</a> ⭐️ 7.0/10</h3>
 
-<p>该仓库是 The-PR-Agent/pr-agent，一个用 Python 实现的开源 AI 评审代理，通过 OpenAI、Anthropic 和 Ollama 等多个 LLM 提供商自动化 pull request 的代码评审。它针对开发流程中的评审环节，目前处于活跃维护状态（最近有推送），采用范围较窄，仅覆盖 PR 评审。</p>
+<p>Moltskin-Browser 是一个基于修补版 Chromium 的开源反指纹浏览器，为 Claude、GPT/Codex、Antigravity 和 MCP 等 AI Agent 提供隔离配置文件、代理支持和本地运行时。它主要解决 AI Agent 在浏览器中执行自动化任务时容易被指纹识别或封禁的问题，代码以 Python 为主并包含 Chromium 补丁。仓库描述未说明成熟度，采用前需自行评估稳定性与维护情况。</p>
 
-<p>github · The-PR-Agent · 12月30日 03:29</p>
+<p>github · yushui2022 · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 该工具落在开发流程的评审环节，增强了并自动化了 pull request 的代码评审。凭借 17k 星与 2.3k fork 的活跃度证据，适合需要自动化 PR 评审的开发者与团队。</p>
+<p><strong>「推荐理由」</strong> 它落在测试与上下文供给环节，为需要让 Agent 操作浏览器的开发者提供隔离环境与代理能力，适合做浏览器自动化、Agent 工具链或反检测测试的团队。今日新增 520 star、总计 2874 star 说明近期关注度较高，但热度不等于长期维护质量，建议结合代码与 issue 活跃度判断。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#pull-request</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#devtools</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#anti-detect</code>, <code class="language-plaintext highlighter-rouge">#fingerprint-browser</code>, <code class="language-plaintext highlighter-rouge">#testing</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-6"></a></p>
-<h3 id="claude-code-ultimate-guide--florianbruniaux-️-8010"><a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide">claude-code-ultimate-guide – FlorianBruniaux</a> ⭐️ 8.0/10</h3>
+<h3 id="opendatalabminerupdfoffice-转-llm-格式转换工具-️-7010"><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU：PDF/Office 转 LLM 格式转换工具</a> ⭐️ 7.0/10</h3>
 
-<p>FlorianBruniaux/claude-code-ultimate-guide 是 Claude Code 的全面指南，教你如何利用 Claude Code 的代理能力来加速编码、审查并创建模板。该文档以 Python 为主要实现语言，涵盖 agentic 工作流、钩子、技能、MCP 服务器、测验及生产就绪模板。截至 2026 年 12 月 28 日最新推送，拥有 7,808 颗星，发布日期为 2026 年 1 月 9 日，现已进入可用且生产就绪阶段。</p>
+<p>MinerU 是一个 Python 工具，能将 PDF 与 Office 文档转换为 LLM 友好的 markdown/JSON 格式，旨在解决人工文档解析的痛点。该项目基于 Python 实现，目前累计获得 89881 星、日获星 403，表明社区活跃，但现有元数据缺乏详细文档，易用性需自行探索。</p>
 
-<p>github · FlorianBruniaux · 12月30日 03:29</p>
+<p>github · opendatalab · 12月31日 03:41</p>
 
-<p><strong>「Why Recommended」</strong> 推荐该指南用于需要整合 AI 代理功能的写代码、审查和上下文供给场景。它补充了当前 Claude Code 的基础工作流，提供更高效的模板和自动化提示，适合追求代码质量与效率提升的开发者和 AI 辅助编程团队。</p>
+<p><strong>「推荐理由」</strong> 推荐用于需要将复杂文档转化为 LLM 可消费格式的开发者，它在写码前的文档预处理环节替代了手动提取，尤其适合构建 Agentic 工作流的团队。其日获星 403 与累计 89881 星的数据表明社区正在活跃验证该工具的实用性。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#ai-assistant</code>, <code class="language-plaintext highlighter-rouge">#best-practices</code>, <code class="language-plaintext highlighter-rouge">#templates</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#document conversion</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#Python</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-7"></a></p>
-<h3 id="kodustechkodus-ai-自托管-typescript-ai-代码审查工具-️-8010"><a href="https://github.com/kodustech/kodus-ai">kodustech/kodus-ai: 自托管 TypeScript AI 代码审查工具</a> ⭐️ 8.0/10</h3>
+<h3 id="qwenlmqwen-code-️-7010"><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a> ⭐️ 7.0/10</h3>
 
-<p>kodustech/kodus-ai 是一个自托管的 TypeScript 项目，提供基于自带大语言模型的 AI 代码审查功能，可直接在 PR 流程中运行，解决传统外部审查工具需要手动审阅的瓶颈。该仓库使用 TypeScript 实现，最近有活跃的提交和 1,778 颗星，表明已具备可用性。</p>
+<p>QwenLM/qwen-code 是一个开源 AI 编码助手，支持跨平台（终端、IDE、桌面、浏览器、聊天），并集成 MCP、子代理、技能以及多模型（OpenAI/Anthropic/Gemini/Qwen）与 SDK。主要实现语言为 TypeScript。它旨在解决开发流程中模型选择、环境切换和上下文协作的痛点。</p>
 
-<p>github · kodustech · 12月30日 03:29</p>
+<p>github · QwenLM · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 推荐用于需要自行部署 AI 代码审查的团队，它在 PR 审查环节替代或增强了人工审阅，适合想要完全自控模型和隐私的开发者，其活跃的社区和高星数显示可靠性。</p>
+<p><strong>「推荐理由」</strong> 该工具落在写代码与审查环节，提供统一的多模型协作与子代理执行，替代手动切换模型和环境配置。适用于需要在不同工具间无缝生成代码的开发者，且仓库拥有超过万颗星和最近一次推送记录，显示其已进入生产使用阶段。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#self-hosted</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#code-review-bot</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#multi-model</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#typescript</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-8"></a></p>
-<h3 id="panniantongagent-reach-零费用跨平台-ai-上下文工具-️-7010"><a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach: 零费用跨平台 AI 上下文工具</a> ⭐️ 7.0/10</h3>
+<h3 id="nocobasenocobase开源-ai-就绪低代码平台-️-7010"><a href="https://github.com/nocobase/nocobase">nocobase/nocobase：开源 AI 就绪低代码平台</a> ⭐️ 7.0/10</h3>
 
-<p>Panniantong/Agent-Reach 是一个 Python CLI 工具，让 AI Agent 通过一条命令浏览和阅读 Twitter、Reddit、YouTube、GitHub、Bilibili 等平台的内容。它在零 API 费用的前提下解决了 AI 开发中‘上下文获取’的痛点，帮助开发者快速汇聚跨平台信息。</p>
+<p>NocBase（nocobase/nocobase）是一个用 TypeScript 实现的开源低代码平台，定位为用 AI 构建业务软件的基础设施，内置 30+ 企业能力（认证、权限、组织管理、审批）并提供 coding-agent / agent-orchestration 钩子。它主要解决业务软件从需求到交付的环节，适合构建 CRM 和内部工具；仓库有真实代码实现且近期持续更新，处于可用阶段。</p>
 
-<p>github · Panniantong · 12月30日 03:29</p>
+<p>github · nocobase · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它定位在开发的‘上下文供给’环节，通过单一 CLI 替代手动跨平台搜索，为 AI Agent 提供更丰富的上下文支持。近期单日获 stars 1,676 次的数据反映了社区对零费用跨平台浏览需求的关注度。</p>
+<p><strong>「推荐理由」</strong> NocBase 落在业务软件构建与交付环节，通过内置企业能力和 coding-agent 集成，帮助构建 CRM/内部工具的人在 AI 辅助开发中更快交付，替代或增强了从零手写企业功能的步骤。其约 25480 颗星显示社区活跃度较高，但它更像平台而非日常编码效率工具，因此适合构建业务软件的开发者。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Agent-Reach</code>, <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Python CLI</code>, <code class="language-plaintext highlighter-rouge">#Multi-platform search</code>, <code class="language-plaintext highlighter-rouge">#Zero API fees</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#ai-tools</code>, <code class="language-plaintext highlighter-rouge">#business-software</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-9"></a></p>
-<h3 id="thysraelhorizon用-ai-过滤噪音的个人新闻雷达-️-7010"><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon：用 AI 过滤噪音的个人新闻雷达</a> ⭐️ 7.0/10</h3>
+<h3 id="kajisho5ffmpeg-skill本地-ffmpeg-视频编辑技能-️-7010"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill：本地 FFmpeg 视频编辑技能</a> ⭐️ 7.0/10</h3>
 
-<p>Horizon 是一个用 Python 编写的个人新闻雷达，自称借助 AI 筛选并突出与 AI 相关的头条，目标是让开发者少看噪音、多看信号。它处理的是信息获取环节，而不是写码、测试或交付本身。仓库描述与元数据都很简短，没有说明文档、集成方式或近期提交情况，因此成熟度只能判断为尚不明确，无法确认是否已达到生产可用水平。</p>
+<p>该仓库 kajisho5/ffmpeg-skill 是一个 Rust 实现的 skill，面向 Claude Code、Cursor 和 Codex 等 AI 代理，提供无需云服务和 API key 的本地 FFmpeg 视频编辑能力。它支持字幕、竖屏、去除暂停、响度归一化等操作，并声称调用后会检查文件是否完成。项目较新（2026-09-03 创建），设置与文档细节不足，且存在 50 个开放 issue，使用门槛的不确定性较高。</p>
 
-<p>github · Thysrael · 12月30日 03:29</p>
+<p>github · kajisho5 · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 如果你每天要花时间在多个渠道里翻 AI 新闻，这类工具可能把「人工浏览筛选」这一步换成自动聚合与排序，适合关注 AI 动态的个人开发者。仓库今日新增 1197 star、总计 23962 star，说明近期关注度较高，但热度不等于可用性，建议先看代码与文档再决定是否接入自己的工作流。</p>
+<p><strong>「推荐理由」</strong> 它落在 AI 代理的工作流环节，通过一个 skill 把“说清需求、本地 FFmpeg 执行并校验文件”的能力交付给 Claude Code、Cursor 和 Codex，替代了手动逐条编写 FFmpeg 命令的步骤，适合使用这些编码代理且需要本地、免云 API 的视频编辑（字幕、竖屏、去暂停、响度）的开发人员。其约 1.9 万星与 1.5k fork 显示较活跃度。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI news</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#news radar</code>, <code class="language-plaintext highlighter-rouge">#monitoring</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ffmpeg</code>, <code class="language-plaintext highlighter-rouge">#audio-processing</code>, <code class="language-plaintext highlighter-rouge">#ai-agent</code>, <code class="language-plaintext highlighter-rouge">#video-editing</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-10"></a></p>
-<h3 id="mattpocockskills来自-agents-目录的-shell-技能脚本-️-7010"><a href="https://github.com/mattpocock/skills">mattpocock/skills：来自 .agents 目录的 Shell 技能脚本</a> ⭐️ 7.0/10</h3>
+<h3 id="coleam00archon-typescript-ai-编码-harness-构建器-️-7010"><a href="https://github.com/coleam00/Archon">coleam00/Archon: TypeScript AI 编码 harness 构建器</a> ⭐️ 7.0/10</h3>
 
-<p>该仓库收录作者从 .agents 目录中提取的 Shell 技能脚本，主打通过自动化和可复用步骤提升工程师效率。代码以 Shell 编写，仓库自述为“来自 .agents 目录的真实工程师技能”。鉴于仅有仓库描述与星标波动，缺少代码细节和最近提交记录，其成熟度与持续维护状况尚不确定。</p>
+<p>Archon 是一个开源的 AI 编码 harness 构建器，使用 TypeScript 实现，旨在让 AI 编码过程保持确定性和可重复性。</p>
 
-<p>github · mattpocock · 12月30日 03:29</p>
+<p>github · coleam00 · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 适合希望在命令行层面引入可复用自动化步骤的工程师，可在写码或交付环节辅助替代手动重复的 Shell 操作。今日新增 1,134 颗星显示近期有社区关注，但缺乏代码与提交记录，具体价值仍需自行验证。</p>
+<p><strong>「推荐理由」</strong> 它提供可重复的 AI 编码工作流，适合需要确保代码生成一致性的开发者，且拥有 24k+ star 的活跃社区支持。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Shell</code>, <code class="language-plaintext highlighter-rouge">#Skills</code>, <code class="language-plaintext highlighter-rouge">#Automation</code>, <code class="language-plaintext highlighter-rouge">#Engineering</code>, <code class="language-plaintext highlighter-rouge">#Agent</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#harness-builder</code>, <code class="language-plaintext highlighter-rouge">#workflow-engine</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-11"></a></p>
-<h3 id="can1357oh-my-pi集成-ide-的多模型编码代理-cli-️-7010"><a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi：集成 IDE 的多模型编码代理 CLI</a> ⭐️ 7.0/10</h3>
+<h3 id="sourcery-aisourcery--ai-代码审查工具-️-7010"><a href="https://github.com/sourcery-ai/sourcery">sourcery-ai/sourcery – AI 代码审查工具</a> ⭐️ 7.0/10</h3>
 
-<p>oh-my-pi 是一个用 TypeScript 编写的命令行编码代理，主打将 IDE 直接接入代理循环，支持 Anthropic、OpenAI、Claude 等多模型提供商并兼容 MCP 协议。项目由 Stencil Labs 维护，近期仍在活跃提交（2026-12-30），拥有约 4.2 万星但开放问题数较多（2621），处于可用但仍在快速迭代的阶段。</p>
+<p>sourcery-ai/sourcery 是由 sourcery-ai 开发的一个 Python 工具，提供即时 AI 代码审查，帮助提升代码质量并提出重构建议。它解决了手动代码审查耗时、缺乏自动化检查的问题，使用 Python 语言实现，并结合大模型进行实时分析。仓库创建于 2019 年 7 月，最近提交 2026 年 12 月 30 日，拥有 1897 颗星，但仍有 121 个开放问题和大量待办事项，说明目前处于可用但维护不够成熟的阶段。</p>
 
-<p>github · can1357 · 12月30日 03:29</p>
+<p>github · sourcery-ai · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它落在「写码」与「上下文供给」环节，把 IDE 当作代理的原生上下文源，替代了手动复制粘贴代码片段的步骤，适合想在终端里用自然语言驱动多文件重构、且偏好自带 IDE 集成而非另装插件的开发者。</p>
+<p><strong>「推荐理由」</strong> 适合写代码阶段，需要快速获取 AI 反馈的开发者。它替代或增强传统的静态分析和手动代码评审流程，尤其对 Python 项目的代码风格和潜在 bug 检测有帮助。适用于希望在提交前获得即时改进建议的团队，适合作为 CI/CD 流水线中的代码质量检查补充。由于社区活跃度较高（星数 1897）且技术栈聚焦 Python 和 AI 代码审查，值得尝试但需关注持续维护情况。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agent</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#ide-integration</code>, <code class="language-plaintext highlighter-rouge">#multi-provider</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#refactoring</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-12"></a></p>
-<h3 id="openqodexopenqodex开源-ai-代码审查替代品-️-7010"><a href="https://github.com/openqodex/openqodex">openqodex/openqodex：开源 AI 代码审查替代品</a> ⭐️ 7.0/10</h3>
+<h3 id="openqodexopenqodex开源-ai-代码审查工具-️-7010"><a href="https://github.com/openqodex/openqodex">openqodex/openqodex：开源 AI 代码审查工具</a> ⭐️ 7.0/10</h3>
 
-<p>openqodex/openqodex 是一个开源的 AI 代码审查工具（Apache 2.0，TypeScript 实现），作为 CodeRabbit 和 Greptile 的替代品，支持选择多种模型或通过 ChatGPT 订阅的 Codex 进行审查，并对 GitHub、GitLab、Bitbucket 或任意 Git 主机的 pull request 以及 GitHub Actions 中的 PR 进行自动化审查。它解决的代码审查效率问题，目前处于早期可用阶段（2026-10-02 创建，最近提交 2026-12-29），尚无直接证据表明显著时间节省或真实使用案例。</p>
+<p>openqodex/openqodex 是一个开源的 AI 代码审查工具，旨在替代或补充 CodeRabbit 与 Greptile，支持在 GitHub、GitLab、Bitbucket 等平台的 Pull Request 审查流程中自动化代码评审。该仓库使用 TypeScript 实现，允许自选审查模型或通过 Codex 使用 ChatGPT 订阅，并可在推送前通过 GitHub Actions 触发审查。该仓库创建于 2026 年 10 月，近期保持活跃（最后推送 2026-12-30），目前处于可用但仍在快速迭代的阶段。</p>
 
-<p>github · openqodex · 12月30日 03:29</p>
+<p>github · openqodex · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 该工具直接作用于代码审查环节，替代 CodeRabbit/Greptile 这类现有方案，适合需要多模型支持、Git 主机兼容和 GitHub Actions 集成的团队。1697 星与近期提交显示社区活跃。</p>
+<p><strong>「推荐理由」</strong> 它落在代码审查环节，通过 AI 自动化 Pull Request 评审，替代或增强了传统人工审查或闭源工具的步骤。适合希望获得开源、可定制审查模型的开发团队，其 1700+ Star 也反映了社区的活跃关注。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#github-actions</code>, <code class="language-plaintext highlighter-rouge">#code-alternative</code>, <code class="language-plaintext highlighter-rouge">#large-model</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#code-review-alternative</code>, <code class="language-plaintext highlighter-rouge">#github-actions</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-13"></a></p>
-<h3 id="hexmostechgit-lrc提交时触发的轻量-ai-代码审查-️-7010"><a href="https://github.com/HexmosTech/git-lrc">HexmosTech/git-lrc：提交时触发的轻量 AI 代码审查</a> ⭐️ 7.0/10</h3>
+<h3 id="leobernazzolico-op-检测-ai-编码代理前的合并冲突-️-7010"><a href="https://github.com/LeoBernazzoli/co-op">LeoBernazzoli/co-op: 检测 AI 编码代理前的合并冲突</a> ⭐️ 7.0/10</h3>
 
-<p>HexmosTech/git-lrc 是一个用 Go 编写的工具，把轻量级 AI 代码审查接入 Git 提交流程，在 commit 时自动运行审查。它针对的是代码审查前移和人工审查负担的问题，让开发者在提交阶段就获得反馈。仓库描述称其免费，元数据显示已有 1499 个 star、187 个 fork，且近期仍有推送，说明项目处于活跃维护并已有一定使用规模；但未提供正式版本或生产就绪声明。</p>
+<p>这是一个 JavaScript 插件，在 AI 编码代理生成代码前检测合并冲突，旨在提升团队协作中的开发流程效率。项目创建于 2026-12-15，最近有活跃提交，目前处于早期可用阶段。</p>
 
-<p>github · HexmosTech · 12月30日 03:29</p>
+<p>github · LeoBernazzoli · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它落在写码后的审查环节，用提交时自动触发的微审查补充或前置人工代码审查，适合希望低成本把 AI 审查嵌入日常 Git 工作流的个人开发者和团队。1499 个 star 与近期推送可作为活跃度和实际使用的参考，但采用前仍应自行验证其审查质量与集成方式。</p>
+<p><strong>「推荐理由」</strong> 它在 AI 编码代理生成代码前检测合并冲突，帮助团队在写码环节避免 git 冲突。870 星的活跃度反映了社区对 agent 坐标协作方案的关注。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-code-review</code>, <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#go</code>, <code class="language-plaintext highlighter-rouge">#code-review</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#git</code>, <code class="language-plaintext highlighter-rouge">#collaboration</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-14"></a></p>
-<h3 id="pbakausimpeccableai-编码代理的设计词汇与审查工具包-️-6010"><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable：AI 编码代理的设计词汇与审查工具包</a> ⭐️ 6.0/10</h3>
+<h3 id="cursorpluginscursor-官方插件规范与集合-️-6010"><a href="https://github.com/cursor/plugins">cursor/plugins：Cursor 官方插件规范与集合</a> ⭐️ 6.0/10</h3>
 
-<p>pbakaus/impeccable 是一个用 Rust 编写的项目，仓库自述定位为面向 AI 编码代理的设计词汇，主张通过“打磨与大胆引导”来编写代码，通过“批评与审计”来审查代码，并在交付前捕捉 AI 生成的低质量内容。它试图覆盖代码编写、审查与交付质量环节，但目前仅有一行仓库描述，缺乏文档、使用案例或维护证据，成熟度和实际可用性尚未独立验证。</p>
+<p>cursor/plugins 是 Cursor AI 代码编辑器的官方插件规范与官方插件集合，基于 TypeScript 实现。它用于规范和提供 Cursor 的插件生态，帮助用户扩展编辑器能力。仅凭现有元数据无法判断其代码完整度、安装方式或生产就绪状态。</p>
 
-<p>github · pbakaus · 12月30日 03:29</p>
+<p>github · cursor · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它主要落在代码审查与交付前质量把关环节，试图在 AI 编码代理产出代码后、合并前增加一层审计，适合希望降低 AI 生成低质量代码进入主干风险的开发者或团队。仓库元数据显示今日新增 561 颗星、总计 133155 颗星，可作为社区关注度的参考，但不代表该工具已经过生产环境验证。</p>
+<p><strong>「推荐理由」</strong> 它落在编辑器扩展与上下文供给环节，适合已在使用 Cursor 并希望通过官方插件定制开发流程的开发者。今日获得 2574 颗星、总计 32988 颗星，可作为社区关注度的参考，但不代表工具已验证可用。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI coding agent</code>, <code class="language-plaintext highlighter-rouge">#code quality</code>, <code class="language-plaintext highlighter-rouge">#agent steering</code>, <code class="language-plaintext highlighter-rouge">#code review</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-assisted-development</code>, <code class="language-plaintext highlighter-rouge">#code-editor-plugins</code>, <code class="language-plaintext highlighter-rouge">#typescript</code>, <code class="language-plaintext highlighter-rouge">#official-plugin-ecosystem</code>, <code class="language-plaintext highlighter-rouge">#development-tools</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-15"></a></p>
-<h3 id="open-gsdgsd-browser面向-ai-代理的浏览器自动化-cli-️-6010"><a href="https://github.com/open-gsd/gsd-browser">open-gsd/gsd-browser：面向 AI 代理的浏览器自动化 CLI</a> ⭐️ 6.0/10</h3>
+<h3 id="codewhale-hqcodewhale-多界面-ai-编码代理支持本地-llm-与-mcp-️-6010"><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale: 多界面 AI 编码代理，支持本地 LLM 与 MCP</a> ⭐️ 6.0/10</h3>
 
-<p>该项目提供一个基于 Rust 构建的单二进制 CLI 工具，通过 Chrome DevTools Protocol 实现完整的浏览器自动化能力，包含 63 条命令覆盖导航、交互、截图、无障碍、网络模拟、视觉对比和测试生成等场景。它解决 AI 代理在浏览器环境中执行复杂自动化任务的基础设施问题，采用 Rust 语言实现，目前处于可用但小众的早期阶段（69 颗星，最近提交于 2026-12-26）。</p>
+<p>Codewhale 是一个用 Rust 编写的开源 AI 编码代理，支持终端、Web 和桌面三种界面，提供本地 LLM 和 MCP（模型上下文协议）支持。它旨在通过多智能体编排和代理客户端协议增强开发工作流中的编码、审查和上下文供给环节。项目创建于 2026 年 1 月，近期仍在活跃更新，但文档与实际采用案例尚不充分，成熟度处于早期可用阶段。</p>
 
-<p>github · open-gsd · 12月30日 03:29</p>
+<p>github · codewhale-hq · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 适合需要为 AI 代理或自动化测试提供原生浏览器控制的开发者，替代基于 WebDriver 或 Playwright 的重型方案，特别适合追求零依赖单二进制部署的团队。</p>
+<p><strong>「推荐理由」</strong> 它落在「写码 / 上下文供给」环节，提供本地 LLM 与 MCP 的原生集成，适合想在终端、Web 或桌面统一使用 AI 编码助手、且偏好 Rust 生态或需离线/私有化部署的开发者；4.1 万星表明社区关注度高，但缺乏完整文档与生产案例，建议先在小型项目试用。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#browser-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#test-generation</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#coding-agent</code>, <code class="language-plaintext highlighter-rouge">#ai-coding</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#local-llm</code>, <code class="language-plaintext highlighter-rouge">#mcp</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-16"></a></p>
-<h3 id="leobernazzolico-op-预防-ai-编码代理生成的合并冲突的-javascript-插件-️-6010"><a href="https://github.com/LeoBernazzoli/co-op">LeoBernazzoli/co-op: 预防 AI 编码代理生成的合并冲突的 JavaScript 插件</a> ⭐️ 6.0/10</h3>
+<h3 id="firecrawlfirecrawl面向-ai-agent-的网页知识基础设施-️-5010"><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl：面向 AI Agent 的网页知识基础设施</a> ⭐️ 5.0/10</h3>
 
-<p>LeoBernazzoli/co-op 是一个 JavaScript 插件，旨在在 AI 编码代理（Claude Code、Codex 等）生成合并冲突之前捕获这些冲突。它针对使用 Claude Code/Codex 的团队，提供轻量级的冲突检测与协调功能。发布于 2026-12-30，星数 588，最近推送 2026-12-30。</p>
+<p>Firecrawl 是一个面向 AI Agent 的网页知识基础设施，帮助开发者将网络内容接入大模型，解决 AI 应用获取实时网页数据的问题。项目使用 TypeScript 实现，提供爬取、提取、结构化网页内容的能力，目前拥有 22.6 万星标，处于可用阶段。</p>
 
-<p>github · LeoBernazzoli · 12月30日 03:29</p>
+<p>github · firecrawl · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 该插件帮助开发人员在 AI 编码工具生成代码前发现潜在的合并冲突，从而避免不必要的冲突合并。适合 Claude Code/Codex 用户，作为开发流程中的上下文供给和测试环节增强，技术实现用 JavaScript。</p>
+<p><strong>「推荐理由」</strong> 它落在上下文供给环节，替代手动搭建爬虫与清洗管道，直接为 AI Agent 提供结构化网页数据，适合构建 RAG、智能体或需要实时网络知识的 AI 应用开发者。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-coding-agents</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#merge-conflict</code>, <code class="language-plaintext highlighter-rouge">#developer-tools</code>, <code class="language-plaintext highlighter-rouge">#agent-coordination</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Web Scraping</code>, <code class="language-plaintext highlighter-rouge">#Context Supply</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-17"></a></p>
-<h3 id="bittersecuritydecepticon-自主红队攻击代理-️-5010"><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon: 自主红队攻击代理</a> ⭐️ 5.0/10</h3>
+<h3 id="coreyhaines31marketingskills面向-claude-code-的营销技能-️-5010"><a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills：面向 Claude Code 的营销技能</a> ⭐️ 5.0/10</h3>
 
-<p>BitterSecurity/Decepticon 是一个基于 Python 的自主黑客代理，专为红队安全测试而设计，旨在自动化执行攻击场景。该工具定位于 offensive security 领域，并非常规软件开发或代码审查的辅助工具。依据其近日 2508 个星标（总计 30619），显示出社区关注度，但维护活跃度和广泛采用的证据有限，属于实验性质量。</p>
+<p>coreyhaines31/marketingskills 是一个以 JavaScript 为主要语言的仓库，提供面向 Claude Code 等 AI 代理的营销技能，覆盖 CRO、文案、SEO、数据分析与增长工程。它主要解决的是用 AI 代理完成营销增长时的策略与上下文缺口，而不是代码实现或工作流自动化。目前仅能确认近期 star 增长（今日 +313，总计约 7 万），尚无生产就绪证据。</p>
 
-<p>github · BitterSecurity · 12月30日 03:29</p>
+<p>github · coreyhaines31 · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它在安全测试环节自动化执行红队攻击场景，可增强或替代传统的人工渗透测试流程。依据近日 2508 个星标的活跃度证据，显示社区关注度上升，但其小众定位使其不适用于常规代码编写、审查或测试等开发环节。</p>
+<p><strong>「推荐理由」</strong> 它落在 AI 代理使用上下文供给环节，为 Claude Code 等场景补充 CRO、文案、SEO、数据分析与增长策略技能，适合使用 AI 代理做营销增长的人。但它不替代代码效率改进，更侧重增长与营销场景；其近期 star 增长（今日 +313，总计约 7 万）显示该方向活跃。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#red-team</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#autonomous</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Marketing</code>, <code class="language-plaintext highlighter-rouge">#AI Agents</code>, <code class="language-plaintext highlighter-rouge">#CRO</code>, <code class="language-plaintext highlighter-rouge">#Copywriting</code>, <code class="language-plaintext highlighter-rouge">#SEO</code>, <code class="language-plaintext highlighter-rouge">#Analytics</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-18"></a></p>
-<h3 id="infiniflowragflow-面向-rag-应用的上下文供给与知识检索引擎-️-5010"><a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow: 面向 RAG 应用的上下文供给与知识检索引擎</a> ⭐️ 5.0/10</h3>
+<h3 id="koala73worldmonitor实时全球情报看板与-mcp-服务器-️-5010"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor：实时全球情报看板与 MCP 服务器</a> ⭐️ 5.0/10</h3>
 
-<p>RAGFlow 是一个用 Go 编写的 RAG 引擎，定位为面向 LLM 应用的上下文供给与知识检索基础设施，解决检索增强生成中的文档解析、向量检索与上下文组装问题。项目已积累 9.6 万星，处于生产可用阶段。</p>
+<p>koala73/worldmonitor 是一个用 TypeScript 实现的开源实时全球情报看板、REST API 和 MCP 服务器，提供地缘政治、冲突、贸易通道、市场和国家风险等实时数据。它主要解决 AI 代理获取地缘政治与 OSINT 背景信息的上下文供给环节，但其专注 OSINT 和地缘政治的定位使其对一般开发者的日常编码影响较窄。其 96590 星和 2026-12-31 的最近更新表明该项目持续维护。</p>
 
-<p>github · infiniflow · 12月30日 03:29</p>
+<p>github · koala73 · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它落在 LLM 应用开发的上下文供给环节，替代自建检索管线，提供开箱即用的文档解析、混合检索与 Agent 编排能力，适合构建知识密集型 AI 应用的团队；9.6 万星印证了社区活跃度与生产采用度。</p>
+<p><strong>「推荐理由」</strong> 该仓库适合需要实时地缘政治与 OSINT 背景信息的开发者、研究人员或构建 AI 代理的团队，它在 MCP 服务器与上下文供给环节提供了增值能力，但范围较窄，不适合作为通用开发工具的替代。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#RAG</code>, <code class="language-plaintext highlighter-rouge">#上下文供给</code>, <code class="language-plaintext highlighter-rouge">#LLM基础设施</code>, <code class="language-plaintext highlighter-rouge">#知识检索</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#dashboard</code>, <code class="language-plaintext highlighter-rouge">#osint</code>, <code class="language-plaintext highlighter-rouge">#geopolitics</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-19"></a></p>
-<h3 id="coleam00archon基于-yaml-的-typescriptbun-ai-编码-cli-️-5010"><a href="https://github.com/coleam00/Archon">coleam00/Archon：基于 YAML 的 TypeScript/Bun AI 编码 CLI</a> ⭐️ 5.0/10</h3>
+<h3 id="open-gsdgsd-browser-rust-cli-for-ai-agent-browser-automation-️-5010"><a href="https://github.com/open-gsd/gsd-browser">open-gsd/gsd-browser: Rust CLI for AI agent browser automation</a> ⭐️ 5.0/10</h3>
 
-<p>coleam00/Archon 是一个用 TypeScript 和 Bun 编写的命令行工具，通过 YAML 定义的工作流构建 AI 编码流程，旨在让 AI 辅助编码具有确定性和可重复性。它试图在编写代码阶段，用可复现的工作流取代临时性的提示词。仅凭仓库元数据与宣传描述，无法确认其实际可用性与成熟度，星标数（24239）仅作为活跃度参考。</p>
+<p>The repository provides a fast, native browser automation CLI written in Rust, designed for AI agents and powered by the Chrome DevTools Protocol. It offers 63 commands for navigation, interaction, screenshots, accessibility, network mocking, visual diffing, test generation and more, all accessible via a single binary. The project is relatively new, recently updated, and has limited adoption, indicating an early or experimental maturity.</p>
 
-<p>github · coleam00 · 12月30日 03:29</p>
+<p>github · open-gsd · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 适合希望在 AI 编写代码环节建立可重复流程的开发者，用 YAML 工作流取代零散的手动提示词。24239 个星标表明该项目有一定社区关注度，但具体是否适合生产仍需自行评估。</p>
+<p><strong>「Why Recommended」</strong> It fills a gap for developers needing programmable browser automation and test generation in AI workflows, offering a concise CLI that can replace multiple ad‑hoc scripts. The tool is suitable for Rust‑savvy engineers or AI researchers looking for a maintainable, single‑binary solution for browser‑driven automation.</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI coding assistant</code>, <code class="language-plaintext highlighter-rouge">#workflow engine</code>, <code class="language-plaintext highlighter-rouge">#CLI</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code>, <code class="language-plaintext highlighter-rouge">#deterministic AI</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#browser automation</code>, <code class="language-plaintext highlighter-rouge">#AI agents</code>, <code class="language-plaintext highlighter-rouge">#test generation</code>, <code class="language-plaintext highlighter-rouge">#CLI</code></p>
 
 <hr />
 
 <p><a id="item-gh-trending-20"></a></p>
-<h3 id="n8n-ion8n可视化工作流自动化平台原生支持-ai-与-mcp-️-5010"><a href="https://github.com/n8n-io/n8n">n8n-io/n8n：可视化工作流自动化平台，原生支持 AI 与 MCP</a> ⭐️ 5.0/10</h3>
+<h3 id="georgwinter89-cloudwave-factoryrust-并行-ai-代理构建-claude-code-插件-️-5010"><a href="https://github.com/georgwinter89-cloud/wave-factory">georgwinter89-cloud/wave-factory：Rust 并行 AI 代理构建 Claude Code 插件</a> ⭐️ 5.0/10</h3>
 
-<p>n8n 是一个成熟的低代码工作流自动化平台（iPaaS），提供可视化编排 400+ 服务集成、自托管或云端部署，并内置 AI 能力与 MCP 支持。它用 TypeScript 实现，采用 fair-code 许可，解决开发者在集成与交付环节的胶水代码编写与维护问题，目前处于生产就绪阶段。</p>
+<p>georgwinter89-cloud/wave-factory 是一个以 Rust 为主语言实现的 Claude Code 插件，通过波次形式的并行 AI 代理为 Rust 项目构建并互相检查，并提供浏览器实时视图，由用户决定合并内容。它落在编码与审查环节，使用 Rust/cargo 与 Claude Code 插件技术栈。按仓库元数据，它创建于 2026-12-22、最后推送于 2026-12-29、仅 3 个 open issues、139 stars，整体处于早期阶段，文档与真实使用案例不足。</p>
 
-<p>github · n8n-io · 12月30日 03:29</p>
+<p>github · georgwinter89-cloud · 12月31日 03:41</p>
 
-<p><strong>「推荐理由」</strong> 它落在交付与集成自动化环节，替代手写 API 胶水代码与定时任务脚本，适合需要快速搭建跨系统自动化流程、且希望保留自托管可控性的后端与 DevOps 工程师；21.5 万星证明其社区活跃度与生态成熟度。</p>
+<p><strong>「推荐理由」</strong> 它增强编码与审查环节：用并行 AI 代理的波次为 Rust 项目构建并互相检查，并提供浏览器实时视图。适合希望以 Claude Code 插件编排多代理流水线的开发者；其 139 stars、27 forks 的社区数据可作为关注度证据，但由于处于早期阶段且缺乏使用案例，建议以实际项目试用验证效果。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#workflow-automation</code>, <code class="language-plaintext highlighter-rouge">#ai-integration</code>, <code class="language-plaintext highlighter-rouge">#mcp</code>, <code class="language-plaintext highlighter-rouge">#low-code</code>, <code class="language-plaintext highlighter-rouge">#ipaas</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-21"></a></p>
-<h3 id="hyhmrrightbrooks-lintai-代码审查与工程质量多-agent-技能集-️-5010"><a href="https://github.com/hyhmrright/brooks-lint">hyhmrright/brooks-lint：AI 代码审查与工程质量多 Agent 技能集</a> ⭐️ 5.0/10</h3>
-
-<p>`hyhmrright/brooks-lint` 是一个 JavaScript 实现的 AI 代码审查与工程质量多 Agent 技能集合，通过六大技能（代码审查、架构评审、技术债、测试质量等）提升 AI 辅助开发的工程输出质量。该仓库近期（2026 年 3 月创建，1633 Star）处于实验性阶段，缺乏完整的安装与使用证据，实际可用性仍需进一步验证。</p>
-
-<p>github · hyhmrright · 12月30日 03:29</p>
-
-<p><strong>「推荐理由」</strong> 它直接对应 AI 代码审查与架构评审等开发审查环节，可作为现有流程的补充或替代方案，适合希望尝试多 Agent 代理进行质量把控的开发者；1633 Star 表明近期有社区关注与活跃度，但仍需自行评估其在具体工具链中的兼容性。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI代码审查</code>, <code class="language-plaintext highlighter-rouge">#Agent Skills</code>, <code class="language-plaintext highlighter-rouge">#代码质量</code>, <code class="language-plaintext highlighter-rouge">#架构评审</code>, <code class="language-plaintext highlighter-rouge">#技术债</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-22"></a></p>
-<h3 id="georgwinter89-cloudwave-factoryclaude-code-插件用并行-ai-agent-波次构建-rust-项目并交叉检查-️-5010"><a href="https://github.com/georgwinter89-cloud/wave-factory">georgwinter89-cloud/wave-factory：Claude Code 插件，用并行 AI Agent 波次构建 Rust 项目并交叉检查</a> ⭐️ 5.0/10</h3>
-
-<p>wave-factory 是一个 Claude Code 插件，针对 Rust 项目引入“波次式”并行 AI Agent：多个 Agent 同时生成、测试、审查代码并相互交叉验证，提供浏览器实时视图供人工把关合并。项目用 Rust 编写，集成 Cargo 与 Anthropic Claude，定位于代码生成、自动化测试与代码审查的自动化闭环。仓库于 2026-12-22 创建、近期仍在活跃提交，Star 135、Fork 26，处于早期实验阶段，生产就绪度尚未得到大规模验证。</p>
-
-<p>github · georgwinter89-cloud · 12月30日 03:29</p>
-
-<p><strong>「推荐理由」</strong> 它把“写码 → 测试 → 审查 → 合并”整条链路交给可观测、可干预的多 Agent 编排，适合想在 Rust 代码库里尝试 Agentic Coding、且希望保留人工最终裁决权的团队或个人开发者；135 Star 说明已有社区关注，可作为探索并行 Agent 工作流的参考实现。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#code-review</code>, <code class="language-plaintext highlighter-rouge">#automated-testing</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code>, <code class="language-plaintext highlighter-rouge">#rust</code></p>
-
-<hr />
-
-<p><a id="item-gh-trending-23"></a></p>
-<h3 id="leo-klingherdr-director用工单与-worktree-编排多-ai-编码代理的-herdr-模组-️-5010"><a href="https://github.com/leo-kling/herdr-director">leo-kling/herdr-director：用工单与 worktree 编排多 AI 编码代理的 Herdr 模组</a> ⭐️ 5.0/10</h3>
-
-<p>herdr-director 是一个 Herdr 模组，让主导代理（Claude Code 或 Codex）把任务拆成工单，再把子代理（Claude Code、Codex、Antigravity 等）分派到独立 Git worktree 中并行开发，最后按设定层级审查合并。项目用 Python 实现，定位于 AI 代理团队的编排与交付环节。仓库于 2026-12-17 创建、12-27 最后推送，仅 89 颗星、12 个 fork、2 个打开 issue，属于早期实验阶段，缺乏文档与实战验证。</p>
-
-<p>github · leo-kling · 12月30日 03:29</p>
-
-<p><strong>「推荐理由」</strong> 适合想在「写码 → 审查 → 合并」全流程里尝试多代理并行协作的团队或个人；它把 Git worktree 与工单驱动结合，替代了手动拆分任务、切换分支、逐个审 PR 的繁琐步骤。目前星标数说明有一定关注度，但仍处于可用性未验证的早期，建议先在低风险项目中试用。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#agentic-coding</code>, <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#git-worktree</code>, <code class="language-plaintext highlighter-rouge">#orchestration</code>, <code class="language-plaintext highlighter-rouge">#herdr-mod</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ai-agents</code>, <code class="language-plaintext highlighter-rouge">#code-quality</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#agent-orchestration</code>, <code class="language-plaintext highlighter-rouge">#claude-code</code></p>
 
 <hr />
 
 <h2 id="ai-热门新闻">AI 热门新闻</h2>
 
 <p><a id="item-ai-news-1"></a></p>
-<h3 id="最短信息密集书籍推荐-️-7010"><a href="https://news.ycombinator.com/item?id=51109767">最短信息密集书籍推荐</a> ⭐️ 7.0/10</h3>
+<h3 id="ladybird-发布-windows-alpha-版可下载试用-️-6010"><a href="https://ladybird.org/posts/windows-alpha/">Ladybird 发布 Windows alpha 版，可下载试用</a> ⭐️ 6.0/10</h3>
 
-<p>在 Hacker News 的帖子中，用户 ex‑aws‑dude 提出寻找“既短又信息密集”的书籍。社区成员推荐了《The Machinery of Life》（约 150 页，解释蛋白质合成与细胞机理并含可视化）、《The C Programming Language》（Kernighan &amp; Ritchie，约 160 页，精炼且深入底层细节）、《Symbolic Logic》（Charles Dodgson，1896 年出版，通俗易懂却深刻）、《How to Listen》（Thich Nhat Hanh，128 页，简短且少量图片）以及 Oxford 的《A Very Short Introduction》系列等。还提到了《A Million Random Digits》等资源，但核心讨论围绕编程、逻辑和科学类的快速获取知识。</p>
+<p>Ladybird 浏览器引擎发布 Windows alpha 版，官方提供下载试用。社区反馈显示它已基本可用，但重负载站点上比 Chrome 更慢、更耗内存：有用户实测空启动约 112MB、打开 Google 约 204MB、播放 YouTube 视频约 570MB、同时打开 5-6 个重站点约 1.5GB，关闭后内存会回落；另有 macOS 测试者称部分 Canvas 密集站点略慢，WASM 乐器延迟多约 50-100ms。评论还提到可安装 uBlock Origin 的 Firefox 签名扩展，并有人将其用作终端图形框架的嵌入式渲染后端。</p>
 
-<p>hackernews · ex-aws-dude · 12月29日 20:50</p>
+<p>hackernews · frabjoused · 12月30日 16:50 · <a href="https://news.ycombinator.com/item?id=51120999">社区讨论</a></p>
 
-<p><strong>「为什么重要」</strong> 这条动态帮助软件工程实践者快速找到适合时间有限、追求高“每秒 Eureka”感知的书籍。可以根据需要挑选编程语言基础、逻辑学或科学概述等主题，从页数和深度判断是否匹配学习目标。第一步是打开帖子，查看推荐书名、作者、页数，并决定是否开始阅读。</p>
+<p><strong>「为什么值得关注」</strong> 对想评估非 Chromium 渲染后端的开发者，以及愿意尝鲜独立浏览器引擎的用户，这个 alpha 版提供了可动手验证的样本。第一步是下载 Windows 版，用自己常用的重负载站点对比 Chrome 的速度和内存占用，并测试扩展兼容性；它目前更适合评估和嵌入实验，不宜直接替代日常浏览器。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#book recommendations</code>, <code class="language-plaintext highlighter-rouge">#programming</code>, <code class="language-plaintext highlighter-rouge">#logic</code></p>
-
-<hr />
-
-<p><a id="item-ai-news-2"></a></p>
-<h3 id="openai-codex-cloud-实时预览-iphoneipad-应用-️-7010"><a href="https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/">OpenAI Codex Cloud 实时预览 iPhone/iPad 应用</a> ⭐️ 7.0/10</h3>
-
-<p>OpenAI 的 Codex Cloud 让你可以在浏览器中开发和测试 iPhone 和 iPad 应用，无需本地 Xcode。交互式预览在桌面和 iPhone 上可用，适用于 ChatGPT Plus、Pro 和 Business 计划，但不支持 Android 或 Apple Watch 应用；安装应用本身仍需要 Mac 上的 Xcode。</p>
-
-<p>rss · The Decoder · 12月29日 09:35</p>
-
-<p><strong>「为什么它重要」</strong> 此功能帮助开发者在发布前通过浏览器即时验证新 iOS 应用，减少对 Xcode 的依赖。但仅限选定的 ChatGPT 计划，且不覆盖 Android/Apple Watch，需要先确认计划并尝试 Codex Cloud 界面中的预览。</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Codex Cloud</code>, <code class="language-plaintext highlighter-rouge">#iOS App Preview</code>, <code class="language-plaintext highlighter-rouge">#Browser</code>, <code class="language-plaintext highlighter-rouge">#ChatGPT Plans</code>, <code class="language-plaintext highlighter-rouge">#No Xcode Setup</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Ladybird 浏览器</code>, <code class="language-plaintext highlighter-rouge">#浏览器引擎</code>, <code class="language-plaintext highlighter-rouge">#Windows alpha 发布</code>, <code class="language-plaintext highlighter-rouge">#嵌入式渲染</code>, <code class="language-plaintext highlighter-rouge">#软件工程</code></p>
 
 <hr />
 
 <h2 id="x--youtube-热门">X / YouTube 热门</h2>
 
 <p><a id="item-social-hot-1"></a></p>
-<h3 id="git--github-crash-course-for-beginners-2026-️-7010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git &amp; GitHub Crash Course for Beginners [2026]</a> ⭐️ 7.0/10</h3>
+<h3 id="git-与-github-入门速成课2026-️-9010"><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">Git 与 GitHub 入门速成课（2026）</a> ⭐️ 9.0/10</h3>
 
-<p>This video offers a beginner-friendly crash course on Git and GitHub, covering fundamental concepts such as branching, merging, stashing, rebasing, and pull requests through clear examples and real workflows.</p>
+<p>这是一条面向零基础学习者的 Git 与 GitHub 速成教程，由 freeCodeCamp.org 与 logicBase Labs 发布，时长约 81 分钟。根据标题和简介，课程从零开始讲解 Git 与 GitHub 的基本操作，并覆盖分支、合并、stash、rebase 和 pull request 等常见工作流，配有示例演示。由于没有可用的搜索结果或评论，具体章节安排和讲解深度只能从标题与简介推断。</p>
 
-<p>youtube · GitHub · 12月30日 03:29</p>
+<p>youtube · GitHub · 12月31日 03:41</p>
 
-<p><strong>「Why Hot」</strong> With over 1.1 million views, the video is a popular introduction for newcomers; readers can gain a clear, step-by-step understanding of essential Git and GitHub workflows.</p>
+<p><strong>「推荐理由」</strong> 该视频播放量约 110 万，说明它已成为许多初学者入门版本控制时参考的教程之一。对刚接触代码协作的读者来说，它提供了一条从安装配置到提交、分支与发起 pull request 的完整实操路径，可以照着示例复现练习。</p>
 
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Beginner</code>, <code class="language-plaintext highlighter-rouge">#Branching</code>, <code class="language-plaintext highlighter-rouge">#Pull Requests</code></p>
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#Beginner</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-2"></a></p>
+<h3 id="git-入门基础教程-️-8010"><a href="https://www.youtube.com/watch?v=r8jQ9hVA2qs">Git 入门基础教程</a> ⭐️ 8.0/10</h3>
+
+<p>这段视频由 GitHub 官方发布，面向 Git 新手讲解了 Git 的基础用法，包括安装、配置以及 staging、commit 与 branching 等核心概念。内容涵盖从入门到基本工作流的实操步骤，时长约 9 分钟，适合零基础开发者快速上手。</p>
+
+<p>youtube · GitHub · 12月31日 03:41</p>
+
+<p><strong>「推荐理由」</strong> 凭借 GitHub 官方渠道发布且播放量 2774667，这段视频是快速掌握 Git 基础的可靠入门资源，观众可学会从安装到日常版本控制的完整流程。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code>, <code class="language-plaintext highlighter-rouge">#Developer</code>, <code class="language-plaintext highlighter-rouge">#Version Control</code></p>
+
+<hr />
+
+<p><a id="item-social-hot-3"></a></p>
+<h3 id="git-和-github-初学者教程2026-️-7010"><a href="https://www.youtube.com/watch?v=h2a3Kw-I_Ec">Git 和 GitHub 初学者教程（2026）</a> ⭐️ 7.0/10</h3>
+
+<p>这段 33 分钟的视频是 Git 和 GitHub 的入门教程，系统演示了版本控制的基本概念与操作，以及在 GitHub 平台上进行代码协作的步骤。适合没有任何经验的开发者快速上手。</p>
+
+<p>youtube · GitHub · 12月31日 03:41</p>
+
+<p><strong>「热度推荐」</strong> 该视频已获得超过 13 万次观看，时长 55 分钟，为初学者提供了完整的 Git 与 GitHub 操作演示，值得新手观看学习。</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Git</code>, <code class="language-plaintext highlighter-rouge">#GitHub</code>, <code class="language-plaintext highlighter-rouge">#version control</code>, <code class="language-plaintext highlighter-rouge">#beginner tutorial</code>, <code class="language-plaintext highlighter-rouge">#developer tools</code></p>
 
 <hr />
  ]]></content>
