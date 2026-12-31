@@ -11,27 +11,11 @@
       <a class="btn" href="{{ url_for('/horizon/') }}">每日热点</a>
       <a class="btn btn-ghost" href="{{ url_for('/articles/') }}">文章目录</a>
       <a class="btn btn-ghost" href="{{ url_for('/chemistry3d/') }}">教学园地</a>
-      <a class="btn btn-ghost" href="#about">关于我</a>
     </div>
   </div>
 </header>
 
 <main>
-  <!-- 标签云 -->
-  <section id="tags" class="section-alt">
-    <div class="container">
-      <div class="sec-head">
-        <h2><span class="hash">//</span>热门标签</h2>
-        <span class="more">{{ site.tags.length }} 个标签</span>
-      </div>
-      <div class="tag-cloud">
-        {% for tag in tag_cloud() %}
-        <a class="tag-item" href="{{ url_for(tag.path) }}">{{ tag.name }} <span class="count">{{ tag.length }}</span></a>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-
   <!-- 关于 -->
   <section id="about">
     <div class="container">

@@ -19,5 +19,18 @@
       {% endfor %}
     </div>
 
+    <!-- 热门标签 -->
+    <section class="catalog-tags" aria-label="热门标签">
+      <div class="sec-head">
+        <h2><span class="hash">//</span>热门标签</h2>
+        <span class="more">{{ site.tags.length }} 个标签</span>
+      </div>
+      <div class="tag-cloud">
+        {% for tag in tag_cloud() %}
+        <a class="tag-item" href="{{ url_for(tag.path) }}">{{ tag.name }} <span class="count">{{ tag.length }}</span></a>
+        {% endfor %}
+      </div>
+    </section>
+
   </div>
 </main>

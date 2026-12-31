@@ -216,6 +216,7 @@ section { padding: 72px 0; }
 .post-card p { font-size: 13.5px; color: var(--fg-muted); }
 
 /* ===== 标签 ===== */
+.catalog-tags { margin-top: 56px; }
 .tag-cloud { display: flex; flex-wrap: wrap; gap: 12px; }
 .tag-item {
   font-family: var(--mono);

@@ -2,7 +2,7 @@
 
 基于 [Hexo](https://hexo.io/) 8 的静态博客：文章用 Markdown 维护，`hexo generate` 产出纯静态 HTML，由 GitHub Actions 构建并发布到 GitHub Pages。
 
-首页保留每日热点、文章目录、教学园地与关于我入口（每日热点 → `/horizon/`，文章目录 → `/articles/`，教学园地 → `/chemistry3d/`），下方为标签与关于；文章目录已拆为独立页面 `/articles/`。每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
+首页保留每日热点、文章目录、教学园地入口（每日热点 → `/horizon/`，文章目录 → `/articles/`，教学园地 → `/chemistry3d/`）与关于区；文章目录独立页 `/articles/` 同时展示热门标签。每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
 
 ## 目录结构
 
@@ -17,8 +17,8 @@
 │   ├── _config.yml                 # 主题配置：导航、Hero、关于、统计、页脚
 │   ├── layout/
 │   │   ├── layout.njk              # 公共骨架：<head> / 导航 / 页脚 / 返回顶部
-│   │   ├── index.njk               # 首页：Hero 入口按钮 + 标签云 + 关于
-│   │   ├── articles.njk            # 文章目录独立页
+│   │   ├── index.njk               # 首页：Hero 入口按钮 + 关于
+│   │   ├── articles.njk            # 文章目录独立页：文章列表 + 热门标签
 │   │   ├── post.njk                # 文章页：面包屑 + 正文 + 标签 + 返回目录
 │   │   ├── archive.njk             # 标签页 / 分类页 / 归档页（Hexo 自动回落）
 │   │   └── _partial/               # 片段：post-card.njk、paginator.njk
