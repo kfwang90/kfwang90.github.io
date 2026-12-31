@@ -8,28 +8,27 @@
     <p class="sub">{{ theme.hero.desc }}</p>
     {% endif %}
     <div class="hero-actions">
-      <a class="btn" href="#posts">浏览目录</a>
+      <a class="btn" href="#hot">每日热点</a>
+      <a class="btn btn-ghost" href="{{ url_for('/articles/') }}">文章目录</a>
       <a class="btn btn-ghost" href="#about">关于我</a>
     </div>
   </div>
 </header>
 
 <main>
-  <!-- 文章目录 -->
-  <section id="posts">
+  <!-- 每日热点（复用 Horizon 生成的每日热门榜单，构建时自动同步） -->
+  <section id="hot">
     <div class="container">
       <div class="sec-head">
-        <h2><span class="hash">//</span>文章目录</h2>
-        <span class="more">共 {{ site.posts.length }} 篇</span>
+        <h2><span class="hash">//</span>每日热点</h2>
+        <a class="more" href="{{ url_for('/horizon/') }}">查看每日速递 →</a>
       </div>
-
-      <div class="post-list">
-        {% for post in page.posts.toArray() %}
-        {{ partial('_partial/post-card', { post: post }) | safe }}
-        {% endfor %}
-      </div>
-
-      {{ partial('_partial/paginator') | safe }}
+      {% set hot_html = horizon_highlights() %}
+      {% if hot_html %}
+      {{ hot_html | safe }}
+      {% else %}
+      <p class="hz-highlights-empty"><em>暂无内容</em></p>
+      {% endif %}
     </div>
   </section>
 

@@ -2,7 +2,7 @@
 
 基于 [Hexo](https://hexo.io/) 8 的静态博客：文章用 Markdown 维护，`hexo generate` 产出纯静态 HTML，由 GitHub Actions 构建并发布到 GitHub Pages。
 
-首页仍然**只做目录索引**（文章目录 / 标签 / 关于），每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
+首页包含每日热点（自动复用 Horizon 热门榜单）、标签与关于；文章目录已拆为独立页面 `/articles/`。每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
 
 ## 目录结构
 
@@ -11,19 +11,21 @@
 ├── _config.yml                     # 站点配置：url、permalink、分页、主题、RSS
 ├── package.json                    # 依赖与 npm 脚本（hexo 及官方插件）
 ├── source/
+│   ├── articles/index.md           # 文章目录独立页 /articles/
 │   └── _posts/                     # 文章源文件：<分类>/<年>/<月>/<日>/<文章名>.md + front-matter
 ├── themes/zero/                    # 自制主题（原纯静态站的 HTML/CSS/JS 迁移而来）
 │   ├── _config.yml                 # 主题配置：导航、Hero、关于、统计、页脚
 │   ├── layout/
 │   │   ├── layout.njk              # 公共骨架：<head> / 导航 / 页脚 / 返回顶部
-│   │   ├── index.njk               # 首页：Hero + 文章目录 + 标签云 + 关于
+│   │   ├── index.njk               # 首页：Hero + 每日热点 + 标签云 + 关于
+│   │   ├── articles.njk            # 文章目录独立页
 │   │   ├── post.njk                # 文章页：面包屑 + 正文 + 标签 + 返回目录
 │   │   ├── archive.njk             # 标签页 / 分类页 / 归档页（Hexo 自动回落）
 │   │   └── _partial/               # 片段：post-card.njk、paginator.njk
 │   └── source/
-│       ├── css/site.css            # 主题变量、导航、卡片、标签、关于、页脚、响应式
+│       ├── css/site.css            # 主题变量、导航、卡片、标签、每日热点、关于、页脚、响应式
 │       ├── css/article.css         # 正文排版、代码块与复制按钮、面包屑、返回顶部
-│       ├── js/site.js              # 移动端导航展开 / 收起
+│       ├── js/site.js              # 移动端导航展开 / 收起、每日热点分页与 X 客户端跳转
 │       └── js/article.js           # 代码块一键复制、返回顶部
 ├── scaffolds/post.md               # `hexo new post` 使用的新文章模板
 ├── scripts/post-structure.js       # 目录结构约束：分类推导、slug / 日期校验
@@ -93,7 +95,7 @@ category_map: { 开发: dev, 运维: ops, AI: ai, 软件: soft }   # 中文分�
 
 因此文章地址为 `posts/<dev|ops|ai|soft>/<日期>-<文章名>/`，
 例如 `posts/ops/2026-09-29-ssh-trust/`。
-标签页为 `tags/<标签>/`，分类页为 `categories/<dev|ops|ai|soft>/`，归档页为 `archives/`，RSS 为 `/atom.xml`。
+文章目录独立页为 `/articles/`，标签页为 `tags/<标签>/`，分类页为 `categories/<dev|ops|ai|soft>/`，归档页为 `archives/`，RSS 为 `/atom.xml`。
 
 站内链接一律写成根路径（`/xxx/`），模板中用 `url_for()` 输出，不要写成 `xxx/index.html`。
 

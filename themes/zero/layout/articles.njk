@@ -1,0 +1,23 @@
+<main class="archive-main">
+  <div class="container">
+
+    <nav class="crumbs" aria-label="位置">
+      <a href="{{ url_for('/') }}">首页</a>
+      <span class="sep">/</span>
+      <span class="cur">文章目录</span>
+    </nav>
+
+    {% set posts = article_catalog() %}
+    <div class="sec-head">
+      <h2><span class="hash">//</span>文章目录</h2>
+      <span class="more">共 {{ posts.length }} 篇</span>
+    </div>
+
+    <div class="post-list">
+      {% for post in posts %}
+      {{ partial('_partial/post-card', { post: post }) | safe }}
+      {% endfor %}
+    </div>
+
+  </div>
+</main>
