@@ -2,7 +2,7 @@
 
 基于 [Hexo](https://hexo.io/) 8 的静态博客：文章用 Markdown 维护，`hexo generate` 产出纯静态 HTML，由 GitHub Actions 构建并发布到 GitHub Pages。
 
-首页包含每日热点（自动复用 Horizon 热门榜单）、标签与关于；文章目录已拆为独立页面 `/articles/`。每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
+首页保留每日热点、文章目录、教学园地与关于我入口（每日热点 → `/horizon/`，文章目录 → `/articles/`，教学园地 → `/chemistry3d/`），下方为标签与关于；文章目录已拆为独立页面 `/articles/`。每篇文章的正文由 `source/_posts/` 下的 Markdown 生成。
 
 ## 目录结构
 
@@ -17,15 +17,15 @@
 │   ├── _config.yml                 # 主题配置：导航、Hero、关于、统计、页脚
 │   ├── layout/
 │   │   ├── layout.njk              # 公共骨架：<head> / 导航 / 页脚 / 返回顶部
-│   │   ├── index.njk               # 首页：Hero + 每日热点 + 标签云 + 关于
+│   │   ├── index.njk               # 首页：Hero 入口按钮 + 标签云 + 关于
 │   │   ├── articles.njk            # 文章目录独立页
 │   │   ├── post.njk                # 文章页：面包屑 + 正文 + 标签 + 返回目录
 │   │   ├── archive.njk             # 标签页 / 分类页 / 归档页（Hexo 自动回落）
 │   │   └── _partial/               # 片段：post-card.njk、paginator.njk
 │   └── source/
-│       ├── css/site.css            # 主题变量、导航、卡片、标签、每日热点、关于、页脚、响应式
+│       ├── css/site.css            # 主题变量、导航、卡片、标签、关于、页脚、响应式
 │       ├── css/article.css         # 正文排版、代码块与复制按钮、面包屑、返回顶部
-│       ├── js/site.js              # 移动端导航展开 / 收起、每日热点分页与 X 客户端跳转
+│       ├── js/site.js              # 移动端导航展开 / 收起
 │       └── js/article.js           # 代码块一键复制、返回顶部
 ├── scaffolds/post.md               # `hexo new post` 使用的新文章模板
 ├── scripts/post-structure.js       # 目录结构约束：分类推导、slug / 日期校验
@@ -110,7 +110,7 @@ npm run server
 `source/horizon/` 与 `source/chemistry3d/` 是独立构建的静态站点，通过 `_config.yml`
 的 `skip_render` 原样复制到 `public/<name>/`，不经过 Hexo 模板渲染。
 
-`chemistry3d/` 是 3D 化学晶体应用的构建产物，源码在同级目录
+`chemistry3d/` 是「教学园地」（3D 化学晶体应用）的构建产物，源码在同级目录
 `E:\workspace\vs_projects\chemistry`，线上入口为
 `https://www.01040610.xyz/chemistry3d/`。更新流程：
 
